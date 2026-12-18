@@ -40,6 +40,12 @@ Other evidence points the other way. A September 2026 same-text 160-document exp
 - This is not a clean universal ranking: it is a particular set of humanizers, source texts, vendor-managed detector versions and a specified verdict mapping. The methodology changed thresholds/weights across months and acknowledges that it does not measure false-positive rates on human writing.
 - HumanizerEval is published by the StealthGPT team and includes StealthGPT among the humanizers evaluated. That is a direct commercial relationship requiring caution, even though the benchmark discloses its methodology.
 
+### HumanizerEval October 2026 (important metric-direction correction)
+
+- The October benchmark reported **bypass rates**, not catch rates: ZeroGPT allowed 82.9% of humanized outputs through (so its catch rate was 17.1%), while Pangram allowed 17.8% through (so its catch rate was 82.2%). The October result therefore favored Pangram, not ZeroGPT. This is the reverse of the interpretation in an earlier interim summary; that summary confused bypass rate with catch rate.
+- Source: https://www.humanizereval.com/ai-detector-accuracy/ and https://www.humanizereval.com/methodology/
+- The December 2026 HumanizerEval comparison is a different cycle, with a different set of humanizers and native-verdict rules. Its reported 70.17% versus 69.04% catch rates are a near tie, not evidence that the October pattern persisted.
+
 ### DecEptioner same-text experiment, September 2026
 
 - https://deceptioner.site/blog/zerogpt-vs-pangram
