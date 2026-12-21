@@ -250,3 +250,7 @@ Interpretation boundary:
 - Pangram remains downstream and cannot rescue a failed unpaid audit.
 
 No additional Pangram call was made during this debugging sequence after the six-call dangerous-adult budget had been exhausted.
+
+## 2026-12-21: formal and news teaching episodes
+
+The owner supplied Human High corrections for the two unresolved synthetic genre samples and explicitly kept the news example eligible despite incidental fictional value changes. Both literal episodes and two new-topic transfer misses are preserved in [the corpus](generation/OWNER-ALIGNED-TRANSFORMATION-CORPUS-v1.json) and [the case](generation/GENRE-OWNER-CORRECTIONS-20261221.md). Do not confuse rhetorical alignment with exact factual identity or a successful detector result with independent generator transfer. No additional paid scans authorized or needed for this classification correction.

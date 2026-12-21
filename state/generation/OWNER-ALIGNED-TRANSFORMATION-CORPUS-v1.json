@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-09-15T19:30:00Z",
+  "updated_utc": "2026-12-21T21:15:46Z",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -288,6 +288,130 @@
       "eligibility_scope": "Owner-endorsed model realization example with exact before/after; not owner-authored prose or demonstrated fresh transfer.",
       "learning_stage": "OWNER_ENDORSED_OBSERVATION; prospective transfer NOT_RUN",
       "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-abstract-20261221",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Simulated assembly-time research abstract",
+      "source_family": "genre-transfer-abstract",
+      "model_before": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and sixty receive the same instructions in text only. The primary outcome is time to successful assembly.\n\nIn the simulated results, 54 of the volunteers given diagrams and 51 of those given text only finish within 35 minutes. The median time among those who finish is 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nThe difference of four minutes in median assembly time refers only to those who finish. To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "model_before_sha256_no_terminal_newline": "625dd9a99a3d2d20d388479a6852a2b9bfce793e3c063d1bc2a77f976d6c6e00",
+      "owner_aligned_after": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and the other sixty receive the same instructions in text only.\n\nWhen the results were simulated, 54 of the volunteers given diagrams finished before time was up, versus 51 of those given only text instructions. The median time required among those who finished was 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nBut to compare the two randomized groups on the primary outcome of time to assembly, we would also have to account for the other 15 volunteers who did not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "owner_reauthored_after": null,
+      "owner_after_sha256_no_terminal_newline": "38ae7beac29c76d10bbe4b95dbf10b264e1dfd60e7a481cf283ee943e4d95e32",
+      "provenance": {
+        "author_of_after": "Direct owner-supplied correction during collaboration (prior model involvement in intermediate attempts unknown); no claim of natural untouched authorship",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "1079533787360b0cbda1a94e6d5333684de2b0e5",
+        "before_path": "docs/lessons/genre-transfer-20261221/abstract-alt.txt",
+        "after_path": "docs/lessons/genre-transfer-20261221/abstract-owner.txt",
+        "companion_lesson": "docs/lessons/2026-12-21-2059-genre-owner-corrections.md",
+        "chronology": "Two model attempts on 21 December; direct owner correction later same day; fresh isolated replay then new-topic literal-example transfer. All facts and people fictional/simulated.",
+        "after_commit": "e682826ad93bc0d8063af4bebf6702fe51176886"
+      },
+      "semantic_alignment": {
+        "reviewer": "coordinating Chat source comparison and separate lesson reader",
+        "changes": [
+          "Endpoint label moved into needed qualification, redundant four-minute recap removed, contrast and sequence expressed; all numbers and substantive limitations preserved."
+        ]
+      },
+      "historical_detector": {
+        "before": "100% AI High",
+        "before_link": "https://www.pangram.com/history/1ff7a898-ad46-4f37-9693-cb9cdafaea4c",
+        "after": "Human High (owner-reported, not independently measured in this turn)",
+        "after_link": "https://www.pangram.com/history/e3185ec2-a00f-40db-9e95-2e45117a6ec5",
+        "fresh_call_for_owner_text": false
+      },
+      "blind_replay": {
+        "model": "GPT-6.3 Astra fresh no-history context; given lesson only, never owner rewrite",
+        "text": "Does adding diagrams to written instructions reduce the time it takes to assemble a model kit? In a simulated trial, 120 adult volunteers were randomly assigned to one of two groups. Sixty received written instructions with diagrams and 60 received the same text without diagrams. All volunteers had 35 minutes to assemble identical kits. The primary outcome was time to successful assembly.\n\nBy the 35-minute mark, 54 volunteers in the diagram group and 51 in the text-only group had finished. Among those who finished, median assembly time was 18 minutes with diagrams and 22 minutes with text alone.\n\nThe four-minute difference does not establish whether diagrams reduced assembly time overall because the medians exclude the 15 volunteers who had yet to finish when time ran out. No estimates of uncertainty or tests of significance were reported.",
+        "sha256_no_terminal_newline": "bbfef4d2def6b54ea42c98c966531e163865dd8dd2a3fc5b7a52c9d4454b6b5e",
+        "result": "REJECTED BEFORE PANGRAM: retained repeated endpoint and four-minute recap"
+      },
+      "fresh_transfer_attempt": {
+        "source_family": "genre-transfer-abstract-literal-holdout",
+        "model": "GPT-6.3 Astra fresh no-history context given corresponding literal pair; news explicitly marked reauthoring",
+        "model_first_pass": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated cluster-randomized trial, six of 12 branch libraries were assigned to use large-print shelf labels for one week and the other six to use their usual labels. The primary outcome was the proportion of requests for which patrons identified the correct shelf without staff assistance. Each request was counted separately, as a patron could make more than one request.\n\nPatrons identified the correct shelf without assistance in 585 of 650 requests (90%) at branches using large print and 510 of 600 (85%) at branches using their usual labels. These pooled proportions obscure variation among branches. Because branches were the units of randomization, estimating the uncertainty of the five-percentage-point difference would require counts of successful and total requests for each branch. The simulated data included no branch-level counts, confidence intervals or tests of significance.",
+        "first_pass_sha256_no_terminal_newline": "5241621f089aad5ef1fa5e7d4efec3c5481147de450a98a58769bbb848316b22",
+        "coordinator_repaired": "Does enlarging the print on library shelf labels help patrons locate books more accurately? Consider a simulated cluster-randomized trial in which six of 12 branch libraries were assigned to use large-print shelf labels for one week and the other six to keep their usual labels.\n\nFor the primary outcome, patrons at the branches using larger print identified the correct shelf without staff assistance in 585 of 650 book-location requests (90%), compared with 510 of 600 (85%) at the other branches. The units counted are requests rather than patrons, since a patron could make more than one request.\n\nBut the proportions for the two groups as a whole don't tell us how much the results vary among branches. Since it was the branches that were randomly assigned, we would need the numbers of successful and total requests at each branch to estimate the uncertainty of the comparison. Those figures are not provided, nor are any confidence intervals or tests of significance.",
+        "final_sha256_no_terminal_newline": "f781af98a889f1c77baa6a5bb11cbf63f0884ef5b2e9953ff2601d7f1eb13120",
+        "detector": "AI Generated 100%, Pangram 4.1",
+        "link": "https://www.pangram.com/history/2676092f-a294-4d31-bf43-5e8f48a57e52",
+        "result": "FAILED: no autonomous or edited fresh transfer detector success. Preserve all variants by source family."
+      },
+      "generative_delta_hypothesis": "Do not reiterate an endpoint or result when it already has a meaningful role in the question and findings; carry the required term into the actual qualification and connect evidence to what the reader can infer.",
+      "counterrules": [
+        "No mechanical use of specific connectives, extra questions, or shortening.",
+        "Preserve exact source facts, real distinctions and limitations.",
+        "Do not infer the detector mechanism or authorship from labels."
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Aligned retrospective owner teaching; no successful transfer yet.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; BLIND_REPLAY_REJECTED; FRESH_TRANSFER_FAILED",
+      "new_pangram_calls": 1
+    },
+    {
+      "id": "genre-owner-news-20261221",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Fictional local-library seat relocation news",
+      "source_family": "genre-transfer-news",
+      "model_before": "Mereford library to have fewer study seats from May 12\n\nThere will be 24 places for people studying at Mereford Town Library instead of the usual 40 while the reading room is closed for new lighting. The study tables are being moved to an unused meeting hall inside the library, where groups of six or more are asked to book seats in advance with the lending staff.\n\nThe library announced Monday that the reading room would close for six weekdays from May 12. It is due to open again on May 20 if the work has been completed by then. In the meantime, the lending counter and return slot will stay open. Two evening language classes will move to the community centre and take place on their original dates.\n\nAccording to the library, the work will be paid for out of its already approved maintenance allocation. It will not require a new levy.",
+      "model_before_sha256_no_terminal_newline": "7b34a104c7f093e5145da6e6d09c757fc045a4eb56377b368fc88dc19d486d11",
+      "owner_aligned_after": "Mereford Town Library has announced that starting Monday, May 12th, study seats will be moved from the reading room to a smaller, unused meeting hall in the library, and reduced from 40 to 26, due to lighting renovation work.\n\nBecause of reduced capacity, the lending staff is asking groups of 6 or more persons to book seats with them in advance.\n\nThe two evening language classes that were being held in the reading room will move to the community centre, though the schedule remains unchanged.\n\nThe reading room should re-open on May 20th, after 6 weekdays, if work is completed on time.\n\nAside from those changes, students can still use the book return slot and lending counter, and tax payers should be content, as the existing maintenance budget covers the job.",
+      "owner_after_sha256_no_terminal_newline": "7779a424882c555db58c4c598cde0356869fb687c83275e46814317190feb8ca",
+      "provenance": {
+        "author_of_after": "Direct owner-supplied correction during collaboration (prior model involvement in intermediate attempts unknown); no claim of natural untouched authorship",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "1079533787360b0cbda1a94e6d5333684de2b0e5",
+        "before_path": "docs/lessons/genre-transfer-20261221/news-alt.txt",
+        "after_path": "docs/lessons/genre-transfer-20261221/news-owner.txt",
+        "companion_lesson": "docs/lessons/2026-12-21-2059-genre-owner-corrections.md",
+        "chronology": "Two model attempts on 21 December; direct owner correction later same day; fresh isolated replay then new-topic literal-example transfer. All facts and people fictional/simulated.",
+        "after_commit": "e682826ad93bc0d8063af4bebf6702fe51176886"
+      },
+      "semantic_alignment": {
+        "reviewer": "coordinating Chat source comparison and separate lesson reader",
+        "changes": [
+          "24 -> 26 seats, closure Tuesday May 12 -> Monday May 12, added room/class detail, students rather than all users, evaluative taxpayer comment replaces express no-new-levy fact. Headline omitted in owner-supplied selection."
+        ],
+        "class": "Same rhetorical job and basic argument; incidental fictional parameter changes recorded separately. Not an exact-fact identity test.",
+        "owner_correction": "Joel explicitly directed that this news example remain suitable for learning despite the fictional date changes; he regards date choice as irrelevant to Pangram. No separate detector experiment isolating date/number effects was performed.",
+        "exact_fact_identity": false
+      },
+      "historical_detector": {
+        "before": "100% AI High",
+        "before_link": "https://www.pangram.com/history/a4591284-56c3-43ba-8c8d-311118cb2df8",
+        "after": "Human High (owner-reported, not independently measured in this turn)",
+        "after_link": "https://www.pangram.com/history/03a4b954-87a6-42c9-b8a4-0c869e3fe678",
+        "fresh_call_for_owner_text": false
+      },
+      "blind_replay": {
+        "model": "GPT-6.3 Astra fresh no-history context; given lesson only, never owner rewrite",
+        "text": "# Mereford library to cut study seating from 40 to 24 during lighting work\n\nMereford Town Library announced Monday that its reading room will close for six weekdays starting Tuesday, May 12, while the lighting is replaced.\n\nThe library will move the study tables to an unused meeting hall in the same building. With 24 seats available there instead of the usual 40, groups of six or more will need to book seats in advance with the lending staff.\n\nTwo evening language classes will move to the community centre. Both will meet on their original dates.\n\nThe library plans to reopen the reading room on Wednesday, May 20, if the work is complete by then. The lending counter and return slot will stay open throughout the closure.\n\nThe library will pay for the work from its already approved maintenance allocation. No new levy will be needed.",
+        "sha256_no_terminal_newline": "adc8e5787f800c3897a3778d96edba31fb1008514f549c628e807b765588d550",
+        "result": "REJECTED BEFORE PANGRAM: modality shift from request to need and clipped separate statements; no new scan"
+      },
+      "fresh_transfer_attempt": {
+        "source_family": "genre-transfer-news-literal-holdout",
+        "model": "GPT-6.3 Astra fresh no-history context given corresponding literal pair; news originally overclassified as reauthoring in the brief. That restriction is superseded by direct owner correction.",
+        "model_first_pass": "# Bellbridge Saturday market moves to Crescent School from 4 July\n\nBellbridge’s Saturday outdoor market will move to the Crescent School car park from 4 July to 22 August inclusive while drainage work takes place in Market Square, the town council has announced.\n\nUnlike Market Square, the school site has no public parking. On market days, the free shuttle from Bellbridge station will make an extra stop at the school entrance on Station Road throughout the market’s usual hours of 8am to 2pm.\n\nShoppers can use the toilets in the school sports pavilion. The public toilets in Market Square will also stay open throughout the work.\n\nThe car park has room for 28 of the usual 32 stalls. Four stallholders have agreed to take turns with four others, trading on alternate weeks so that everyone gets some dates at the school.\n\nStallholders will pay their usual fees throughout the relocation. The market contingency fund will cover the cost of renting the car park.\n\nThe market is due back in Market Square on 29 August if the drains are ready.",
+        "first_pass_sha256_no_terminal_newline": "3ac74ca8106e26001c890e7f1cd7cade7b46ef694e885be31cba5bb76a67bd49",
+        "coordinator_repaired": "Bellbridge Saturday market moves to Crescent School from 4 July\n\nBellbridge's Saturday outdoor market will move to the Crescent School car park from 4 July to 22 August inclusive while drainage work takes place in Market Square, the town council has announced.\n\nUnlike Market Square, the school site has no public parking. On market days, the free shuttle from Bellbridge station will make an extra stop at the school entrance on Station Road throughout the market's usual hours of 8am to 2pm.\n\nShoppers can use the toilets in the school sports pavilion. The public toilets in Market Square will also stay open throughout the work.\n\nThe car park has room for 28 of the usual 32 stalls. Eight stallholders have agreed to share four pitches, trading on alternate weeks so that everyone gets some dates at the school.\n\nStall fees will remain unchanged during the relocation. The market contingency fund will cover the cost of renting the car park.\n\nThe market is due back in Market Square on 29 August if the drains are ready.",
+        "final_sha256_no_terminal_newline": "a72995a4f5e7ce751d95135d090bbb56c7335dc48ea9a231df0447f4c4a7e968",
+        "detector": "AI Generated 100%, Pangram 4.1",
+        "link": "https://www.pangram.com/history/2fa1964c-b0c8-4553-97cd-0f11d682c54d",
+        "result": "FAILED: no autonomous or edited fresh transfer detector success. Preserve all variants by source family."
+      },
+      "generative_delta_hypothesis": "Relate the reader-facing requirement to its documented cause and group distinct effects by the changing reader question; attribution when it matters. Learn the rhetorical realization, not which arbitrary fictional dates or seat amounts to choose. Keep exact source facts where the task requires them.",
+      "counterrules": [
+        "No mechanical use of specific connectives, extra questions, or shortening.",
+        "Preserve exact source facts, real distinctions and limitations.",
+        "Do not infer the detector mechanism or authorship from labels."
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Eligible writing demonstration and candidate for humanization training: read for attribution, consequences, connections and scope; do not copy incidental fictional values or transfer changes to real-world facts. Not a controlled exact-fact preservation comparison.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; BLIND_REPLAY_REJECTED; FRESH_TRANSFER_FAILED",
+      "new_pangram_calls": 1
     }
   ],
   "capture_requirement": {
