@@ -38,6 +38,8 @@ Joel deliberately preserved essentially the same substantive thought/function an
 
 Use it for few-shot retrieval.
 
+**Owner clarification, 2026-12-21 (synthetic genre examples):** An otherwise useful writing demonstration does not become ineligible because incidental fictional dates or quantities changed. Retain the literal correction as an aligned rhetorical example when the communicative thought and job persist; separately record any changed facts and whether the pair is eligible for an exact-fidelity comparison. Learn the realization, not a different date or number. For real source-dependent work, preserve facts. The owner rejects excluding the local news teaching example on this basis; this is a scope decision, not an independently measured invariance claim about Pangram.
+
 ### OWNER_REAUTHORING
 
 Joel added, removed, changed, or rerouted substantive thought. This is valuable article authority and authorial cognition, but it is **not** clean evidence for how to humanize the same thought.
