@@ -1,0 +1,3 @@
+# Pre-submit transport recovery
+
+The prior wave's old local key-list was stale (both referenced files missing). The runner labeled the first C attempt ambiguous after a local FileNotFoundError. Inspected request ordering: key() is called to construct headers before urllib Request or urlopen; there was no task ID and only the local ambiguity marker existed. Thus zero POSTs/zero paid submissions were possible. Existing current PANGRAM_KEY_FILES configuration identifies two files that exist; current PANGRAM_KEY_FILE also exists. Values and file paths not copied into Git. Preserve original ambiguity record locally as an archived pre-network failure, rerun exact frozen texts against current environment configuration once. No key retrieval, rotation or provider limit changes.
