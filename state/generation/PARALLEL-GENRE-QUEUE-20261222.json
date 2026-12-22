@@ -13,7 +13,7 @@
   "lane_results": [
     {
       "id": "S1",
-      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
+      "status": "RESERVE_NOT_FOR_IMMEDIATE_MEASUREMENT",
       "context": "fresh delegated context; no detector/draft history",
       "family": "dated operational notices",
       "outputs": [
@@ -42,11 +42,11 @@
           "rights": "official US federal agency work, presumptive public domain"
         }
       ],
-      "caveat": "Natural boundary and source rights to be confirmed by integration; source texts were not detector tested by this lane."
+      "caveat": "Natural boundary and source rights to be confirmed by integration; source texts were not detector tested by this lane. Main separately completed three authentic notice controls; these three independent alternatives are reserve sources only, not justification for additional paid checks."
     },
     {
       "id": "S2",
-      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW_NEW_NEWS_FAMILY",
       "context": "fresh delegated context; no detector/draft history",
       "family": "State College Pennsylvania overnight parking ordinance 2018",
       "outputs": [
@@ -179,7 +179,7 @@
     "evidence": "Codex app list_projects and create_thread both returned tool request failed. Fresh delegated contexts did run; no separate visible sidebar thread verified."
   },
   "lesson_disposition": "provisional selection/design only; no new detector evidence or promoted rule",
-  "next_action": "Verify candidate sources and freeze a matched source-only local-news packet; dispatch fresh baseline and genre-native writers together; independently review their first drafts, then decide whether a detector comparison is informative. For notice diagnostics, reuse appropriate academic length controls but select a genuinely matched notice control; no repeat until cache reconciliation.",
+  "next_action": "Use newest main checkpoint to claim non-overlapping source families. State College 2018 is a new mundane local-news lead, distinct from Montgomery; verify primary facts and freeze source-only packet if needed. Prioritize technical release-note/troubleshooting, terse practical manual/policy FAQ, civil-service correspondence, and real archival research selectors in separate fresh contexts; reserve S1 notices. Run paired W1/W2 only when a concrete comparative question remains; do not reopen A/B, repeat notice controls, or request another B3 repair. Main coordinator serializes expenditure and communicates one existing B3 owner question.",
   "local_launcher": {
     "path": "scripts/parallel_genre_dispatch.py",
     "status": "IMPLEMENTED_MOCK_TESTED_LIVE_NOT_VERIFIED",
@@ -196,5 +196,25 @@
       "No real Codex CLI model turn was verified. Read-only shell sandbox and prompt rules are not a security-grade information firewall; inherited global configuration or connector capabilities may be present. Do not treat as formal blind evaluation unless actual input scope is verified.",
       "Session event logs may contain task prose; keep local, do not commit raw logs or secrets. No detector spend authorized."
     ]
-  }
+  },
+  "reconciled_main": {
+    "sha": "ae77e48d3ba9a741963d5215c842787c07880e1c",
+    "checkpoint": "state/generation/authentic-genre-controls-20261222/RESULTS.md",
+    "status": "newer canonical work completed in parallel; supersedes old next-action priority",
+    "findings": "Three genuine operational controls Human (two all-High), first source-only N1/N2 notices both High and Montgomery real-record news Human then High on local repair. A1/A2 and B1/B2/B3 failed; stop old fixtures, owner teaching question B3 already documented. Ten new paid checks were by main lane, not this workflow setup. No new control call from this lane."
+  },
+  "future_parallel_selection": [
+    {
+      "lane": "technical",
+      "scope": "dated technical release note/troubleshooting source family"
+    },
+    {
+      "lane": "manual_policy",
+      "scope": "dated terse practical manual or eligibility FAQ source family"
+    },
+    {
+      "lane": "correspondence_archive",
+      "scope": "fixed civil-service correspondence or genuine archival-research source family"
+    }
+  ]
 }
