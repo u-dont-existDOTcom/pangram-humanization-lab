@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-12-21T21:15:46Z",
+  "updated_utc": "2026-12-22",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -138,9 +138,9 @@
         "pangram_3_historical_ai": 0.907,
         "pangram_3_restrained_complete_thought": 0.212,
         "pangram_3_owner_endpoint": 0.196,
-        "pangram_4_historical_ai_fraction": 1.0,
-        "pangram_4_restrained_human_fraction": 1.0,
-        "pangram_4_owner_endpoint_human_fraction": 1.0
+        "pangram_4_historical_ai_fraction": 1,
+        "pangram_4_restrained_human_fraction": 1,
+        "pangram_4_owner_endpoint_human_fraction": 1
       },
       "lesson_status": "Strong legacy transfer evidence: semantic restoration alone was sufficient; exact owner cadence added little. Import exact before/restrained/owner text before using as a literal demonstration.",
       "generation_demo_eligible": false
@@ -170,7 +170,7 @@
         "pangram_3_historical_ai": 0.993,
         "pangram_3_restrained_complete_thought": 0.569,
         "pangram_3_owner_endpoint": 0.087,
-        "pangram_4_historical_ai_fraction": 1.0,
+        "pangram_4_historical_ai_fraction": 1,
         "pangram_4_restrained_human_fraction": 0.201267,
         "pangram_4_owner_endpoint_human_fraction": 0.276316
       },
@@ -412,6 +412,61 @@
       "eligibility_scope": "Eligible writing demonstration and candidate for humanization training: read for attribution, consequences, connections and scope; do not copy incidental fictional values or transfer changes to real-world facts. Not a controlled exact-fact preservation comparison.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED; BLIND_REPLAY_REJECTED; FRESH_TRANSFER_FAILED",
       "new_pangram_calls": 1
+    },
+    {
+      "id": "genre-owner-nora-20261222",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Fictional Hill End Saturday bus, owner correction",
+      "source_family": "genre-transfer-news-bus",
+      "model_before": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained that there was not enough money to cover the driver hours for more than one run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "model_before_sha256_no_terminal_newline": "beb2b005b1c2ecbddb24f1e2e1b4234afef6248546731b55c0f760ae77d77be9",
+      "owner_aligned_after": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained there was not enough money to pay the drivers for more than one bus run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "owner_after_sha256_no_terminal_newline": "4cbe57bca4bd4cf0d05c8aeeca1be66c5af0cb862263134eaaafafc3f3c55d4e",
+      "provenance": {
+        "author_of_after": "Direct owner-supplied final correction; earlier model involvement and intermediate authorship unknown",
+        "author_of_before": "Historical variant, authorship not independently established; not asserted model-written",
+        "before_history": "https://www.pangram.com/history/3d8c9b8f-b8e3-4e1c-aa0a-011d5ca0adf6",
+        "before_text_boundary": "All displayed wording recovered, paragraph breaks reconstructed from owner-final; normalized text match except one sentence",
+        "companion_lesson": "docs/lessons/2026-12-22-nora-owner-correction.md",
+        "after_repository": "u-dont-existDOTcom/joel-articles",
+        "after_commit": "5876c015a006627ab2e5d85c515ce7763c388b8b",
+        "chronology": "4:45 to 5:15 on 22 December; fictional source"
+      },
+      "semantic_alignment": {
+        "class": "Near-minimal realization pair on revised fictional story, same normalized words except chair's sentence",
+        "exact_fact_identity": true,
+        "scope": "Between reconstructed 04:45 variant and owner-final only, not original fictional fixture",
+        "original_source_deltas": "Passenger outward-only scope less explicit; fare insufficiency, displeasure, specific response to Nora, fiscal-loss condition not established in original; 1.40pm and trial return trips omitted; no agreement yet implicit. Keep eligible for learning per owner, not exact-preservation certificate."
+      },
+      "historical_detector": {
+        "before": "48% Human, various confidences, Pangram 4.1, 192 scanned words",
+        "before_link": "https://www.pangram.com/history/3d8c9b8f-b8e3-4e1c-aa0a-011d5ca0adf6",
+        "after": "100% Human High, one window, Pangram 4.1, 191 scanned words, independently viewed",
+        "after_link": "https://www.pangram.com/history/2f3e40eb-b1cd-448a-9c74-73995c352dac",
+        "fresh_call_for_owner_text": false,
+        "other_evidence": [
+          {
+            "link": "https://www.pangram.com/history/04eefc60-21a6-4396-b87b-56519fe7227a",
+            "human": 27,
+            "words": 222
+          },
+          {
+            "link": "https://www.pangram.com/history/cf534cc6-ba5a-4091-a777-fa7fe177aeac",
+            "human": 33,
+            "words": 207
+          }
+        ]
+      },
+      "generative_delta_hypothesis": "Maintain genre-consistent voice while giving the reader the information they need next. Ordinary relationship and concrete wording; do not announce question or change into commentary. No causal attribution to detector.",
+      "counterrules": [
+        "Do not transplant wording/content or force curiosity",
+        "Do not introduce explanatory or evaluative claims absent from fixed source",
+        "No authorship or detector-mechanism inference from labels"
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Literal near-minimal same-rhetorical-task teaching example; not model-authorship-labeled or blind benchmark. Original fictional fact differences separately recorded.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED_AND_HISTORY_VERIFIED; TRANSFER_UNTESTED",
+      "new_pangram_calls": 0
     }
   ],
   "capture_requirement": {
