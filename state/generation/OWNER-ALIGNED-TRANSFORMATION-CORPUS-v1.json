@@ -467,6 +467,61 @@
       "eligibility_scope": "Literal near-minimal same-rhetorical-task teaching example; not model-authorship-labeled or blind benchmark. Original fictional fact differences separately recorded.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED_AND_HISTORY_VERIFIED; TRANSFER_UNTESTED",
       "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-norwick-20261222",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Dry fictional employee maintenance notice, exact owner correction",
+      "source_family": "dry-genre-transfer-norwick",
+      "model_before": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, changing the inventory report export format from XLS to CSV. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.\n\nThe maintenance window is 90 minutes; a start time has not been specified. All open receiving transactions on Station 2 must be closed before maintenance begins. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "model_before_sha256_no_terminal_newline": "3b812e20837600ab5d94b1df13a7e2e388804cf4c0431589b5c3459ed226fda4",
+      "owner_aligned_after": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, such that the inventory report export format will shift from XLS to CSV. All reports that were exported before the update will remain accessible in their original format. The handheld scanners are not currently scheduled for any updates.\n\nAlthough a start time is not yet known, the maintenance should last 90 minutes. Before it begins, all open receiving transactions on Station 2 must be closed. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "owner_after_sha256_no_terminal_newline": "706489f6ca925dce8bc5b65ef7a62237006aaa5f1864aee20410694a9e3f59d5",
+      "provenance": {
+        "author_of_before": "Model-written selected B3, independent source-only draft plus coordinator edit, from frozen fictional facts",
+        "author_of_after": "Owner-supplied correction in current conversation; no claim of untouched human authorship; owner reports result",
+        "before_repository": "u-dont-existDOTcom/pangram-humanization-lab",
+        "before_path": "state/generation/authentic-genre-controls-20261222/followup-inputs.json",
+        "before_commit": "ae77e48d3ba9a741963d5215c842787c07880e1c",
+        "after_boundary": "Exact user supplied paragraphs; line-continuation markers rendered as paragraph breaks; no terminal newline.",
+        "chronology": "2026-12-22 following previous B1/B2/B3 failures"
+      },
+      "semantic_alignment": {
+        "class": "Same fictional scenario and rhetorical function, all nine core facts carried; nuanced modality issue separately noted",
+        "source_facts": [
+          "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+          "station 2 software update September 18",
+          "90-minute maintenance window",
+          "stations 1 and 3 remain operational",
+          "employees must close all open receiving transactions on station 2 before maintenance begins",
+          "exported inventory report format XLS to CSV",
+          "reports exported earlier remain accessible in original format",
+          "no changes to handheld scanners scheduled",
+          "start time not specified"
+        ],
+        "exact_fact_identity": false,
+        "qualification": "'A start time has not been specified' becomes 'a start time is not yet known' (unknown vs unspecified); 'the maintenance window is 90 minutes' becomes 'maintenance should last 90 minutes' (planned duration vs allocated window). 'No changes ... scheduled' becomes no currently scheduled updates; context software update, but not general arbitrary nonsoftware changes. Teaching eligible by owner clarification, do not generalize these nuances to source preservation."
+      },
+      "historical_detector": {
+        "before": "100% AI; 39 High, 7 Medium, 41 High; Pangram 4.1",
+        "before_link": "https://www.pangram.com/history/952c2fa5-ab2a-41e8-b728-8971b4c0f2c5",
+        "after": "Owner reports Human High confidence; supplied history link HTTP 200 (dynamic UI text not independently extracted)",
+        "after_link": "https://www.pangram.com/history/0ab8e63e-5d0f-4db3-b7cf-54cad61738a0",
+        "fresh_call_for_owner_text": false,
+        "prior_1": "https://www.pangram.com/history/65df33b0-2cd1-4435-b94b-97ec0afdd185",
+        "prior_2": "https://www.pangram.com/history/e8b613f5-70ae-471d-9fd0-4bf170345f21"
+      },
+      "generative_delta_hypothesis": "Keep ordinary genre-specific delivery; let one natural sentence express the concrete change and consequence instead of compressing the latter into a clipped participle. At naturally related points read the thought as a whole, including the uncertain schedule and required action; vary joins and clause architecture only as the relation warrants. Same broad architecture and retained final sentence show no need for a new hook or entire structural overhaul. This is an editorial hypothesis, not a proven score mechanism.",
+      "counterrules": [
+        "No words or phrases from demonstration as a recipe",
+        "Do not reproduce a changed qualifier in exact-source work",
+        "Keep native repetition and ordinary tone where useful; no new ban",
+        "Do not infer authentic authorship or detector causality"
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Aligned rhetorical demonstration; no exact-fidelity certificate for changed schedule modality; historic owner score is owner-reported; not independent holdout",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; TRANSFER_PENDING",
+      "new_pangram_calls": 0
     }
   ],
   "capture_requirement": {
