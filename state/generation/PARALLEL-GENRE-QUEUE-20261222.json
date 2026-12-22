@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "task_id": "genre-parallel-20261222",
+  "root_status": "OPEN",
+  "integration_branch": "task/parallel-genre-workflow-20261222",
+  "integration_base": "b157f0a8e06b3e62badf24919566021551ea9c2d",
+  "coordinator": "one main-chat integrator",
+  "source_checkpoint": "state/generation/DRY-GENRE-TRANSFER-20261222.md",
+  "spend": {
+    "new_detector_calls": 0,
+    "authorization": "none in this setup; supervisor must separately authorize under current budget"
+  },
+  "lane_results": [
+    {
+      "id": "S1",
+      "status": "RESERVE_NOT_FOR_IMMEDIATE_MEASUREMENT",
+      "context": "fresh delegated context; no detector/draft history",
+      "family": "dated operational notices",
+      "outputs": [
+        {
+          "source": "USDA NFC July 2018",
+          "url": "https://nfc.usda.gov/ClientServices/HR_Payroll/Customer_Notifications/2018/General/070618-NFC_Web_Site.pdf#page=1",
+          "boundary": "page 1 entire prose body, omit greeting/title",
+          "words_whitespace": 117,
+          "date": "July 9 2018 maintenance explicit; July 6 issue date inferred from filename",
+          "rights": "official US federal agency work, presumptive public domain; individual authorship unconfirmed"
+        },
+        {
+          "source": "IRS QuickAlerts, December 26 2018",
+          "url": "https://www.irs.gov/pub/irs-wi/quickalerts-december-2018%201.29.2019.pdf#page=3",
+          "boundary": "page 3 complete Business MeF Production Shutdown/Cutover Schedule prose under heading including closing apology",
+          "words_whitespace": 129,
+          "date": "explicit December 26 2018",
+          "rights": "official US federal agency work, presumptive public domain"
+        },
+        {
+          "source": "ICE/SEVP Broadcast Message 2105-01",
+          "url": "https://www.ice.gov/doclib/sevis/pdf/bcm2105-01.pdf#page=1",
+          "boundary": "page 1 first four General Information blocks, stop before help-contact paragraph; preserve bullet boundary",
+          "words_whitespace": 119,
+          "date": "May 5 2021 explicit",
+          "rights": "official US federal agency work, presumptive public domain"
+        }
+      ],
+      "caveat": "Natural boundary and source rights to be confirmed by integration; source texts were not detector tested by this lane. Main separately completed three authentic notice controls; these three independent alternatives are reserve sources only, not justification for additional paid checks."
+    },
+    {
+      "id": "S2",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW_NEW_NEWS_FAMILY",
+      "context": "fresh delegated context; no detector/draft history",
+      "family": "State College Pennsylvania overnight parking ordinance 2018",
+      "outputs": [
+        {
+          "report": "Geoff Rushton, StateCollege.com, Sep 18 2018",
+          "url": "https://www.statecollege.com/articles/local-news/borough-council-approves-overnight-parking-changes/",
+          "boundary": "first three body paragraphs, approx 122 words; not reproduced or stored",
+          "rights": "all rights reserved; no exact control text without authorized reuse"
+        },
+        {
+          "primary_record": "Sep 17 council minutes reproduced in Nov 5 agenda packet, printed pp 99–100 / PDF pp 100–101",
+          "url": "https://content.civicplus.com/api/assets/pa-statecollege/a9bfd2f8-0e3f-4d0c-8e2d-37291c8db682#page=100"
+        },
+        {
+          "primary_record": "Ordinance 2117 adopted Sep 17, 2018",
+          "url": "https://ecode360.com/ST2624/laws/LF1062921.pdf#page=1"
+        },
+        {
+          "corroboration": "Jan 14 2020 retrospective Transportation Commission staff report",
+          "url": "https://content.civicplus.com/api/assets/0047f52c-83c8-4ada-89ca-1b366d030bae#page=14"
+        }
+      ],
+      "proposed_protected_facts": [
+        "State College Borough Council accepted revised ordinance 2117 September 17 2018, 5–2",
+        "Evan Myers and Dan Murphy opposed",
+        "Highlands residential parking-permit pilot on special-event dates",
+        "Transportation Commission reviewed proposal Sept 11 and recommendations incorporated",
+        "earlier Aug 20 ordinance 2115 passed 4–3, vetoed by Mayor Donald Hahn; written reasons Aug 22 included insufficient Transportation Commission review and another opportunity for public comment",
+        "one resident spoke at public hearing, sought clarification, concerned about football-weekend fees; no other comments per minutes"
+      ],
+      "exclusions": [
+        "report-only evaluations about length of debate and magnitude of changes",
+        "implementation success or actual start/end dates; later records differ",
+        "direct quotes not authorized"
+      ],
+      "caveat": "Primary factual boundaries must be verified before drafting. Report is not eligible for exact-text reuse absent permission."
+    },
+    {
+      "id": "D",
+      "status": "RETURNED",
+      "context": "fresh delegated design review; nonblind about aggregate failure history",
+      "result": "Proposes matched A/B source-native document assembly versus default editorial workflow; audience read then fact ledger; one frozen first attempt; paired review anonymized by method; no score access; same model-family caveat; no further paraphrase loop. Reconcile into protocol, provisional until tested."
+    },
+    {
+      "id": "E",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
+      "context": "delegated follow-up in nonblind design-review context; exact prior archive inventory only",
+      "requested_output": "existing exact controls / metadata gaps and no-repeat candidates",
+      "result": {
+        "source": "joel-articles@80ac5ebf1776c7cc8c45cea048c26a9284650f81/research/pangram-data-20261202/t1-human-baseline/",
+        "files": [
+          "RESULTS.md",
+          "research-paragraphs.json",
+          "pangram-T1.jsonl.log",
+          "COLLECTION-REPORT.md"
+        ],
+        "model": "Pangram 4.1",
+        "date": "2026-12-02",
+        "boundary": "single original CC BY scientific body paragraph, no heading, source and detector window verified identical by assigned worker",
+        "matches": [
+          {
+            "id": "R01",
+            "detector_words": 123,
+            "sha256": "835f066a84ffaf85f0e72172d8582742f1f081a5e58c99f8cdfd2e67bb2941ce",
+            "history_task_id": "c5874e24-7818-4d00-96fd-9d6646e5f306",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R03",
+            "detector_words": 105,
+            "sha256": "e3126e1f7f22ac1f06aea38f5b3ff6b60d96b05703aadc32dcac7568a4699c46",
+            "history_task_id": "14816a00-19f3-494f-a0f0-e992fffe1ed6",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R05",
+            "detector_words": 118,
+            "sha256": "8c3baf1504d0a8b4fe870e1ecfa7bc59efa374501187a1ae1278eef2d143a2cb",
+            "history_task_id": "a12d468c-99bb-4ac8-9a8c-ac1943161254",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R07",
+            "detector_words": 106,
+            "sha256": "2a118d35790560ab9f8ca89922731c37e36a2e4d7e04fa25e10a5117c77826dc",
+            "history_task_id": "f64d0e4d-3f0a-4b29-8847-9181d9027eff",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R09",
+            "detector_words": 108,
+            "sha256": "6706c52fdb785d599dac54401133a2821d32ec53a7150e6d880df91523bce462",
+            "history_task_id": "b98aadd4-1bc4-4d54-8abb-8a7aacf1f1f2",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R10",
+            "detector_words": 107,
+            "sha256": "19d31c9ff159b4ba576514e41a0e14d7a38f99f9bdbb107b62d48ab4c831cef7",
+            "history_task_id": "23ac59d5-9d03-488d-a9a1-29ec411d9bab",
+            "classification": "100% Human, one High window"
+          }
+        ],
+        "scope": "10 academic paragraphs from five papers, 10/10 all High; six length-matched, not independent six papers and not genre-equivalent to notices or local news. Existing 20 forum answers and 200 additional forum paragraphs not genre-equivalent. USDA/IRS/archival analogs and historical news source analogs explicitly not scanned. Bounded inventory found no prior exact genuine matching notice/local-news control; not proof of cache absence. The 12/12 historical-record exercises are model-generated, not genuine originals. Reuse matching exact academic results, no new paid check."
+      }
+    },
+    {
+      "id": "W1",
+      "status": "QUEUED",
+      "dependency": "S1/S2 integration and approved fact packet"
+    },
+    {
+      "id": "W2",
+      "status": "QUEUED",
+      "dependency": "same frozen packet as W1, fresh context"
+    },
+    {
+      "id": "R",
+      "status": "QUEUED",
+      "dependency": "frozen candidates"
+    },
+    {
+      "id": "H",
+      "status": "DEFERRED_METHOD_NOT_FROZEN",
+      "dependency": "programme development gates; fresh source families only"
+    }
+  ],
+  "persistent_chat_launch": {
+    "status": "UNAVAILABLE",
+    "evidence": "Codex app list_projects and create_thread both returned tool request failed. Fresh delegated contexts did run; no separate visible sidebar thread verified."
+  },
+  "lesson_disposition": "provisional selection/design only; no new detector evidence or promoted rule",
+  "next_action": "Use newest main checkpoint to claim non-overlapping source families. State College 2018 is a new mundane local-news lead, distinct from Montgomery; verify primary facts and freeze source-only packet if needed. Prioritize technical release-note/troubleshooting, terse practical manual/policy FAQ, civil-service correspondence, and real archival research selectors in separate fresh contexts; reserve S1 notices. Run paired W1/W2 only when a concrete comparative question remains; do not reopen A/B, repeat notice controls, or request another B3 repair. Main coordinator serializes expenditure and communicates one existing B3 owner question.",
+  "local_launcher": {
+    "path": "scripts/parallel_genre_dispatch.py",
+    "status": "IMPLEMENTED_MOCK_TESTED_LIVE_NOT_VERIFIED",
+    "tests": [
+      "syntax",
+      "dry-run without writes",
+      "duplicate packet name rejection",
+      "mock two workers and distinct final receipts",
+      "refuse existing output root",
+      "mock nonzero and timeout process termination"
+    ],
+    "caveats": [
+      "Codex CLI exec help verified locally. This launcher uses default model and creates fresh CLI sessions, not necessarily UI-visible chats.",
+      "No real Codex CLI model turn was verified. Read-only shell sandbox and prompt rules are not a security-grade information firewall; inherited global configuration or connector capabilities may be present. Do not treat as formal blind evaluation unless actual input scope is verified.",
+      "Session event logs may contain task prose; keep local, do not commit raw logs or secrets. No detector spend authorized."
+    ]
+  },
+  "reconciled_main": {
+    "sha": "ae77e48d3ba9a741963d5215c842787c07880e1c",
+    "checkpoint": "state/generation/authentic-genre-controls-20261222/RESULTS.md",
+    "status": "newer canonical work completed in parallel; supersedes old next-action priority",
+    "findings": "Three genuine operational controls Human (two all-High), first source-only N1/N2 notices both High and Montgomery real-record news Human then High on local repair. A1/A2 and B1/B2/B3 failed; stop old fixtures, owner teaching question B3 already documented. Ten new paid checks were by main lane, not this workflow setup. No new control call from this lane."
+  },
+  "future_parallel_selection": [
+    {
+      "lane": "technical",
+      "scope": "dated technical release note/troubleshooting source family"
+    },
+    {
+      "lane": "manual_policy",
+      "scope": "dated terse practical manual or eligibility FAQ source family"
+    },
+    {
+      "lane": "correspondence_archive",
+      "scope": "fixed civil-service correspondence or genuine archival-research source family"
+    }
+  ]
+}
