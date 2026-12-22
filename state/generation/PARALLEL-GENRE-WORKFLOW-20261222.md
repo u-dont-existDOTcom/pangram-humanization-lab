@@ -51,3 +51,22 @@ W1 = current ordinary source-faithful editorial method with retrieved exact owne
 `S1`, `S2` and workflow-design review were dispatched in three fresh delegated contexts, with zero detector calls and no write permissions assigned. Their results are not automatically validated by delegation. The design review is not independent evidence about any candidate text. The next steps are integrate the candidate source lists and evidence review, freeze paired writing tasks and allocate fresh baseline/genre-native writers, then a fresh reviewer. The existing notice B is a known development regression; use matched human controls to assess genre/length sensitivity, not another unmotivated rewrite. For A, prefer a new real primary record/report pairing. C2 is a development example, not a held-out or human-authored result.
 
 A coordinating chat reopens this file and the queue/receipt before launching work. The owner should only need to intervene at the existing concrete owner-question, permission or spending gates. No scheduled unattended loop is implied.
+
+## How to run the next wave
+
+The live queue and returned source/evidence receipts are [PARALLEL-GENRE-QUEUE-20261222.json](PARALLEL-GENRE-QUEUE-20261222.json). It is coordinator-only; do not send it or this checkpoint to a blind writer or reviewer. Source lane E found six comparable-length already measured genuine academic paragraphs, but no confirmed previously measured matching operational notice or newspaper excerpt. Reuse exact compatible records, not broad genre-equivalence assumptions.
+
+**Preferred:** the coordinator starts up to three fresh no-history agents with one self-contained packet each; wait for results and reconcile before assigning the next dependency. This route has been exercised here. Persistent sidebar chat creation was attempted and returned an app-tool error; no separate sidebar threads were confirmed.
+
+**Optional local Codex CLI fallback:** from a checkout of this branch, place each frozen individual packet in a separate UTF-8 Markdown file outside the repository's shared packets/history, with distinct names. The source-only packet can be reused across arms, but the method instructions must differ and the writer must not receive the coordinator's queue. Run the dry plan:
+```bash
+python3 scripts/parallel_genre_dispatch.py /path/to/arm_a.md /path/to/arm_b.md \
+  --out /path/to/new-wave
+```
+When a coordinator explicitly approves live use of the normal model allowance, run the same command with `--run`. By default at most three fresh `codex exec` sessions run concurrently; set `--max-parallel 2` if desired. The launcher refuses a repeated output root, hashes each packet/prompt, writes separate per-lane JSONL/last-message/receipt files and session IDs when returned, has a 900-second per-worker deadline and does not automatically retry. It requests a read-only shell sandbox and tells workers not to call paid services or write to Git. Only the coordinator may publish verified outputs. These are normal CLI sessions, not proof of separate visible chats. Live model execution was not verified; local help, syntax, dry-run/reuse rejection, two mock workers, nonzero exit and timeout containment were verified. No background automation/scheduled job was installed.
+
+**Independence limitation:** a fresh CLI context is not a security-grade information firewall. Shared filesystem/global configuration/connectors may remain accessible; do not claim strict blindness unless the actual context and permitted inputs are verified. For strongest holdout runs choose a genuinely separate fresh context with only the assigned sealed packet, no prior results/reference or other arms' information. Keep local logs private and do not publish them unreviewed.
+
+**Resume:** verify S1/S2/E outputs against their cited exact sources/cache. Freeze the local-news fact packet and run W1/W2 concurrently, then R in a different fresh context. Classification checks, if justified and separately authorized, are serialized through the main worker. No paid calls occurred in this workflow setup and no finding is promoted as a validated writing rule.
+
+Lesson disposition: provisional design and source leads, not validated new writing/measurement evidence. The local launcher is an optional dispatch implementation, not a new scientific method or gate.
