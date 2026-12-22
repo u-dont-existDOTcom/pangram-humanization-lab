@@ -1,0 +1,87 @@
+{
+  "manual": [
+    {
+      "id": "genre-owner-norwick-20261222",
+      "before": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, changing the inventory report export format from XLS to CSV. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.\n\nThe maintenance window is 90 minutes; a start time has not been specified. All open receiving transactions on Station 2 must be closed before maintenance begins. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "after": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, such that the inventory report export format will shift from XLS to CSV. All reports that were exported before the update will remain accessible in their original format. The handheld scanners are not currently scheduled for any updates.\n\nAlthough a start time is not yet known, the maintenance should last 90 minutes. Before it begins, all open receiving transactions on Station 2 must be closed. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "alignment": {
+        "class": "Same fictional scenario and rhetorical function, all nine core facts carried; nuanced modality issue separately noted",
+        "source_facts": [
+          "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+          "station 2 software update September 18",
+          "90-minute maintenance window",
+          "stations 1 and 3 remain operational",
+          "employees must close all open receiving transactions on station 2 before maintenance begins",
+          "exported inventory report format XLS to CSV",
+          "reports exported earlier remain accessible in original format",
+          "no changes to handheld scanners scheduled",
+          "start time not specified"
+        ],
+        "exact_fact_identity": false,
+        "qualification": "'A start time has not been specified' becomes 'a start time is not yet known' (unknown vs unspecified); 'the maintenance window is 90 minutes' becomes 'maintenance should last 90 minutes' (planned duration vs allocated window). 'No changes ... scheduled' becomes no currently scheduled updates; context software update, but not general arbitrary nonsoftware changes. Teaching eligible by owner clarification, do not generalize these nuances to source preservation."
+      },
+      "scope": "Aligned rhetorical demonstration; no exact-fidelity certificate for changed schedule modality; historic owner score is owner-reported; not independent holdout"
+    },
+    {
+      "id": "genre-owner-abstract-20261221",
+      "before": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and sixty receive the same instructions in text only. The primary outcome is time to successful assembly.\n\nIn the simulated results, 54 of the volunteers given diagrams and 51 of those given text only finish within 35 minutes. The median time among those who finish is 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nThe difference of four minutes in median assembly time refers only to those who finish. To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "after": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and the other sixty receive the same instructions in text only.\n\nWhen the results were simulated, 54 of the volunteers given diagrams finished before time was up, versus 51 of those given only text instructions. The median time required among those who finished was 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nBut to compare the two randomized groups on the primary outcome of time to assembly, we would also have to account for the other 15 volunteers who did not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "alignment": {
+        "reviewer": "coordinating Chat source comparison and separate lesson reader",
+        "changes": [
+          "Endpoint label moved into needed qualification, redundant four-minute recap removed, contrast and sequence expressed; all numbers and substantive limitations preserved."
+        ]
+      },
+      "scope": "Aligned retrospective owner teaching; no successful transfer yet."
+    },
+    {
+      "id": "inner-child-chicken-and-egg-owner-aligned-20260915",
+      "before": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. Without that, you can sit there trying to say all the loving things while the old critic, numbness, panic, or urge to get away is running the whole thing.",
+      "after": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. But when you can't, it's like you sit there trying to be loving while your mind is becoming controlled again by the inherited critic voice, or you start going numb, throwing a fit, or panicking.",
+      "alignment": {
+        "classification": "ALIGNED_SAME_THOUGHT",
+        "note": "The governing thought and paragraph job are preserved. One local manifestation differs: the model/source route includes urge to escape, while the owner rewrite uses throwing a fit. Preserve that distinction rather than claiming byte-level semantic identity."
+      },
+      "scope": "ALIGNED_SAME_THOUGHT"
+    }
+  ],
+  "fiction": [
+    {
+      "id": "genre-owner-nora-20261222",
+      "before": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained that there was not enough money to cover the driver hours for more than one run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "after": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained there was not enough money to pay the drivers for more than one bus run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "alignment": {
+        "class": "Near-minimal realization pair on revised fictional story, same normalized words except chair's sentence",
+        "exact_fact_identity": true,
+        "scope": "Between reconstructed 04:45 variant and owner-final only, not original fictional fixture",
+        "original_source_deltas": "Passenger outward-only scope less explicit; fare insufficiency, displeasure, specific response to Nora, fiscal-loss condition not established in original; 1.40pm and trial return trips omitted; no agreement yet implicit. Keep eligible for learning per owner, not exact-preservation certificate."
+      },
+      "scope": "Literal near-minimal same-rhetorical-task teaching example; not model-authorship-labeled or blind benchmark. Original fictional fact differences separately recorded."
+    },
+    {
+      "id": "inner-child-chicken-and-egg-owner-aligned-20260915",
+      "before": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. Without that, you can sit there trying to say all the loving things while the old critic, numbness, panic, or urge to get away is running the whole thing.",
+      "after": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. But when you can't, it's like you sit there trying to be loving while your mind is becoming controlled again by the inherited critic voice, or you start going numb, throwing a fit, or panicking.",
+      "alignment": {
+        "classification": "ALIGNED_SAME_THOUGHT",
+        "note": "The governing thought and paragraph job are preserved. One local manifestation differs: the model/source route includes urge to escape, while the owner rewrite uses throwing a fit. Preserve that distinction rather than claiming byte-level semantic identity."
+      },
+      "scope": "ALIGNED_SAME_THOUGHT"
+    },
+    {
+      "id": "forgiveness-owner-endorsed-golden-20261024",
+      "before": "The harm happened, and the boundary still matters. The person is still accountable, and forgiveness may come later on its own.",
+      "after": "They really did hurt us and they still have to answer for it, and our boundary with them still matters, but one day we may find that we have forgiven them.",
+      "alignment": {
+        "reviewer": "current Chat, non-isolated source comparison",
+        "class": "same substantive thought within ordinary preservation tolerance",
+        "changes": [
+          "Abstract propositions become references to the people concerned.",
+          "Possible later forgiveness becomes a later recognition: we may find that we have forgiven them."
+        ],
+        "owner_fidelity_approval": "No new explicit separate fidelity rating; do not turn style praise into wider approval."
+      },
+      "scope": "Owner-endorsed model realization example with exact before/after; not owner-authored prose or demonstrated fresh transfer."
+    }
+  ]
+}
