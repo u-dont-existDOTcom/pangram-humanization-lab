@@ -1938,6 +1938,50 @@
       "source_sha256": "bfb8cf33346b811f3444551ef9c27537779f2ea0ebe51c7b58f4c878e2cfe635",
       "recorded_at_utc": "2026-12-22T19:02:18Z",
       "promoted_to": []
+    },
+    {
+      "id": "L-2320df8515-01",
+      "disposition": "provisional",
+      "finding": "Real-source procedural writing was not uniformly classified Human. The GNU wc reference read AI throughout (0.00% Human), whereas the Apple Preview task guide read 100% Human, High/Medium and no Low.",
+      "reason": "Both passed source-fidelity and independent editorial review; selected GNU 9.7 behavior was smoke-checked and Apple was documentation-only. Content, reader purpose, vocabulary and architecture differ, so the contrast establishes neither a causal format effect nor a universal rule.",
+      "source_path": "state/generation/manual-fiction-wave5-20261222/results.json",
+      "source_ref": "9d41566c1301b466955403b92bce909c4eaec4e8",
+      "source_sha256": "2320df851527e580dc2497c530091d429b6aac6d5158d71e14bf89cc0bc027cc",
+      "recorded_at_utc": "2026-12-22T20:15:53Z",
+      "promoted_to": []
+    },
+    {
+      "id": "L-2320df8515-02",
+      "disposition": "provisional",
+      "finding": "The new silent bus-stop scene read 100% Human with a 196-word High opening, short Medium windows and no Low.",
+      "reason": "The scene has comprehensible immediate stakes and causally coherent physical actions, reviewed without dialogue or a new outcome. The unedited draft was not tested; no isolated wording effect is established.",
+      "source_path": "state/generation/manual-fiction-wave5-20261222/results.json",
+      "source_ref": "9d41566c1301b466955403b92bce909c4eaec4e8",
+      "source_sha256": "2320df851527e580dc2497c530091d429b6aac6d5158d71e14bf89cc0bc027cc",
+      "recorded_at_utc": "2026-12-22T20:15:53Z",
+      "promoted_to": []
+    },
+    {
+      "id": "L-2320df8515-03",
+      "disposition": "provisional",
+      "finding": "The new fictional letter read AI Detected, 47.34% Human. The opening and closing windows were classified AI while the central story history and memory read Human at varying confidence.",
+      "reason": "An explicit purpose, understandable timeline, preserved facts and concrete memory did not guarantee the document classification. No score-only revision was made; the observation is not a prohibition on letter forms or specific prose features.",
+      "source_path": "state/generation/manual-fiction-wave5-20261222/results.json",
+      "source_ref": "9d41566c1301b466955403b92bce909c4eaec4e8",
+      "source_sha256": "2320df851527e580dc2497c530091d429b6aac6d5158d71e14bf89cc0bc027cc",
+      "recorded_at_utc": "2026-12-22T20:15:53Z",
+      "promoted_to": []
+    },
+    {
+      "id": "L-eb27dcce33-01",
+      "disposition": "provisional",
+      "finding": "Across seven selected manual cases only one was Human Written, compared with five of seven selected fiction cases. Repeated manual failures warrant a different comparison design before another same-method iteration.",
+      "reason": "These are selected model-written development texts, not independent representative validation. Investigate matching the same new source facts to two genuinely useful reader tasks/formats with fidelity and usability reviewed first; do not extrapolate causal rules or treat a detector as authorship evidence.",
+      "source_path": "state/generation/manual-fiction-wave5-20261222/RESULTS.md",
+      "source_ref": "b4078707172c6829ce81e10d78855b7d2a261f06",
+      "source_sha256": "eb27dcce33bc89657e966dca7579436c3db3fb1074c0b7a2e1d32fb9a1276338",
+      "recorded_at_utc": "2026-12-22T20:15:53Z",
+      "promoted_to": []
     }
   ],
   "schema_version": 1
