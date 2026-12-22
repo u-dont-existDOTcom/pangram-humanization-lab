@@ -1,0 +1,267 @@
+{
+  "manual": {
+    "packet_set": "wave3 manual document fact packets",
+    "selection_boundary": "Three distinct reader jobs. Real-source facts are paraphrased; the two fictional scenarios are stipulated, not claims about any actual organization or product. No candidate prose is supplied.",
+    "packets": [
+      {
+        "id": "M1",
+        "family": "Desktop browser bookmark export decision aid",
+        "reader_job": "A Firefox desktop user needs to choose a file for bookmark preservation or transfer, complete an HTML export if appropriate, and know what to do if the Firefox bookmarks toolbar is hidden after importing.",
+        "source_provenance": {
+          "type": "official first-party public documentation",
+          "publisher": "Mozilla Support",
+          "title": "Export Firefox bookmarks to an HTML file to back up or transfer bookmarks",
+          "url": "https://support.mozilla.org/en-US/kb/export-firefox-bookmarks-to-backup-or-transfer",
+          "source_last_updated_as_displayed": "9/20/26",
+          "source_last_updated_iso": "2026-09-20",
+          "verified_on_utc": "2026-12-22",
+          "verified_source_lines": "100–132",
+          "secondary_first_party_check": {
+            "url": "https://support.mozilla.org/en-US/kb/update-firefox-latest-release",
+            "scope": "Update procedure and scope caveats confirmed in Mozilla's linked updater article; menu rendering gives Help / Help and Report as variants."
+          },
+          "pre_freeze_coordinator_amendment": "Checked exact official article and linked updater help: retained the alternative menu label and installation-channel qualifier before drafting so the instructions are not overbroad."
+        },
+        "facts": [
+          {
+            "id": "M1-F01",
+            "fact": "A Firefox-specific backup in JSON or JSONLZ4 is intended to restore bookmarks in Firefox; it preserves their structure and can overwrite existing bookmarks."
+          },
+          {
+            "id": "M1-F02",
+            "fact": "An HTML export is appropriate when carrying bookmarks to a different browser or computer."
+          },
+          {
+            "id": "M1-F03",
+            "fact": "This workflow applies to desktop Firefox. Mozilla directs mobile users to Firefox Sync instead."
+          },
+          {
+            "id": "M1-F04",
+            "fact": "Mozilla recommends updating Firefox first. For installations that use Firefox’s built-in updater, on macOS the Firefox application menu contains About Firefox; on other desktop systems go to the browser menu, Help (or Help and Report if that is the displayed label), then About Firefox. Use the restart-to-update option if offered. Mozilla's linked update guide only covers Firefox installed manually from Mozilla; distribution-packaged Linux and Microsoft Store installations use their own update channels."
+          },
+          {
+            "id": "M1-F05",
+            "fact": "To begin the export, reach the Library by opening the Firefox menu, selecting Bookmarks, then choosing Manage bookmarks near the bottom."
+          },
+          {
+            "id": "M1-F06",
+            "fact": "In Library, use the Import and Backup toolbar menu and select Export Bookmarks to HTML…."
+          },
+          {
+            "id": "M1-F07",
+            "fact": "In the file dialog, select a location that can be found again; the proposed filename is bookmarks.html. Save the file, then close Library."
+          },
+          {
+            "id": "M1-F08",
+            "fact": "The saved HTML file is ready as the input for bookmark import in another browser or on another device. Import steps are outside this document's scope."
+          },
+          {
+            "id": "M1-F09",
+            "fact": "If bookmarks have been imported into Firefox but the bookmarks bar is not visible, use the Firefox menu, More tools, Customize toolbar…, then Toolbars (bottom left). Under Bookmarks Toolbar choose Always Show and finish with Done (bottom right)."
+          },
+          {
+            "id": "M1-F10",
+            "fact": "For a Firefox-specific backup or restoration rather than an HTML export, Mozilla's export documentation directs readers to its separate guide on restoring or moving bookmarks."
+          }
+        ],
+        "allowed_transformations": "Plain-language paraphrase, conditional routing, steps in action order, concise menu sequences, headings or bullets as useful. Keep product and interface labels literal where necessary. Include the verified first-party source URL and displayed update date in a brief source note. Do not copy source sentences, even when the action order is the same.",
+        "bounds": {
+          "word_count": {
+            "min": 180,
+            "max": 400
+          },
+          "start": "Reader chooses a file type, with the desktop/mobile distinction.",
+          "finish": "HTML output is saved and ready; conditional Firefox toolbar remedy is complete; the Firefox-specific backup/restore reader is routed to the separate guide, not given unverified instructions.",
+          "must_cover": "All supplied facts with the correct branches, relevant overwrite qualification, exact menu labels, and no invented rationale.",
+          "exclude": "Procedures for importing into another browser, backup/restore click sequences, additional OS or version claims beyond the stated update scope, assertions about hidden toolbar cause beyond the documented remedy."
+        }
+      },
+      {
+        "id": "M2",
+        "family": "Volunteer handover checklist for a fictional reading group",
+        "reader_job": "The departing room coordinator hands a weekly reading-group booking and materials checklist to the next volunteer so the latter can take over without repeating arrangements or promising an unconfirmed room.",
+        "source_provenance": {
+          "type": "wholly synthetic scenario",
+          "authority": "All facts below are stipulated for this exercise only; the group, room identifiers and status workflow are fictional.",
+          "external_source": null
+        },
+        "facts": [
+          {
+            "id": "M2-F01",
+            "fact": "The group meets on a Thursday at 6 p.m.; the room record tracks that individual meeting date, not a standing weekly reservation."
+          },
+          {
+            "id": "M2-F02",
+            "fact": "On Monday the departing coordinator opens the shared meeting log and locates the entry for the coming Thursday. If none exists, create a dated entry before doing anything else; date-specific entries prevent last week's reservation being carried forward inadvertently."
+          },
+          {
+            "id": "M2-F03",
+            "fact": "The building calendar is the sole record of room confirmation. An earlier draft in the meeting log is not confirmation."
+          },
+          {
+            "id": "M2-F04",
+            "fact": "Check the building calendar for the coming Thursday's booking. Record the assigned room (Blue Room or Green Room), the meeting date, start time and confirmation reference in the log. Change the status to Confirmed only if there is a booking reference."
+          },
+          {
+            "id": "M2-F05",
+            "fact": "If a booking request is pending or absent, mark the entry Pending and record whether a request exists. The incoming coordinator checks the building calendar again on Tuesday before sending a room announcement. No new room request is sent while an existing one is pending, because duplicate requests can lead to double reservations."
+          },
+          {
+            "id": "M2-F06",
+            "fact": "Inventory the communal materials in the group's labeled drawer: one facilitator folder and sixteen reusable discussion cards. Write the actual counts in the log, including shortages; do not assume the drawer is complete."
+          },
+          {
+            "id": "M2-F07",
+            "fact": "Transfer the current selected reading title and edition from the facilitator folder to the meeting entry. The edition is included because page references differ between editions. No participant names or contact details enter the log."
+          },
+          {
+            "id": "M2-F08",
+            "fact": "In the Monday handover message, include the dated log entry link, the room status and any materials shortage. Ask the incoming coordinator to acknowledge receipt."
+          },
+          {
+            "id": "M2-F09",
+            "fact": "The incoming coordinator acknowledges by Tuesday noon. Only after that acknowledgment does ownership pass; until then the outgoing coordinator remains responsible for monitoring the booking. The incoming coordinator handles open material shortages."
+          },
+          {
+            "id": "M2-F10",
+            "fact": "The checklist covers booking and communal materials only, not running the reading discussion or messaging participants beyond the stated room-announcement condition."
+          }
+        ],
+        "allowed_transformations": "An orderly short checklist or handoff guide addressed to the departing coordinator, with incoming responsibilities indicated. Reorganize facts to improve usability, preserving ownership and decision dependencies. Use the stipulated room labels, status terms and quantities unchanged. State that this is a fictional scenario; no external source.",
+        "bounds": {
+          "word_count": {
+            "min": 180,
+            "max": 400
+          },
+          "start": "Monday's dated meeting record.",
+          "finish": "The handover message is acknowledged or responsibility remains with outgoing coordinator; incoming follow-up is clear.",
+          "must_cover": "All stipulated actions, order, exception cases, counts, deadlines, ownership and provided reasons.",
+          "exclude": "Contact information, added staff roles, actual institution claims, forms or communications not stipulated, discussion-facilitation instructions."
+        }
+      },
+      {
+        "id": "M3",
+        "family": "Nontechnical troubleshooting of a fictional display-card stand",
+        "reader_job": "An exhibit volunteer must diagnose and correct why a paper information card is sitting incorrectly on a simple reusable tabletop stand before a small display opens.",
+        "source_provenance": {
+          "type": "wholly synthetic scenario",
+          "authority": "Stand design, normal behavior, failure modes and repairs below are stipulated. This is not guidance for an existing brand or actual exhibit.",
+          "external_source": null
+        },
+        "facts": [
+          {
+            "id": "M3-F01",
+            "fact": "The display uses a wooden tabletop stand with a shallow front groove and a removable stiff backing card. A correctly mounted information card stands upright, with its full printed text visible."
+          },
+          {
+            "id": "M3-F02",
+            "fact": "A reusable backing card is included for each stand; the backing card is taller than the printed information card and supports it. The two must occupy the groove together."
+          },
+          {
+            "id": "M3-F03",
+            "fact": "Start by lifting both cards from the groove and placing them on a clear flat area beside the stand. Do not add tape or fold the information card, because it is reused in a different display later."
+          },
+          {
+            "id": "M3-F04",
+            "fact": "If the information card previously leaned forward, check whether the backing card was absent or positioned in front. Place the backing card behind the information card, with the printed face outward. Lack of backing immediately behind the printed card causes this lean in the stipulated stand design."
+          },
+          {
+            "id": "M3-F05",
+            "fact": "If the card previously seemed perched too high, with its bottom edge not fully seated in the groove, inspect the groove for a stray paper spacer. Some stands have a removable thin paper spacer left after holding smaller cards; remove it and set it alongside the stand, not in the bin."
+          },
+          {
+            "id": "M3-F06",
+            "fact": "A visibly curled information card can still project away from its backing after the first two checks. Replace a curled card with the matching flat duplicate in the display envelope; do not attempt to flatten it by bending it."
+          },
+          {
+            "id": "M3-F07",
+            "fact": "After the applicable checks, align the cards at their bottom edges, lower them together until seated in the groove, and confirm that neither moves when hands are removed."
+          },
+          {
+            "id": "M3-F08",
+            "fact": "Check from the front: the printed face must be visible from top to bottom, and the card must remain upright."
+          },
+          {
+            "id": "M3-F09",
+            "fact": "If the issue remains after all applicable checks, move the same cards to a spare stand and test once more. If no spare exists or the cards still fail the test, set the display aside and tell the exhibit lead. This protocol does not authorize altering stands or making replacement cards."
+          }
+        ],
+        "allowed_transformations": "Plain-language symptom-based troubleshooting, short branches in the stipulated diagnostic order, or explicit pass/fail checks. Preserve stated causal connections and the reuse restrictions. Identify the setup as fictional; no invented brand, tool or external source.",
+        "bounds": {
+          "word_count": {
+            "min": 180,
+            "max": 400
+          },
+          "start": "Define the expected correctly mounted state and remove the cards for inspection.",
+          "finish": "Reassemble, pass the two checks or perform the one spare-stand test, then escalate if needed.",
+          "must_cover": "Backing, spacer and curl symptoms and remedies, correct placement, preservation restrictions, verification and escalation conditions.",
+          "exclude": "Real-world safety advice, equipment alterations, other repair techniques, claims about actual products or institutions."
+        }
+      }
+    ]
+  },
+  "fiction": {
+    "F1": {
+      "source": "Nessa and her older brother Dan meet on a Saturday afternoon in the covered boat store at a small rowing club. They are in their thirties and grew up in the same town. The scene concerns a narrow wooden rowing boat they bought together eleven years ago, not an inherited boat. They used to take it out regularly; in the last two years Nessa has used it only four times, and Dan none. They own equal shares. Stay with Nessa's experience of this particular encounter rather than supplying a general history of their relationship.\n\nDan has taken a job in another town with a river nearby. He is moving in nine days and wants Nessa to sell him her share so that he can take the boat. The figure he offers is approximately what they each paid in the first place. Neither has had the boat valued recently. He has borrowed a trailer that he must return the following evening, and he would like to load the boat now while a friend can help. That is the practical reason for the conversation taking place today. Nessa has not agreed beforehand.\n\nThe boat could stay. Nessa has saved enough to cover the next twelve months of storage by herself, but that money is also set aside for a joinery course she wants to take in the autumn. The option of buying Dan out and keeping the boat is financially possible but would make the course impossible for at least another year. She likes the idea of remaining a boat owner more than she has lately liked the effort of getting the boat out. She is not certain that this imbalance is permanent.\n\nThe conversation starts with them dealing with practical matters; Dan is holding the key to the store and has brought a tape measure to check the trailer's capacity. Nessa asks whether he had been planning this before he told her about the new job. He says he had been thinking about what to do with the boat but hadn't arranged the trailer until that week. She cannot know whether he had already assumed that she would give it up. Dan wants the boat itself, not simply the proceeds of selling it, and his stated intention is to row on weekends, but Nessa doubts that he will do so any more often than she has.\n\nThey have an old photograph of the boat's original launch taped to the inside of the store cupboard door. Dan has not noticed it during this visit; Nessa has. No other memento or family inheritance is needed. Her decision is to accept his offer. She asks him to leave the photograph behind for her, and he agrees. She writes an acknowledgment of his purchase on the back of an envelope already in her handbag; both sign it. Payment is to be made that evening, not during the scene.\n\nEnd as Nessa works the boat-store key off her own key ring and gives it to Dan. Do not follow the boat onto the trailer or establish whether either sibling subsequently uses the boat or whether Nessa takes the course. This is a conversation in which both options are real and their relationship matters; neither sibling needs to win the argument. No hidden financial emergency, bereavement, coercion, sudden reconciliation or additional decisive reason should be introduced. The wording of the conversation, small gestures and inconsequential details of the store are open.",
+      "provenance": "Entirely original synthetic stipulation, model-generated scene benchmark; no real person or existing work.",
+      "facts": [
+        {
+          "id": "F1-P01",
+          "fact": "Nessa and her older brother Dan meet on a Saturday afternoon in the covered boat store at a small rowing club. They are in their thirties and grew up in the same town. The scene concerns a narrow wooden rowing boat they bought together eleven years ago, not an inherited boat. They used to take it out regularly; in the last two years Nessa has used it only four times, and Dan none. They own equal shares. Stay with Nessa's experience of this particular encounter rather than supplying a general history of their relationship."
+        },
+        {
+          "id": "F1-P02",
+          "fact": "Dan has taken a job in another town with a river nearby. He is moving in nine days and wants Nessa to sell him her share so that he can take the boat. The figure he offers is approximately what they each paid in the first place. Neither has had the boat valued recently. He has borrowed a trailer that he must return the following evening, and he would like to load the boat now while a friend can help. That is the practical reason for the conversation taking place today. Nessa has not agreed beforehand."
+        },
+        {
+          "id": "F1-P03",
+          "fact": "The boat could stay. Nessa has saved enough to cover the next twelve months of storage by herself, but that money is also set aside for a joinery course she wants to take in the autumn. The option of buying Dan out and keeping the boat is financially possible but would make the course impossible for at least another year. She likes the idea of remaining a boat owner more than she has lately liked the effort of getting the boat out. She is not certain that this imbalance is permanent."
+        },
+        {
+          "id": "F1-P04",
+          "fact": "The conversation starts with them dealing with practical matters; Dan is holding the key to the store and has brought a tape measure to check the trailer's capacity. Nessa asks whether he had been planning this before he told her about the new job. He says he had been thinking about what to do with the boat but hadn't arranged the trailer until that week. She cannot know whether he had already assumed that she would give it up. Dan wants the boat itself, not simply the proceeds of selling it, and his stated intention is to row on weekends, but Nessa doubts that he will do so any more often than she has."
+        },
+        {
+          "id": "F1-P05",
+          "fact": "They have an old photograph of the boat's original launch taped to the inside of the store cupboard door. Dan has not noticed it during this visit; Nessa has. No other memento or family inheritance is needed. Her decision is to accept his offer. She asks him to leave the photograph behind for her, and he agrees. She writes an acknowledgment of his purchase on the back of an envelope already in her handbag; both sign it. Payment is to be made that evening, not during the scene."
+        },
+        {
+          "id": "F1-P06",
+          "fact": "End as Nessa works the boat-store key off her own key ring and gives it to Dan. Do not follow the boat onto the trailer or establish whether either sibling subsequently uses the boat or whether Nessa takes the course. This is a conversation in which both options are real and their relationship matters; neither sibling needs to win the argument. No hidden financial emergency, bereavement, coercion, sudden reconciliation or additional decisive reason should be introduced. The wording of the conversation, small gestures and inconsequential details of the store are open."
+        }
+      ],
+      "scope": "One natural complete scene approximately 350–650 words, do not omit material constraints merely to shorten. All independent facts inside each enumerated paragraph must be present or unambiguously carried. Source wording is not candidate prose."
+    },
+    "F2": {
+      "source": "The narrator arrives at a municipal swimming pool shortly before it opens on Friday morning, looking for a lost wedding ring. The narrator is a regular swimmer and reported the loss by telephone the previous evening. An attendant recognizes them, lets them through the entrance and gives them permission to look around the changing room before the public arrives. This is a brief practical exchange, not a conversation that explains the story. Once inside the narrator is alone in the changing room, though they can hear someone working on the other side of the wall.\n\nThe narrator's ring is a plain gold band that was once caught on a drawer handle and has a visible flat spot on one edge where it was repaired. There is no inscription. The narrator usually wears it while swimming but removed it on Thursday because the skin beneath it had been irritated. They remember placing it in the outer mesh pocket of their kit bag while sitting on a particular changing-room bench. They cannot remember putting it on again. Before reporting it missing, they looked in the bag and through their clothes at home.\n\nEverything in this morning's changing room is familiar, but the wet floors and voices of yesterday's swimmers are absent. The room has wooden slatted benches raised on metal supports, tiled floors and a long mirror. The narrator searches the floor around the bench in the order they remember getting dressed on Thursday. They have the bag with them, partly empty now, and eventually catch their finger in a small opening at the lower seam of the pocket. They had not known the pocket was damaged. Whether the ring fell through that opening, at the pool or somewhere else, is not established.\n\nFrom an uncomfortable angle beside the end of the bench the narrator catches sight of a yellow circle beneath the bench support, partly concealed by its foot. There is no obstacle to reaching it except the narrow space. At first it resembles the band they have been seeking. They fish it out with the end of a folded swimming-pool information leaflet taken from the reception counter. These actions and the physical effort of changing the angle of view matter more than any spoken explanation.\n\nThe recovered ring is gold, but on examining it in the better light near the mirror, the narrator finds it has an uninterrupted round edge and three engraved initials on the inside. It is not their ring. The narrator has no idea who lost it or when. They were genuinely relieved before the inspection; the disappointment does not turn into a revelation about their marriage or other person's life.\n\nThe narrator makes one further pass along the bench and finds nothing else. They return to reception where the attendant is setting out the admission tickets for the day. They hand over the unfamiliar ring and explain in a sentence that it is somebody else's. The attendant takes a small paper envelope to put it in. End before the envelope is filed, as the narrator watches the attendant write the date on it. The narrator's own ring remains missing. The story is limited to what they remember, see, hear, do or can reasonably infer; there is no independent account of either ring's route, no flashback from another person's viewpoint, and no ominous significance attached to the recovered ring. Specific sensory details and ordinary movements can be invented, and Thursday's events can surface in the narrator's thoughts without becoming a separately dramatized encounter.",
+      "provenance": "Entirely original synthetic stipulation, model-generated scene benchmark; no real person or existing work.",
+      "facts": [
+        {
+          "id": "F2-P01",
+          "fact": "The narrator arrives at a municipal swimming pool shortly before it opens on Friday morning, looking for a lost wedding ring. The narrator is a regular swimmer and reported the loss by telephone the previous evening. An attendant recognizes them, lets them through the entrance and gives them permission to look around the changing room before the public arrives. This is a brief practical exchange, not a conversation that explains the story. Once inside the narrator is alone in the changing room, though they can hear someone working on the other side of the wall."
+        },
+        {
+          "id": "F2-P02",
+          "fact": "The narrator's ring is a plain gold band that was once caught on a drawer handle and has a visible flat spot on one edge where it was repaired. There is no inscription. The narrator usually wears it while swimming but removed it on Thursday because the skin beneath it had been irritated. They remember placing it in the outer mesh pocket of their kit bag while sitting on a particular changing-room bench. They cannot remember putting it on again. Before reporting it missing, they looked in the bag and through their clothes at home."
+        },
+        {
+          "id": "F2-P03",
+          "fact": "Everything in this morning's changing room is familiar, but the wet floors and voices of yesterday's swimmers are absent. The room has wooden slatted benches raised on metal supports, tiled floors and a long mirror. The narrator searches the floor around the bench in the order they remember getting dressed on Thursday. They have the bag with them, partly empty now, and eventually catch their finger in a small opening at the lower seam of the pocket. They had not known the pocket was damaged. Whether the ring fell through that opening, at the pool or somewhere else, is not established."
+        },
+        {
+          "id": "F2-P04",
+          "fact": "From an uncomfortable angle beside the end of the bench the narrator catches sight of a yellow circle beneath the bench support, partly concealed by its foot. There is no obstacle to reaching it except the narrow space. At first it resembles the band they have been seeking. They fish it out with the end of a folded swimming-pool information leaflet taken from the reception counter. These actions and the physical effort of changing the angle of view matter more than any spoken explanation."
+        },
+        {
+          "id": "F2-P05",
+          "fact": "The recovered ring is gold, but on examining it in the better light near the mirror, the narrator finds it has an uninterrupted round edge and three engraved initials on the inside. It is not their ring. The narrator has no idea who lost it or when. They were genuinely relieved before the inspection; the disappointment does not turn into a revelation about their marriage or other person's life."
+        },
+        {
+          "id": "F2-P06",
+          "fact": "The narrator makes one further pass along the bench and finds nothing else. They return to reception where the attendant is setting out the admission tickets for the day. They hand over the unfamiliar ring and explain in a sentence that it is somebody else's. The attendant takes a small paper envelope to put it in. End before the envelope is filed, as the narrator watches the attendant write the date on it. The narrator's own ring remains missing. The story is limited to what they remember, see, hear, do or can reasonably infer; there is no independent account of either ring's route, no flashback from another person's viewpoint, and no ominous significance attached to the recovered ring. Specific sensory details and ordinary movements can be invented, and Thursday's events can surface in the narrator's thoughts without becoming a separately dramatized encounter."
+        }
+      ],
+      "scope": "One natural complete scene approximately 350–650 words, do not omit material constraints merely to shorten. All independent facts inside each enumerated paragraph must be present or unambiguously carried. Source wording is not candidate prose."
+    }
+  }
+}
