@@ -1,0 +1,162 @@
+{
+  "F": {
+    "genre": "Literary fiction — a self-contained, original contemporary scene",
+    "source": "Synthetic source packet created independently for this development benchmark; no external work, real person, or existing fictional setting used. All names, events, and relationships below are invented.",
+    "provenance": {
+      "origin": "Newly stipulated fictional facts; no candidate prose and no reference target.",
+      "rights": "Original synthetic material; unrestricted for internal benchmark generation.",
+      "source_type": "invented constraints, not a manuscript"
+    },
+    "reader_job": "Follow two adult siblings through an ordinary but consequential mistake on the last day of their late mother's alterations shop. Understand why neither is wholly innocent, why solving the immediate problem requires a decision about something that matters to the brother, and what remains unsettled between them after the customer is taken care of.",
+    "required_facts": [
+      {
+        "id": "F1",
+        "fact": "June and Cal are adult siblings. Their mother died four months ago; their father died years earlier. June worked with their mother at the alterations shop and has been completing its outstanding orders. Cal lives in another town and came back this week to help clear the premises."
+      },
+      {
+        "id": "F2",
+        "fact": "It is Friday afternoon, the final day of the shop. The incoming tenant is due at 6 p.m. to receive the keys. Most of the shop's contents have already been removed. The siblings had agreed Cal could keep their father's charcoal suit, which is in a box separate from the stock."
+      },
+      {
+        "id": "F3",
+        "fact": "Before the scene, June told Cal to keep the customer's navy suit in a black garment bag on the hook behind the counter. Later, without telling him, she moved the bag to the rack that was being cleared, so she could check the alteration. Cal sent the bag away in the charity donation van, thinking the remaining rack contents were donations. He did not open it. Neither intended for the suit to be given away."
+      },
+      {
+        "id": "F4",
+        "fact": "A customer, Jonah, arrives with a paid alteration ticket for his navy suit. He needs it for his own courthouse wedding at 9 a.m. Saturday; the suit was his property before it was brought in. June initially looks for it. The siblings establish that it was among the donated garments, then confirm by telephone that the van has unloaded and the warehouse cannot provide access until Monday."
+      },
+      {
+        "id": "F5",
+        "fact": "June knows how to alter clothing and wants the customer's immediate problem solved before handover. Cal wants to help rather than prolong the closing; he also wants to preserve their father's suit as a keepsake. June has been responsible for outstanding orders and Cal's actual mistake is compounded by June's unannounced move of the bag. Do not treat the mistake as deliberate malice or silently assign all responsibility to either sibling."
+      },
+      {
+        "id": "F6",
+        "fact": "The only available replacement in the shop is the father's charcoal suit. June thinks of it, but since it was promised to Cal she needs his consent to loan it. Cal hesitates, then personally removes it from its box and agrees that Jonah may borrow it if it fits."
+      },
+      {
+        "id": "F7",
+        "fact": "The jacket fits Jonah adequately. The trousers are too long, which June fixes with a temporary hem that does not require cutting the cloth. Jonah accepts the loan for his wedding, promises to return it, and is not charged anything further; he still owns the missing navy suit."
+      },
+      {
+        "id": "F8",
+        "fact": "Cal offers to come back on Monday to help June retrieve Jonah's original suit. June has not answered that offer when the incoming tenant arrives for the keys. The scene ends in the vicinity of the handover, without deciding whether the siblings will repair the larger imbalance in their relationship."
+      }
+    ],
+    "chronology_and_causality": [
+      "F1 and F3 are backstory before scene; F2 establishes present deadline.",
+      "The paid ticket arrives before the discovery of donation; the warehouse confirmation precedes the alternative suit offer.",
+      "The father's suit is not the lost customer's suit and must survive as a returnable loan; the hem is reversible.",
+      "Cal's consent precedes the customer's use of the replacement, and the Monday offer follows the temporary resolution. The unanswered offer and incoming tenant are the last change of circumstances."
+    ],
+    "allowed_transformations": [
+      "Write original prose, dialogue, pacing, scene divisions, and point of view; close third person from either sibling or another consistent viewpoint is acceptable.",
+      "Fictionalize minor sensory details (weather, light, layout, sounds, small gestures, materials), dialogue, precise shop name and ordinary physical actions necessary to dramatize the stipulated sequence, as long as they do not contradict facts.",
+      "Facts may be revealed organically or through fitting backstory; do not have to follow list order in narration, but preserve causal event order.",
+      "No invented material change to the plot (e.g., sale canceled, warehouse access granted, hidden will discovered, new relative reveals why the suit matters). Do not imply closure of the siblings' long-term conflict, and do not specify additional major motives, trauma, or moral verdicts. No required wording."
+    ]
+  },
+  "J": {
+    "genre": "Historical feature journalism — documentary scene and explanation, not eyewitness reconstruction",
+    "source": "Apollo 8 Earthrise, December 24, 1968, using NASA's historical onboard flight-voice transcription, NASA's archived photograph and contemporary original caption, and NASA's dated official 2013 research/visualization of the photographic sequence.",
+    "provenance": {
+      "records": [
+        {
+          "id": "J-S1",
+          "title": "Apollo 8 Onboard Voice Transcription",
+          "record_date": "January 1969 (recordings from December 21–27, 1968; focal portion December 24)",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/01/as08-cm.pdf?emrc=58daa1#page=2",
+          "locator": "Day 4, printed pp. 113–114; elapsed times 03 03 46 27 through 03 03 49 17; speaker role key in introduction. NASA's mission transcript index explicitly dates the transcription January 1969: https://www.nasa.gov/history/mission-transcripts-mercury-gemini-and-apollo/",
+          "type": "Primary contemporaneous onboard tape transcript (archival NASA document).",
+          "rights": "U.S. government historical record publicly released by NASA. Use factual paraphrases, not long transcript quotations."
+        },
+        {
+          "id": "J-S2",
+          "title": "Apollo 8’s Iconic Earthrise (NASA/Bill Anders; archival image and original caption)",
+          "record_date": "Photographed December 24, 1968; NASA catalog page published February 22, 2019.",
+          "url": "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+          "locator": "Historical Date, credit and Original Caption; photo catalog ID AS08-14-2383 verified at https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=2383&mission=AS08&roll=14",
+          "type": "Primary NASA mission photograph and original photograph caption, presented in official later catalog.",
+          "rights": "NASA/Bill Anders federal mission photograph. NASA official media generally usable editorially with acknowledgment; no endorsement. Use factual paraphrases and descriptive observations."
+        },
+        {
+          "id": "J-S3",
+          "title": "Earthrise Revisited",
+          "record_date": "December 24, 2013; reconstruction dated December 20, 2013.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/earthrise-revisited-82693/",
+          "locator": "Paragraphs describing fourth orbit, Borman's roll, Anders's initial black-and-white then color photographs, separate automatic camera, LRO terrain modeling, and previous three unseen Earthrises; official NASA visualization page https://science.nasa.gov/svs/earthrise-the-45th-anniversary/ and release https://www.nasa.gov/missions/nasa-releases-new-earthrise-simulation-video/ (December 20, 2013).",
+          "type": "Official record of NASA's own 2013 analysis/reconstruction using photographic record and spacecraft orientation data; distinguish this retrospective finding from 1968 contemporaneous evidence.",
+          "rights": "NASA factual material supplied on an official federal government website. Paraphrase facts; no copying narration or article phrasing."
+        }
+      ],
+      "rights_guidance": {
+        "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "note": "NASA states its content generally may be used for educational/informational and news purposes, subject to restrictions including proper acknowledgment, no implied endorsement, and exclusions for marked third-party copyright. The task uses only original paraphrase and factual reporting, not third-party media."
+      },
+      "verification_note": "Sources were browsed fresh in this selector task. The contemporary transcript and later NASA analysis disagree on speaker labeling at the first sighting, so the packet deliberately excludes assigning disputed lines or quoting them."
+    },
+    "reader_job": "Explain how a familiar photograph came down to a brief, contingent sequence — a spacecraft roll, discovery of a view, a search for color film, and a second vantage — and how a later NASA team was able to reconstruct what happened. Make the connection between the human hurry aboard Apollo 8 and the apparently unrelated automatic photographs of the lunar surface that made the 2013 reconstruction possible.",
+    "required_facts": [
+      {
+        "id": "J1",
+        "fact": "On December 24, 1968, Apollo 8 was the first crewed spacecraft to orbit the Moon. It carried Frank Borman (commander), James/Jim Lovell (command module pilot), and William/Bill Anders (lunar module pilot).",
+        "sources": [
+          "J-S1",
+          "J-S2",
+          "J-S3"
+        ]
+      },
+      {
+        "id": "J2",
+        "fact": "The famous sighting occurred on the fourth lunar orbit, as the spacecraft emerged from the Moon's far side. Borman rolled the spacecraft. NASA's 2013 reconstruction established that an Earthrise had occurred on each of the first three orbits but the spacecraft's windows had not faced that view. The timing and orientation of the fourth-orbit roll made it visible to the crew.",
+        "sources": [
+          "J-S3"
+        ]
+      },
+      {
+        "id": "J3",
+        "fact": "Anders was photographing the lunar terrain, saw Earth through a side window, and obtained a black-and-white picture before the famous color views. The onboard recording records a sudden exchange about obtaining color film and whether the opportunity had already passed. Lovell found film and later pointed out the Earth in another window. The sequence included moving the camera's viewpoint and taking more than one color exposure.",
+        "sources": [
+          "J-S1",
+          "J-S3"
+        ]
+      },
+      {
+        "id": "J4",
+        "fact": "The celebrated color picture is credited to Bill Anders, NASA photo AS08-14-2383. Its original caption places it at approximately 10:40 a.m. Houston time (15:40 GMT), December 24, 1968. The caption describes Earth roughly five degrees above the lunar horizon, about 240,000 miles away, with the boundary between day and night crossing Africa.",
+        "sources": [
+          "J-S2"
+        ]
+      },
+      {
+        "id": "J5",
+        "fact": "During the crew's photographic exchange, a separate camera mounted at a forward/rendezvous window was automatically photographing the lunar surface every 20 seconds; these were lunar terrain images, not the hand-held Earthrise frames.",
+        "sources": [
+          "J-S3"
+        ]
+      },
+      {
+        "id": "J6",
+        "fact": "For the 45th anniversary, NASA's 2013 reconstruction matched those automatic photographs to a detailed model of the Moon's terrain based on Lunar Reconnaissance Orbiter (LRO) data. This enabled NASA to establish precisely the spacecraft's roll/orientation and the timings and window positions of the Earthrise pictures. This was a later evidence-based visualization, not a second 1968 camera recording of the scene.",
+        "sources": [
+          "J-S3"
+        ]
+      }
+    ],
+    "chronology_and_causality": [
+      "Distinguish the initial three Earthrises that were unseen from the fourth-orbit sighting.",
+      "First black-and-white image, then film search/another window, then color images. Do not imply the crew missed taking any image altogether.",
+      "The original photograph and transcript are 1968-era evidence; the LRO-based analysis was released in December 2013, 45 years later. The automated camera sequence is the causal bridge."
+    ],
+    "qualifications": [
+      "Do not describe AS08-14-2383 as the first-ever image of Earth from lunar orbit or imply no prior robotic imagery; at most call it Anders's famous color photograph taken by the first crew to orbit the Moon.",
+      "Do not attribute the initial exclamation or joking remark to a particular astronaut based on the 1969 labels: the old transcript identifies CDR for the initial exclamation and LMP for the scheduling remark, whereas NASA's later reconstruction identifies Anders as the person who first spotted Earth. Report the sequence without quotes or disputed attribution.",
+      "Do not invent eyewitness access, quotations, crew interiority, unrecorded gestures, how the camera sounded, or sensory impressions not established by a source. Explicitly distinguish what the onboard exchange records and what the 2013 analysis established.",
+      "Approximate measurements and time should remain approximate. Do not conflate the 240,000-mile Earth distance with spacecraft distance from the lunar horizon. Avoid unnecessary numerical or geographical claims beyond the record."
+    ],
+    "allowed_transformations": [
+      "Original narrative organization, including opening at the 1968 photographic scramble or introducing the 2013 evidence and explaining its connection, as long as chronology is clear.",
+      "Use factual paraphrases of the onboard exchange and NASA's records, and concrete photo-caption details; reference NASA's transcript/caption and its dated reconstruction in prose or source note.",
+      "No invented scenes, emotional states, dialogue, first-person presence, anonymous sources, or unsourced generalizations. Do not reproduce the wording or narrative of any source. No candidate/reference prose is supplied."
+    ]
+  }
+}
