@@ -1,0 +1,23 @@
+{
+  "selection": "independent fresh researcher no history/labels; predeclared date, natural boundary, length, genre; NWS original candidate 19-20 replaced due 2023 PDF metadata and archive mismatch, with original 2016 broadcast confirmed; no detector result seen for any selection",
+  "NWS2016": {
+    "document": "Service Change Notice 16-45, 2016-10-07, NWS original broadcast",
+    "url": "https://mesonet.agron.iastate.edu/api/1/nwstext/201610071907-KWBC-NOUS41-PNSWSH",
+    "raw_sha256": "46a72114ab336b4c624f4151ad8ba22e156567e6c9e806d17737b79f45a3d670",
+    "corroborating": "https://www.weather.gov/media/notification/pdfs/scn16-45twc_websites.pdf",
+    "note": "Original broadcast confirmed HTTP 200 on remote and independently; PDF generated 2023 with variant spelling/date formatting; use actual broadcast in selected boundary, not modern PDF. Line wrapping joined, URL lines unchanged; exclude header/contact boilerplate. Federal employee official public domain."
+  },
+  "USACE2017": {
+    "document": "USACE St. Louis District Notice 7923 / 17-16 signed Robert S Wilkins Aug 29 2017",
+    "url": "https://www.mvs.usace.army.mil/Portals/54/docs/navigation/notices/2017/PN_17-16.pdf?ver=2017-09-05-101050-430#page=1",
+    "note": "Independently selected and verified official indexed PDF actual entire body in dated signed notice; page URL version 2017-09-05. Direct remote HTTP 403, web search retrieved full extract; no file hash or PDF metadata attestation; lower provenance confidence than two others. Preserve punctuation, wording, number paragraphs and missing terminal periods as extracted, normalize wraps. Federal employee official public domain, historic only; not live navigation instruction."
+  },
+  "DOE2014": {
+    "document": "FR Doc 2014-24133, DOE Office of Fossil Energy, original public-inspection PDF released 2014-10-08; published Oct 9",
+    "url": "https://public-inspection.federalregister.gov/2014-24133.pdf?1412772186=",
+    "raw_sha256": "31855758330a2a213906b6c8c7b5dca1a9ae6e4b97584cd7a623b6497dd21ec9",
+    "pdf_metadata": "Created and modified 2014-10-08 12:43:08 GMT, pdftk 1.44/iText; direct download",
+    "corroborating": "https://www.govinfo.gov/content/pkg/FR-2014-10-09/pdf/2014-24133.pdf",
+    "note": "Published govinfo extract reproduced printed 2014 page, regenerated PDF metadata 2024; same substantive summary with publication punctuation/case changes. Use complete original dated 2014 SUMMARY excluding label/signature/table and joining line wraps. Federal official public domain."
+  }
+}
