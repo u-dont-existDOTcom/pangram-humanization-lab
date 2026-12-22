@@ -1,0 +1,84 @@
+[
+  {
+    "name": "P2",
+    "task_id": "78b69431-1228-46f7-9589-18117680943b",
+    "sha256": "a7a22fedce15d8eaf1ea275819790290ee9cb3fd11fd58707ff8967e0eb793fc",
+    "summary": {
+      "name": "P2",
+      "sha256": "a7a22fedce15d8eaf1ea275819790290ee9cb3fd11fd58707ff8967e0eb793fc",
+      "words": 251,
+      "headline": "Human Written",
+      "prediction_short": "Human",
+      "fraction_ai": 2.2905710632292718e-18,
+      "fraction_ai_assisted": 2.194160164306496e-19,
+      "fraction_human": 1,
+      "version": "4.1",
+      "source": "new",
+      "dashboard_link": "https://www.pangram.com/history/bc384b1f-9e19-4964-bc59-2fc64b00d3f9",
+      "utc": "2026-12-22T15:42:40Z",
+      "key": 2
+    },
+    "windows": [
+      {
+        "text": "Farmingdale Public Library — Meeting Room Policy (2018)\nReservations\nApplications must be made on the form prescribed by the Library. The form must be completed and signed by a representative of the organization who is at least 21 years of age. This representative is responsible for the group's use of the facilities and compliance with this policy. Completed applications must be submitted to the Business Office. Reservations will not be taken by telephone.\nUse of the meeting room requires the express permission of the Library Director or the Director’s designee. Notice of approval or denial will be mailed to the applicant.\nReservations are made on a first-come, first-served basis, subject to the Library's right to limit use to ensure equitable access. For this reason, the Board may refuse reservations for meetings held more frequently than once a month or on a recurring basis. Annual reservations may not extend beyond a period of 12 months.\nPermits are nontransferable and subject to the conditions established by the Board. The Library Director may revoke a permit at any time before the event for a violation of this policy. All applicable fees must be paid in advance.\nA representative of the applicant organization may be required to attend a regular meeting of the Board. If the Library Director or the Board has questions about the organization, its representative may be required to attend such a meeting to answer those questions.\nAll use of the meeting room must be nonexclusive and open to the general public.",
+        "label": "Human Written",
+        "ai_assistance_score": 2.4002792006915673e-18,
+        "confidence": "High",
+        "start_index": 0,
+        "end_index": 1533,
+        "word_count": 255,
+        "token_length": 302,
+        "is_humanized": false,
+        "humanizer_score": 0,
+        "class_probabilities": [
+          1,
+          2.1941604228004373e-19,
+          2.2905710632292718e-18
+        ],
+        "calibrated_confidence": 0.9956411756801343
+      }
+    ],
+    "public_link_http": 200
+  },
+  {
+    "name": "T2",
+    "task_id": "64fccdc0-ac5a-46ad-bf9e-ef4d6823bcb2",
+    "sha256": "0258135e5f233eebdf7b970a2ea4d90ecf7d435ea58616b176c0c3c288f17f20",
+    "summary": {
+      "name": "T2",
+      "sha256": "0258135e5f233eebdf7b970a2ea4d90ecf7d435ea58616b176c0c3c288f17f20",
+      "words": 165,
+      "headline": "Human Written",
+      "prediction_short": "Human",
+      "fraction_ai": 4.827739686792788e-34,
+      "fraction_ai_assisted": 3.049306614381012e-22,
+      "fraction_human": 1,
+      "version": "4.1",
+      "source": "new",
+      "dashboard_link": "https://www.pangram.com/history/1e5a5ee6-35d8-4293-85d5-052605c084c5",
+      "utc": "2026-12-22T15:42:36Z",
+      "key": 2
+    },
+    "windows": [
+      {
+        "text": "SQLite 3.24.0, released on June 4, 2018, added support for PostgreSQL-style UPSERT and for auxiliary columns in R-tree tables. Three new C APIs (sqlite3_keyword_count(), sqlite3_keyword_name() and sqlite3_keyword_check()) were added for identifying the SQL keywords used by SQLite, along with another set of C APIs for working with dynamic strings based on the sqlite3_str object. A DEFAULT clause in an ALTER TABLE statement could now specify true or false. The sorter-reference optimization was available only when SQLite was compiled with SQLITE_ENABLE_SORTER_REFERENCES. The new format for the raw output of EXPLAIN QUERY PLAN provided more information about the query plan and the relationships between its components. A new option, SQLITE_DBCONFIG_RESET_DATABASE, was added to sqlite3_db_config().\nIn the command-line shell, the raw output of EXPLAIN QUERY PLAN was automatically intercepted and displayed as an ASCII-art graph. A line beginning with # was treated as a comment unless it occurred in the middle of an SQL statement. The .backup command gained an --append option, and a .dbconfig command was added.",
+        "label": "Human Written",
+        "ai_assistance_score": 1.5246531809727612e-22,
+        "confidence": "High",
+        "start_index": 0,
+        "end_index": 1119,
+        "word_count": 171,
+        "token_length": 256,
+        "is_humanized": false,
+        "humanizer_score": 0,
+        "class_probabilities": [
+          1,
+          3.0493063619455224e-22,
+          4.827739686792788e-34
+        ],
+        "calibrated_confidence": 0.9971111133260048
+      }
+    ],
+    "public_link_http": 200
+  }
+]

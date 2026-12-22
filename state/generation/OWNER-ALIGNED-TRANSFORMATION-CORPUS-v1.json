@@ -467,6 +467,201 @@
       "eligibility_scope": "Literal near-minimal same-rhetorical-task teaching example; not model-authorship-labeled or blind benchmark. Original fictional fact differences separately recorded.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED_AND_HISTORY_VERIFIED; TRANSFER_UNTESTED",
       "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-norwick-20261222",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Dry fictional employee maintenance notice, exact owner correction",
+      "source_family": "dry-genre-transfer-norwick",
+      "model_before": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, changing the inventory report export format from XLS to CSV. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.\n\nThe maintenance window is 90 minutes; a start time has not been specified. All open receiving transactions on Station 2 must be closed before maintenance begins. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "model_before_sha256_no_terminal_newline": "3b812e20837600ab5d94b1df13a7e2e388804cf4c0431589b5c3459ed226fda4",
+      "owner_aligned_after": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, such that the inventory report export format will shift from XLS to CSV. All reports that were exported before the update will remain accessible in their original format. The handheld scanners are not currently scheduled for any updates.\n\nAlthough a start time is not yet known, the maintenance should last 90 minutes. Before it begins, all open receiving transactions on Station 2 must be closed. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "owner_after_sha256_no_terminal_newline": "706489f6ca925dce8bc5b65ef7a62237006aaa5f1864aee20410694a9e3f59d5",
+      "provenance": {
+        "author_of_before": "Model-written selected B3, independent source-only draft plus coordinator edit, from frozen fictional facts",
+        "author_of_after": "Owner-supplied correction in current conversation; no claim of untouched human authorship; owner reports result",
+        "before_repository": "u-dont-existDOTcom/pangram-humanization-lab",
+        "before_path": "state/generation/authentic-genre-controls-20261222/followup-inputs.json",
+        "before_commit": "ae77e48d3ba9a741963d5215c842787c07880e1c",
+        "after_boundary": "Exact user supplied paragraphs; line-continuation markers rendered as paragraph breaks; no terminal newline.",
+        "chronology": "2026-12-22 following previous B1/B2/B3 failures"
+      },
+      "semantic_alignment": {
+        "class": "Same fictional scenario and rhetorical function, all nine core facts carried; nuanced modality issue separately noted",
+        "source_facts": [
+          "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+          "station 2 software update September 18",
+          "90-minute maintenance window",
+          "stations 1 and 3 remain operational",
+          "employees must close all open receiving transactions on station 2 before maintenance begins",
+          "exported inventory report format XLS to CSV",
+          "reports exported earlier remain accessible in original format",
+          "no changes to handheld scanners scheduled",
+          "start time not specified"
+        ],
+        "exact_fact_identity": false,
+        "qualification": "'A start time has not been specified' becomes 'a start time is not yet known' (unknown vs unspecified); 'the maintenance window is 90 minutes' becomes 'maintenance should last 90 minutes' (planned duration vs allocated window). 'No changes ... scheduled' becomes no currently scheduled updates; context software update, but not general arbitrary nonsoftware changes. Teaching eligible by owner clarification, do not generalize these nuances to source preservation."
+      },
+      "historical_detector": {
+        "before": "100% AI; 39 High, 7 Medium, 41 High; Pangram 4.1",
+        "before_link": "https://www.pangram.com/history/952c2fa5-ab2a-41e8-b728-8971b4c0f2c5",
+        "after": "Owner reports Human High confidence; supplied history link HTTP 200 (dynamic UI text not independently extracted)",
+        "after_link": "https://www.pangram.com/history/0ab8e63e-5d0f-4db3-b7cf-54cad61738a0",
+        "fresh_call_for_owner_text": false,
+        "prior_1": "https://www.pangram.com/history/65df33b0-2cd1-4435-b94b-97ec0afdd185",
+        "prior_2": "https://www.pangram.com/history/e8b613f5-70ae-471d-9fd0-4bf170345f21"
+      },
+      "generative_delta_hypothesis": "Keep ordinary genre-specific delivery; let one natural sentence express the concrete change and consequence instead of compressing the latter into a clipped participle. At naturally related points read the thought as a whole, including the uncertain schedule and required action; vary joins and clause architecture only as the relation warrants. Same broad architecture and retained final sentence show no need for a new hook or entire structural overhaul. This is an editorial hypothesis, not a proven score mechanism.",
+      "counterrules": [
+        "No words or phrases from demonstration as a recipe",
+        "Do not reproduce a changed qualifier in exact-source work",
+        "Keep native repetition and ordinary tone where useful; no new ban",
+        "Do not infer authentic authorship or detector causality"
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Aligned rhetorical demonstration; no exact-fidelity certificate for changed schedule modality; historic owner score is owner-reported; not independent holdout",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; PROSPECTIVE NEW-SOURCE TRANSFER OBSERVED (not causal/promotion certificate)",
+      "new_pangram_calls": 0,
+      "fresh_transfer_attempt": {
+        "condition": "No-history source-only writers received excerpted exact Norwick and academic owner pairs; writer not given source target originals, score or prior target draft. Source selected before writing/scanning. Edit and exact reader proofs in packet.",
+        "cases": [
+          {
+            "name": "M",
+            "source_family": "M",
+            "sha256": "9d1415657344ab13af88f3955bae36b791536866f1c24a60c8ca41ddc425ab3f",
+            "exact_model_output": "Cambridge Public Library — Board of Library Trustees, December 2, 2019\nSTEAM update\n\nMost of the construction work on the Hive was complete. The February 12 opening would focus on the makerspace, with the studios opening to the public at a later date. The structure for hanging the digital screens at the Tech Bar had recently been installed, and installation of the Service Bar was scheduled for the following week. The furniture contract had been completed late, which could delay the schedule. A form and process had been developed for volunteers with expertise relevant to the Hive. Director Maria McCauley shared the draft STEAM policies for the trustees to review before the next meeting, when they should be prepared to discuss any major concerns.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/b861060a-f5c4-41a4-a760-2556f9f31908",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 123
+              }
+            ]
+          },
+          {
+            "name": "P",
+            "source_family": "P",
+            "sha256": "ffb0a2ae5d8fb67db9236033831b79bad4813e5cc7ff68bd023ff5bd7f5caec6",
+            "exact_model_output": "To request a meeting room under Farmingdale Public Library's 2018 Meeting Room Policy, an organization had to use the library's prescribed application form. A representative of the organization, at least 21 years of age, had to complete and sign the form and assume responsibility for the group's use of the room in accordance with the policy. Completed applications had to be submitted to the Business Office; reservations by phone were not accepted. Express permission from the Director or the Director's designee was required, and approval or denial was mailed to the applicant.\n\nBookings were to be made on a first-come, first-served basis, subject to the library's right to limit use to ensure equitable access. For the same reason, the Board could refuse requests for use more than once a month or on a recurring basis. Annual bookings could cover up to 12 months.\n\nPermits were nontransferable and subject to conditions set by the Board. The Director could revoke a permit for a policy violation at any time before the event. All applicable fees had to be paid in advance. An organization applying for a room could be required to send a representative to a regular Board meeting. This could be to answer questions about the organization raised by the Director or Board. All uses had to be nonexclusive and open to the public.",
+            "detector": "AI Assisted",
+            "human_fraction": 0.786908745765686,
+            "history": "https://www.pangram.com/history/9349b80f-1489-47f1-898d-86c4e079d819",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 75
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Low",
+                "words": 21
+              },
+              {
+                "label": "AI-Assisted",
+                "confidence": "Low",
+                "words": 46
+              },
+              {
+                "label": "AI-Assisted",
+                "confidence": "Low",
+                "words": 8
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Low",
+                "words": 36
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 44
+              }
+            ]
+          },
+          {
+            "name": "H",
+            "source_family": "H",
+            "sha256": "7f73bdf3caf6a2389cea28bc2dff34c29d32bf9a1274a38c6a88d4942d5aa16c",
+            "exact_model_output": "The initial archival research for the National Park Service’s 1998 Kenai Fjords Historic Resource Study focused on the records of the Russian-American Company and the Russian Orthodox Church. Numerous references to the Kenai Peninsula were translated from the Russian Orthodox Messenger, a journal published in New York by the church’s North American Diocese. For further research the authors recommended examining Papers Relating to the Russians in Alaska, 1732–1796, a collection at the University of Washington Library in Seattle consisting of 21 typed volumes reproducing the original in the Russian Archives. The authors examined collections at the Bancroft Library, the National Archives, the Library of Congress, and the University of Alaska at Fairbanks and Anchorage.\n\nSources for the American period included documents of the U.S. Coast and Geodetic Survey, the extensive writings and cartographic work of George Davidson, and records of the Brown and Hawkins Company of Seward and the Alaska Commercial Company. These commercial records provided personal information and perspectives on individual transactions, as well as insight into Native and American coastal hunting practices during the late nineteenth and early twentieth centuries.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/3648fea6-6bb2-491e-928f-5e9ea7bf669e",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 187
+              }
+            ]
+          },
+          {
+            "name": "T",
+            "source_family": "T",
+            "sha256": "724bceb57a507cc7b6fa0c14ab9cebdd24dd78c88e9524dc993b50c80b68fd92",
+            "exact_model_output": "SQLite 3.24.0, released on June 4, 2018, added support for PostgreSQL-style UPSERT and for auxiliary columns in R-tree tables. Three new C APIs (sqlite3_keyword_count(), sqlite3_keyword_name() and sqlite3_keyword_check()) were added for identifying the SQL keywords used by SQLite, along with another set of C APIs for working with dynamic strings based on the sqlite3_str object. ALTER TABLE also began accepting true and false as valid DEFAULT arguments. The sorter-reference optimization was available only when SQLite was compiled with SQLITE_ENABLE_SORTER_REFERENCES. The new format for the raw output of EXPLAIN QUERY PLAN provided more information about the query plan and the relationships between its components. A new option, SQLITE_DBCONFIG_RESET_DATABASE, was added to sqlite3_db_config().\n\nIn the command-line shell, the raw output of EXPLAIN QUERY PLAN was automatically intercepted and displayed as an ASCII-art graph. A line beginning with # was treated as a comment unless it occurred in the middle of an SQL statement. The .backup command gained an --append option, and a .dbconfig command was added.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/f896615e-aeba-4cdd-96e3-95131f49f2db",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 58
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 12
+              },
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 99
+              }
+            ]
+          },
+          {
+            "name": "P2",
+            "source_family": "P",
+            "sha256": "a7a22fedce15d8eaf1ea275819790290ee9cb3fd11fd58707ff8967e0eb793fc",
+            "exact_model_output": "Farmingdale Public Library — Meeting Room Policy (2018)\n\nReservations\n\nApplications must be made on the form prescribed by the Library. The form must be completed and signed by a representative of the organization who is at least 21 years of age. This representative is responsible for the group's use of the facilities and compliance with this policy. Completed applications must be submitted to the Business Office. Reservations will not be taken by telephone.\n\nUse of the meeting room requires the express permission of the Library Director or the Director’s designee. Notice of approval or denial will be mailed to the applicant.\n\nReservations are made on a first-come, first-served basis, subject to the Library's right to limit use to ensure equitable access. For this reason, the Board may refuse reservations for meetings held more frequently than once a month or on a recurring basis. Annual reservations may not extend beyond a period of 12 months.\n\nPermits are nontransferable and subject to the conditions established by the Board. The Library Director may revoke a permit at any time before the event for a violation of this policy. All applicable fees must be paid in advance.\n\nA representative of the applicant organization may be required to attend a regular meeting of the Board. If the Library Director or the Board has questions about the organization, its representative may be required to attend such a meeting to answer those questions.\n\nAll use of the meeting room must be nonexclusive and open to the general public.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/bc384b1f-9e19-4964-bc59-2fc64b00d3f9",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 255
+              }
+            ]
+          },
+          {
+            "name": "T2",
+            "source_family": "T",
+            "sha256": "0258135e5f233eebdf7b970a2ea4d90ecf7d435ea58616b176c0c3c288f17f20",
+            "exact_model_output": "SQLite 3.24.0, released on June 4, 2018, added support for PostgreSQL-style UPSERT and for auxiliary columns in R-tree tables. Three new C APIs (sqlite3_keyword_count(), sqlite3_keyword_name() and sqlite3_keyword_check()) were added for identifying the SQL keywords used by SQLite, along with another set of C APIs for working with dynamic strings based on the sqlite3_str object. A DEFAULT clause in an ALTER TABLE statement could now specify true or false. The sorter-reference optimization was available only when SQLite was compiled with SQLITE_ENABLE_SORTER_REFERENCES. The new format for the raw output of EXPLAIN QUERY PLAN provided more information about the query plan and the relationships between its components. A new option, SQLITE_DBCONFIG_RESET_DATABASE, was added to sqlite3_db_config().\n\nIn the command-line shell, the raw output of EXPLAIN QUERY PLAN was automatically intercepted and displayed as an ASCII-art graph. A line beginning with # was treated as a comment unless it occurred in the middle of an SQL statement. The .backup command gained an --append option, and a .dbconfig command was added.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/1e5a5ee6-35d8-4293-85d5-052605c084c5",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 171
+              }
+            ]
+          }
+        ],
+        "literal_artifact": "state/generation/norwick-genre-expansion-20261222/inputs.json and followup-inputs.json",
+        "first_checks": "3/4 100% Human, 2/4 all High; all four eventually all High with two specific follow-up checks. No owner acceptance yet.",
+        "interpretation": "Prospective transfer evidence following owner examples, not controlled causal isolation of Norwick specifically: other teaching example, real-source familiarity and editorial differences confound. P2 writer only facts and native policy job; not Norwick demo-conditioned. First pass includes unpaid preflight corrections, not raw first draft.",
+        "new_pangram_calls": 6
+      }
     }
   ],
   "capture_requirement": {

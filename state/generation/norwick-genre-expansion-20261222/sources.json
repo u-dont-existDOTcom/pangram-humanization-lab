@@ -1,0 +1,80 @@
+{
+  "status": "development, not blind holdout",
+  "selection": "Two no-history selectors independent of writing and outcome; coordinator retrieved/verified sources, froze natural boundaries/facts before generation; no source target prose to writer. Source dates historical, not present-day instructions.",
+  "sources": {
+    "T": {
+      "genre": "Historical technical release notes",
+      "source": "SQLite release 3.24.0, June 4 2018; official version-specific release log, items 1–12; source ID includes 2018-06-04 19:24:41 and hash.",
+      "url": "https://www.sqlite.org/releaselog/3_24_0.html",
+      "boundary": "General improvements and command-line shell changes only; exclude later performance and bug fixes, not a complete version summary.",
+      "facts": [
+        "PostgreSQL-style UPSERT support added",
+        "R-tree tables now allow auxiliary columns",
+        "New C APIs for identifying SQL keywords SQLite uses: sqlite3_keyword_count(), sqlite3_keyword_name(), sqlite3_keyword_check()",
+        "Dynamic-string C APIs based on sqlite3_str object",
+        "ALTER TABLE recognizes true and false as valid DEFAULT arguments",
+        "Sorter-reference optimization available only if compiled with SQLITE_ENABLE_SORTER_REFERENCES",
+        "Raw EXPLAIN QUERY PLAN output conveys more information about plan and component relationships",
+        "New SQLITE_DBCONFIG_RESET_DATABASE option for sqlite3_db_config()",
+        "CLI automatically intercepts raw EXPLAIN QUERY PLAN output and displays it as an ASCII-art graph",
+        "CLI lines beginning # interpreted as comments when not in middle of SQL statement",
+        "CLI .backup command gains --append option",
+        "CLI adds .dbconfig command"
+      ]
+    },
+    "P": {
+      "genre": "Historical public library room-reservation policy (policy prose)",
+      "source": "Farmingdale Public Library Meeting Room Policy revised and adopted July 24 2018, pp. 1–2, A RESERVATIONS items 1–11; official PDF upload path June 2019; p.6 dated revisions.",
+      "url": "https://www.farmingdalelibrary.org/wp-content/uploads/2019/06/MeetingRoomPolicy.pdf#page=6",
+      "boundary": "Only reservation subsection; historical example, no claim that current policy remains unchanged.",
+      "facts": [
+        "Use prescribed library application form",
+        "Organization representative aged at least 21 completes and signs it, takes responsibility for group use and conformity to policy",
+        "Submit completed form to Business Office; no phone reservations",
+        "Express permission of Library Director or designee required; approval or denial mailed to applicant",
+        "Board can refuse use more than once a month or on a recurring basis to ensure equitable access",
+        "Bookings first-come first-served, subject to library's right to limit usage for equitable access",
+        "Annual bookings allowed for a period no longer than 12 months",
+        "Permits subject to board conditions; nontransferable; director may revoke a permit for policy violation at any time before event",
+        "Applicable fees must be paid in advance",
+        "Organization representative may need to attend regular board meeting; if Director or Board have questions, representative may be required to answer them there",
+        "All uses nonexclusive and open to general public"
+      ]
+    },
+    "H": {
+      "genre": "Historical archival-research methods (third-person account of study)",
+      "source": "Linda Cook and Frank Norris, A Stern and Rock-Bound Coast: Kenai Fjords National Park Historic Resource Study (National Park Service, 1998). Research Methodology > Research Methods, two consecutive paragraphs lines 517–532. PDF archive printed webpage 2013, page footer website last updated 2002. Official catalog confirms 1998.",
+      "url": "https://www.arlis.org/docs/vol1/AK_Heritage/NPS/1998/40406636.pdf#page=13",
+      "boundary": "Two source paragraphs only, not entire research methodology. Distinguish consultation from recommended further research.",
+      "facts": [
+        "Initial archival focus Russian-American Company and Russian Orthodox Church records",
+        "Translations of numerous Kenai Peninsula references from Russian Orthodox Messenger",
+        "Journal issued by church's North American Diocese in New York",
+        "Recommend further review of Papers Relating to the Russians in Alaska, 1732–1796 at University of Washington Library, Seattle",
+        "Collection consists of 21 typed volumes of original in Russian Archives",
+        "Also reviewed holdings of Bancroft Library, National Archives, Library of Congress and University of Alaska at Fairbanks and Anchorage",
+        "American period sources: US Coast and Geodetic Survey documents, extensive George Davidson writings and cartography",
+        "Also records of Brown and Hawkins Company (Seward) and Alaska Commercial Company",
+        "Commercial records provided personal information and perspectives on individual transactions",
+        "Commercial records gave insight into Native and American coastal hunting practices in late nineteenth and early twentieth centuries"
+      ]
+    },
+    "M": {
+      "genre": "Professional communication: meeting minutes/status report",
+      "source": "Cambridge Public Library Board of Library Trustees minutes December 2, 2019, New Business > STEAM Updates and action item; signed Nancy Woods, Secretary.",
+      "url": "https://www.cambridgema.gov/-/media/files/cambridgepubliclibrary/boardoftrustees/meetingminutes/2019/december2.pdf#page=1",
+      "boundary": "STEAM updates and action item only. February 12 prospective, no year added beyond date context; 'next week' relative to meeting.",
+      "facts": [
+        "Hive construction mostly complete",
+        "February 12 opening focuses on makerspace",
+        "Studios will open to public later",
+        "Structure for hanging digital screens recently installed at Tech Bar",
+        "Service Bar installation scheduled for following week",
+        "Furniture contract completed late, may delay schedule, not confirmed",
+        "Form and process created for volunteers with relevant expertise in Hive",
+        "Director Maria McCauley shared draft STEAM policies with trustees for review before next meeting",
+        "Trustees to review and prepare to discuss any major concerns at next meeting"
+      ]
+    }
+  }
+}
