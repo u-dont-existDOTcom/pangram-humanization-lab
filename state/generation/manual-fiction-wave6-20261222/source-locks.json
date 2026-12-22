@@ -1,0 +1,50 @@
+{
+  "manual": {
+    "source": "GNU Coreutils manual, §7.3 uniq: Uniquify files",
+    "urls": [
+      "https://www.gnu.org/s/coreutils/manual/coreutils.pdf#page=73",
+      "https://www.gnu.org/s/coreutils/manual/coreutils.pdf#page=74"
+    ],
+    "purpose": "Two standalone documentation formats for the same facts: reference by option vs task-oriented walkthrough. Not comprehensive.",
+    "units": {
+      "U01": "Syntax: uniq [option]... [input [output]]. With no input or input '-' read standard input; with no output argument write to standard output.",
+      "U02": "Default keeps the first line of each group of adjacent equal lines. Identical lines separated by another line aren't grouped. Input need not be sorted. If the purpose is deduplication across the input, sort -u is an alternative that sorts the output.",
+      "U03": "-c / --count prefixes each surviving line with the number of lines in its run.",
+      "U04": "Used alone, -d / --repeated prints one representative of each repeated adjacent run and omits singletons; -u / --unique prints only singleton runs.",
+      "U05": "-D / --all-repeated prints every line from repeated adjacent runs, dropping singleton runs.",
+      "U06": "-i / --ignore-case ignores case differences in comparisons.",
+      "U07": "-f n / --skip-fields=n skips n fields; a field consists of optional blanks followed by nonblanks; -s n / --skip-chars=n skips n characters; fields are skipped first if both used. Too-short lines compare as empty strings after skipping.",
+      "U08": "-w n / --check-chars=n limits comparisons to up to n characters after any skips; default compares the entire remaining line.",
+      "U09": "Comparisons follow the applicable LC_COLLATE locale rules.",
+      "U10": "-z / --zero-terminated changes record delimiter from newline to NUL byte on input and output (useful with NUL-delimited streams).",
+      "U11": "Shared illustration: in ordinary case-sensitive comparison, input records pear, pear, plum, pear (four separate lines) give pear, plum, pear by default; -c counts 2,1,1; -d prints pear once, -D pear twice, -u plum then pear. Illustrative file name fruit.txt and separate output name clean.txt may be used."
+    },
+    "scope": "Examples are original; no external source prose copied beyond necessary CLI flags/labels. Format, organization, syntax of illustrative commands only may differ; preserve all 11 units, avoid unsupported options. No claim complete manual."
+  },
+  "fiction1": {
+    "kind": "Original low-stakes comedy mostly through dialogue; third person focalization",
+    "units": {
+      "C01": "During an estate sale in a home, Ada is running the cash table for her aunt, who is upstairs and cannot hear the conversation.",
+      "C02": "Ada marked a blue ceramic bowl $4 on a sticker; it is for sale, not an heirloom.",
+      "C03": "Customer Dennis brings a small wooden stool to the cash table; its $12 sticker is attached underneath.",
+      "C04": "Dennis asks whether the price includes 'the dog'; he means a small painted wooden dog sitting on the stool, which has no price sticker.",
+      "C05": "Ada initially thinks he means her aunt's actual terrier, which is asleep under the table and not for sale.",
+      "C06": "Dennis points to the wooden dog. Ada checks the two unpriced wooden animals on the shelf, including a horse; they are part of a set priced $8, all three together.",
+      "C07": "Dennis buys only the stool and bowl, pays a $20 bill, gets $4 change; wooden animals stay for sale. Actual dog stays asleep.",
+      "C08": "End on the ordinary practical absurdity, not a summary or lesson. No added future outcome."
+    }
+  },
+  "fiction2": {
+    "kind": "Original first-person observational flashback in an adult narrator's recollection, restrained rather than sentimental",
+    "units": {
+      "D01": "Adult narrator recalls being eleven, at a laundromat with older brother Eli and no other family present.",
+      "D02": "The laundromat is almost empty on a rainy Wednesday; their clothes are in a dryer that has six minutes left.",
+      "D03": "Eli is sixteen and has practiced folding paper boats from grocery receipts; he gives narrator a boat from a receipt they find on a bench.",
+      "D04": "Narrator wants to float it in water pooled outside by the curb. Eli tells narrator to wait until their clothes are done because they must not leave laundry unattended.",
+      "D05": "There is a long crack across an old red plastic chair; narrator holds boat above it while waiting, then notices paper starting to turn translucent where narrator's wet thumb is pressed.",
+      "D06": "Dryer stops. Eli opens the door and puts warm clothes in a laundry bag; narrator carries boat out.",
+      "D07": "Outside narrator sets it in the shallow puddle near the curb; it drifts a little then catches on a leaf. They must leave, carrying laundry; boat stays there.",
+      "D08": "Narrator does not know what happened to boat later. No later biographical claims or emotional moral."
+    }
+  }
+}
