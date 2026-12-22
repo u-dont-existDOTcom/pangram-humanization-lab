@@ -1,0 +1,19 @@
+{
+  "case": "M2b",
+  "source_parent": "source-locks.json#M2",
+  "parent_sha256": "cc9672cae57e71a0c09f5bb808c1910fea63140715fffa2ac71be4a2ae2ede31",
+  "reason": "Cold editorial review, before any detector call, found missing record location for B02/B03/B06 in a new-volunteer reference. Preserve M2 as withheld. Re-author a fresh source-complete v2; no detector result prompted or informs this amendment.",
+  "title": "Reference card for borrowed meeting-room key return (source-complete v2)",
+  "scope": "Fictional building, front-desk reference for a new volunteer; lookup by visible return status, decision table with concise headers and notes only where necessary. Approx 180–320 words. Must cover every defined branch, not invent missing status categories. This prospective source-completion repairs only the original source omission, before any detector result. All prior facts survive.",
+  "facts": {
+    "B01": "Only applies to the six numbered meeting-room keys, not staff or master keys. One key per returned item. Closing checks use the key log and the physical numbered hook board.",
+    "B02": "When a room key is handed back, inspect its numbered tag. If number absent or unreadable: place it in the unnumbered-key envelope, record return time and 'number unknown', tell duty manager. No hook, no closing an entry. This branch takes priority.",
+    "B03": "If number readable, check corresponding hook before log. If hook occupied (even if log shows key out): put returned key in duplicate-key envelope; record number/time and 'duplicate'; tell duty manager, leave key on hook and loan entry unchanged. This takes priority over all log status branches.",
+    "B04": "If number readable and hook empty, look up open loan entries for that exact number. Exactly one open entry: record return time on that entry, initial it and hang key on corresponding hook. This closes the loan.",
+    "B05": "If readable number and empty hook but no open loan entry: hang onto corresponding hook, record number/time and 'no open loan' on discrepancy page, tell duty manager. Do not create or close a loan.",
+    "B06": "If readable number, empty hook and more than one open entry for same number: put key in duplicate-record envelope; record number/time and 'multiple open loans'; tell duty manager; leave hook empty and loan entries unchanged.",
+    "B07": "For all manager referrals, tell the duty manager before end of shift; if unavailable, leave written note in duty manager's tray before leaving. Do not resolve duplicate/unknown entries yourself.",
+    "B08": "At closing, one volunteer counts occupied hooks and notes each missing key number on closing sheet, and records key count plus number of open loan entries separately (they need not agree given discrepancies). Do not reconcile by guessing; duty manager handles differences. Label fictional scenario.",
+    "B09": "For B02 (number unknown), B03 (duplicate) and B06 (multiple open loans), enter the specified return details on the same discrepancy page referenced in B05. The envelopes are for physical keys, not records. No other change to actions or statuses."
+  }
+}
