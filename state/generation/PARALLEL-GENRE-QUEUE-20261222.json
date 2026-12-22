@@ -92,9 +92,66 @@
     },
     {
       "id": "E",
-      "status": "CLAIMED",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
       "context": "delegated follow-up in nonblind design-review context; exact prior archive inventory only",
-      "requested_output": "existing exact controls / metadata gaps and no-repeat candidates"
+      "requested_output": "existing exact controls / metadata gaps and no-repeat candidates",
+      "result": {
+        "source": "joel-articles@80ac5ebf1776c7cc8c45cea048c26a9284650f81/research/pangram-data-20261202/t1-human-baseline/",
+        "files": [
+          "RESULTS.md",
+          "research-paragraphs.json",
+          "pangram-T1.jsonl.log",
+          "COLLECTION-REPORT.md"
+        ],
+        "model": "Pangram 4.1",
+        "date": "2026-12-02",
+        "boundary": "single original CC BY scientific body paragraph, no heading, source and detector window verified identical by assigned worker",
+        "matches": [
+          {
+            "id": "R01",
+            "detector_words": 123,
+            "sha256": "835f066a84ffaf85f0e72172d8582742f1f081a5e58c99f8cdfd2e67bb2941ce",
+            "history_task_id": "c5874e24-7818-4d00-96fd-9d6646e5f306",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R03",
+            "detector_words": 105,
+            "sha256": "e3126e1f7f22ac1f06aea38f5b3ff6b60d96b05703aadc32dcac7568a4699c46",
+            "history_task_id": "14816a00-19f3-494f-a0f0-e992fffe1ed6",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R05",
+            "detector_words": 118,
+            "sha256": "8c3baf1504d0a8b4fe870e1ecfa7bc59efa374501187a1ae1278eef2d143a2cb",
+            "history_task_id": "a12d468c-99bb-4ac8-9a8c-ac1943161254",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R07",
+            "detector_words": 106,
+            "sha256": "2a118d35790560ab9f8ca89922731c37e36a2e4d7e04fa25e10a5117c77826dc",
+            "history_task_id": "f64d0e4d-3f0a-4b29-8847-9181d9027eff",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R09",
+            "detector_words": 108,
+            "sha256": "6706c52fdb785d599dac54401133a2821d32ec53a7150e6d880df91523bce462",
+            "history_task_id": "b98aadd4-1bc4-4d54-8abb-8a7aacf1f1f2",
+            "classification": "100% Human, one High window"
+          },
+          {
+            "id": "R10",
+            "detector_words": 107,
+            "sha256": "19d31c9ff159b4ba576514e41a0e14d7a38f99f9bdbb107b62d48ab4c831cef7",
+            "history_task_id": "23ac59d5-9d03-488d-a9a1-29ec411d9bab",
+            "classification": "100% Human, one High window"
+          }
+        ],
+        "scope": "10 academic paragraphs from five papers, 10/10 all High; six length-matched, not independent six papers and not genre-equivalent to notices or local news. Existing 20 forum answers and 200 additional forum paragraphs not genre-equivalent. USDA/IRS/archival analogs and historical news source analogs explicitly not scanned. Bounded inventory found no prior exact genuine matching notice/local-news control; not proof of cache absence. The 12/12 historical-record exercises are model-generated, not genuine originals. Reuse matching exact academic results, no new paid check."
+      }
     },
     {
       "id": "W1",
@@ -122,5 +179,22 @@
     "evidence": "Codex app list_projects and create_thread both returned tool request failed. Fresh delegated contexts did run; no separate visible sidebar thread verified."
   },
   "lesson_disposition": "provisional selection/design only; no new detector evidence or promoted rule",
-  "next_action": "Integrate/verify source candidates and cache inventory, then freeze one matched fact packet and dispatch fresh A/B writers in parallel. Keep source report and the method/result history hidden from writers as appropriate."
+  "next_action": "Verify candidate sources and freeze a matched source-only local-news packet; dispatch fresh baseline and genre-native writers together; independently review their first drafts, then decide whether a detector comparison is informative. For notice diagnostics, reuse appropriate academic length controls but select a genuinely matched notice control; no repeat until cache reconciliation.",
+  "local_launcher": {
+    "path": "scripts/parallel_genre_dispatch.py",
+    "status": "IMPLEMENTED_MOCK_TESTED_LIVE_NOT_VERIFIED",
+    "tests": [
+      "syntax",
+      "dry-run without writes",
+      "duplicate packet name rejection",
+      "mock two workers and distinct final receipts",
+      "refuse existing output root",
+      "mock nonzero and timeout process termination"
+    ],
+    "caveats": [
+      "Codex CLI exec help verified locally. This launcher uses default model and creates fresh CLI sessions, not necessarily UI-visible chats.",
+      "No real Codex CLI model turn was verified. Read-only shell sandbox and prompt rules are not a security-grade information firewall; inherited global configuration or connector capabilities may be present. Do not treat as formal blind evaluation unless actual input scope is verified.",
+      "Session event logs may contain task prose; keep local, do not commit raw logs or secrets. No detector spend authorized."
+    ]
+  }
 }
