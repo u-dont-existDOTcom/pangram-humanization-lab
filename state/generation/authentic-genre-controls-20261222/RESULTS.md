@@ -1,0 +1,56 @@
+# Authentic controls and dry genre transfer — 22 Dec 2026
+
+**Development checkpoint, not holdout or training certification.** Continuation of [dry genre transfer](../DRY-GENRE-TRANSFER-20261222.md) and [generalization programme](../GENRE-GENERALIZATION-PROGRAM-20261222.md). Ten unique new paid checks (three authentic controls, three source-only model compositions, four targeted checks). All input/forecast sets committed before the respective calls. All ten public history links verified HTTP 200. 8/10 classified 100% Human, 6/10 every window Human High, and 8/10 directional predictions correct. Do not pool independent controls, model first deliveries, follow-ups or matched siblings for a success rate estimate.
+
+## Primary records and first checks
+
+Three dated federal public-domain sources were independently selected on date, genre, scope and length, before scoring. See [source provenance](controls-provenance.json), [exact inputs](controls-inputs.json), [closed prediction ledger](controls-ledger.jsonl), [actual evidence](controls-results.json). The original 2016 NOAA broadcast is archived contemporaneously at Iowa State's IEM, independently downloaded and hashed. The current agency PDF was regenerated 2023 and differs in spelling/date formatting, so it was not the submitted control. Another initially suggested NOAA notice was replaced because original bytes couldn't be verified, not because of its score. The 2014 DOE public inspection PDF was directly downloaded with 2014 creation and modification and a raw hash; 2017 USACE signed official PDF was checked through its complete indexed extract and dated version URL, but direct download returned HTTP 403, so no original file hash/metadata attestation.
+
+| Source/control | Forecast | Actual Pangram 4.1 |
+|---|---|---|
+| NWS2016 [original broadcast](https://mesonet.agron.iastate.edu/api/1/nwstext/201610071907-KWBC-NOUS41-PNSWSH) | Human | [100% Human High, 137 words](https://www.pangram.com/history/5bdb1892-4fac-4be6-a968-f5d66500e327) |
+| USACE2017 [dated official notice](https://www.mvs.usace.army.mil/Portals/54/docs/navigation/notices/2017/PN_17-16.pdf?ver=2017-09-05-101050-430) | Human | [100% Human; High prose, three list numerals Medium](https://www.pangram.com/history/edbadfad-ebe9-4add-a83d-77546290411f) |
+| DOE2014 [original public-inspection PDF](https://public-inspection.federalregister.gov/2014-24133.pdf?1412772186=) | Human | [100% Human High, 133 words](https://www.pangram.com/history/e7aedeb1-8319-46ce-abbd-34c336836b72) |
+
+All 3/3 genuine controls Human, 2/3 literally all High, all 3 High prose. Administrative repetition, legal references, passive sentences and routine logistics are normal in these particular genuine notices; not automatically defects. Historical only; do not present as current safety guidance.
+
+A new real local news test used the original [Montgomery MN 17 Dec 2018 meeting record](https://cityofmontgomerymn.civicweb.net/filepro/document/13579/Regular%20Council%20-%2017%20Dec%202018.docx?handle=6640CD00E633422B917D86567DB8B271) (server serves HTML preview; raw hash and exact fact ledger in [montgomery-source.json](montgomery-source.json)). A contemporaneous local newspaper account and official printed ordinance notice corroborated the story; the newspaper differed on old water shutoff/on fee ($24 rather than minutes $25), so the record alone controls all obligations, no newspaper article copied or scanned. Independently verified before drafting. The news fixture is genuine municipal housekeeping, not enriched with anecdotes, fake quotes or a dramatic hook. Fact sheet includes sewer rates and deficit, water fund surplus and tower cost, storm water fund status, hearing response, unanimous approval and procedural action.
+
+Fresh no-history writers received only source facts, not authentic target text, old failures, or detector results. Independent readers and coordinator checked each candidate and the two directions of fact preservation. (Training-corpus nonexposure cannot be proved.) See [paired packet](paired-packet.json), [exact inputs](paired-inputs.json), [closed forecasts](paired-ledger.jsonl), [results](paired-results.json).
+
+| Model first delivery | Forecast | Actual |
+|---|---|---|
+| N1: website transition notice (NWS facts) | AI | [100% Human High, 126 words](https://www.pangram.com/history/ef57809b-a052-4f4b-8e31-be3ba13bcf45) |
+| N2: DOE orders/docket inspection notice | Human | [100% Human High, 123 words](https://www.pangram.com/history/4a9ec2ba-23d7-41f3-948f-e3efd40b0026) |
+| N3: Montgomery utility fees article | Human | [100% Human, 188 High + 22 Medium](https://www.pangram.com/history/ed32bdb5-04a6-45fa-8355-ade191af21b8) |
+
+3/3 first deliveries Human, 2/3 all High. One pre-check ambiguity in N3 (old versus new sewer rate figures) fixed with explicit deltas and final amounts. All source units preserved; no additional claims.
+
+## Targeted follow-ups; not a new independent sample
+
+[Fixed sources, independent initial drafts, exact candidate, semantic mapping, rationale and reader dispositions](followup-packet.json); [inputs](followup-inputs.json); [closed prospective forecasts](followup-ledger.jsonl); [actual outcomes including full windows](followup-results.json). Pre-check commit 37966e16fd93b1e0ddfed1bd83ad1c6cc4e6cf18.
+
+| Candidate | Concrete purpose | Forecast | Actual |
+|---|---|---|---|
+| A2: Bellmere dry fictional municipal news | Decision-first independently generated alternative to applicant-first A1; application volume in context rather than isolated | Human | [100% AI High, 88 words](https://www.pangram.com/history/71a84705-36cf-4226-adb6-17fcfe345797) |
+| B3: Norwick dry fictional employee notice | Technical effect and existing report access first; changed/unaffected scope grouped, then duration/action/remaining stations. Different from action-first B1 and timing/action-first B2 | AI | [100% AI, High 39 + Medium 7 + High 41](https://www.pangram.com/history/952c2fa5-ab2a-41e8-b728-8971b4c0f2c5) |
+| N3b: Montgomery one-sentence fix | Preserve every other high-scoring sentence, repair repetition and nested verbs in the only Medium sentence | Human | [100% Human High, 211 words](https://www.pangram.com/history/5f9b5370-bb6b-4a1d-a74c-682de7d468e9) |
+| N1F: synthetic counterpart to N1 | Matched architecture, replace actual agency acronyms and domains with fictional labels/reserved example domains; no other change, explicitly fictional research | Human | [100% Human High, 129 words](https://www.pangram.com/history/459caf73-2bdb-43d9-9ead-92afd6d94527) |
+
+N3 before: “The committee recommended continuing its plan to gradually increase both the base and usage rates to lessen the impact of the deficit.” N3b: “The committee recommended keeping to the plan for gradual increases in the base and usage rates to lessen the impact of the deficit.” Only this sentence changed. Repetition of “continues” just beforehand and clausal complexity reduced, same source obligations. This is one observed local improvement, not a causal proof or ban on particular words. Full N3b can be used as development example, not independent validation.
+
+N1F shows real-world agency acronyms/URLs are not necessary for success on this individual matched passage: both realizations passed. It cannot rule out familiarity with original actual notice architecture/semantics, memorization or other dataset effects. Changing multiple lexical slots together means a single pair cannot isolate a detector feature. The fictional counterpart retains the specific sequence of concrete website transition facts and the dates; it is not a newly independent source family, not a real public announcement, and not a training target simply for a good score.
+
+A1 and A2 both AI; B1, B2, B3 all AI. Previous first checks: [A1](https://www.pangram.com/history/89dcfc55-4570-4917-83eb-51bb4cb355fe), [B1](https://www.pangram.com/history/65df33b0-2cd1-4435-b94b-97ec0afdd185), [B2](https://www.pangram.com/history/e8b613f5-70ae-471d-9fd0-4bf170345f21). Prior C2 was successful [Human High](https://www.pangram.com/history/59178a7f-8972-4a54-9a06-14a718b0ba24). All original fixed units retained in these drafts. This establishes that the strongest current editorial gate predicts poorly on recurring dry fixtures even though other genuine and matched fictional notices pass. Do not add artificial interest, invent specific action/triggers, or impose a stylistic formula to chase detector outputs. There is no further credible B3 issue after several substantially different independent comparisons; request one narrow owner teaching example rather than another undirected paraphrase.
+
+## Owner teaching request (B3)
+
+The nine fixed facts: Norwick Distribution Centre receiving area has three barcode-scanning stations; Station 2 software update September 18; maintenance window 90 minutes, start time unspecified; Stations 1 and 3 remain operational; employees must close all open receiving transactions on Station 2 before maintenance begins; exported inventory report format XLS to CSV; prior exports remain accessible in original format; no changes to handheld scanners scheduled.
+
+Exact B3 is in [followup-inputs.json](followup-inputs.json). The unresolved question: Is any phrasing or ordering actually wrong for a mundane employee notice? If you see a repair that keeps every fact and genuine function, please show it rather than manufacturing interest or adding evidence. An owner response governs the next teaching episode; no owner-final label before confirmation. If no editorial issue exists, classify the remaining detector disagreement as unresolved, not grounds to attack correct genre conventions.
+
+## Next wave
+
+Existing [program](../GENRE-GENERALIZATION-PROGRAM-20261222.md) remains controlling. Continue other strata while waiting for one owner correction; independent source selectors choose difficult, thin, normal authentic primary facts with no outcome visibility. First high-value batch: technical release note/troubleshooting, terse practical manual or policy/FAQ, fixed civil-service correspondence, archival research (including fresh non-synthetic), and another mundane news topic; select at least one true pre-AI original control with demonstrable dated provenance per new family where feasible. Pair source-only generation with a genuinely distinct writing/editing architecture only when editorial diagnosis supports it. Retain exact source, draft, reviewer, forecasts, all outcomes, withheld/no-ready cases and context results. Use old family B and A as known regressions, never holdout. Do not treat a source control or one favorable matched pair as training data without rights and editorial eligibility. Track factual fidelity, independent readability/genre appropriateness, detector confidence, latency and cost separately. Freeze a new blind source-family holdout and evaluation method before certification; multiple natural boundaries per family not independent. No guarantee across all writing/languages/versions; no model training yet. No further paid test this wave: initial bounded development budget exhausted and no credible remaining edit in the stuck fixture.
+
+No article authority change; detector outputs are experimental classifications, not proof of human authorship or license to misrepresent it.
