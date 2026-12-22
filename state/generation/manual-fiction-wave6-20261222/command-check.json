@@ -1,0 +1,153 @@
+{
+  "version": "uniq (GNU coreutils) 9.7",
+  "locale": "C",
+  "scope": "Spot checks, not exhaustive; source manual establishes other scope and long aliases.",
+  "checks": [
+    {
+      "command": [
+        "uniq"
+      ],
+      "input": "pear\npear\nplum\npear\n",
+      "expected": "pear\nplum\npear\n",
+      "actual": "pear\nplum\npear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-c"
+      ],
+      "input": "pear\npear\nplum\npear\n",
+      "expected": "      2 pear\n      1 plum\n      1 pear\n",
+      "actual": "      2 pear\n      1 plum\n      1 pear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-d"
+      ],
+      "input": "pear\npear\nplum\npear\n",
+      "expected": "pear\n",
+      "actual": "pear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-D"
+      ],
+      "input": "pear\npear\nplum\npear\n",
+      "expected": "pear\npear\n",
+      "actual": "pear\npear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-u"
+      ],
+      "input": "pear\npear\nplum\npear\n",
+      "expected": "plum\npear\n",
+      "actual": "plum\npear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-i"
+      ],
+      "input": "Pear\npear\n",
+      "expected": "Pear\n",
+      "actual": "Pear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-f",
+        "1"
+      ],
+      "input": "1 apple\n2 apple\n3 pear\n",
+      "expected": "1 apple\n3 pear\n",
+      "actual": "1 apple\n3 pear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-f",
+        "1",
+        "-s",
+        "2"
+      ],
+      "input": "1 xapple\n2 yapple\n3 xpear\n",
+      "expected": "1 xapple\n3 xpear\n",
+      "actual": "1 xapple\n3 xpear\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-s",
+        "3"
+      ],
+      "input": "a\nb\nabcx\n",
+      "expected": "a\nabcx\n",
+      "actual": "a\nabcx\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-w",
+        "2"
+      ],
+      "input": "apple\napricot\nplum\n",
+      "expected": "apple\nplum\n",
+      "actual": "apple\nplum\n",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "-z"
+      ],
+      "input": "pear\u0000pear\u0000plum\u0000pear\u0000",
+      "expected": "pear\u0000plum\u0000pear\u0000",
+      "actual": "pear\u0000plum\u0000pear\u0000",
+      "exit": 0,
+      "passed": true
+    },
+    {
+      "command": [
+        "uniq",
+        "fruit.txt",
+        "clean.txt"
+      ],
+      "actual": "pear\nplum\npear\n",
+      "expected": "pear\nplum\npear\n",
+      "passed": true
+    },
+    {
+      "command": [
+        "sort",
+        "-u",
+        "fruit.txt"
+      ],
+      "actual": "pear\nplum\n",
+      "expected": "pear\nplum\n",
+      "passed": true
+    }
+  ]
+}
