@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "task_id": "genre-parallel-20261222",
+  "root_status": "OPEN",
+  "integration_branch": "task/parallel-genre-workflow-20261222",
+  "integration_base": "b157f0a8e06b3e62badf24919566021551ea9c2d",
+  "coordinator": "one main-chat integrator",
+  "source_checkpoint": "state/generation/DRY-GENRE-TRANSFER-20261222.md",
+  "spend": {
+    "new_detector_calls": 0,
+    "authorization": "none in this setup; supervisor must separately authorize under current budget"
+  },
+  "lane_results": [
+    {
+      "id": "S1",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
+      "context": "fresh delegated context; no detector/draft history",
+      "family": "dated operational notices",
+      "outputs": [
+        {
+          "source": "USDA NFC July 2018",
+          "url": "https://nfc.usda.gov/ClientServices/HR_Payroll/Customer_Notifications/2018/General/070618-NFC_Web_Site.pdf#page=1",
+          "boundary": "page 1 entire prose body, omit greeting/title",
+          "words_whitespace": 117,
+          "date": "July 9 2018 maintenance explicit; July 6 issue date inferred from filename",
+          "rights": "official US federal agency work, presumptive public domain; individual authorship unconfirmed"
+        },
+        {
+          "source": "IRS QuickAlerts, December 26 2018",
+          "url": "https://www.irs.gov/pub/irs-wi/quickalerts-december-2018%201.29.2019.pdf#page=3",
+          "boundary": "page 3 complete Business MeF Production Shutdown/Cutover Schedule prose under heading including closing apology",
+          "words_whitespace": 129,
+          "date": "explicit December 26 2018",
+          "rights": "official US federal agency work, presumptive public domain"
+        },
+        {
+          "source": "ICE/SEVP Broadcast Message 2105-01",
+          "url": "https://www.ice.gov/doclib/sevis/pdf/bcm2105-01.pdf#page=1",
+          "boundary": "page 1 first four General Information blocks, stop before help-contact paragraph; preserve bullet boundary",
+          "words_whitespace": 119,
+          "date": "May 5 2021 explicit",
+          "rights": "official US federal agency work, presumptive public domain"
+        }
+      ],
+      "caveat": "Natural boundary and source rights to be confirmed by integration; source texts were not detector tested by this lane."
+    },
+    {
+      "id": "S2",
+      "status": "RETURNED_PENDING_INTEGRATION_REVIEW",
+      "context": "fresh delegated context; no detector/draft history",
+      "family": "State College Pennsylvania overnight parking ordinance 2018",
+      "outputs": [
+        {
+          "report": "Geoff Rushton, StateCollege.com, Sep 18 2018",
+          "url": "https://www.statecollege.com/articles/local-news/borough-council-approves-overnight-parking-changes/",
+          "boundary": "first three body paragraphs, approx 122 words; not reproduced or stored",
+          "rights": "all rights reserved; no exact control text without authorized reuse"
+        },
+        {
+          "primary_record": "Sep 17 council minutes reproduced in Nov 5 agenda packet, printed pp 99–100 / PDF pp 100–101",
+          "url": "https://content.civicplus.com/api/assets/pa-statecollege/a9bfd2f8-0e3f-4d0c-8e2d-37291c8db682#page=100"
+        },
+        {
+          "primary_record": "Ordinance 2117 adopted Sep 17, 2018",
+          "url": "https://ecode360.com/ST2624/laws/LF1062921.pdf#page=1"
+        },
+        {
+          "corroboration": "Jan 14 2020 retrospective Transportation Commission staff report",
+          "url": "https://content.civicplus.com/api/assets/0047f52c-83c8-4ada-89ca-1b366d030bae#page=14"
+        }
+      ],
+      "proposed_protected_facts": [
+        "State College Borough Council accepted revised ordinance 2117 September 17 2018, 5–2",
+        "Evan Myers and Dan Murphy opposed",
+        "Highlands residential parking-permit pilot on special-event dates",
+        "Transportation Commission reviewed proposal Sept 11 and recommendations incorporated",
+        "earlier Aug 20 ordinance 2115 passed 4–3, vetoed by Mayor Donald Hahn; written reasons Aug 22 included insufficient Transportation Commission review and another opportunity for public comment",
+        "one resident spoke at public hearing, sought clarification, concerned about football-weekend fees; no other comments per minutes"
+      ],
+      "exclusions": [
+        "report-only evaluations about length of debate and magnitude of changes",
+        "implementation success or actual start/end dates; later records differ",
+        "direct quotes not authorized"
+      ],
+      "caveat": "Primary factual boundaries must be verified before drafting. Report is not eligible for exact-text reuse absent permission."
+    },
+    {
+      "id": "D",
+      "status": "RETURNED",
+      "context": "fresh delegated design review; nonblind about aggregate failure history",
+      "result": "Proposes matched A/B source-native document assembly versus default editorial workflow; audience read then fact ledger; one frozen first attempt; paired review anonymized by method; no score access; same model-family caveat; no further paraphrase loop. Reconcile into protocol, provisional until tested."
+    },
+    {
+      "id": "E",
+      "status": "CLAIMED",
+      "context": "delegated follow-up in nonblind design-review context; exact prior archive inventory only",
+      "requested_output": "existing exact controls / metadata gaps and no-repeat candidates"
+    },
+    {
+      "id": "W1",
+      "status": "QUEUED",
+      "dependency": "S1/S2 integration and approved fact packet"
+    },
+    {
+      "id": "W2",
+      "status": "QUEUED",
+      "dependency": "same frozen packet as W1, fresh context"
+    },
+    {
+      "id": "R",
+      "status": "QUEUED",
+      "dependency": "frozen candidates"
+    },
+    {
+      "id": "H",
+      "status": "DEFERRED_METHOD_NOT_FROZEN",
+      "dependency": "programme development gates; fresh source families only"
+    }
+  ],
+  "persistent_chat_launch": {
+    "status": "UNAVAILABLE",
+    "evidence": "Codex app list_projects and create_thread both returned tool request failed. Fresh delegated contexts did run; no separate visible sidebar thread verified."
+  },
+  "lesson_disposition": "provisional selection/design only; no new detector evidence or promoted rule",
+  "next_action": "Integrate/verify source candidates and cache inventory, then freeze one matched fact packet and dispatch fresh A/B writers in parallel. Keep source report and the method/result history hidden from writers as appropriate."
+}
