@@ -1,0 +1,120 @@
+{
+  "scope": "Local GNU 9.7 smoke checks, independent of official documentation and not wider compatibility tests; one.txt bytes one two LF three; two.txt bytes a LF. No files from the user.",
+  "results": [
+    {
+      "argv": [
+        "wc",
+        "--version"
+      ],
+      "stdin": null,
+      "stdout": "wc (GNU coreutils) 9.7\nPackaged by Debian (9.7-3)\nCopyright (C) 2025 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n\nWritten by Paul Rubin and David MacKenzie.\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "one.txt"
+      ],
+      "stdin": null,
+      "stdout": " 1  3 13 one.txt\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "-c",
+        "-m",
+        "-l",
+        "one.txt"
+      ],
+      "stdin": null,
+      "stdout": " 1 13 13 one.txt\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "-l",
+        "one.txt"
+      ],
+      "stdin": null,
+      "stdout": "1 one.txt\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "-c"
+      ],
+      "stdin": "abc",
+      "stdout": "3\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "-L",
+        "one.txt",
+        "two.txt"
+      ],
+      "stdin": null,
+      "stdout": " 7 one.txt\n 1 two.txt\n 7 total\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "--total=only",
+        "-l",
+        "one.txt",
+        "two.txt"
+      ],
+      "stdin": null,
+      "stdout": "2\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "--total=always",
+        "-l",
+        "one.txt"
+      ],
+      "stdin": null,
+      "stdout": "1 one.txt\n1 total\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "--total=never",
+        "-l",
+        "one.txt",
+        "two.txt"
+      ],
+      "stdin": null,
+      "stdout": " 1 one.txt\n 1 two.txt\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "wc",
+        "-l",
+        "missing.txt"
+      ],
+      "stdin": null,
+      "stdout": "",
+      "stderr": "wc: missing.txt: No such file or directory\n",
+      "returncode": 1
+    }
+  ]
+}
