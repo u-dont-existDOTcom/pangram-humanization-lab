@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "status": "detector_access_blocked; editorially_ready",
+  "completed_checks": 0,
+  "api_created_tasks": 0,
+  "gui_attempts": 1,
+  "unresolved_gui_sha": "b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421",
+  "records": [
+    {
+      "name": "MR",
+      "sha256": "b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421",
+      "words": 319,
+      "forecast": "AI",
+      "confidence": 0.65,
+      "result": null,
+      "status": "GUI_ATTEMPT_UNRESOLVED_NO_EXACT_HISTORY_RECORD"
+    },
+    {
+      "name": "MT",
+      "sha256": "d36326044f9a8c0d7121ec9fa7246de4017c0fa630f90704672d2d075d4b80e6",
+      "words": 314,
+      "forecast": "Human",
+      "confidence": 0.55,
+      "result": null,
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "name": "F1",
+      "sha256": "8bd75268cdea791ca89c1b428b58cc62550a054ed27165d274295cbeeedccadd",
+      "words": 328,
+      "forecast": "Human",
+      "confidence": 0.7,
+      "result": null,
+      "status": "NOT_SUBMITTED"
+    },
+    {
+      "name": "F2",
+      "sha256": "ea684592f3e3bacb738078c08e3fa560cfbed1624fc747e1e2f24e45eac73dcb",
+      "words": 328,
+      "forecast": "Human",
+      "confidence": 0.65,
+      "result": null,
+      "status": "NOT_SUBMITTED"
+    }
+  ],
+  "api_failure": {
+    "stage": "before_request_construction",
+    "reason": "Both configured key-file paths absent; reading the first failed before building or sending HTTP request, verified canonical client source and existence probes.",
+    "paid_task_created": false
+  },
+  "gui": {
+    "auth_probe_claimed_authenticated": true,
+    "actual_page": "History sign-in wall (Log in / Sign up for free); no saved report",
+    "reservation_commit": "eed6fa356e1b3e943bbf8fcb299a84d163d53c62",
+    "attempt_failure_commit": "190f385099352cb372539135e21db85833866547",
+    "recovery_failure_commit": "d7474d0f9edd1297fb0a536d6355cbccfa793b4c",
+    "attempt_stage": "wait_exact_history_record",
+    "recovery_stage": "scan_history_candidates",
+    "read_only_recovery_no_exact_match": true,
+    "source_paths": {
+      "reservation": "state/generation/manual-fiction-wave6-20261222/gui/pangram-4/b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421/submission-reservation.json",
+      "recovery": "state/generation/manual-fiction-wave6-20261222/gui/pangram-4/b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421/failure.json",
+      "screenshot": "state/generation/manual-fiction-wave6-20261222/gui/pangram-4/b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421/failure.png"
+    }
+  },
+  "next": "Restore an authorized API key route or sign in to the dedicated GUI profile and verify actual History access. Do not repeat MR automatically: preserve its GUI reservation and recover exact matching History if possible; if no exact history exists, require explicit reconciliation before a new MR submission. The other three have no submitted attempts."
+}

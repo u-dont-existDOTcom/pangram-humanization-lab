@@ -1,0 +1,360 @@
+{
+  "source": "state/generation/OWNER-ALIGNED-TRANSFORMATION-CORPUS-v1.json",
+  "source_sha": "1aadcac9b827e4aea498b50e7381cd9e1d24cecf",
+  "episodes": [
+    {
+      "id": "inner-child-chicken-and-egg-owner-aligned-20260915",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Inner child / difficulty accessing the adult role from inside the child-state",
+      "failure_tags": [
+        "tidy_explanatory_skeleton",
+        "model_polished_symptom_list",
+        "detector_boundary_instability"
+      ],
+      "failed_model_text": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. Without that, you can sit there trying to say all the loving things while the old critic, numbness, panic, or urge to get away is running the whole thing.",
+      "failed_model_text_sha256_no_terminal_newline": "95cd572da40a2588744d7958ec5fb3938880eb42de092fbfc9ed40ad7c7684d4",
+      "owner_aligned_after": "But here’s the chicken-and-egg problem. What if you’re so far inside the child-state that you can’t become the adult? This is much easier when you can already reach one of those adult roles. But when you can't, it's like you sit there trying to be loving while your mind is becoming controlled again by the inherited critic voice, or you start going numb, throwing a fit, or panicking.",
+      "owner_aligned_after_sha256_no_terminal_newline": "04378a6a51cc40b8bab131f72480c28e8cc3969d16612f9ba0448cc1083d7ef1",
+      "provenance": {
+        "failed_model_text": "Chat-authored model candidate in Inner Child Therapy paragraph-level humanization loop",
+        "owner_aligned_after": "Joel owner-supplied rewrite explicitly offered as a Human same-thought realization",
+        "chronology": "model candidate -> owner detector judgment -> owner aligned rewrite -> exact-repeat detector stability experiment on model candidate",
+        "source_record": "u-dont-existDOTcom/joel-articles@task/inner-child-therapy-intake-20260915:articles/inner-child-therapy/experiments/EPISODE-003-RESULT-20260915.json"
+      },
+      "semantic_alignment": {
+        "classification": "ALIGNED_SAME_THOUGHT",
+        "note": "The governing thought and paragraph job are preserved. One local manifestation differs: the model/source route includes urge to escape, while the owner rewrite uses throwing a fit. Preserve that distinction rather than claiming byte-level semantic identity."
+      },
+      "evidence": {
+        "initial_model_candidate_owner_result": "AI / low confidence",
+        "owner_aligned_after_result": "Human / low confidence",
+        "model_candidate_repeat_stability": {
+          "detector": "Pangram 4.0",
+          "same_exact_bytes": true,
+          "runs": [
+            "Human / Medium",
+            "Human / Medium",
+            "Human / Medium",
+            "AI / Medium"
+          ],
+          "paid_api_calls": 4,
+          "cache_hits": 0,
+          "interpretation": "The candidate is detector-unstable near a decision boundary. This does not prove AI authorship, but it fails Joel's robust-Human production acceptance target. Majority-Human repeats are not an acceptance rule."
+        },
+        "production_disposition": "Reject the model-before as a production baseline because its exact repeat behavior is unstable. Treat the owner-after as the aligned teaching target; it is Human / low confidence but has not been repeat-stability-certified."
+      },
+      "generation_demo_eligible": true
+    },
+    {
+      "id": "genre-owner-abstract-20261221",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Simulated assembly-time research abstract",
+      "source_family": "genre-transfer-abstract",
+      "model_before": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and sixty receive the same instructions in text only. The primary outcome is time to successful assembly.\n\nIn the simulated results, 54 of the volunteers given diagrams and 51 of those given text only finish within 35 minutes. The median time among those who finish is 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nThe difference of four minutes in median assembly time refers only to those who finish. To compare the two randomized groups on the primary outcome, we would have to account for the other 15 volunteers who do not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "model_before_sha256_no_terminal_newline": "625dd9a99a3d2d20d388479a6852a2b9bfce793e3c063d1bc2a77f976d6c6e00",
+      "owner_aligned_after": "Does the addition of diagrams to written instructions reduce the time it takes to assemble a model kit? Consider a simulated trial in which 120 adult volunteers are assigned at random to assemble identical kits, each with 35 minutes available. Sixty volunteers receive an instruction sheet with diagrams and the other sixty receive the same instructions in text only.\n\nWhen the results were simulated, 54 of the volunteers given diagrams finished before time was up, versus 51 of those given only text instructions. The median time required among those who finished was 18 minutes in the diagram group and 22 minutes in the text-only group.\n\nBut to compare the two randomized groups on the primary outcome of time to assembly, we would also have to account for the other 15 volunteers who did not finish within the time allowed. No estimates of uncertainty or tests of significance are supplied with these data.",
+      "owner_reauthored_after": null,
+      "owner_after_sha256_no_terminal_newline": "38ae7beac29c76d10bbe4b95dbf10b264e1dfd60e7a481cf283ee943e4d95e32",
+      "provenance": {
+        "author_of_after": "Direct owner-supplied correction during collaboration (prior model involvement in intermediate attempts unknown); no claim of natural untouched authorship",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "1079533787360b0cbda1a94e6d5333684de2b0e5",
+        "before_path": "docs/lessons/genre-transfer-20261221/abstract-alt.txt",
+        "after_path": "docs/lessons/genre-transfer-20261221/abstract-owner.txt",
+        "companion_lesson": "docs/lessons/2026-12-21-2059-genre-owner-corrections.md",
+        "chronology": "Two model attempts on 21 December; direct owner correction later same day; fresh isolated replay then new-topic literal-example transfer. All facts and people fictional/simulated.",
+        "after_commit": "e682826ad93bc0d8063af4bebf6702fe51176886"
+      },
+      "semantic_alignment": {
+        "reviewer": "coordinating Chat source comparison and separate lesson reader",
+        "changes": [
+          "Endpoint label moved into needed qualification, redundant four-minute recap removed, contrast and sequence expressed; all numbers and substantive limitations preserved."
+        ]
+      },
+      "historical_detector": {
+        "before": "100% AI High",
+        "before_link": "https://www.pangram.com/history/1ff7a898-ad46-4f37-9693-cb9cdafaea4c",
+        "after": "Human High (owner-reported, not independently measured in this turn)",
+        "after_link": "https://www.pangram.com/history/e3185ec2-a00f-40db-9e95-2e45117a6ec5",
+        "fresh_call_for_owner_text": false
+      },
+      "blind_replay": {
+        "model": "GPT-6.3 Astra fresh no-history context; given lesson only, never owner rewrite",
+        "text": "Does adding diagrams to written instructions reduce the time it takes to assemble a model kit? In a simulated trial, 120 adult volunteers were randomly assigned to one of two groups. Sixty received written instructions with diagrams and 60 received the same text without diagrams. All volunteers had 35 minutes to assemble identical kits. The primary outcome was time to successful assembly.\n\nBy the 35-minute mark, 54 volunteers in the diagram group and 51 in the text-only group had finished. Among those who finished, median assembly time was 18 minutes with diagrams and 22 minutes with text alone.\n\nThe four-minute difference does not establish whether diagrams reduced assembly time overall because the medians exclude the 15 volunteers who had yet to finish when time ran out. No estimates of uncertainty or tests of significance were reported.",
+        "sha256_no_terminal_newline": "bbfef4d2def6b54ea42c98c966531e163865dd8dd2a3fc5b7a52c9d4454b6b5e",
+        "result": "REJECTED BEFORE PANGRAM: retained repeated endpoint and four-minute recap"
+      },
+      "fresh_transfer_attempt": {
+        "source_family": "genre-transfer-abstract-literal-holdout",
+        "model": "GPT-6.3 Astra fresh no-history context given corresponding literal pair; news explicitly marked reauthoring",
+        "model_first_pass": "Does enlarging the print on library shelf labels help patrons locate books more accurately? In a simulated cluster-randomized trial, six of 12 branch libraries were assigned to use large-print shelf labels for one week and the other six to use their usual labels. The primary outcome was the proportion of requests for which patrons identified the correct shelf without staff assistance. Each request was counted separately, as a patron could make more than one request.\n\nPatrons identified the correct shelf without assistance in 585 of 650 requests (90%) at branches using large print and 510 of 600 (85%) at branches using their usual labels. These pooled proportions obscure variation among branches. Because branches were the units of randomization, estimating the uncertainty of the five-percentage-point difference would require counts of successful and total requests for each branch. The simulated data included no branch-level counts, confidence intervals or tests of significance.",
+        "first_pass_sha256_no_terminal_newline": "5241621f089aad5ef1fa5e7d4efec3c5481147de450a98a58769bbb848316b22",
+        "coordinator_repaired": "Does enlarging the print on library shelf labels help patrons locate books more accurately? Consider a simulated cluster-randomized trial in which six of 12 branch libraries were assigned to use large-print shelf labels for one week and the other six to keep their usual labels.\n\nFor the primary outcome, patrons at the branches using larger print identified the correct shelf without staff assistance in 585 of 650 book-location requests (90%), compared with 510 of 600 (85%) at the other branches. The units counted are requests rather than patrons, since a patron could make more than one request.\n\nBut the proportions for the two groups as a whole don't tell us how much the results vary among branches. Since it was the branches that were randomly assigned, we would need the numbers of successful and total requests at each branch to estimate the uncertainty of the comparison. Those figures are not provided, nor are any confidence intervals or tests of significance.",
+        "final_sha256_no_terminal_newline": "f781af98a889f1c77baa6a5bb11cbf63f0884ef5b2e9953ff2601d7f1eb13120",
+        "detector": "AI Generated 100%, Pangram 4.1",
+        "link": "https://www.pangram.com/history/2676092f-a294-4d31-bf43-5e8f48a57e52",
+        "result": "FAILED: no autonomous or edited fresh transfer detector success. Preserve all variants by source family."
+      },
+      "generative_delta_hypothesis": "Do not reiterate an endpoint or result when it already has a meaningful role in the question and findings; carry the required term into the actual qualification and connect evidence to what the reader can infer.",
+      "counterrules": [
+        "No mechanical use of specific connectives, extra questions, or shortening.",
+        "Preserve exact source facts, real distinctions and limitations.",
+        "Do not infer the detector mechanism or authorship from labels."
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Aligned retrospective owner teaching; no successful transfer yet.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; BLIND_REPLAY_REJECTED; FRESH_TRANSFER_FAILED",
+      "new_pangram_calls": 1
+    },
+    {
+      "id": "genre-owner-nora-20261222",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Fictional Hill End Saturday bus, owner correction",
+      "source_family": "genre-transfer-news-bus",
+      "model_before": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained that there was not enough money to cover the driver hours for more than one run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "model_before_sha256_no_terminal_newline": "beb2b005b1c2ecbddb24f1e2e1b4234afef6248546731b55c0f760ae77d77be9",
+      "owner_aligned_after": "Hill End will lose its Saturday afternoon bus into Ternwick when the 12-week trial of the service ends on March 30. The council's transport committee voted on Tuesday to retain only the 9.10am bus and its 12.15pm return from the market square when the new timetable comes into effect on April 6.\n\nHelen Croft, who chairs the committee, explained there was not enough money to pay the drivers for more than one bus run without cutting another service. That's because fares from the afternoon bus were insufficient, as it averaged only three passengers, compared with 12 on the morning bus.\n\nNora Pike, a community member, wasn't pleased with the committee's decision, since her shop in Hill End closes at noon on Saturdays and she uses the afternoon bus to do her banking. She explained that the village has no bank, so she would now have to arrange a lift into town.\n\nIn response to Nora's concern, the committee plans to ask the operator of the weekday service whether a later Saturday journey could be added to its existing contract without incurring fiscal losses.",
+      "owner_after_sha256_no_terminal_newline": "4cbe57bca4bd4cf0d05c8aeeca1be66c5af0cb862263134eaaafafc3f3c55d4e",
+      "provenance": {
+        "author_of_after": "Direct owner-supplied final correction; earlier model involvement and intermediate authorship unknown",
+        "author_of_before": "Historical variant, authorship not independently established; not asserted model-written",
+        "before_history": "https://www.pangram.com/history/3d8c9b8f-b8e3-4e1c-aa0a-011d5ca0adf6",
+        "before_text_boundary": "All displayed wording recovered, paragraph breaks reconstructed from owner-final; normalized text match except one sentence",
+        "companion_lesson": "docs/lessons/2026-12-22-nora-owner-correction.md",
+        "after_repository": "u-dont-existDOTcom/joel-articles",
+        "after_commit": "5876c015a006627ab2e5d85c515ce7763c388b8b",
+        "chronology": "4:45 to 5:15 on 22 December; fictional source"
+      },
+      "semantic_alignment": {
+        "class": "Near-minimal realization pair on revised fictional story, same normalized words except chair's sentence",
+        "exact_fact_identity": true,
+        "scope": "Between reconstructed 04:45 variant and owner-final only, not original fictional fixture",
+        "original_source_deltas": "Passenger outward-only scope less explicit; fare insufficiency, displeasure, specific response to Nora, fiscal-loss condition not established in original; 1.40pm and trial return trips omitted; no agreement yet implicit. Keep eligible for learning per owner, not exact-preservation certificate."
+      },
+      "historical_detector": {
+        "before": "48% Human, various confidences, Pangram 4.1, 192 scanned words",
+        "before_link": "https://www.pangram.com/history/3d8c9b8f-b8e3-4e1c-aa0a-011d5ca0adf6",
+        "after": "100% Human High, one window, Pangram 4.1, 191 scanned words, independently viewed",
+        "after_link": "https://www.pangram.com/history/2f3e40eb-b1cd-448a-9c74-73995c352dac",
+        "fresh_call_for_owner_text": false,
+        "other_evidence": [
+          {
+            "link": "https://www.pangram.com/history/04eefc60-21a6-4396-b87b-56519fe7227a",
+            "human": 27,
+            "words": 222
+          },
+          {
+            "link": "https://www.pangram.com/history/cf534cc6-ba5a-4091-a777-fa7fe177aeac",
+            "human": 33,
+            "words": 207
+          }
+        ]
+      },
+      "generative_delta_hypothesis": "Maintain genre-consistent voice while giving the reader the information they need next. Ordinary relationship and concrete wording; do not announce question or change into commentary. No causal attribution to detector.",
+      "counterrules": [
+        "Do not transplant wording/content or force curiosity",
+        "Do not introduce explanatory or evaluative claims absent from fixed source",
+        "No authorship or detector-mechanism inference from labels"
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Literal near-minimal same-rhetorical-task teaching example; not model-authorship-labeled or blind benchmark. Original fictional fact differences separately recorded.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED_AND_HISTORY_VERIFIED; TRANSFER_UNTESTED",
+      "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-norwick-20261222",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Dry fictional employee maintenance notice, exact owner correction",
+      "source_family": "dry-genre-transfer-norwick",
+      "model_before": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, changing the inventory report export format from XLS to CSV. Reports exported before the update will remain accessible in their original format. No changes to handheld scanners are scheduled.\n\nThe maintenance window is 90 minutes; a start time has not been specified. All open receiving transactions on Station 2 must be closed before maintenance begins. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "model_before_sha256_no_terminal_newline": "3b812e20837600ab5d94b1df13a7e2e388804cf4c0431589b5c3459ed226fda4",
+      "owner_aligned_after": "Norwick Distribution Centre — Receiving\n\nOn September 18, the software on barcode-scanning Station 2 will be updated, such that the inventory report export format will shift from XLS to CSV. All reports that were exported before the update will remain accessible in their original format. The handheld scanners are not currently scheduled for any updates.\n\nAlthough a start time is not yet known, the maintenance should last 90 minutes. Before it begins, all open receiving transactions on Station 2 must be closed. The other two barcode-scanning stations in Receiving, Stations 1 and 3, will remain operational.",
+      "owner_after_sha256_no_terminal_newline": "706489f6ca925dce8bc5b65ef7a62237006aaa5f1864aee20410694a9e3f59d5",
+      "provenance": {
+        "author_of_before": "Model-written selected B3, independent source-only draft plus coordinator edit, from frozen fictional facts",
+        "author_of_after": "Owner-supplied correction in current conversation; no claim of untouched human authorship; owner reports result",
+        "before_repository": "u-dont-existDOTcom/pangram-humanization-lab",
+        "before_path": "state/generation/authentic-genre-controls-20261222/followup-inputs.json",
+        "before_commit": "ae77e48d3ba9a741963d5215c842787c07880e1c",
+        "after_boundary": "Exact user supplied paragraphs; line-continuation markers rendered as paragraph breaks; no terminal newline.",
+        "chronology": "2026-12-22 following previous B1/B2/B3 failures"
+      },
+      "semantic_alignment": {
+        "class": "Same fictional scenario and rhetorical function, all nine core facts carried; nuanced modality issue separately noted",
+        "source_facts": [
+          "Norwick Distribution Centre receiving area has three barcode-scanning stations",
+          "station 2 software update September 18",
+          "90-minute maintenance window",
+          "stations 1 and 3 remain operational",
+          "employees must close all open receiving transactions on station 2 before maintenance begins",
+          "exported inventory report format XLS to CSV",
+          "reports exported earlier remain accessible in original format",
+          "no changes to handheld scanners scheduled",
+          "start time not specified"
+        ],
+        "exact_fact_identity": false,
+        "qualification": "'A start time has not been specified' becomes 'a start time is not yet known' (unknown vs unspecified); 'the maintenance window is 90 minutes' becomes 'maintenance should last 90 minutes' (planned duration vs allocated window). 'No changes ... scheduled' becomes no currently scheduled updates; context software update, but not general arbitrary nonsoftware changes. Teaching eligible by owner clarification, do not generalize these nuances to source preservation."
+      },
+      "historical_detector": {
+        "before": "100% AI; 39 High, 7 Medium, 41 High; Pangram 4.1",
+        "before_link": "https://www.pangram.com/history/952c2fa5-ab2a-41e8-b728-8971b4c0f2c5",
+        "after": "Owner reports Human High confidence; supplied history link HTTP 200 (dynamic UI text not independently extracted)",
+        "after_link": "https://www.pangram.com/history/0ab8e63e-5d0f-4db3-b7cf-54cad61738a0",
+        "fresh_call_for_owner_text": false,
+        "prior_1": "https://www.pangram.com/history/65df33b0-2cd1-4435-b94b-97ec0afdd185",
+        "prior_2": "https://www.pangram.com/history/e8b613f5-70ae-471d-9fd0-4bf170345f21"
+      },
+      "generative_delta_hypothesis": "Keep ordinary genre-specific delivery; let one natural sentence express the concrete change and consequence instead of compressing the latter into a clipped participle. At naturally related points read the thought as a whole, including the uncertain schedule and required action; vary joins and clause architecture only as the relation warrants. Same broad architecture and retained final sentence show no need for a new hook or entire structural overhaul. This is an editorial hypothesis, not a proven score mechanism.",
+      "counterrules": [
+        "No words or phrases from demonstration as a recipe",
+        "Do not reproduce a changed qualifier in exact-source work",
+        "Keep native repetition and ordinary tone where useful; no new ban",
+        "Do not infer authentic authorship or detector causality"
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Aligned rhetorical demonstration; no exact-fidelity certificate for changed schedule modality; historic owner score is owner-reported; not independent holdout",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; PROSPECTIVE NEW-SOURCE TRANSFER OBSERVED (not causal/promotion certificate)",
+      "new_pangram_calls": 0,
+      "fresh_transfer_attempt": {
+        "condition": "No-history source-only writers received excerpted exact Norwick and academic owner pairs; writer not given source target originals, score or prior target draft. Source selected before writing/scanning. Edit and exact reader proofs in packet.",
+        "cases": [
+          {
+            "name": "M",
+            "source_family": "M",
+            "sha256": "9d1415657344ab13af88f3955bae36b791536866f1c24a60c8ca41ddc425ab3f",
+            "exact_model_output": "Cambridge Public Library — Board of Library Trustees, December 2, 2019\nSTEAM update\n\nMost of the construction work on the Hive was complete. The February 12 opening would focus on the makerspace, with the studios opening to the public at a later date. The structure for hanging the digital screens at the Tech Bar had recently been installed, and installation of the Service Bar was scheduled for the following week. The furniture contract had been completed late, which could delay the schedule. A form and process had been developed for volunteers with expertise relevant to the Hive. Director Maria McCauley shared the draft STEAM policies for the trustees to review before the next meeting, when they should be prepared to discuss any major concerns.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/b861060a-f5c4-41a4-a760-2556f9f31908",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 123
+              }
+            ]
+          },
+          {
+            "name": "P",
+            "source_family": "P",
+            "sha256": "ffb0a2ae5d8fb67db9236033831b79bad4813e5cc7ff68bd023ff5bd7f5caec6",
+            "exact_model_output": "To request a meeting room under Farmingdale Public Library's 2018 Meeting Room Policy, an organization had to use the library's prescribed application form. A representative of the organization, at least 21 years of age, had to complete and sign the form and assume responsibility for the group's use of the room in accordance with the policy. Completed applications had to be submitted to the Business Office; reservations by phone were not accepted. Express permission from the Director or the Director's designee was required, and approval or denial was mailed to the applicant.\n\nBookings were to be made on a first-come, first-served basis, subject to the library's right to limit use to ensure equitable access. For the same reason, the Board could refuse requests for use more than once a month or on a recurring basis. Annual bookings could cover up to 12 months.\n\nPermits were nontransferable and subject to conditions set by the Board. The Director could revoke a permit for a policy violation at any time before the event. All applicable fees had to be paid in advance. An organization applying for a room could be required to send a representative to a regular Board meeting. This could be to answer questions about the organization raised by the Director or Board. All uses had to be nonexclusive and open to the public.",
+            "detector": "AI Assisted",
+            "human_fraction": 0.786908745765686,
+            "history": "https://www.pangram.com/history/9349b80f-1489-47f1-898d-86c4e079d819",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 75
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Low",
+                "words": 21
+              },
+              {
+                "label": "AI-Assisted",
+                "confidence": "Low",
+                "words": 46
+              },
+              {
+                "label": "AI-Assisted",
+                "confidence": "Low",
+                "words": 8
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Low",
+                "words": 36
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 44
+              }
+            ]
+          },
+          {
+            "name": "H",
+            "source_family": "H",
+            "sha256": "7f73bdf3caf6a2389cea28bc2dff34c29d32bf9a1274a38c6a88d4942d5aa16c",
+            "exact_model_output": "The initial archival research for the National Park Service’s 1998 Kenai Fjords Historic Resource Study focused on the records of the Russian-American Company and the Russian Orthodox Church. Numerous references to the Kenai Peninsula were translated from the Russian Orthodox Messenger, a journal published in New York by the church’s North American Diocese. For further research the authors recommended examining Papers Relating to the Russians in Alaska, 1732–1796, a collection at the University of Washington Library in Seattle consisting of 21 typed volumes reproducing the original in the Russian Archives. The authors examined collections at the Bancroft Library, the National Archives, the Library of Congress, and the University of Alaska at Fairbanks and Anchorage.\n\nSources for the American period included documents of the U.S. Coast and Geodetic Survey, the extensive writings and cartographic work of George Davidson, and records of the Brown and Hawkins Company of Seward and the Alaska Commercial Company. These commercial records provided personal information and perspectives on individual transactions, as well as insight into Native and American coastal hunting practices during the late nineteenth and early twentieth centuries.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/3648fea6-6bb2-491e-928f-5e9ea7bf669e",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 187
+              }
+            ]
+          },
+          {
+            "name": "T",
+            "source_family": "T",
+            "sha256": "724bceb57a507cc7b6fa0c14ab9cebdd24dd78c88e9524dc993b50c80b68fd92",
+            "exact_model_output": "SQLite 3.24.0, released on June 4, 2018, added support for PostgreSQL-style UPSERT and for auxiliary columns in R-tree tables. Three new C APIs (sqlite3_keyword_count(), sqlite3_keyword_name() and sqlite3_keyword_check()) were added for identifying the SQL keywords used by SQLite, along with another set of C APIs for working with dynamic strings based on the sqlite3_str object. ALTER TABLE also began accepting true and false as valid DEFAULT arguments. The sorter-reference optimization was available only when SQLite was compiled with SQLITE_ENABLE_SORTER_REFERENCES. The new format for the raw output of EXPLAIN QUERY PLAN provided more information about the query plan and the relationships between its components. A new option, SQLITE_DBCONFIG_RESET_DATABASE, was added to sqlite3_db_config().\n\nIn the command-line shell, the raw output of EXPLAIN QUERY PLAN was automatically intercepted and displayed as an ASCII-art graph. A line beginning with # was treated as a comment unless it occurred in the middle of an SQL statement. The .backup command gained an --append option, and a .dbconfig command was added.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/f896615e-aeba-4cdd-96e3-95131f49f2db",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 58
+              },
+              {
+                "label": "Human Written",
+                "confidence": "Medium",
+                "words": 12
+              },
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 99
+              }
+            ]
+          },
+          {
+            "name": "P2",
+            "source_family": "P",
+            "sha256": "a7a22fedce15d8eaf1ea275819790290ee9cb3fd11fd58707ff8967e0eb793fc",
+            "exact_model_output": "Farmingdale Public Library — Meeting Room Policy (2018)\n\nReservations\n\nApplications must be made on the form prescribed by the Library. The form must be completed and signed by a representative of the organization who is at least 21 years of age. This representative is responsible for the group's use of the facilities and compliance with this policy. Completed applications must be submitted to the Business Office. Reservations will not be taken by telephone.\n\nUse of the meeting room requires the express permission of the Library Director or the Director’s designee. Notice of approval or denial will be mailed to the applicant.\n\nReservations are made on a first-come, first-served basis, subject to the Library's right to limit use to ensure equitable access. For this reason, the Board may refuse reservations for meetings held more frequently than once a month or on a recurring basis. Annual reservations may not extend beyond a period of 12 months.\n\nPermits are nontransferable and subject to the conditions established by the Board. The Library Director may revoke a permit at any time before the event for a violation of this policy. All applicable fees must be paid in advance.\n\nA representative of the applicant organization may be required to attend a regular meeting of the Board. If the Library Director or the Board has questions about the organization, its representative may be required to attend such a meeting to answer those questions.\n\nAll use of the meeting room must be nonexclusive and open to the general public.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/bc384b1f-9e19-4964-bc59-2fc64b00d3f9",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 255
+              }
+            ]
+          },
+          {
+            "name": "T2",
+            "source_family": "T",
+            "sha256": "0258135e5f233eebdf7b970a2ea4d90ecf7d435ea58616b176c0c3c288f17f20",
+            "exact_model_output": "SQLite 3.24.0, released on June 4, 2018, added support for PostgreSQL-style UPSERT and for auxiliary columns in R-tree tables. Three new C APIs (sqlite3_keyword_count(), sqlite3_keyword_name() and sqlite3_keyword_check()) were added for identifying the SQL keywords used by SQLite, along with another set of C APIs for working with dynamic strings based on the sqlite3_str object. A DEFAULT clause in an ALTER TABLE statement could now specify true or false. The sorter-reference optimization was available only when SQLite was compiled with SQLITE_ENABLE_SORTER_REFERENCES. The new format for the raw output of EXPLAIN QUERY PLAN provided more information about the query plan and the relationships between its components. A new option, SQLITE_DBCONFIG_RESET_DATABASE, was added to sqlite3_db_config().\n\nIn the command-line shell, the raw output of EXPLAIN QUERY PLAN was automatically intercepted and displayed as an ASCII-art graph. A line beginning with # was treated as a comment unless it occurred in the middle of an SQL statement. The .backup command gained an --append option, and a .dbconfig command was added.",
+            "detector": "Human Written",
+            "human_fraction": 1,
+            "history": "https://www.pangram.com/history/1e5a5ee6-35d8-4293-85d5-052605c084c5",
+            "windows": [
+              {
+                "label": "Human Written",
+                "confidence": "High",
+                "words": 171
+              }
+            ]
+          }
+        ],
+        "literal_artifact": "state/generation/norwick-genre-expansion-20261222/inputs.json and followup-inputs.json",
+        "first_checks": "3/4 100% Human, 2/4 all High; all four eventually all High with two specific follow-up checks. No owner acceptance yet.",
+        "interpretation": "Prospective transfer evidence following owner examples, not controlled causal isolation of Norwick specifically: other teaching example, real-source familiarity and editorial differences confound. P2 writer only facts and native policy job; not Norwick demo-conditioned. First pass includes unpaid preflight corrections, not raw first draft.",
+        "new_pangram_calls": 6
+      }
+    }
+  ]
+}
