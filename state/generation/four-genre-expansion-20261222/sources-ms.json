@@ -1,0 +1,88 @@
+{
+  "M": {
+    "genre": "Procedural manual/checklist",
+    "title": "Choose settings and capture a personal photograph with a scanner",
+    "provenance": "Official dated Library of Congress personal digital archiving step-by-step how-to, written by staff member Mike Ashenfelder; primary institutional guidance, not third-party advice. Source selector consulted only public sources; no candidate, outcome or prior experimental materials.",
+    "sources": [
+      {
+        "id": "M1",
+        "publisher": "Library of Congress, The Signal",
+        "author": "Mike Ashenfelder",
+        "title": "Personal Digital Archiving: The Basics of Scanning",
+        "date": "2014-03-27",
+        "url": "https://blogs.loc.gov/thesignal/2014/03/personal-digital-archiving-the-basics-of-scanning/",
+        "scope_locator": "From 'Step 2: Set Scan Properties – DPI and Bit Depth' through the last paragraph of 'Step 2: File Format and Compression' ending with the command to scan; omit preceding cleaning and loading steps, subsequent naming/removal/backups, comments, images and links.",
+        "rights": "LOC's About Our Blogs policy explicitly permits reuse of staff-authored blog text with credit to author and Library of Congress. Facts only, paraphrase, and preserve attribution; do not reuse photos or comments.",
+        "rights_url": "https://blogs.loc.gov/about/"
+      }
+    ],
+    "scope": "Based on the 2014 guide rather than a claim about all contemporary scanners. A personal-use scanner and photograph are already prepared. Cover configuration and capture only, not hardware cleaning, photo handling, cataloguing or long-term storage instructions.",
+    "reader_job": "A novice with a prepared scanner and photo must choose resolution and tonal settings suited to the original, choose a preservation file and any working copy or compression, then inspect a preview if possible and make the scan without losing data through an avoidable choice.",
+    "allowed_transformations": [
+      "Resequence independent setting decisions, consolidate branches, use headings, checklists, bullets, or short paragraphs, and explain source terms in ordinary language.",
+      "Retain dependencies: choose settings/file format before scanning; preview/check before capture when available; preserve master before working on the copy.",
+      "Treat the values as this source's personal-scanning recommendations, not universal technical requirements.",
+      "No additional specifications, backup steps, product-specific workflow, unsupported refinements, or absolute guarantees. No source-style imitation or verbatim reproduction beyond necessary terminology."
+    ],
+    "facts_order": "Partial order: M01 before configuration; M02–M09 independent choices with internal branches; M10 follows configuration and precedes capture. M09 is a conditional master/working-copy branch.",
+    "facts": [
+      {"id":"M01","source":"M1","fact":"Open the scanner software after preparing the photo and scanner."},
+      {"id":"M02","source":"M1","fact":"DPI measures pixel density (PPI is technically more precise); added density may capture detail only up to the original's limit, and increases file size."},
+      {"id":"M03","source":"M1","fact":"For most personal scans of snapshots/common 4×6, 5×7 or 8×10 inch enlargements: 300–400 DPI."},
+      {"id":"M04","source":"M1","fact":"Very small prints/slides: approximately 1,400–1,500 DPI; negatives: the guide recommends at least 1,500–2,000 DPI.","qualification":"Preserve the source's approximate/minimum phrasing; do not present 2,000 as a maximum."},
+      {"id":"M05","source":"M1","fact":"For a close-up: select the area, increase DPI to desired dimensions; resulting quality may be poor."},
+      {"id":"M06","source":"M1","fact":"Black-and-white photo: grayscale; color photo: color. Routine scans with little anticipated editing: 8-bit grayscale or 24-bit color. Higher bit depths (16 or 48 respectively, if available) give more editing latitude but larger files."},
+      {"id":"M07","source":"M1","fact":"If available, save original master in TIFF for preservation; retains captured data."},
+      {"id":"M08","source":"M1","fact":"If space matters and offered, TIFF LZW compression reduces size losslessly. JPEG compression discards data; less compression preserves better JPEG quality than more compression."},
+      {"id":"M09","source":"M1","fact":"If editing: keep TIFF master safely archived, use a smaller JPEG working copy for edits/sharing; recreate JPEG from master as needed."},
+      {"id":"M10","source":"M1","fact":"After choosing DPI, bit depth and format, preview if available; check alignment and dust, hair or other artifacts, then scan."}
+    ]
+  },
+  "S": {
+    "genre": "Comparative synthesis from two primary institutional reports",
+    "title": "What different sky-survey designs are meant to reveal: SPHEREx and Rubin",
+    "provenance": "Two independent public institutional primary sources: NASA/JPL's report on the beginning of its space mission and NSF's report on initial imagery and plans for the jointly NSF/DOE-funded ground observatory. Distinct projects and issuing agencies. Date both to spring/summer 2025; no contemporary-status extrapolation.",
+    "sources": [
+      {
+        "id":"S1",
+        "publisher":"NASA / Jet Propulsion Laboratory",
+        "title":"NASA’s SPHEREx Space Telescope Begins Capturing Entire Sky",
+        "date":"2025-05-01",
+        "url":"https://www.nasa.gov/missions/spherex/nasas-spherex-space-telescope-begins-capturing-entire-sky/",
+        "scope_locator":"Mission opening, observing strategy and 'Color Field' section; omit promotional quotes, engineering details, image/caption content, quantities of images/exposures, third-party attributions and incidental discoveries.",
+        "rights":"The NASA brand/media guidelines permit credited factual use without implied endorsement; JPL authorship does not establish that every word is public domain. Use factual paraphrase only, with credited source, no imagery, logos, or copied text.",
+        "rights_url":"https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      },
+      {
+        "id":"S2",
+        "publisher":"U.S. National Science Foundation",
+        "title":"Ever-changing universe revealed in first imagery from NSF-DOE Vera C. Rubin Observatory",
+        "date":"2025-06-23",
+        "url":"https://www.nsf.gov/news/first-imagery-nsf-doe-vera-c-rubin-observatory",
+        "scope_locator":"Opening first-imagery report and mission design/aims paragraphs; omit test-image counts, projected object totals, image/embedded-video captions, superlatives, policy quotes and start-date forecast.",
+        "rights":"NSF web policy says most official text is public domain and separately identifies copyrighted material. Use factual paraphrase only; credit NSF, no photos, videos, quotes or logos.",
+        "rights_url":"https://www.nsf.gov/policies/digital"
+      }
+    ],
+    "scope":"Compare the observing strategies, cadence, measurement and intended scientific questions in two releases dated May and June 2025. Treat completed milestones as reported at those dates, mission durations and survey products as designs/plans, not subsequently achieved results.",
+    "reader_job":"A curious general reader encountering both large astronomy surveys understands the difference in where/how each observes, how its coverage and repeat schedule relate to its scientific purpose, and why both seek useful but different information about the same universe.",
+    "allowed_transformations":[
+      "Integrate by shared comparison dimensions instead of summarizing the two sources as isolated mini-reports; explain spectroscopy as separating light by wavelength and time-lapse as recording change.",
+      "Preserve planned vs achieved status, qualifiers and named observing footprints.",
+      "Compare nominal planned survey periods and coverage/cadence only as design features, not as speed or quality scores.",
+      "No comparisons of image counts, galaxy counts, observing sensitivity, telescope-size performance, or inferred relative productivity. No claim SPHEREx cannot see changes or Rubin cannot collect spectral/color information. Neither is uniquely capable of a science topic. No claims regarding current operations or later discoveries. Attribute both reports, do not imitate or reproduce their expression."
+    ],
+    "facts_order":"Unordered except the causal relationships between measurement method and scientific use; all source status qualifiers mandatory.",
+    "facts":[
+      {"id":"S01","source":"S1","fact":"NASA's SPHEREx observatory began regular scientific observations on May 1, 2025."},
+      {"id":"S02","source":"S1","fact":"In Earth orbit, SPHEREx passes over the poles; its sky coverage shifts as Earth travels around the Sun. It is designed to cover the whole sky in about six months and to make four whole-sky maps in a two-year mission."},
+      {"id":"S03","source":"S1","fact":"Measures light at 102 infrared wavelengths invisible to humans; spectroscopy separates the light into wavelengths."},
+      {"id":"S04","source":"S1","fact":"Wavelength information can determine galaxy distances, adding depth to maps; the distribution of galaxies can shed light on cosmic inflation in the earliest universe. Spectroscopy also helps study evolving galaxy light and identify water and other ingredients for life in the Milky Way."},
+      {"id":"S05","source":"S2","fact":"The NSF–DOE Vera C. Rubin Observatory is ground-based at Cerro Pachón in Chile. On June 23, 2025, NSF reported the release of first imagery from test observations, before the planned primary survey."},
+      {"id":"S06","source":"S2","fact":"Rubin's planned Legacy Survey of Space and Time (LSST) will observe repeatedly over ten years; its intended cadence is the entire visible southern sky every three to four nights.","qualification":"Not the entire celestial sphere; not a daily complete scan or an accomplished ten-year data record."},
+      {"id":"S07","source":"S2","fact":"Rubin is designed to generate a time-lapse record of sky changes: targets include asteroids and comets, pulsating stars, supernovae and distant galaxies."},
+      {"id":"S08","source":"S2","fact":"Understanding dark matter and dark energy is a central mission objective."},
+      {"id":"S09","source":"S1+S2","fact":"Both are large-scale astronomical surveys. The contrast supported by the reports is emphasis: whole-sky spectral information for cosmic composition/distance and large-scale structure versus repeated visible Southern sky imaging for tracking changes over time; their aims are not mutually exclusive.","qualification":"Contrast design emphasis, neither absolute capability nor relative scientific merit."}
+    ]
+  }
+}
