@@ -1,0 +1,450 @@
+[
+  {
+    "name": "M1",
+    "sha256": "c9985c2c38146493701832c7f671de7e83a704531f6e1c6768520c61b4e25a58",
+    "words": 342,
+    "headline": "AI Generated",
+    "prediction_short": "AI",
+    "fraction_ai": 0.9999997019767761,
+    "fraction_ai_assisted": 4.242801267686591e-17,
+    "fraction_human": 2.879594944715791e-7,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/c0cbf87e-2494-4400-91d9-85213fb88058",
+    "utc": "2026-12-22T20:15:40Z",
+    "key": 2,
+    "windows": [
+      [
+        "AI-Generated",
+        "Low",
+        26,
+        0,
+        140,
+        "GNU wc: choosing a count\nWith no count options, `wc notes.txt` gives three numbers: the file’s newline, word and byte counts, in that order."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        19,
+        140,
+        249,
+        " Without a file argument, or if you give `-` as the filename, wc takes its input from standard input instead."
+      ],
+      [
+        "AI-Generated",
+        "High",
+        17,
+        249,
+        337,
+        " Normally each input gets its own row, with the filename at the end if you supplied one."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        61,
+        337,
+        704,
+        "\nOptions for choosing what to count\n- `-l`, `--lines`: Counts newline characters. Text at the end of a file with no terminating newline does not add to this count.\n- `-w`, `--words`: Counts groups of one or more non-whitespace characters bounded by whitespace or the ends of the input. Whitespace depends on the locale; an encoding error is treated as non-whitespace."
+      ],
+      [
+        "AI-Generated",
+        "High",
+        25,
+        704,
+        834,
+        " Unless `POSIXLY_CORRECT` is set, GNU wc also treats U+00A0, U+2007, U+202F and U+2060 as whitespace, even in locales that do not."
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        19,
+        834,
+        989,
+        "\n- `-m`, `--chars`: Counts characters in the current locale, excluding invalid character encodings.\n- `-c`, `--bytes`: Counts bytes rather than characters."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        15,
+        989,
+        1082,
+        "\n- `-L`, `--max-line-length`: Gives the largest display width of any line, in screen columns."
+      ],
+      [
+        "AI-Generated",
+        "High",
+        31,
+        1082,
+        1282,
+        " This takes wide characters in the current locale into account, uses tab stops eight columns apart and assigns no width to nonprintable characters.\nCombine options to get several measurements at once."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        54,
+        1282,
+        1597,
+        " In `wc -c -m -l notes.txt`, for example, the numbers are still in the order newlines, characters, bytes. The full column order is newlines, words, characters, bytes, maximum display width. Multiple counts are separated by at least one space; field widths vary. If wc emits just one count, it has no leading spaces."
+      ],
+      [
+        "AI-Generated",
+        "High",
+        74,
+        1597,
+        2040,
+        "\nTotals and exit status\nIf you supply multiple files, wc normally adds a row labeled `total`. Except for `-L`, which reports the greatest width among the files, these are sums of the individual counts. In GNU wc, `--total=auto` is this default behavior; `--total=always` requests a total regardless of the number of files, `--total=only` gives just the total counts without leading spaces or the label, and `--total=never` omits the total row."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        10,
+        2040,
+        2105,
+        " Exit status 0 means success; any nonzero status signals failure."
+      ]
+    ],
+    "task_id": "b51dbcd0-6867-40ca-a4be-a99b4f7abfa4",
+    "dashboard_http": 200,
+    "all_high": false
+  },
+  {
+    "name": "M2",
+    "sha256": "5996f7dc325653b4728b530bd4f7bc102b507c00fbd7bd071fe29a260f9cf9e0",
+    "words": 299,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 6.589230463344142e-12,
+    "fraction_ai_assisted": 5.511678285541159e-14,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/adcf1b5e-a201-4f66-919c-ed3e26189aa5",
+    "utc": "2026-12-22T20:15:45Z",
+    "key": 2,
+    "windows": [
+      [
+        "Human Written",
+        "High",
+        48,
+        0,
+        262,
+        "Apple Preview: crop, resize or reduce file size\nOpen the image in Preview on your Mac.\nKeep only a portion of the image\n1. If the markup toolbar is hidden, click Show Markup Toolbar. Click Rectangular Selection and select the part of the image you want to keep.\n"
+      ],
+      [
+        "Human Written",
+        "Medium",
+        1,
+        262,
+        264,
+        "2."
+      ],
+      [
+        "Human Written",
+        "High",
+        25,
+        264,
+        422,
+        " If you want to check the dimensions of your selection before cropping, choose Tools > Show Inspector, click Crop Inspector and choose a unit of measurement.\n"
+      ],
+      [
+        "Human Written",
+        "Medium",
+        1,
+        422,
+        424,
+        "3."
+      ],
+      [
+        "Human Written",
+        "High",
+        13,
+        424,
+        500,
+        " Click Crop in the markup toolbar to remove the area outside your selection."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        9,
+        500,
+        556,
+        "\nYou can reverse this immediately with Edit > Undo Crop."
+      ],
+      [
+        "Human Written",
+        "High",
+        88,
+        556,
+        1032,
+        " To recover an earlier version later, open File > Revert To > Browse All Versions; select and restore a version of the image from before the crop if one is available.\nChange the image's width or height\nClick Show Markup Toolbar if needed, then Adjust Size. Enter the new width and height or choose a size from the Fit into pop-up menu.\nTo resize by a percentage, choose percent from the pop-up menu next to the Width and Height fields and enter the percentage values you want."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        35,
+        1032,
+        1259,
+        " Select Scale proportionally to preserve the original proportions: changing either dimension will change the other accordingly, and when you use Fit into, one of the resulting dimensions may be less than the value you selected."
+      ],
+      [
+        "Human Written",
+        "High",
+        76,
+        1259,
+        1710,
+        "\nIf you want smaller dimensions without losing image detail, deselect Resample image before you change the width or height.\nReduce the file size\nChoose Tools > Adjust Size, select Resample image and enter a lower value for Resolution. The new file size appears at the bottom.\nTo change the dimensions or reduce the file size of several images at once, display them in a single Preview window, select them in the sidebar and choose Tools > Adjust Size."
+      ]
+    ],
+    "task_id": "6dc415a3-9f96-4a2a-9ad8-ad12f7c91247",
+    "dashboard_http": 200,
+    "all_high": false
+  },
+  {
+    "name": "F1",
+    "sha256": "d2ea695aea419204562db414fec3c6520bc58987eaba2b4316bc5d5665cca091",
+    "words": 473,
+    "headline": "Human Written",
+    "prediction_short": "Human",
+    "fraction_ai": 2.040071568978636e-14,
+    "fraction_ai_assisted": 5.83396576400381e-36,
+    "fraction_human": 1,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/495481eb-ab13-4a5a-90a4-3c8e81cd00d8",
+    "utc": "2026-12-22T20:15:49Z",
+    "key": 2,
+    "windows": [
+      [
+        "Human Written",
+        "High",
+        196,
+        0,
+        947,
+        "The queue for the 8:10 was beginning to move along the platform. Clara tucked her brown folder under her arm so that she'd have a hand free to hold out the ticket she'd bought. The folder held her application for a part-time job at the bookshop. Her interview was that Thursday morning.\nShe had allowed herself twelve minutes to walk from the bus stop to the shop. On this bus she would get there in time for the interview at nine. If she missed it there was another one at 8:40, but by the time she got off that one she'd be lucky to get to the shop by nine even at a run.\nA few places in front of her a man with a grey knitted hat turned to look across the courtyard of the little terminal. She hadn't spoken to him while they were waiting and she didn't know his name. As soon as he caught sight of the other bus he stepped out of the queue and hurried towards it. Clara saw a small white envelope drop out of his coat pocket onto the platform."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        4,
+        947,
+        967,
+        "\nClara picked it up."
+      ],
+      [
+        "Human Written",
+        "High",
+        50,
+        967,
+        1229,
+        " There was a stamp in the corner and an address in blue on the front. Without stopping to read the address, she held the envelope above her head, hoping he would turn and see it. He went on down the ramp without looking back.\nShe looked towards the ticket booth."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        4,
+        1229,
+        1249,
+        " The blind was down."
+      ],
+      [
+        "Human Written",
+        "High",
+        123,
+        1249,
+        1855,
+        " She could give the envelope to the driver when she got on the bus, but he was still going through the tickets and she couldn't see how he would get it to the man before the other bus left.\nThe man was halfway across the courtyard. There might just be time to catch him and get back. Clara stepped out of the queue and ran down the short ramp from the raised platform. She had to grip the folder harder under her arm as she ran across the courtyard. Just as he took hold of the rail at the entrance to the other bus, she got close enough to tap him on the sleeve. He turned and she handed him the envelope."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        5,
+        1855,
+        1878,
+        " He took it and nodded."
+      ],
+      [
+        "Human Written",
+        "High",
+        51,
+        1878,
+        2119,
+        "\nWhen Clara turned round there was no longer a queue on the platform and the 8:10 was easing out of its departure bay. She ran back to the foot of the ramp but by the time she got there the bus was past the place where the passengers got on."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        15,
+        2119,
+        2195,
+        " She walked up the ramp.\nThe little printed ticket had got bent in her hand."
+      ],
+      [
+        "Human Written",
+        "High",
+        16,
+        2195,
+        2284,
+        " She straightened it against her folder and looked up at the clock over the ticket booth."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        21,
+        2284,
+        2389,
+        " It was 8:11. She looked towards the timetable posted on the platform and found the next bus again: 8:40."
+      ]
+    ],
+    "task_id": "bea76d5c-0638-40d6-a2ce-32a22074974b",
+    "dashboard_http": 200,
+    "all_high": false
+  },
+  {
+    "name": "F2",
+    "sha256": "c4b586c085c27376837aa8f7ec17c4763c1fc5cc87e3ed956f8700385d175279",
+    "words": 417,
+    "headline": "AI Detected",
+    "prediction_short": "Mixed",
+    "fraction_ai": 0.5266357064247131,
+    "fraction_ai_assisted": 7.2008119952893246e-12,
+    "fraction_human": 0.47336429357528687,
+    "version": "4.1",
+    "source": "new",
+    "dashboard_link": "https://www.pangram.com/history/7c5ffc8d-9dda-49a7-a097-332843ddfd5a",
+    "utc": "2026-12-22T20:15:53Z",
+    "key": 2,
+    "windows": [
+      [
+        "AI-Generated",
+        "Low",
+        12,
+        0,
+        61,
+        "Dear Leo,\nI'm sending you Mum's little green recipe notebook."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        37,
+        61,
+        235,
+        " It's Sunday night and I'm writing this at the kitchen table in my apartment. I've got a padded envelope ready and I'll put this letter in with the book and post it tomorrow."
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        16,
+        235,
+        294,
+        " I don't want to hold on to it until I'm next in your town."
+      ],
+      [
+        "Human Written",
+        "Low",
+        22,
+        294,
+        403,
+        "\nIt's fourteen months since Mum died and six since we divided up the boxes from the kitchen at her old house."
+      ],
+      [
+        "Human Written",
+        "Low",
+        22,
+        403,
+        512,
+        " You asked me about the green book that day because you wanted the bread recipe she'd written out on page 19."
+      ],
+      [
+        "Human Written",
+        "Low",
+        29,
+        512,
+        636,
+        " I said I hadn't come across the book. I knew it was in the bag I was taking home because I'd seen it in there that morning."
+      ],
+      [
+        "Human Written",
+        "Low",
+        32,
+        636,
+        772,
+        " I didn't want you to ask me to get it out of the bag.\nIt seemed to me at the time that you were taking home most of the kitchen things."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        17,
+        772,
+        847,
+        " I'd seen Mum using that little book so many times and I wanted to keep it."
+      ],
+      [
+        "Human Written",
+        "High",
+        24,
+        847,
+        955,
+        " I can still see her trying to keep the book open with her elbow while she had her hands in a bowl of dough."
+      ],
+      [
+        "Human Written",
+        "Medium",
+        56,
+        955,
+        1215,
+        " You'd just wanted that one recipe. We'd never agreed that I'd have the book.\nOn Friday I found a little slip of paper tucked into the book, a note in Mum's writing addressed to you. She wanted you to add a bit more water when you made the bread in the winter."
+      ],
+      [
+        "Human Written",
+        "Low",
+        16,
+        1215,
+        1286,
+        " There's no date on it and I don't remember ever having seen it before."
+      ],
+      [
+        "Human Written",
+        "Low",
+        9,
+        1286,
+        1325,
+        " It's still tucked in where I found it."
+      ],
+      [
+        "Human Written",
+        "Low",
+        10,
+        1325,
+        1372,
+        "\nI've taken a photograph of page 19 for myself."
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        6,
+        1372,
+        1405,
+        " I haven't photographed the note."
+      ],
+      [
+        "AI-Generated",
+        "Medium",
+        127,
+        1405,
+        1990,
+        " There's still that streak of flour across the green cover, and one of the pages near the back is loose. I've left it in its place and haven't tried to stick it down. Take the book out of the envelope carefully in case the page slips out.\nYou haven't rung me since we divided up the boxes. There were those two short texts about closing the account for the old house. I don't know why we haven't talked, but I'm sorry I told you I hadn't seen the book.\nI'm keeping the photograph and that's all. You needn't send the book back to me. Will you let me know if it gets there in one piece?"
+      ],
+      [
+        "AI-Generated",
+        "Low",
+        17,
+        1990,
+        2058,
+        " I'd love to hear how you get on with the bread if you make it.\nMara"
+      ]
+    ],
+    "task_id": "8f72008f-95f7-4efd-86b4-357193290a04",
+    "dashboard_http": 200,
+    "all_high": false
+  }
+]
