@@ -2158,6 +2158,138 @@
       "source_path": "state/generation/manual-transfer-wave8-20261223/RESULTS.md",
       "source_ref": "622ae58e6d677014667f9a0b6455f94e260554a0",
       "source_sha256": "a0e9438598c832c73cfd1756573e0d4c41bfd688fb72fc63f23c45359a109703"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Desk procedures written from invented facts read 0% Human while one with real facts and every name invented read 100%: the made-up facts are what reads AI, not the names.",
+      "id": "L-d145a1b91d-01",
+      "promoted_to": [],
+      "reason": "Two invented jobs, one receiving text. Tested again in waves 10 and 11.",
+      "recorded_at_utc": "2026-12-23T04:38:06.295786+00:00",
+      "source_path": "state/generation/manual-method-wave9-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "d145a1b91d1b31050f257332a70a424a7bfb0343fe1752a7abbf187a8d6946de"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A single weak stretch can be repaired by asking a fresh reader what it leaves open, answering from the source, and having a fresh writer rewrite only that stretch (xargs, about 67% to 100% Human).",
+      "id": "L-d145a1b91d-02",
+      "promoted_to": [],
+      "reason": "Worked on xargs, the keys text and an abstract; not on a recipe or the hedges rule.",
+      "recorded_at_utc": "2026-12-23T04:38:06.521444+00:00",
+      "source_path": "state/generation/manual-method-wave9-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "d145a1b91d1b31050f257332a70a424a7bfb0343fe1752a7abbf187a8d6946de"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "The style of the fact notes doesn't matter: invented facts in plain notes read 0% Human and real facts in packed notes read 100%.",
+      "id": "L-79583fb18f-01",
+      "promoted_to": [],
+      "reason": "Three texts.",
+      "recorded_at_utc": "2026-12-23T04:38:06.742964+00:00",
+      "source_path": "state/generation/note-style-wave10-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "79583fb18fd235022e61badbc8365b348c1d9c32de8a7688ce1422577802759e"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "The same two jobs that read 0% Human from invented facts read about 89% and 100% from real ones, and four new kinds of writing passed on the first check with real, checked facts.",
+      "id": "L-7b7fd70190-01",
+      "promoted_to": [],
+      "reason": "One text of each kind.",
+      "recorded_at_utc": "2026-12-23T04:38:07.033436+00:00",
+      "source_path": "state/generation/real-sources-wave11-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "7b7fd701908f229737142c8f645988f4779fc97307d57aa1667b4b4c025c90c6"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "With the method frozen as version 1 and subjects nobody here picked, 4 of 8 kinds of writing read 100% Human on the first check.",
+      "id": "L-661b11f810-01",
+      "promoted_to": [],
+      "reason": "Eight texts, one of each kind, so a wide margin either way.",
+      "recorded_at_utc": "2026-12-23T04:38:07.286333+00:00",
+      "source_path": "state/generation/method-v1-wave12-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "661b11f810d302aaa263002c856c07aca75f9ff75b0eff072ff744941825f115"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A cold reader's question goes to the source before it goes to the wording: four of eight checked fact lists lacked something the reader needed or had it slightly wrong.",
+      "id": "L-661b11f810-02",
+      "promoted_to": [],
+      "reason": "One coordinator's fact lists in one wave.",
+      "recorded_at_utc": "2026-12-23T04:38:07.546667+00:00",
+      "source_path": "state/generation/method-v1-wave12-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "661b11f810d302aaa263002c856c07aca75f9ff75b0eff072ff744941825f115"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "When a stretch reads AI and a fresh reader has no question about it, cut it if nothing is lost: an opinion column went from about 95% to 100% Human by dropping a last sentence that summed up two things already said.",
+      "id": "L-744dbd1c17-01",
+      "promoted_to": [],
+      "reason": "One column.",
+      "recorded_at_utc": "2026-12-23T04:38:07.810473+00:00",
+      "source_path": "state/generation/step6-wave13-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "744dbd1c173a723cdc02a283657aa88082eec60f8af2acda3bb5a0a29be79ead"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Real published texts of the kinds that failed (an abstract, government guidance, a recipe) all read 100% Human, so the failures were in our writing.",
+      "id": "L-744dbd1c17-02",
+      "promoted_to": [],
+      "reason": "One real text of each kind, on the same subject as ours.",
+      "recorded_at_utc": "2026-12-23T04:38:08.037665+00:00",
+      "source_path": "state/generation/step6-wave13-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "744dbd1c173a723cdc02a283657aa88082eec60f8af2acda3bb5a0a29be79ead"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "git diff reads 100% Human when it is shown on one small example that was really run, opening with what to set up and what to look for; describing it option by option had failed five times.",
+      "id": "L-f3766944f2-01",
+      "promoted_to": [],
+      "reason": "One command, on its seventh text and after one repair.",
+      "recorded_at_utc": "2026-12-23T04:38:08.298115+00:00",
+      "source_path": "state/generation/kind-examples-wave14-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "f3766944f29a71e849391763d86ce4184451c8ff03df6faa16cab5f0500fc599"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Showing a writer two real recipes doesn't make it write one: both came back as paragraphs because the brief left the form open.",
+      "id": "L-f3766944f2-02",
+      "promoted_to": [],
+      "reason": "Two recipes, one writer model.",
+      "recorded_at_utc": "2026-12-23T04:38:08.558170+00:00",
+      "source_path": "state/generation/kind-examples-wave14-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "f3766944f29a71e849391763d86ce4184451c8ff03df6faa16cab5f0500fc599"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "For a kind with a fixed form, say the form in the brief in plain words: three of three recipes read 100% Human as a list and short orders, after the same facts had read 40 to 83% as paragraphs.",
+      "id": "L-8ae32f23ee-01",
+      "promoted_to": [],
+      "reason": "Recipes only. A quarter to a third of the step wording also occurs in the published recipes, so a recipe that isn't on the web should be tried.",
+      "recorded_at_utc": "2026-12-23T04:38:08.817780+00:00",
+      "source_path": "state/generation/form-wave15-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "8ae32f23ee61126d351e6e5b1f7680a20aa8909b4361f9127f59af7b614700ba"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A rule explained with twelve facts and all their conditions in about 370 words failed in four versions, while a new rule told to one person with a deadline passed; how many facts a piece can take is the next question.",
+      "id": "L-8ae32f23ee-02",
+      "promoted_to": [],
+      "reason": "One rule against another, so subject and density aren't separated yet.",
+      "recorded_at_utc": "2026-12-23T04:38:09.040788+00:00",
+      "source_path": "state/generation/form-wave15-20261223/RESULTS.md",
+      "source_ref": "98d07e541f1fc24eb765818d5b5cd567c3b44195",
+      "source_sha256": "8ae32f23ee61126d351e6e5b1f7680a20aa8909b4361f9127f59af7b614700ba"
     }
   ],
   "schema_version": 1
