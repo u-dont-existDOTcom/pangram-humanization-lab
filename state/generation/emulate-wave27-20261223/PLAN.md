@@ -7,7 +7,7 @@ Joel, 23 December: "i don't think 9 in 10 is good enough tho. i'm competing agai
 | | Pangram passes | Facts |
 |---|---|---|
 | Emulate, HumanizerEval's December test, Pangram 4.1 | 46 of 50 (92%) | judged 56 of 100 for completeness, 80 for accuracy; 2 of 50 rewrites free of unsupported additions |
-| The best three there (Phrasly Ultra, WriteHuman, Rephrasy) | 49 of 50 (98%) | 66 to 73 for completeness; 0 of 50 free of unsupported additions |
+| The best three there (Phrasly Ultra, WriteHuman, Rephrasy) | 49 of 50 (98%) | 62 to 73 for completeness; 0 of 50 free of unsupported additions |
 | This programme, version 3's locked test, Pangram 4.1 | 17 of 20 (85%) | every fact kept |
 
 Sources: [the test's scores](https://github.com/StealthGPT-Labs/humanizer-benchmark/tree/main/reports/2026-12-19-ecogpt-comparison) (run by StealthGPT, which is one of the tools tested) and [wave 21](../locked-test-wave21-20261223/RESULTS.md). The two rows aren't the same task: Emulate rewrote AI drafts, we wrote from sources.
@@ -52,3 +52,13 @@ Only for C's misses, by version 3's step 7: a fresh writer, the whole brief agai
 **Most checks in this wave: 50, about 330 credits.** Nothing is bought. Approval: Joel's standing yes of 23 December (runbook, step 8).
 
 The inputs and Emulate's rewrites aren't copied here: the test's site offers them to read but names no licence. They are named by their hashes in `inputs.json`.
+
+## Amendment, 23 December 2026, after A and B, before anything below was written or checked
+
+**What A and B showed:** wave 21's texts went from 17 of 20 on 4.1 to 1 of 20 on 4.2. Emulate's ten went from 10 to 9. By the plan's own rule version 3 doesn't carry over, so part C doesn't use it.
+
+**Joel, 21:28 UTC:** "we should be testing ours against humanizereval's top right? which is phrasly ultra". Phrasly Ultra is first of 24 there. Its rewrites aren't offered ("Due to an existing agreement with the Phrasly team"), so its rate on 4.2 can't be read. **B2:** the runner-up, WriteHuman, also 49 of 50 on 4.1: its rewrites of the same ten inputs, once each on 4.2. Ten checks, about 55 credits. The bar stays Phrasly's 98%.
+
+**C, changed:** the same ten inputs, rewritten by Joel's own article rules instead of version 3. One stretch from each of his ten published guides, all written or repaired by those rules, read 100% Human on 4.2 in nine of ten the same evening. The writer is GPT 6.3 Astra at "Très élevé" in his "Article Skill Latest" project, reading the rules from joel-articles itself, as his articles are done since 16 December. It gets the ten inputs in one message, is told that every claim stays and nothing is added, and is told not to run Pangram. One chat writes all ten, so they aren't independent of each other. Then, as planned: one cold reader, the blind count of claims against the top tools' rewrites, the prediction, the push, one check each. The decision rule for C is unchanged.
+
+**Most checks now: 60** (20 + 10 + 10 + 10 + 10).
