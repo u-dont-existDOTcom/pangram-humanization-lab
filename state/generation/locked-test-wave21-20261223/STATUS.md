@@ -1,6 +1,6 @@
 # Wave 21: where it is
 
-**HANDED OFF, 23 December 2026, about 09:15 UTC: nobody is working on it. The next check should start it at once,** however recent the last commit is.
+**UNDER WAY since 23 December 2026, 09:44 UTC,** the hourly watcher's 09:39 session. Claim: owner-pages `rsi-watch/humanization-rsi.json`.
 
 Next: two subject chats (K1 to K5, K6 to K10, two subjects of each kind), then check every source and push all twenty briefs before any writing. Pangram checks used: 0 of 20.
 
@@ -15,3 +15,8 @@ Practical notes from wave 20:
 - Pangram's history now answers at `https://web.pangram.com/api/history/<uuid>/` with `credentials: 'include'`; the uuid is in the page's own list of requests after a check. `/api/check-history/` on www.pangram.com is gone.
 - To get a long text out of the page exactly, return it in base64 followed by 120,000 dots: the result is then saved to a file instead of shown.
 - Limits in a brief can leak into the text ("No duties were allocated"). Look for them when checking the facts.
+
+| Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
+|---|---|---|---|---|
+| 09:46 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 10:00 | being sent |
+| 09:46 | Subjects B (K6 to K10, two of each), temporary chat | same | 10:00 | being sent |
