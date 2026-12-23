@@ -61,6 +61,22 @@
    "Compare the working files with the last commit, if there is one. Git prints the net difference between these versions of the files, not separate reports of staged and unstaged changes.",
    "Limit the comparison to the file named by path. Git accepts -- followed by the path in any of the three comparisons, as in git diff HEAD -- notes.txt.",
    "Print a short overview of the changes in each file, with a graph, instead of the detailed changes. Git accepts this option with any of the three comparisons."
-  ]
+  ],
+  "questions": [
+   "1. If all my changes are staged, will git diff print nothing? If I edit an already staged line again, will the removed line in the output show the staged version or the version in HEAD?",
+   "2. How can I tell which file and line numbers a block of changes belongs to? Under what circumstances will Git print fewer than three lines of context?",
+   "3. If an unstaged change reverses a staged change, will git diff HEAD show nothing for that change? What happens if the repository does not yet have a commit?",
+   "4. If I specify a directory instead of a file, will Git show changes to all files within that directory? Can I distinguish an incorrect path from a valid path with no changes?",
+   "5. Does the number beside each file count added and removed lines together, with a replaced line counting twice? Does each + or - in the graph represent one line, or can the graph be scaled?"
+  ],
+  "notes": {
+   "G01": "git diff with no options compares the working files with the index and prints what isn't staged yet. When everything is staged it prints nothing.",
+   "G02": "A file edited again after staging has both staged and unstaged changes. If the same line was staged and then edited again, git diff shows the staged line as removed and the new one as added. git diff --staged shows that line as staged, against the last commit.",
+   "G03": "Each file's changes start with lines that name the file. Each block of changes starts with a line between @@ marks that says at which line it starts and how many lines it covers, before and after.",
+   "G04": "Added lines have a + in front, removed lines a -, and the unchanged lines around them a space. There are normally three unchanged lines on each side, fewer near the start or end of the file.",
+   "G05": "git diff HEAD compares the working files with the last commit. It gives one result, without saying what is staged. A change that was staged and then undone in the working file doesn't show. In a repository with no commit yet, it ends with an error.",
+   "G06": "-- path limits any of the three comparisons to that file, as in git diff HEAD -- notes.txt. If path is a directory, all the files in it are compared. A path that doesn't exist prints nothing, and there is no error message.",
+   "G07": "--stat goes with any of the three comparisons. In place of the changed lines it prints one line for each file, with the number of lines added and removed together, so a replaced line counts as two, and a row of + and -. When there are too many changes to fit, the row is scaled down."
+  }
  }
 }
