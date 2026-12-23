@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Builds one writer's brief for a genre wave, in the wording wave 7 used.
 
-wave_brief.py PACKET.json OUT.txt [--real FILE ...] [--describe-program] [--words "300 to 350"] [--piece "a section of a working manual"] [--v1] [--kind] [--corpus FILE]
+wave_brief.py PACKET.json OUT.txt [--real FILE ...] [--describe-program] [--words "300 to 350"] [--piece "a section of a working manual"] [--v1] [--kind] [--form "TEXT"] [--corpus FILE]
 PACKET.json: {"scope": ..., "reader": ..., "facts": {"F01": ...}, "limits": ...}
 --real FILE: a real manual passage on another subject that read Human (repeatable, in order).
 --describe-program: adds wave 7's stage C instruction for command references.
 --kind: says the --real files are pieces of the same kind (recipe, guidance) rather than manual passages, and to follow their form.
+--form TEXT: says in so many words what form the piece has, in place of leaving it to the writer.
 --v1: adds the sentence on cases that docs/WRITING-METHOD-V1.md asks for (waves 8 to 11).
 It prints the brief's SHA-256. Keep built briefs that quote the GNU manual out of this public repository."""
 import argparse, hashlib, json, pathlib
@@ -15,14 +16,14 @@ CASES = "Where one thing depends on another, give each case and what happens in 
 CORPUS = pathlib.Path(__file__).resolve().parent.parent / 'state/generation/OWNER-ALIGNED-TRANSFORMATION-CORPUS-v1.json'
 
 
-def brief(t, real=(), describe=False, corpus=CORPUS, words='300 to 350', piece='a section of a working manual', v1=False, kind=False):
+def brief(t, real=(), describe=False, corpus=CORPUS, words='300 to 350', piece='a section of a working manual', v1=False, kind=False, form=''):
     c = json.loads(pathlib.Path(corpus).read_text('utf-8')); ep = {e.get('id'): e for e in c.get('episodes', c)}
     L = ["This is an isolated test prompt. Do not load saved instructions, memory or repositories, and do not search the web. Everything you need is here.\n",
          "Write %s, about %s words, for this reader. It will be labelled as written by a model.\n" % (piece, words),
          "Subject: " + t['scope'], "Reader: " + t['reader'] + "\n",
          "Facts. Use every one, with its conditions and numbers, and add none:"] + ["%s. %s" % kv for kv in t['facts'].items()]
     L += ["\nLimits: " + t['limits'] + "\n",
-          "You decide the order, the headings if any, and what belongs in a list, a step or a paragraph. The reader has to be able to %s from it. The facts above are notes; write the section in your own sentences.\n" % ('do the job' if 'manual' in piece else 'do or understand what it is for')]
+          (form + ' You decide the order. The reader' if form else "You decide the order, the headings if any, and what belongs in a list, a step or a paragraph. The reader")+" has to be able to %s from it. The facts above are notes; write the section in your own sentences.\n" % ('do the job' if 'manual' in piece else 'do or understand what it is for')]
     if v1:
         L.append(CASES)
     if describe:
@@ -44,7 +45,7 @@ def brief(t, real=(), describe=False, corpus=CORPUS, words='300 to 350', piece='
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('packet'); p.add_argument('out'); p.add_argument('--real', action='append', default=[]); p.add_argument('--describe-program', action='store_true'); p.add_argument('--words', default='300 to 350'); p.add_argument('--piece', default='a section of a working manual'); p.add_argument('--v1', action='store_true'); p.add_argument('--kind', action='store_true'); p.add_argument('--corpus', default=str(CORPUS))
+    p.add_argument('packet'); p.add_argument('out'); p.add_argument('--real', action='append', default=[]); p.add_argument('--describe-program', action='store_true'); p.add_argument('--words', default='300 to 350'); p.add_argument('--piece', default='a section of a working manual'); p.add_argument('--v1', action='store_true'); p.add_argument('--kind', action='store_true'); p.add_argument('--form', default=''); p.add_argument('--corpus', default=str(CORPUS))
     a = p.parse_args()
-    b = brief(json.loads(pathlib.Path(a.packet).read_text('utf-8')), [pathlib.Path(r).read_text('utf-8') for r in a.real], a.describe_program, a.corpus, a.words, a.piece, a.v1, a.kind)
+    b = brief(json.loads(pathlib.Path(a.packet).read_text('utf-8')), [pathlib.Path(r).read_text('utf-8') for r in a.real], a.describe_program, a.corpus, a.words, a.piece, a.v1, a.kind, a.form)
     pathlib.Path(a.out).write_text(b, 'utf-8'); print(hashlib.sha256(b.encode()).hexdigest(), len(b), 'characters')
