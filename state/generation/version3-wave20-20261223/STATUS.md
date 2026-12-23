@@ -1,6 +1,6 @@
 # Wave 20: where it is
 
-**HANDED OFF, 23 December 2026, about 08:05 UTC: nobody is working on it. The next check should start it at once,** without waiting for 45 minutes to pass since the last commit.
+**RUNNING, 23 December 2026, from 08:41 UTC:** the hourly watcher holds the claim (owner-pages `rsi-watch/humanization-rsi.json`). Subject prompts are in subject-prompts.json.
 
 Next: send the two subject prompts, check every source, write the fact lists. Pangram checks used: 0 of 10.
 
