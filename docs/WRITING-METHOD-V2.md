@@ -15,14 +15,10 @@ For non-fiction from facts. It isn't Joel's article workflow, which has its own 
 
 ## Where it stands
 
-| Kind | Checks with version 2 on a new subject |
-|---|---|
-| Recipe | 1 of 1 (and both older recipes repaired) |
-| Rule explained | 1 of 1; the hedges rule failed all four versions |
-| Command on an example | 1 of 1, after one repair |
+On new subjects, first check, with everything above in the brief: **6 of 6** ([wave 16](../state/generation/method-v2-wave16-20261223/RESULTS.md) and the last recipe of [wave 15](../state/generation/form-wave15-20261223/RESULTS.md)): two rules, two recipes, an abstract, an opinion. These are the kinds version 1 failed. A third rule passed in [wave 14](../state/generation/kind-examples-wave14-20261223/RESULTS.md), and `git diff` passed there after one repair.
 
-That is three texts. It isn't a rate. The other kinds passed or were repaired under version 1 and haven't been tried again.
+Six is a small number, and all from kinds already studied. News, troubleshooting, a short life and a letter passed under version 1 and haven't been tried again. Kinds nobody has tried are the next test.
 
-**Open:** how many facts one piece can take. The hedges rule has twelve facts with all their conditions in about 370 words.
+**Known failure:** the page on high hedges, four versions. Other rules pass, so it's that text.
 
 Record under a version number. A change to any step is a new version, and is tested on subjects that weren't used to find it.
