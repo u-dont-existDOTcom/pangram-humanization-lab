@@ -14,6 +14,7 @@ How wave 7 was run on 23 December 2026, for the next worker. Joel's split: fresh
 6. `scripts/wave_predict.py` records the read and your prediction. Push the exact texts, then check each once.
 7. `scripts/wave_record.py` puts the results in the ledger and `results.json`; `scripts/wave_texts.py --bold` writes `TEXTS.md` with the AI stretches marked. Write `RESULTS.md`, run the lesson closeout, open a pull request and merge it when its checks pass.
 8. Start the next round. Joel, 23 December: "you don't need to ask just keep going". And later that day, asked about one wave's checks: "Yes don't stop the waves don't stop checks on pangram". So neither a wave nor its Pangram checks wait for him; each wave's frozen limit still holds, and nothing is bought.
+9. No model training until waves have no fails, consistently. Joel, 23 December: "Don't ask."
 
 ## ChatGPT, in the Claude app's built-in browser
 
@@ -29,6 +30,9 @@ How wave 7 was run on 23 December 2026, for the next worker. Joel's split: fresh
 
 ## Pangram, in the web app
 
+- **The web app is on Pangram 4.2 since 23 December 2026. Substack's own check was still on 4.1 that evening (Joel).** Write the version with every result, and never add up rates from two versions. After a new version, recheck the last locked set, letter for letter, before anything else: `RESULTS-AB.md` of wave 27 did it for 118 credits.
+- A tab in Joel's Brave loses `window.name` between sites. Carry public texts in the address after `#` instead (`location.href='https://www.pangram.com/dashboard#w27='+encodeURIComponent(JSON.stringify(items))`), read them from `location.hash`, and clear it.
+- The page's helper runs only while a script call is waiting on it. If a call is interrupted, don't start again: read `window.<log>`, and wait on the same run.
 - Both API keys were out of credits on 23 December (HTTP 402). Checks go through https://www.pangram.com/dashboard with Claude in Chrome, in Joel's own browser, where he is signed in. If it's signed out or shows a check for humans, stop and say so. Never sign in.
 - `tools/humanization/pangram_page_helpers.js` in joel-articles has the functions: `__sleepNet` and `__runNet` to send, `__readF` to read results back by hash with every window. That page can load the texts from `raw.githubusercontent.com` at the pushed commit.
 - After a gap, call `tabs_context_mcp` before a script on the tab, or the call may be refused.

@@ -1,5 +1,7 @@
 # Writing method, version 3 (23 December 2026)
 
+**Retired the day it was written. Pangram 4.2 came out on 23 December 2026, and the twenty locked texts below that passed 17 of 20 on 4.1 pass [1 of 20 on 4.2](../state/generation/emulate-wave27-20261223/RESULTS-AB.md).** Steps 1, 4 and 5 (facts from a real source, a fresh reader, questions taken to the source) are still sound for getting facts right. Don't use this page to pass Pangram.
+
 For non-fiction from facts. [Version 2](WRITING-METHOD-V2.md) with the changes marked **new**. It isn't Joel's article workflow, which has its own rules in joel-articles.
 
 1. **Take the facts from one real source and check each one** against its own words. Keep the odd details. Never fill a gap. Ask what the reader will want to know and put in what the source answers.
