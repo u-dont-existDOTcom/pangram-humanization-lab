@@ -4,6 +4,8 @@
 
 Joel, 23 Dec 2026, asked whether to run the next round: "yes you don't need to ask just keep going that's the point of RSI". So a finished round starts the next one without asking him, inside the limits already set for checks and accounts.
 
+Joel, 23 Dec 2026: "Fewer facts per piece isn't permitted. Humanization must be possible without eliminating the original facts." The hedges page then passed with all of its facts. Texts given up on too early, and when one becomes a teaching text: [list](full-facts-hedges-20261223/RESULTS.md).
+
 ## Owner aim and boundary
 
 Joel, 22 Dec 2026: test predetermined difficult passages including the original Nora bus story with full fact preservation, and design a workflow to determine whether the method actually generalizes across purposes and genres, even if it takes days; only then train a model on the final algorithm; save lessons as we go. Current method: sense first, full fidelity, user-facing genre purpose, no Pangram until no credible problem remains. See the current Joel Articles rule tree, owner correction corpus, and the current regression sprint in joel-articles/docs/lessons/predetermined-regressions-20261222/STUDY.md. Earlier real-record results: all 12 were classified 100% Human, 11/12 all-High; this selected sample is not a generalization estimate. Earlier eight-genre tests had many initial failures, and fixed-fact synthetic news tests were especially difficult. Do not hide those failures.

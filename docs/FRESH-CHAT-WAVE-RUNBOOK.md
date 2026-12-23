@@ -1,5 +1,7 @@
 # Running a genre wave with fresh ChatGPT chats
 
+**Every fact stays.** Joel, 23 December 2026: "Fewer facts per piece isn't permitted. Humanization must be possible without eliminating the original facts." Don't test, propose or use fewer facts as a way to pass, and don't give a writer a word limit the facts don't fit in. When a text fails, find out what the writing does wrong. It becomes a teaching text for Joel only after every step of the method, repairs included, has been done on it properly; list what was tried.
+
 How wave 7 was run on 23 December 2026, for the next worker. Joel's split: fresh ChatGPT chats choose, write and read; Claude coordinates, checks facts, keeps the records and is the only one who runs Pangram.
 
 ## Order

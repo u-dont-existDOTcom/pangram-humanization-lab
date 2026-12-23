@@ -2312,6 +2312,39 @@
       "source_path": "state/generation/method-v2-wave16-20261223/RESULTS.md",
       "source_ref": "c5c8ba8505598aa0732394979fe166fdedcd8e1c",
       "source_sha256": "50575867bc74ae923ca639c5b19c8621e5eca41e4885a1b206d87b0e170f8d90"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A failing text with many facts isn't out of reach: with a word range that fits all twelve facts and their conditions, the hedges page went from 36 to 76% (four versions) to 100% Human on the first check. Never drop facts to pass.",
+      "id": "L-06a6d852fe-01",
+      "promoted_to": [],
+      "reason": "One text; room, order and two added conditions changed together.",
+      "recorded_at_utc": "2026-12-23T07:41:02.938170+00:00",
+      "source_path": "state/generation/full-facts-hedges-20261223/RESULTS.md",
+      "source_ref": "541030b9da31196431eec5de24304f1dab083bb5",
+      "source_sha256": "06a6d852fe8937a34cccfc514791006d31f015edd3bbc722e084259681f899aa"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Before calling a text unfixable, list the method's steps and check that each was done on it. The hedges page and the invented sheets were dropped without the current brief's repair.",
+      "id": "L-06a6d852fe-02",
+      "promoted_to": [],
+      "reason": "One lane's records.",
+      "recorded_at_utc": "2026-12-23T07:41:02.938170+00:00",
+      "source_path": "state/generation/full-facts-hedges-20261223/RESULTS.md",
+      "source_ref": "541030b9da31196431eec5de24304f1dab083bb5",
+      "source_sha256": "06a6d852fe8937a34cccfc514791006d31f015edd3bbc722e084259681f899aa"
+    },
+    {
+      "disposition": "superseded",
+      "finding": "Invented fact sheets can't tell us whether the method works.",
+      "id": "L-940816b42b-01",
+      "promoted_to": [],
+      "reason": "Those texts never had version 2's brief, room for their facts or a repair; they are open again in full-facts-hedges-20261223/RESULTS.md.",
+      "recorded_at_utc": "2026-12-23T07:41:26.194412+00:00",
+      "source_path": "state/generation/note-style-wave10-20261223/RESULTS.md",
+      "source_ref": "20e26020bf69803c0bc85b86b38cf9b39b54cd9e",
+      "source_sha256": "940816b42bfcbbd57b1b79720dd25db81273227e9fa492ada75168763c0f9a2c"
     }
   ],
   "schema_version": 1
