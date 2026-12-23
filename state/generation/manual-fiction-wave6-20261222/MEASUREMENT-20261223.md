@@ -1,0 +1,7 @@
+# Wave 6 measurement continuation — 23 December 2026
+
+Status: **IN PROGRESS — do not start another wave or overlap this measurement.**
+
+Base e84060c8c941d272e594924a66ea3a458f95ed87. Existing wave 6 editorial gate, source locks, exact inputs and forecasts remain untouched. The restored short-input API route returned non-charging HTTP 404 for both configured keys. Exact local files match the frozen hashes and canonical inputs and ledger. No open wave-specific PR, active wave process or in-progress workflow was found; no matching MT/F1/F2 cache/pending file found in the existing wave cache or /tmp. MR remains reserved and excluded, with its original unresolved GUI attempt and earlier pre-network API ambiguity preserved. No public dashboard requested.
+
+Decision purpose: measure the already-reviewed goal-based guide (MT), then if the result is successfully preserved use the two independent fiction modes to assess transfer beyond the prior bus-stop, speculative, and letter cases. MT alone cannot establish the paired format contrast. One prior MR reservation plus at most three new distinct checks; no edits/repeats. The first reservation in this continuation is MT (d36326044f9a8c0d7121ec9fa7246de4017c0fa630f90704672d2d075d4b80e6). No API task created at this preflight. In case of interruption, reconcile exact local canonical client cache and pending/ambiguity records before any continuation.
