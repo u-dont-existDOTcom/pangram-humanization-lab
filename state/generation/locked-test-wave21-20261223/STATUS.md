@@ -1,6 +1,6 @@
 # Wave 21: where it is
 
-**UNDER WAY since 23 December 2026, 09:44 UTC,** the hourly watcher's 09:39 session. Claim: owner-pages `rsi-watch/humanization-rsi.json`.
+**UNDER WAY since 23 December 2026, 09:40 UTC,** the hourly watcher's 09:39 session. Claim: owner-pages `rsi-watch/humanization-rsi.json`.
 
 Next: two subject chats (K1 to K5, K6 to K10, two subjects of each kind), then check every source and push all twenty briefs before any writing. Pangram checks used: 0 of 20.
 
@@ -18,5 +18,6 @@ Practical notes from wave 20:
 
 | Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
 |---|---|---|---|---|
-| 09:46 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 10:00 | running, sent 09:47 |
-| 09:46 | Subjects B (K6 to K10, two of each), temporary chat | same | 10:00 | running, sent 09:47 |
+| 09:41 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 09:55 | answered in under 8 minutes |
+| 09:41 | Subjects B (K6 to K10, two of each), temporary chat | same | 09:55 | answered in under 8 minutes |
+| 09:51 | Subjects C (new K5a and K7a), temporary chat | same | +10 min | being sent |
