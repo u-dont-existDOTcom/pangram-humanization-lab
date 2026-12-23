@@ -2,7 +2,7 @@
 
 For non-fiction from facts. It isn't Joel's article workflow, which has its own rules in joel-articles. [Version 1](WRITING-METHOD-V1.md) passed 4 of 8 kinds on the first check and 6 of 8 after one repair ([wave 12](../state/generation/method-v1-wave12-20261223/RESULTS.md), [wave 13](../state/generation/step6-wave13-20261223/RESULTS.md)). What changed is marked **new**.
 
-1. **Take the facts from one real source and check each one.** Open the source, or run the command. Keep its odd details and its gaps. Never fill a gap. Facts a model makes up read AI whatever the brief, the writer or the style of the notes.
+1. **Take the facts from one real source and check each one.** Open the source, or run the command. Keep its odd details and its gaps. Never fill a gap. Facts a model made up have mostly read AI so far, but those texts never had this whole method, so don't blame the facts.
 2. **Brief one fresh writer** (`scripts/wave_brief.py --v1 --kind --real A --real B --form "…"`):
    - who reads it and what for, the numbered facts, the limits, Joel's two corrections, and the sentence on cases;
    - **new:** two real published pieces of the same kind on other subjects, from before 2022;
