@@ -39,7 +39,7 @@
     "D08": "--group-separator=string: string goes there instead of --.",
     "D09": "--no-group-separator: nothing goes there.",
     "D10": "-n, --line-number: each line starts with its number in the input, counted from 1. After the number, matching lines have a colon and context lines have a hyphen.",
-    "D11": "With -o, --only-matching, the context options do nothing and grep gives a warning.",
+    "D11": "With -o, --only-matching, grep prints only the parts that match, so no context lines appear. The separator between groups still does.",
     "D12": "Example: the input is seven lines, a, hit, b, c, d, hit, e. grep -n -C1 hit prints 1-a, 2:hit, 3-b, --, 5-d, 6:hit, 7-e. With --no-group-separator the -- line is gone and the rest is the same."
    },
    "limits": "One text input. Nothing on patterns, several files, binary files or exit status. Don't say each group holds one match."
@@ -87,5 +87,6 @@
    },
    "limits": "Don't say every purchase order needs the e-doc, that damaged goods must be refused, that a claim will be paid, or when the seven days start. Don't explain how to use the software."
   }
- }
+ },
+ "corrected": "D2 fact D11. The manual says context options have no effect with -o and that grep warns. GNU grep 3.11 (tested on 23 December 2026: grep -o -C1 hit) gives no warning and prints the separator. The fact follows the program."
 }
