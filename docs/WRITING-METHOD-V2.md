@@ -19,6 +19,6 @@ On new subjects, first check, with everything above in the brief: **6 of 6** ([w
 
 Six is a small number, and all from kinds already studied. News, troubleshooting, a short life and a letter passed under version 1 and haven't been tried again. Kinds nobody has tried are the next test.
 
-**Known failure:** the page on high hedges, four versions. Other rules pass, so it's that text.
+**Open:** the page on high hedges, four versions. It isn't a known failure of the text: two versions were squeezed by our word limit and neither was repaired ([what went wrong, and the new run](../state/generation/full-facts-hedges-20261223/PLAN.md)).
 
 Record under a version number. A change to any step is a new version, and is tested on subjects that weren't used to find it.
