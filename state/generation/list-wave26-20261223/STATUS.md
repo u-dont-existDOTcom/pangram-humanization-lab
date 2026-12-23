@@ -4,6 +4,8 @@
 
 Done: fourteen writers, one fresh temporary chat each, latest model, "Très élevé", not personalized, briefs' hashes checked in the page against [brief-hashes.txt](brief-hashes.txt). Their raw answers, copied by script and checked by SHA-256: [answers.json](answers.json).
 
+**15:40 UTC:** still signed out. The fourteen texts are checked against all their facts: [FACT-CHECK.md](FACT-CHECK.md). It replaces the first look in step 2; only P3C2 and P3L2 still need that check.
+
 Next:
 1. The two writers left: P3C2 (brief `P3C`) and P3L2 (brief `P3L`). P3C2 was never sent: the page had no message box.
 2. Check every text against all the facts. Seen on a first look, not applied yet and not a full check:
