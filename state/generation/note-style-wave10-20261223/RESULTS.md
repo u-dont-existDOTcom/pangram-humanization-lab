@@ -1,5 +1,7 @@
 # Wave 10 results: it's the invented facts, not how they were noted (23 December 2026)
 
+**Corrected later on 23 December:** point 3 below went too far. The two invented sheets never had version 2's brief, room for their facts or a repair, so they stay open: [list](../full-facts-hedges-20261223/RESULTS.md).
+
 Pangram 4.1, four checks, one each. All texts are model-written: [read them](TEXTS.md). [Plan](PLAN.md), [notes in both styles](targets.json), [readers](readers.json), [results by window](results.json).
 
 | | Plain notes | Packed notes |
