@@ -75,7 +75,7 @@
    "G03": "Each file's changes start with lines that name the file. Each block of changes starts with a line between @@ marks that says at which line it starts and how many lines it covers, before and after.",
    "G04": "Added lines have a + in front, removed lines a -, and the unchanged lines around them a space. There are normally three unchanged lines on each side, fewer near the start or end of the file.",
    "G05": "git diff HEAD compares the working files with the last commit. It gives one result, without saying what is staged. A change that was staged and then undone in the working file doesn't show. In a repository with no commit yet, it ends with an error.",
-   "G06": "-- path limits any of the three comparisons to that file, as in git diff HEAD -- notes.txt. If path is a directory, all the files in it are compared. A path that doesn't exist prints nothing, and there is no error message.",
+   "G06": "-- path limits any of the three comparisons to that file, as in git diff HEAD -- notes.txt. If path is a directory, all the files in it are compared. A path that doesn't exist prints nothing, and there is no error message. CORRECTED before any check: this holds only when neither version has the path; a deleted tracked file still prints its deletion.",
    "G07": "--stat goes with any of the three comparisons. In place of the changed lines it prints one line for each file, with the number of lines added and removed together, so a replaced line counts as two, and a row of + and -. When there are too many changes to fit, the row is scaled down."
   }
  }
