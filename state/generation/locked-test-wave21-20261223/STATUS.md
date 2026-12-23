@@ -18,5 +18,5 @@ Practical notes from wave 20:
 
 | Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
 |---|---|---|---|---|
-| 09:46 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 10:00 | being sent |
-| 09:46 | Subjects B (K6 to K10, two of each), temporary chat | same | 10:00 | being sent |
+| 09:46 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 10:00 | running, sent 09:47 |
+| 09:46 | Subjects B (K6 to K10, two of each), temporary chat | same | 10:00 | running, sent 09:47 |
