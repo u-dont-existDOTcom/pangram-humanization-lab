@@ -14,7 +14,7 @@ G2, `git diff` with its weak stretches rewritten: [about 52% Human](https://www.
 
 1. **The style of the notes doesn't matter.** Real facts pass from plain or packed notes. The two invented sheets fail from both.
 2. **What fails is what the two sheets say.** Same brief, same kind of writer, same length, same reader. Wave 9 showed it isn't the names either.
-3. **Texts from invented fact sheets can't tell us whether the writing method works.** Six texts by five or more writers on these two sheets have read 0%. Texts written on real facts by the same method pass. Practice pieces and test sets need real, checked sources from here on. Earlier failures on made-up news and notices (Old Mill Bridge, Darnham, the council forms) belong with these, not with the method.
+3. **Texts from invented fact sheets can't tell us whether the writing method works.** Six texts on these two sheets, each by another writer, have read 0%. Texts written on real facts by the same method pass. Practice pieces and test sets need real, checked sources from here on. Earlier failures on made-up news and notices (Old Mill Bridge, Darnham, the council forms) belong with these, not with the method.
 
 It doesn't show what in the sheets does it. A made-up sheet can pass: two invented news items did on 21 December. The next wave checks two real sheets on the same two subjects, so that the subject itself is ruled out.
 

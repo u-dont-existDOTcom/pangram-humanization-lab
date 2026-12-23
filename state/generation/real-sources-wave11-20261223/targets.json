@@ -1,0 +1,22 @@
+{
+ "packets": {
+  "G3": {
+   "scope": "git diff, used to look at changes that aren't committed yet.",
+   "reader": "Someone who knows the basic Git commands, has edited files, and wants to see exactly what changed before committing.",
+   "facts": {
+    "A01": "git diff prints, line by line, what has changed in a repository's files and isn't committed yet.",
+    "A02": "Files that git doesn't track yet are left out of everything below. git status lists them, unless they are ignored. git status says which files have changed, not which lines.",
+    "A03": "git diff with nothing after it compares the working files with the index, which holds what has been staged for the next commit. It prints what isn't staged. When everything is staged it prints nothing.",
+    "A04": "A line that was staged and then edited again: git diff prints the staged version as removed and the new one as added.",
+    "A05": "--staged: prints what has been staged, compared with the last commit. If there is no commit yet, it prints everything that is staged. --cached is the same option under another name.",
+    "A06": "git diff HEAD compares the working files with the last commit, so it prints staged and unstaged changes together, without saying which is which. A change that was staged and then undone in the file doesn't show. If there is no commit yet, it ends with an error.",
+    "A07": "-- path, at the end of any of these: only that file, as in git diff --staged -- notes.txt. If path is a directory, the files in it. A deleted file still shows, as removed lines. A path that never existed prints nothing, and there is no error message.",
+    "A08": "--stat: one line for each file in place of the changed lines. It has the number of lines added and removed, counted together, so a replaced line counts as two, and then a row of + and -, scaled down when there are too many.",
+    "A09": "The output for each file starts with a few lines that name it. Each block of changes then starts with a line between @@ marks: at which line it starts and how many lines it covers, unchanged ones included, first before the change and then after.",
+    "A10": "Added lines start with +, removed lines with -, unchanged lines around them with a space. There are three unchanged lines on each side, fewer near the start or end of the file.",
+    "A11": "Example: notes.txt has eight lines, the numbers 1 to 8, and is committed. Line 2 is changed to two and staged. Line 7 is changed to seven and not staged. git diff prints -7 and +seven. git diff --staged prints -2 and +two. git diff HEAD prints both."
+   },
+   "limits": "Nothing on staging, committing, restoring or deleting, on comparing branches, or on merge conflicts. Don't say an empty git diff means everything is committed."
+  }
+ }
+}
