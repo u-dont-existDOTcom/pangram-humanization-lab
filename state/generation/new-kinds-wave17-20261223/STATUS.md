@@ -8,4 +8,4 @@
 Subjects, checked facts and briefs are done for all ten ([targets.json](targets.json), [prompts.json](prompts.json), [sent-hashes.json](sent-hashes.json)).
 Ten drafts written by ten fresh chats, read cold by three more, and repaired from the sources ([texts](TEXTS.md), [drafts and repairs](drafts.json), [readers](readers.json)).
 
-**Approved.** Joel, 23 December 2026, about 07:30 UTC, asked whether these ten texts may be checked: "Yes don't stop the waves don't stop checks on pangram". Ten checks at most, one each, no second tries. Pangram checks used: 0 of 10.
+**Approved.** Joel, 23 December 2026, about 07:30 UTC, asked whether these ten texts may be checked: "Yes don't stop the waves don't stop checks on pangram". Ten checks at most, one each, no second tries. Pangram checks used: 10 of 10. **Finished:** [RESULTS.md](RESULTS.md).
