@@ -1,6 +1,6 @@
 # Wave 7 results: real manuals read Human, and ours can too (23 December 2026)
 
-Pangram 4.1, 11 checks, one per exact text, no repeats. Writers and readers were ten separate fresh ChatGPT temporary chats with memory, plugins and custom instructions off. Claude coordinated, checked the facts and ran Pangram. Everything the chats wrote is model-written. [Plan](PLAN.md), frozen before each stage.
+Pangram 4.1, 11 checks, one per exact text, no repeats. Twelve separate fresh ChatGPT temporary chats did the rest (two chose sources, six wrote, three read, one compared), all with memory, plugins and custom instructions off. Claude coordinated, checked the facts and ran Pangram. Everything the chats wrote is model-written. [Plan](PLAN.md), frozen before each stage.
 
 ## Answers
 
@@ -30,7 +30,7 @@ C4 is the selecting chat's named backup: the Forest Service site refused its fir
 
 Every one of these is a first check of a new text by a new writer. The percentages are 100 minus Pangram's AI likelihood. Texts: [drafts](drafts.json). Readers' findings and the three small repairs: [readers](readers.json), [drafts](drafts.json).
 
-The `uniq` pass is Human throughout, with High and Medium windows and two Low ones. In both kettle texts the last sentence is Low. In `git diff` the entries that give the program an order ("Compare the index with the last commit and print the staged changes") read Human; what reads AI is the text that generalises over the commands, such as "Git accepts this option with any of the three comparisons."
+The `uniq` pass is Human throughout, with High and Medium windows and two Low ones. In both kettle texts the last sentence is Low. In `git diff` the opening and the two entries for staged changes read Human, Low to Medium. The rest reads AI, most of it Low or Medium. The one High window holds the sentences that generalise over the commands, such as "Git accepts -- followed by the path in any of the three comparisons".
 
 ## What not to conclude
 
