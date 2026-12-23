@@ -11,4 +11,5 @@ Where things are: wave 22's [notes](../product-figures-wave22-20261223/STATUS.md
 | Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
 |---|---|---|---|---|
 | 11:41 | Subjects (T1 to T4, S1 to S4 and second choices), temporary chat, tab `seed` | "Très élevé", not personalized | 11:55 | answered by 11:50; T1 and S3 are second choices ([why](targets.json)) |
-| 11:53 | Eight writers, one temporary chat each, three at a time (T1, S1, T2 first) | same | 12:10 | running |
+| 11:53 | Eight writers, one temporary chat each, three at a time (T1, S1, T2 first) | same | 12:10 | all eight back at 11:58; in [drafts](drafts.json) |
+| 11:59 | Two readers (RA, RB), four texts each | same | 12:10 | running |
