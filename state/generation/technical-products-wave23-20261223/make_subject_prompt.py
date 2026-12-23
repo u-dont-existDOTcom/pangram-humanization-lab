@@ -12,7 +12,7 @@ The text: a product description for a real product, from the maker's own publish
 T1 to T4: the maker's page names parts or components of the product and gives at least ten figures (measurements, capacities, ratings and so on).
 S1 to S4: a thing for the home, the office or the garden, and the maker's page gives six figures or fewer.
 
-These subjects are taken, so choose others, of other kinds and from other makers: bicycles, photo printers, binoculars, cameras, kitchen scales, staplers, Bluetooth speakers; Nikon, DNP, Canon, Trek, Specialized, Tanita, Rapesco, Novus, OXO, JBL.
+These subjects are taken, so choose others, of other kinds and from other makers: bicycles, photo printers, binoculars, cameras, kitchen scales, staplers, Bluetooth speakers, vacuum cleaners, kettles, bicycle lights; Nikon, DNP, Canon, Trek, Specialized, Tanita, Rapesco, Novus, OXO, JBL, Shark, Swan, Zefal.
 
 Every page has to open in an ordinary browser without a sign-in, a paywall or a check for humans, and be a web page, not a PDF. The facts have to be on that one page.
 
