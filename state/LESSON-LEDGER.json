@@ -2125,6 +2125,39 @@
       "source_path": "state/generation/manual-fiction-wave6-20261222/MR-RECONCILED-20261223.md",
       "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
       "source_sha256": "aa33851c033698fa299c1949432e02a0251e73f875fde19ab224f84978ca71d4"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "The describe-the-program brief with two real manuals, which took uniq to 100% Human, read 100% Human, High throughout, on the first check of two new commands (cut, grep context lines) and about 67% on a third (xargs).",
+      "id": "L-a0e9438598-01",
+      "promoted_to": [],
+      "reason": "Three hand-picked commands, one text and one writer each. Neither pass shares a seven-word run with its real manual, so copying isn't the likely reason. git diff still stands at about 45%.",
+      "recorded_at_utc": "2026-12-23T01:56:25.552903+00:00",
+      "source_path": "state/generation/manual-transfer-wave8-20261223/RESULTS.md",
+      "source_ref": "622ae58e6d677014667f9a0b6455f94e260554a0",
+      "source_sha256": "a0e9438598c832c73cfd1756573e0d4c41bfd688fb72fc63f23c45359a109703"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "In the xargs reference the sentences that read AI are the ones naming how options act on each other by mechanism; cut and grep give the case and the result for the same kind of rule and read Human.",
+      "id": "L-a0e9438598-02",
+      "promoted_to": [],
+      "reason": "Found after the fact in one text whose options really do cancel each other. The cold reader had quoted a sentence in all five AI windows, but also stopped at places that read Human. Needs a rewrite of only those sentences.",
+      "recorded_at_utc": "2026-12-23T01:56:25.735190+00:00",
+      "source_path": "state/generation/manual-transfer-wave8-20261223/RESULTS.md",
+      "source_ref": "622ae58e6d677014667f9a0b6455f94e260554a0",
+      "source_sha256": "a0e9438598c832c73cfd1756573e0d4c41bfd688fb72fc63f23c45359a109703"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A desk procedure written from a real university policy page, with Joel's two corrections only, read 100% Human on its first check; three manuals about invented objects or workplaces had read 0%.",
+      "id": "L-a0e9438598-03",
+      "promoted_to": [],
+      "reason": "Subjects and writers differ, so it isn't a test of invention itself. The same text with invented names would be.",
+      "recorded_at_utc": "2026-12-23T01:56:25.914178+00:00",
+      "source_path": "state/generation/manual-transfer-wave8-20261223/RESULTS.md",
+      "source_ref": "622ae58e6d677014667f9a0b6455f94e260554a0",
+      "source_sha256": "a0e9438598c832c73cfd1756573e0d4c41bfd688fb72fc63f23c45359a109703"
     }
   ],
   "schema_version": 1
