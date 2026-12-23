@@ -1,0 +1,41 @@
+{
+ "madeAt": "2026-12-23T10:53:27Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "P1": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "The description passed before and the figures are now bare labels; 'In working out how much you can carry, bear in mind' is the only new risk."
+  },
+  "P2": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Plain, with the old complaint about outside devices told as a reason; the 'This increased' and 'As a result' links are the risk."
+  },
+  "P3": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "Failed three times; the battery paragraph and the choice of model are still smooth explanation, and most figures come twice."
+  },
+  "P4": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "Thin facts stretched with invented baking situations, one 'If your recipe' after another."
+  },
+  "P5": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "Thin facts too, each with a helpful use added; hardly any list of figures."
+  },
+  "R1": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Uneven and practical; 'The beauty of this' and 'More impressive still' are stock, and the last sentence is the same kind as the one that read AI."
+  },
+  "R2": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Official answers with their conditions, close to the last version."
+  }
+ }
+}
