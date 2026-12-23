@@ -1,0 +1,106 @@
+{
+ "madeAt": "2026-12-23T10:20:33Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "K1a": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Plain results with the comparison spelled out each time; the repeated 'relative to the weather station' is the risk."
+  },
+  "K1b": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Ordinary methods prose, each choice with its reason; 'was therefore' and 'Instead' are the only stock links."
+  },
+  "K2a": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "The straws are told step by step, but 'had its beginnings in a problem' and 'led to the development of' are stock."
+  },
+  "K2b": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "'His work is not just about' and 'goes beyond the scientific community' say little; the station and the seals are concrete."
+  },
+  "K3a": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Uneven and practical, like wave 20's kettle; 'particularly impressive' and 'particularly disappointing' are the risk."
+  },
+  "K3b": {
+   "chance": 0.65,
+   "call": "Human",
+   "why": "Long, talks to a commuter, faults with what to do about them."
+  },
+  "K4a": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "Every entry is one line stretched into a long sentence, because the source gives no more."
+  },
+  "K4b": {
+   "chance": 0.65,
+   "call": "Human",
+   "why": "Commands, conditions and what goes wrong otherwise, as real notes have."
+  },
+  "K5a": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Long official sentences that carry their reasons; both accounts kept apart."
+  },
+  "K5b": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Same letter form as wave 20's pass, though it says 'responsible' very often."
+  },
+  "K6a": {
+   "chance": 0.7,
+   "call": "Human",
+   "why": "Fixed form, names, motions and amounts."
+  },
+  "K6b": {
+   "chance": 0.65,
+   "call": "Human",
+   "why": "Fixed form; short."
+  },
+  "K7a": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "Thin facts said two or three times over in general words."
+  },
+  "K7b": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "General sentences about what the study was to do; the middle paragraph explains why the topic matters."
+  },
+  "K8a": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Footprints and the pencil are concrete; a question before every answer is the risk."
+  },
+  "K8b": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Many particular insects; even sentences are the risk."
+  },
+  "K9a": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "Each feature with its benefit, the pattern that failed before."
+  },
+  "K9b": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "Parts lists written out as sentences; plainer than the camera."
+  },
+  "K10a": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Official answers with cases and conditions."
+  },
+  "K10b": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Rules in full sentences; repeated 'you must not' is the risk."
+  }
+ }
+}

@@ -4,7 +4,9 @@
 
 **Locked at this commit:** all twenty subjects, checked facts and briefs ([targets](targets.json), [briefs](prompts.json), [hashes](brief-hashes.txt)). From here no subject is swapped and no fact list changed, except a fact found to be wrong, which is recorded.
 
-Next: twenty writers, one brief each. The real pieces are in the laptop's browser (localStorage `wave21real` on chatgpt.com, keys like K1a1 and K1a2). Pangram checks used: 0 of 20.
+Texts, readers, repairs and predictions are in ([texts](web-batch-1.json), [predictions](predictions.json)). Next: twenty Pangram checks, one each, in Chrome. Before sending one, look in the history for a check already made.
+
+Pangram checks used: 0 of 20.
 
 **Training waits for this result.** Joel, 23 December 2026, about 09:29 UTC, asked whether training a model should wait until the locked test is in: "yes". No training work before then; afterwards, put it to him again with the result.
 
@@ -23,4 +25,4 @@ Practical notes from wave 20:
 | 09:51 | Subjects C (new K5a and K7a), temporary chat | same | 10:02 | answered; K7a used. K5a: one page is gone, one is behind a check for humans |
 | 10:00 | Subject D (K5a on ombudsman.ie), temporary chat | same | 10:08 | answered; first choice used |
 | 10:05 | Twenty writers, one temporary chat each, three at a time, K1a first | same | 10:40 | all twenty back at 10:16; in [drafts](drafts.json) |
-| 10:16 | Six readers (RA to RF), three or four texts each as in wave 20 | same | 10:35 | being sent |
+| 10:16 | Six readers (RA to RF), three or four texts each as in wave 20 | same | 10:35 | all six back at 10:19; in [readers](readers.json) |
