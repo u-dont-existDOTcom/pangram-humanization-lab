@@ -1,3 +1,3 @@
 # Wave 24: where it is
 
-**Under way, 23 December 2026, 12:50 UTC, by the RSI watcher.** All eight drafts are in ([drafts.json](drafts.json)); the two cold readers are next. Pangram checks used: 0 of 8.
+**Under way, 23 December 2026, 12:56 UTC, by the RSI watcher.** Texts, readers and predictions are pushed; the eight checks are next, one each, in the web app. Pangram checks used: 0 of 8 (look in the Pangram history before sending any).
