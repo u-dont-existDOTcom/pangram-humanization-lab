@@ -22,4 +22,5 @@ Practical notes from wave 20:
 | 09:41 | Subjects B (K6 to K10, two of each), temporary chat | same | 09:55 | answered in under 8 minutes |
 | 09:51 | Subjects C (new K5a and K7a), temporary chat | same | 10:02 | answered; K7a used. K5a: one page is gone, one is behind a check for humans |
 | 10:00 | Subject D (K5a on ombudsman.ie), temporary chat | same | 10:08 | answered; first choice used |
-| 10:05 | Twenty writers, one temporary chat each, three at a time, K1a first | same | 10:40 | running; answers kept in localStorage `wave21out` on chatgpt.com until pushed |
+| 10:05 | Twenty writers, one temporary chat each, three at a time, K1a first | same | 10:40 | all twenty back at 10:16; in [drafts](drafts.json) |
+| 10:16 | Six readers (RA to RF), three or four texts each as in wave 20 | same | 10:35 | being sent |
