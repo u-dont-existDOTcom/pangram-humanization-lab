@@ -2444,6 +2444,28 @@
       "source_path": "state/generation/version3-wave20-20261223/RESULTS.md",
       "source_ref": "working-tree",
       "source_sha256": "c3d37903cdb0eb6b7018ecfeef3b888e372ee149022f11d2c63e6b006cefe642"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "On twenty subjects fixed in advance, version 3 passed 17 on the first check, with every fact in: both texts in seven of ten kinds, one of two in reviews, product descriptions and FAQs.",
+      "id": "L-bedc85f987-01",
+      "promoted_to": [],
+      "reason": "One writer model and one detector; the true rate could be 62% to 97%, and two texts a kind say little about a kind.",
+      "recorded_at_utc": "2026-12-23T10:26:02.104841+00:00",
+      "source_path": "state/generation/locked-test-wave21-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "bedc85f98755985b187d74f563f67a3373b2b52e4bf6e5ade6c9358bb8894c7c"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A closing list of figures written out as sentences reads AI, even when the description above it reads Human.",
+      "id": "L-bedc85f987-02",
+      "promoted_to": [],
+      "reason": "One bicycle, with wave 20's printer pointing the same way; wave 22 tests figures as a plain list.",
+      "recorded_at_utc": "2026-12-23T10:26:02.148922+00:00",
+      "source_path": "state/generation/locked-test-wave21-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "bedc85f98755985b187d74f563f67a3373b2b52e4bf6e5ade6c9358bb8894c7c"
     }
   ],
   "schema_version": 1

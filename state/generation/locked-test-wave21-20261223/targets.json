@@ -1,0 +1,575 @@
+{
+ "checked": "Each fact checked by the coordinator against the source page's own words, opened in the laptop's browser on 23 Dec 2026, 09:49 to 10:04 UTC. The picks came from four fresh chats; the coordinator corrected the notes and added what the reader would ask and the source answers.",
+ "swaps": "Before the lock: the first K5a (Scottish Public Services Ombudsman) is behind a check for humans and the first K7a (National Lottery Heritage Fund) answers 403, so a third fresh chat was asked for others. Of its two complaints one page is gone and one is behind a check for humans, so a fourth chat was asked for a case on ombudsman.ie, as in wave 20. K7a: the source writes Te Whati Ora once for Te Whatu Ora; the notes use the right spelling. Real pieces changed by the coordinator: K2a's were interviews, so wave 20's two CSIRO profiles are used; K6b's second and both of K7b's are wave 20's, because the chat's repeated one or didn't open.",
+ "packets": {
+  "K1a": {
+   "piece": "the results section of a study",
+   "words": "540 to 700",
+   "scope": "Air temperature in forests, a park, a lawn and a traffic island in the north-east of Seoul, South Korea, over one year.",
+   "reader": "An urban ecologist or planner who wants to know what was measured, with the numbers, before judging it.",
+   "source": "Cooling effect of urban forests on the urban heat island in Seoul, South Korea, PLOS ONE, 21 Jul 2023, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288774",
+   "real_pieces": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0102124",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0102996"
+   ],
+   "form": "A results section has short subheadings and is in the past tense. Tell the reader what they would want to know in the order they would ask it: how much cooler the green spaces were over the year, then by day, then at night, how the kinds of forest compared, and how many hot days and tropical nights each place had.",
+   "limits": "Report what was measured, not why. Don't say what cities should do. No figure or table references. Nothing on health. Say what each difference is measured against.",
+   "facts": {
+    "F01": "Temperature was measured from 1 December 2019 to 30 November 2020 at 17 points: 14 in forest (7 coniferous, 5 broadleaved, 2 mixed), one on a lawn, one in an urban park and one on a traffic island. The differences are against a city weather station in the built-up area.",
+    "F02": "The forests and the park were cooler than the built-up area all year. The forests were 1.3°C cooler in winter and 1.1°C cooler in spring.",
+    "F03": "The lawn cooled about as much as the park in summer. In autumn and winter its difference nearly doubled, and from October to January it was larger than that of the forests and the park.",
+    "F04": "By day the forests were 1.0°C cooler in winter and only 0.3°C cooler in spring. The difference grew fast from May and reached 1.8°C in August.",
+    "F05": "By day the lawn was warmer than the built-up area in spring and autumn. In winter and summer it had no cooling effect.",
+    "F06": "The traffic island's monthly mean was 0.4 to 1.0°C above that of the built-up area in all four seasons.",
+    "F07": "At night the forests were 1.3 to 1.6°C cooler all year. In all the green spaces the night cooling was smallest in August.",
+    "F08": "At night the lawn cooled most of all the green spaces, except in summer. In autumn it was 1.9 to 3.0°C cooler.",
+    "F09": "From late spring (May) until autumn, broadleaved and mixed forests cooled more than coniferous ones. In spring the broadleaved forests had been 0.1°C warmer than the weather station.",
+    "F10": "At night the cooling stayed steady whatever the season. Broadleaved forest cooled most, then mixed, then coniferous.",
+    "F11": "Hot days, with a maximum above 33°C, in summer: lawn 14, traffic island 10, weather station 6, park 4, coniferous forest 2, broadleaved 1, mixed 1. Days with rain were left out.",
+    "F12": "Tropical nights, when the temperature stays above 25°C between 6 p.m. and 9 a.m., were most frequent at the traffic island and the weather station. The lawn, the broadleaved and the mixed forests had the fewest.",
+    "F13": "Temperature fell with distance from the city centre, in every season. The traffic island was on average about 1.7 to 2.2°C warmer than the forests."
+   }
+  },
+  "K1b": {
+   "piece": "the methods section of a study",
+   "words": "500 to 640",
+   "scope": "FROST, a low-cost instrument that measures the spectrum of sunlight at many places at the same moment.",
+   "reader": "An atmospheric scientist or technician who may want to build one or judge how it was tested.",
+   "source": "A new accurate low-cost instrument for fast synchronized spatial measurements of light spectra, Atmospheric Measurement Techniques, 14 Aug 2023, section 2, https://amt.copernicus.org/articles/16/3767/2023/",
+   "real_pieces": [
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197866",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249715"
+   ],
+   "form": "A methods section has short subheadings and is in the past tense, except for what is still true of the instrument. Tell the reader what they would want to know in the order they would ask it: what the instrument is made of, how the light reaches the sensor, how the measurements are timed and stored, how it stands and is powered in the field, and how the diffuser and the angle response were tested.",
+   "limits": "Methods only: give no results of the tests and don't say the instrument is accurate. No figure or table references. The figures in F03 are the maker's.",
+   "facts": {
+    "F01": "The instrument is called FROST (Fast-Response Optical Spectroscopy Time-synchronized instrument). It has a silicon light sensor chipset, a satellite navigation (GNSS) receiver, a light diffuser as its input port and a microcomputer.",
+    "F02": "The sensor is the AMS AS7265x: three chips with six channels each, so 18 channels. Each is 20 nm wide at half its maximum, between 410 and 940 nm.",
+    "F03": "The maker gives a wavelength accuracy within ±10 nm and an operating range of −40 to 85°C. It says that drift of the filters with time and temperature can't be detected, but gives no further figures.",
+    "F04": "The chips' housing lets in light only within 41°. Measuring sunlight on a flat surface needs 180°, so a diffuser is needed.",
+    "F05": "The diffuser is Teflon (PTFE), with a radius of 32 mm, and the sensor sits 3.2 mm below it. PTFE was chosen because it's cheap and so allows more instruments.",
+    "F06": "PTFE lets through a different amount of light when its crystals change at 19°C. An earlier study of three commercial diffusers found changes of 1 to 4%.",
+    "F07": "So the diffusers were tested in a temperature-controlled oven with a glass door. The lamp stood outside, about 1 m from the door, so as not to heat them, and a second sensor beside the lamp was used to correct for changes in its output.",
+    "F08": "The response to the angle of the light was measured outdoors at night, to avoid reflections from walls and ceilings. The lamp and the sensor stood 5 m apart on tripods 1 m high, and the sensor was turned from 0 to 90°. A screen between them shaded the ground.",
+    "F09": "A timing pulse from the GNSS module, accurate to within 100 ns, triggers each measurement, ten times a second. Wires in the field weren't practical, and radio would have cost more and could suffer interference.",
+    "F10": "An Arduino MKR Zero board writes the data, more than 100 MB a day, to a 32 GB memory card. Writing to the card can hold things up by about 200 ms, so the program runs two tasks: the first measures, and the second writes the stored data once a second.",
+    "F11": "The instrument stands on a camera tripod, which makes it easy to level. In wind above 6 m/s the tripod should be fixed with tent pegs.",
+    "F12": "It uses 0.5 W. A 6 Ah battery lasts 40 hours without sun, less in the cold. With a 4.2 W solar panel it can run without a break in the Dutch climate from April to September."
+   }
+  },
+  "K2a": {
+   "piece": "a short profile of an inventor for the website of the agency she works for",
+   "words": "540 to 700",
+   "scope": "Jackie Quinn, environmental engineer at NASA's Kennedy Space Center, as of August 2024.",
+   "reader": "A member of the public who wants to know what she invented and what it's good for.",
+   "source": "Meet the Inventor: Jackie Quinn, NASA Technology Transfer Program, 12 Aug 2024, https://technology.nasa.gov/blog-MEET-THE-INVENTOR-Jackie-Quinn",
+   "real_pieces": [
+    "https://www.csiro.au/en/news/all/articles/2021/august/janet-reid",
+    "https://www.csiro.au/en/news/all/articles/2021/july/claudia-vickers-synthetic-biology"
+   ],
+   "form": "A profile of this kind is told in the third person in short paragraphs. Tell the reader what they would want to know in the order they would ask it: who she is, how the idea with the straws came about and what became of it, what else she has developed to clean the ground, and what she was working on for the Moon.",
+   "limits": "Give no quotations. Nothing on her private life. The Moon flight in F12 was a plan in August 2024; don't say whether it happened. Don't say she did the work alone or that the methods remove everything.",
+   "facts": {
+    "F01": "She is an environmental engineer at Kennedy Space Center in Florida.",
+    "F02": "She holds 12 patents, licensed by organisations around the world, and entered the National Inventors Hall of Fame in 2018.",
+    "F03": "PCBs were in the paint on the outside of many Kennedy buildings in the 1950s. They were added to some industrial paints, adhesives and caulking because they made them resist fire. They are now known to be dangerous to people.",
+    "F04": "She read that plastics washed up on shores were full of PCBs, and thought plastic might help to clean them up.",
+    "F05": "She took drinking straws from the cafeteria, sealed one end, filled them part way with ethanol and put them in water with PCBs in it.",
+    "F06": "By the next morning PCBs had gone through the wall of the straw into the ethanol.",
+    "F07": "That became SPEARS (Sorbent Polymer Extraction and Remediation System), which draws PCBs out of the sediment under water. Anyone can license it.",
+    "F08": "Another technology, AMTS (activated metal treatment system), is a paste with ethanol and magnesium. It takes PCBs out of paint, caulking and adhesives and breaks them down, within about four hours, to biphenyl, which is harmless.",
+    "F09": "During the Apollo programme thousands of gallons of chlorinated solvents, used to clean rocket engine parts, soaked into the ground at Kennedy. For these there is EZVI (emulsified zero-valent iron): bubbles of an edible oil filled with water and iron. The solvent is drawn into the oil, and the reaction inside breaks it down.",
+    "F10": "The success she's among the most proud of is a train derailment site in Livingston, Louisiana. After 14 years of failed attempts, EZVI greatly reduced the chemicals in the groundwater in a few months. The patent has expired, so anyone may use the method.",
+    "F11": "In August 2024 she was project manager for MSOLO, a commercial mass spectrometer being made tough enough for spaceflight, and for the TRIDENT lunar drill.",
+    "F12": "The drill was to bring up lunar soil in pieces of about 10 cm from as deep as one metre, and MSOLO was to look in it for water and other substances that turn easily to gas. Four units had been built for flight; one was due to fly to the Moon's south pole in late 2024.",
+    "F13": "She was asked to work on lunar drilling almost twenty years earlier because she knew shallow drilling on Earth so well."
+   }
+  },
+  "K2b": {
+   "piece": "a short profile of a scientist for the website of the institute he works for",
+   "words": "480 to 620",
+   "scope": "Dr Michael Grose, climate researcher at CSIRO, Australia's national science agency, as of August 2023.",
+   "reader": "A member of the public who wants to know what a climate researcher does and how he got there.",
+   "source": "Passion for climate science turned career: meet Michael Grose, CSIRO, 15 Aug 2023, https://www.csiro.au/en/news/All/Articles/2023/August/meet-michael-grose",
+   "real_pieces": [
+    "https://www.csiro.au/en/news/all/articles/2020/november/marzi-barghamadi",
+    "https://www.csiro.au/en/news/All/Articles/2020/October/dr-justin-perry"
+   ],
+   "form": "A profile of this kind is told in the third person in short paragraphs. Tell the reader what they would want to know in the order they would ask it: who he is and what his job is, what the work is for, how he came to it, where it has taken him, and where he works now.",
+   "limits": "Give no quotations. Nothing on his private life. No climate figures. Don't say which chapter of the report, or that he wrote it alone.",
+   "facts": {
+    "F01": "He is a Senior Research Scientist in CSIRO's Regional Projections Team, in its Environment Business Unit.",
+    "F02": "He joined CSIRO in 2012.",
+    "F03": "He studies the climate and how it changes, and makes projections for the future.",
+    "F04": "The work is meant to help the world avoid the worst of climate change, and to help people adapt to risks such as more heat waves, floods, bushfires and high sea-level events.",
+    "F05": "He was interested in science from his school days, though he didn't get top marks in every subject.",
+    "F06": "He took an honours degree at the University of Tasmania, and went south to Antarctica to research sea ice, which meant a voyage on the Southern Ocean.",
+    "F07": "For his PhD he went to the Kennaook/Cape Grim Baseline Air Pollution Station in north-west Tasmania. Scientists there collect some of the world's cleanest air, to learn what drives climate change. It blows in across the Southern Ocean, untouched by local pollution.",
+    "F08": "He has worked in the Western Pacific, in Samoa, the Solomon Islands and Timor-Leste among other places.",
+    "F09": "He was a lead author on a chapter of the Sixth Assessment Report of the Intergovernmental Panel on Climate Change, which world leaders use when they make policy.",
+    "F10": "For the report he worked with people in several countries and continents, often on video calls late at night.",
+    "F11": "He works at CSIRO's Battery Point site in Hobart, where researchers study oceanography, fisheries and climate.",
+    "F12": "The site looks over the River Derwent. Staff can see visiting dolphins and seals, and the research ship RV Investigator when it's in port."
+   }
+  },
+  "K3a": {
+   "piece": "a short review of a product for a consumer page, reporting what one reviewer found",
+   "words": "660 to 860",
+   "scope": "The JBL Clip 5, a small Bluetooth speaker with a clip, as reviewed by TechRadar.",
+   "reader": "Someone who wants a small speaker for the bathroom, the beach or a rucksack and wonders whether this one is worth the money.",
+   "source": "JBL Clip 5 review, TechRadar, 14 Aug 2024, https://www.techradar.com/audio/wireless-bluetooth-speakers/jbl-clip-5-review",
+   "real_pieces": [
+    "https://www.techradar.com/reviews/jbl-flip-5",
+    "https://www.techradar.com/reviews/ultimate-ears-wonderboom-2"
+   ],
+   "form": "Tell the reader what they would want to know in the order they would ask it: what it is and what it costs, what it's like to carry and place, how it sounds, how long the battery lasts, what the app does, and what they could buy instead.",
+   "limits": "Every finding is the TechRadar reviewer's; say so early and don't write as if you had used the speaker. The prices are list prices in 2024. Don't say how long it lasts over the years. Don't give a number of presets.",
+   "facts": {
+    "F01": "TechRadar's reviewer used it over several months, for many kinds of music and for podcasts. The review is from August 2024.",
+    "F02": "It came out in June 2024 at $79.95, £59.99 or AU$89.95 (list prices), and is sold in the US, the UK and Australia.",
+    "F03": "It measures 86 × 134.5 × 46 mm and weighs 285 g, which felt a little heavy for its size.",
+    "F04": "On top is a large plastic carabiner that's easy to open. The reviewer hung the speaker from door handles, a bathroom mirror and shelves.",
+    "F05": "It can't stand on its base, which is curved. You can hang it or lay it on its back, and it sounds best when it faces you.",
+    "F06": "It's rated IP67 against water and dust. TechRadar dunked it in a test tank and it went on working, and steam in the bathroom did it no harm.",
+    "F07": "JBL gives up to 12 hours of battery. In TechRadar's test, playing without a stop at 50% volume, it lasted just under eleven and a half.",
+    "F08": "At 50% volume it's already very loud.",
+    "F09": "The bass is deep for the size, and the detail isn't lost. The low bass in Angel by Massive Attack came through well, and with the speaker lying down the reviewer could feel the bass in the surface under it.",
+    "F10": "The weak point is the treble at higher volume. In Black Eye by Allie X the voice was strained at 75% and in proportion again at 50%. Other tracks turned tinny at about 75% too.",
+    "F11": "So the reviewer wouldn't use it in place of a party speaker.",
+    "F12": "JBL's app has ready-made sound settings: Signature, Chill, Energetic and Vocal. Energetic didn't cure the sharp voices, and Vocal made everything sound distorted, as if recorded under water.",
+    "F13": "You can also make your own setting, which could cure the treble. That takes time if you often change the kind of music you play.",
+    "F14": "With Auracast it can play together with other JBL speakers. The reviewer joined it to an Xtreme 4 and a Go 4 without trouble.",
+    "F15": "The smaller JBL Go 4 costs $49.95 or £39.99. The reviewer thought the Clip 5 worth the difference for its deeper bass and its volume.",
+    "F16": "TechRadar's scores out of 5: features 4, sound 4.5, design 4, value 5.",
+    "F17": "Two others it names: the Tribit XSound Plus 2 ($69.99 or £63), with 24 hours of battery by the maker's figure but a weight of 798 g; and the Ultimate Ears Wonderboom 3 ($99.99 or £89.99), with 14 hours by the maker's figure and sound in all directions."
+   }
+  },
+  "K3b": {
+   "piece": "a short review of a product for a consumer page, reporting what one reviewer found",
+   "words": "700 to 900",
+   "scope": "The Zefal Supervision F1500, a rechargeable front light for a bicycle, as reviewed by road.cc.",
+   "reader": "Someone in the UK who rides to work in the dark and is wondering whether a £125 light is worth it.",
+   "source": "Zefal Supervision F1500 Front Light, road.cc, 30 Dec 2024, https://road.cc/content/review/zefal-supervision-f1500-front-light-311715",
+   "real_pieces": [
+    "https://road.cc/content/review/ravemen-lr800p-front-light-281739",
+    "https://road.cc/content/review/cateye-ampp-500-front-light-288715"
+   ],
+   "form": "Tell the reader what they would want to know in the order they would ask it: what it is and what it costs, how it goes on the bike and works, how well you see with it, how long it lasts and takes to charge, what's annoying, and what they could buy instead.",
+   "limits": "Every finding is the road.cc reviewer's; say so early and don't write as if you had used the light. The lumens are Zefal's figures and weren't measured. The prices are from December 2024. Don't say it can go under water.",
+   "facts": {
+    "F01": "road.cc's reviewer used it on dark early commutes and in all sorts of British winter weather. The review is from December 2024.",
+    "F02": "It costs £124.99. The reviewer gave it 7 out of 10.",
+    "F03": "It weighed 238 g on road.cc's scales; Zefal says 232 g. It's bulkier and heavier than some.",
+    "F04": "It goes on top of the handlebar with the mount in the box, or under a GoPro mount with the adaptor in the box. Either way it comes off quickly.",
+    "F05": "To switch it on you hold the button for three seconds, which the reviewer found a little annoying when in a hurry. After that a tap changes the steady setting and a double tap makes it flash.",
+    "F06": "A wired remote button also comes with it. The reviewer found it a bit unnecessary.",
+    "F07": "The steady settings are 100, 800 and 1,500 lumens. Zefal gives 19 hours, 3 hours 15 minutes and 1 hour 40 minutes for them.",
+    "F08": "The two flashing settings are 500 and 200 lumens. Zefal gives 18 and 65 hours.",
+    "F09": "800 lumens was enough for the reviewer's commutes. He used 1,500 only downhill or on very twisty lanes, and never wished for more.",
+    "F10": "The beam is wide without losing detail. It isn't as crisp as some, but good enough to pick out potholes.",
+    "F11": "When 20% of the battery is left, the light drops to 100 lumens by itself. At 800 lumens the reviewer got just over three hours, and then about two more at 100: enough to get home, not to ride all night.",
+    "F12": "A couple of times he left it on 1,500 by mistake, and it ran out sooner than he expected.",
+    "F13": "On bumpy roads its weight turned his Garmin mount slightly. Tightening the mount cured that.",
+    "F14": "Mounted low, the lens catches road spray and has to be kept clean. That goes for any light mounted low.",
+    "F15": "It's rated IPX6 against water, and the winter weather did it no harm.",
+    "F16": "A full charge by USB-C took about two and a half hours; Zefal says two. The cable isn't supplied. While it charges, only the 100-lumen setting works.",
+    "F17": "Five blue lights show the battery in steps of 20%, but only while the light is on.",
+    "F18": "Others the reviewer names: the Magicshine EVO 1300 at £79.99, with a couple of hundred lumens less and slightly shorter times; Lezyne's 1800+ at £150, a little brighter but also big and heavy; and the Gaciron Raptor-3000, 3,000 lumens for under £100, though it had its niggles."
+   }
+  },
+  "K4a": {
+   "piece": "release notes for a new version of a program",
+   "words": "460 to 620",
+   "scope": "curl 8.10.1, a command-line tool and library (libcurl) for transferring data. Released 18 September 2024.",
+   "reader": "Developers and people who package curl, who want to know which fixes concern them.",
+   "source": "Changes in 8.10.1, the curl project, 18 Sep 2024, https://curl.se/ch/8.10.1.html",
+   "real_pieces": [
+    "https://www.firefox.com/en-US/firefox/89.0/releasenotes/",
+    "https://www.thunderbird.net/en-US/thunderbird/78.0/releasenotes/"
+   ],
+   "form": "Release notes are grouped under short headings, with one change to an entry. An entry says what the program does now and, where there is one, the setting that changes it. Put transfers and the command-line tool first, then the library, then building it, then documentation and tests.",
+   "limits": "These are selected fixes; don't say the list is complete. The source gives one line for each and no reasons: don't guess what went wrong before or who was affected, and don't point out that it doesn't say. Don't praise the release.",
+   "facts": {
+    "F01": "The release follows 8.10.0 and has bug fixes only, 24 of them.",
+    "F02": "HTTP/2: when data is uploaded from standard input, the end of the stream is now passed on correctly.",
+    "F03": "HTTP: the check for the maximum file size no longer counts response bodies that curl ignores.",
+    "F04": "QUIC: when connecting, curl keeps on trying if the server is draining.",
+    "F05": "FTP: an earlier change, commit eeb7c128, is partly undone.",
+    "F06": "Command-line tool: when the URL has no file name in it, the name \"curl_response\" is used.",
+    "F07": "Library: connection information is stored when the connection is really done.",
+    "F08": "Library: curl_multi_assign checks that the multi handle is valid.",
+    "F09": "Library: AF_INET6 is no longer used in builds without IPv6 support.",
+    "F10": "rustls: updated for rustls-ffi 0.14.0, strong random data is supported, and a minor logic bug in the choice of default ciphers is fixed.",
+    "F11": "Autotools: the build rule for --with-ca-embed is fixed.",
+    "F12": "CMake: CURL_USE_OPENSSL and USE_OPENSSL_QUIC are always set in step with each other.",
+    "F13": "CMake: MSH3 now appears in the feature list.",
+    "F14": "Documentation: the CURLINFO_LOCAL_* options work for QUIC as well as TCP, and the page on CURLMOPT_TIMERFUNCTION stresses that only a single timer should run.",
+    "F15": "Tests: the test runner accepts quictls as compatible with OpenSSL."
+   }
+  },
+  "K4b": {
+   "piece": "release notes for a new version of a program",
+   "words": "540 to 700",
+   "scope": "PostgreSQL 16.3, a database server. Released 9 May 2024.",
+   "reader": "People who run PostgreSQL 16 and want to know what changed since 16.2 and what they have to do about it.",
+   "source": "Release 16.3, PostgreSQL Global Development Group, 9 May 2024, https://www.postgresql.org/docs/release/16.3/",
+   "real_pieces": [
+    "https://www.gimp.org/news/2020/10/07/gimp-2-10-22-released/",
+    "https://www.ruby-lang.org/en/news/2020/12/25/ruby-3-0-0-released/"
+   ],
+   "form": "Release notes are grouped under short headings, with one change to an entry. An entry says what the program does now and, where there is one, the setting that changes it. Put upgrading and the security fix first, then queries, then changing tables and databases, then maintenance.",
+   "limits": "These are selected changes; don't say the list is complete. Don't say that installing the new version is enough to close the hole in an existing cluster. Give no figures for speed. Don't praise the release.",
+   "facts": {
+    "F01": "Those already on 16.x don't need to dump and restore. Those coming from a version before 16.2 should read the notes for 16.2 too.",
+    "F02": "Security, CVE-2024-4317: through the system views pg_stats_ext and pg_stats_ext_exprs, logged-in database users could see data they shouldn't. Each row is now visible only to the owner of the table.",
+    "F03": "By itself the new version corrects this only in clusters created from now on. In an existing cluster, run the script fix-CVE-2024-4317.sql as superuser in every database. It's in the share directory of the installation.",
+    "F04": "The databases template0 and template1 have to be included, or databases created later will have the hole too. template0 must be made to accept connections for this: ALTER DATABASE template0 WITH ALLOW_CONNECTIONS true; and afterwards the same with false.",
+    "F05": "It does no harm to run the script more than once. An error probably means it's the script for another major version.",
+    "F06": "MERGE with DO NOTHING now needs SELECT permission on the target table.",
+    "F07": "MERGE now gives an error if a target row joins to more than one source row. Before, this could go unnoticed when another update was going on at the same time.",
+    "F08": "In a table partitioned on a boolean column, a query with IS NOT could skip the partition that holds NULLs and give wrong answers. Fixed.",
+    "F09": "date_bin() gave a wrong result when the timestamp was before the origin and the difference was an exact multiple of the stride. Fixed. It also detects some cases of integer overflow.",
+    "F10": "ALTER FOREIGN TABLE SET SCHEMA now moves the sequences the table owns into the new schema too, as it already did for regular tables.",
+    "F11": "CREATE DATABASE accepts the strategy keywords in upper or lower case.",
+    "F12": "VACUUM in VERBOSE mode now counts the buffers used by parallel workers.",
+    "F13": "Certain operations were slow in installations with many thousands of roles. A hash table replaces the search that caused it.",
+    "F14": "pg_basebackup, pg_checksums and pg_rewind skip files called .DS_Store, which the Finder on macOS may create."
+   }
+  },
+  "K5a": {
+   "piece": "a government department's letter in reply to a complaint",
+   "words": "440 to 600",
+   "scope": "A social welfare department's reply to a woman who was asked, when she reached her State pension, to pay back an old overpayment of €13,000.",
+   "reader": "The woman, who wants to know whether she still has to pay, and why she was asked after so many years.",
+   "source": "Legacy debt: Case 1, in Fair Recovery, Office of the Ombudsman, Ireland, 1 Jul 2019, updated 23 Sep 2024, https://ombudsman.ie/en/publication/c7755-fair-recovery/",
+   "real_pieces": [
+    "https://uksa.statisticsauthority.gov.uk/correspondence/sir-david-norgrove-response-to-stephen-timms-mp/",
+    "https://uksa.statisticsauthority.gov.uk/correspondence/income-tax-reconciliations-for-scotland/"
+   ],
+   "form": "A reply to a complaint is a letter: it speaks to the people who complained and answers their points. Tell the reader what she would want to know in the order she would ask it: do I still have to pay, what happened to the weekly deductions, where did the debt come from, and why did you wait so long.",
+   "limits": "This is an exercise: write to \"Dear Madam\", sign it \"The department\", and use no names or reference numbers. She and the department don't agree on whether she was told in 2001: give both accounts and don't settle it. Don't say that the overpayment was wrong, how it came about, or that money already taken is given back. Don't add an apology or give reasons for the delay, or point out that none is given.",
+   "facts": {
+    "F01": "The department has agreed to write off what remained of the overpayment, €11,000.",
+    "F02": "In 2013 it wrote to her to recover an overpayment of €13,000 that went back to 2001.",
+    "F03": "It was taking €29 a week from her pension.",
+    "F04": "She said that she couldn't afford to repay that much each week.",
+    "F05": "She said that she hadn't known of the overpayment, and that the department hadn't told her of it until she became entitled to a State pension.",
+    "F06": "The department's account: it contacted her in 2001.",
+    "F07": "She appealed against the decision then, and the appeal was unsuccessful.",
+    "F08": "The department's account: it then wrote to her again and told her that the debt would be recovered from any social welfare payments she was awarded in future.",
+    "F09": "At that time it had no legal powers to recover the overpayment from her earnings.",
+    "F10": "She complained to the Ombudsman. After the Ombudsman stepped in, the department reduced the deduction to €10 a week.",
+    "F11": "Later it suspended the recovery altogether, and after discussions with the Ombudsman it agreed to the write-off.",
+    "F12": "The Ombudsman was satisfied that this was reasonable in light of the delay in recovering the overpayment."
+   }
+  },
+  "K5b": {
+   "piece": "a public transport authority's letter in reply to a complaint",
+   "words": "420 to 560",
+   "scope": "A transport authority's reply to a resident whose garage was damaged by water from the land behind his property, after the authority and the council had each said the other was responsible.",
+   "reader": "The resident, who wants to know who is responsible, what he'll get, and why it took so long.",
+   "source": "Case study: Who is responsible?, in Good practice guide: Complaint handling for Victorian public sector organisations, Victorian Ombudsman, 7 Apr 2025, https://www.ombudsman.vic.gov.au/learn-from-us/practice-guides/guide-complaint-handling-public-sector/",
+   "real_pieces": [
+    "https://uksa.statisticsauthority.gov.uk/correspondence/matt-hancock-response-to-sir-david-norgrove/",
+    "https://uksa.statisticsauthority.gov.uk/correspondence/response-from-sir-david-norgrove-to-bridget-phillipson-mp-poverty-statistics/"
+   ],
+   "form": "A reply to a complaint is a letter: it speaks to the people who complained and answers their points. Tell the reader what he would want to know in the order he would ask it: is it your responsibility, what will you do, how was that found out, and why was I sent back and forth.",
+   "limits": "This is an exercise: write to \"Dear resident\", sign it \"The transport authority\", and use no names, dates, amounts or reference numbers. Don't say what the surveyor found to be the physical cause. Don't promise a date or a particular repair, and don't say the matter is closed.",
+   "facts": {
+    "F01": "The authority accepts that this is its responsibility.",
+    "F02": "It is paying compensation for the damage to the garage.",
+    "F03": "It commits itself to maintaining the reserve.",
+    "F04": "The complaint: water wasn't draining from the reserve behind the resident's property, and this damaged his garage.",
+    "F05": "He first complained to his local council. The council said that the authority owned the land and so was responsible.",
+    "F06": "The authority said that it was the council.",
+    "F07": "The Ombudsman made enquiries and met the council and the authority.",
+    "F08": "They agreed to engage an independent surveyor to establish the cause of the damage, because the cause would show who had to put it right.",
+    "F09": "The survey confirmed that it was the authority's responsibility.",
+    "F10": "The Ombudsman's view: the council and the authority should have agreed on how to handle the complaint, and not simply passed it to each other.",
+    "F11": "If they had worked together, it could have been dealt with faster and without going to the Ombudsman."
+   }
+  },
+  "K6a": {
+   "piece": "the minutes of two items of a city council meeting",
+   "words": "500 to 660",
+   "scope": "Items 6.1 and 6.2, the budgets for 2021, of the regular meeting of the council of St. Catharines, Ontario, Canada, 14 December 2020.",
+   "reader": "Councillors, staff and residents who need a record of what was decided and who has to do what.",
+   "source": "Regular Council, 14 Dec 2020, Minutes, City of St. Catharines, https://stcatharines.civicweb.net/document/82726/",
+   "real_pieces": [
+    "https://stcatharines.civicweb.net/document/78631/",
+    "https://stcatharines.civicweb.net/document/82318/"
+   ],
+   "form": "Minutes keep the item numbers, are in the past tense, record what was decided, and give each action with the person who has it. Start with the meeting and who was there, then the public meeting, then the two items in order.",
+   "limits": "No opinions and no reasons for how anyone voted. Don't give budget totals. Don't say that any washroom was approved.",
+   "facts": {
+    "F01": "Regular council meeting, Monday 14 December 2020. Mayor Walter Sendzik called it to order at 6:01 p.m. It was held electronically.",
+    "F02": "Present: Mayor Sendzik and councillors Dodge, Garcia, Harris, Kushner, Littleton, Miller, Phillips, Porter, Siscoe, Sorrento and Williamson.",
+    "F03": "Council held a public meeting on the 2021 capital budget and the proposed 2021 operating budget together; each was discussed and voted on separately. Staff made a presentation, and Councillor Siscoe, chair of the Budget Standing Committee, concluded it.",
+    "F04": "No members of the public had registered to speak. The public meeting was closed: moved by Phillips, seconded by Miller, carried.",
+    "F05": "Item 6.1, moved by Siscoe, seconded by Littleton: that council approve the 2021 capital budget and the four-year forecast in Appendix 1, Tab 2, Schedules A to V.",
+    "F06": "The same motion, as a temporary measure for the 2021 capital budget: a 6% contribution to capital out of revenue, not the 10% in the city's Debt Management Strategy, to relieve the 2021 operating budget.",
+    "F07": "The same motion: staff to report back before the end of the second quarter of 2021 with an update to the Debt Management Strategy; the City Solicitor to prepare the borrowing by-laws.",
+    "F08": "Amendment, moved by Garcia: use the $500,000 for one self-cleaning, all-season, accessible washroom downtown (Project P21-53, Schedule M) to build two permanent single-unit, all-season, accessible washrooms downtown.",
+    "F09": "Phillips moved to refer the amendment to staff. The $500,000 stays in the 2021 capital budget, and before the project begins staff report back by the end of the first quarter with a comparison of the two models. Carried by show of hands.",
+    "F10": "At Garcia's request the four-year forecast was voted on separately. Carried by show of hands.",
+    "F11": "The rest of the motion was carried with 12 in favour, the mayor among them, and none against.",
+    "F12": "Item 6.2, moved by Siscoe, seconded by Littleton: that council approve the proposed 2021 operating budget as presented, and that the 2021 tax levy include 1.5% for infrastructure.",
+    "F13": "The same motion: the ethno-cultural transitional grant program to be funded again in 2021, with $38,785 from the Civic Project Fund Reserve; the City Solicitor to prepare the by-laws.",
+    "F14": "Carried with 12 in favour, the mayor among them, and none against."
+   }
+  },
+  "K6b": {
+   "piece": "the minutes of two items of a planning committee meeting",
+   "words": "340 to 460",
+   "scope": "Items 52 and 53 of the meeting of City of York Council's Planning Committee B, 30 January 2025.",
+   "reader": "Councillors and residents who need a record of who took part and what interests were declared.",
+   "source": "Planning Committee B, Thursday 30 January 2025, minutes, City of York Council, https://democracy.york.gov.uk/ieListDocuments.aspx?CId=1028&MId=14702&Ver=4",
+   "real_pieces": [
+    "https://stcatharines.civicweb.net/document/80460/",
+    "https://heckington.parish.lincolnshire.gov.uk/council-business/2019-parish-council-minutes-meetings/3"
+   ],
+   "form": "Minutes keep the item numbers, are in the past tense, record what was decided, and give each action with the person who has it. Start with the meeting and who was there, then the two items in order.",
+   "limits": "Give no reasons for anyone's absence, and don't say what the interest was or how the councillors know the speaker, or point out that this isn't said. Don't say that the four councillors in F11 withdrew. No opinions.",
+   "facts": {
+    "F01": "The meeting was held on Thursday 30 January 2025 at 4.30 pm at West Offices, Station Rise, York.",
+    "F02": "Item 52, apologies for absence, 4.31 pm. Cllr B Burton, the chair, sent apologies; Cllr Whitcroft was the substitute.",
+    "F03": "Cllr Fenton sent apologies; Cllr Waudby was the substitute.",
+    "F04": "In Cllr Burton's absence the vice-chair, Cllr Cullwick, took the chair.",
+    "F05": "Cllr Vassie proposed Cllr Melly as vice-chair for the duration of the meeting, and Cllr Nelson seconded it.",
+    "F06": "The committee agreed, and Cllr Melly acted as vice-chair for that meeting.",
+    "F07": "Item 53, declarations of interest, 4.34 pm. Members were asked to declare any disclosable pecuniary or other registrable interest in the business on the agenda, if they hadn't already done so in the Register of Interests.",
+    "F08": "Cllr Whitcroft said he had an interest in agenda item 5a, Land to the Rear of 128 Fulford Road.",
+    "F09": "He therefore left the meeting at the start of that item and took no part in the debate or the decision.",
+    "F10": "In the interests of transparency, Cllrs Waudby, Orrell, Cullwick and Vassie said that they knew Nick Love.",
+    "F11": "Nick Love was one of the public speakers for agenda item 5b, The Jubilee, Balfour Street."
+   }
+  },
+  "K7a": {
+   "piece": "a summary of a funded grant for a funding bulletin",
+   "words": "400 to 540",
+   "scope": "A New Zealand health research grant to give rural communities, Māori above all, a say in how telehealth services are designed, 2023.",
+   "reader": "Someone who works in rural health and wants to know what was paid for and what it was meant to do.",
+   "source": "Voice of rural communities for equitable telehealth models of care, Health Research Council of New Zealand, 2023, https://hrc.govt.nz/resources/research-repository/voice-rural-communities-equitable-telehealth-models-care",
+   "real_pieces": [
+    "https://jrsbiodiversity.org/grants/dit-2018/",
+    "https://jrsbiodiversity.org/grants/coeb-ur-planning-2018/"
+   ],
+   "form": "A grant summary is a few paragraphs of running text. Tell the reader what they would want to know in the order they would ask it: what the project was for, who it was to work with and how, what the findings were to be used for, who ran it, and the money and how long.",
+   "limits": "The source gives the plan, not what came of it. Say what was planned as planned, and don't say whether it happened. Don't say how many workshops there were or that new services exist. No praise.",
+   "facts": {
+    "F01": "The project is called Voice of rural communities for equitable telehealth models of care.",
+    "F02": "Its aim is to give rural communities in New Zealand, especially Māori, a voice in how telehealth services for them are designed and put into practice.",
+    "F03": "The services meant are both health services and disability services.",
+    "F04": "The reason given: telehealth that is well designed to match what a community needs improves access to healthcare and advances Māori health.",
+    "F05": "The work builds on an existing relationship between the lead of the project and three organisations, and is meant to strengthen it: Te Whatu Ora Hauora a Toi Bay of Plenty, Te Whatu Ora Te Pae Hauora o Ruahine o Tararua and Te Whatu Ora Southern.",
+    "F06": "Together they were to run a series of workshops with their rural communities, in which the communities help to design rural telehealth and plan its introduction.",
+    "F07": "The findings were to give rural Māori communities and health providers the chance to work out strategies and projects together.",
+    "F08": "Those were to make telehealth a way of giving care that meets the specific needs of Māori.",
+    "F09": "The researcher is Dr Inga Hunter, and the host is Massey University.",
+    "F10": "The approved budget is $30,000, over 25 months. The grant is from 2023.",
+    "F11": "It's a Health Delivery Research Activation Grant from the Health Research Council of New Zealand."
+   }
+  },
+  "K7b": {
+   "piece": "a summary of a funded grant for a funding bulletin",
+   "words": "480 to 620",
+   "scope": "FoodLoss, a European Union grant for research on how much grain was lost in the past, 2019 to 2021.",
+   "reader": "Someone who isn't a historian and wants to know what the EU paid for and what the study was meant to find out.",
+   "source": "Food Loss in History. Insights into the food produced but never consumed, CORDIS, European Commission, last updated 8 Sep 2022, https://cordis.europa.eu/project/id/797802",
+   "real_pieces": [
+    "https://www.imls.gov/grants/awarded/re-246407-ols-20",
+    "https://www.imls.gov/grants/awarded/lg-246285-ols-20"
+   ],
+   "form": "A grant summary is a few paragraphs of running text. Tell the reader what they would want to know in the order they would ask it: what the project was to study, what food loss means, where and how it was to look, what use that could be today, who ran it, and the money and dates.",
+   "limits": "The source gives the plan, not what came of it. Say what was planned as planned, and don't say whether it happened. Don't give amounts of grain lost or name archives. No praise.",
+   "facts": {
+    "F01": "The project was called FoodLoss. It was to study why food was lost in the past, how much, and in what ways.",
+    "F02": "Food loss is food that becomes inedible during production, after harvest or in processing. Food waste happens at the end of the food chain and is much more widely debated.",
+    "F03": "It was to concentrate on northern Italy, and to compare with the rest of Europe where that was possible.",
+    "F04": "Its subject was grain in pre-industrial Europe: how much was lost, what the losses were like and what they led to. It was to use well-documented cases.",
+    "F05": "The sources were to be accounting records and the scientific writing of the time, for losses in storage and processing.",
+    "F06": "It was to bring new data on how cereals were kept without chemicals, as a contribution to today's debate on food wastage.",
+    "F07": "Food waste is commonly treated as a matter of culture, and food loss as a merely technical one, so scholars in the humanities and social sciences have mostly left it alone.",
+    "F08": "The project was to show how far scientific knowledge, beliefs and local policy played a part in food loss.",
+    "F09": "The reason given for looking back: food loss is still a problem even in places with good facilities and advanced technology, and historical knowledge can help in planning future supply chains.",
+    "F10": "It was coordinated by the University of Milano-Bicocca in Italy.",
+    "F11": "The EU paid the whole cost, €180,277.20.",
+    "F12": "The money came from Horizon 2020, from the Marie Skłodowska-Curie Actions, as an individual fellowship.",
+    "F13": "The agreement was signed on 1 March 2018. The project ran from 1 January 2019 to 4 July 2021 and is closed. Its number is 797802."
+   }
+  },
+  "K8a": {
+   "piece": "a short lesson for children of about nine",
+   "words": "440 to 580",
+   "scope": "What tides are.",
+   "reader": "A child of about nine who has seen the sea come up the beach and go down again and wants to know why.",
+   "source": "What are tides?, National Ocean Service, NOAA, updated 23 Sep 2026, https://oceanservice.noaa.gov/facts/tides.html",
+   "real_pieces": [
+    "https://spaceplace.nasa.gov/gps/en/",
+    "https://spaceplace.nasa.gov/galaxies-age/en/"
+   ],
+   "form": "A lesson of this kind has a title that asks a question, short sections, and speaks to the child. Tell it in the order a child would ask: what a tide is, what makes it, how it gets to the beach, what high and low tide are, whether you can count on it, and who watches it.",
+   "limits": "Don't say how many high tides there are in a day or when they come, and don't give heights. Don't say that only the Moon makes tides. Don't explain spring and neap tides.",
+   "facts": {
+    "F01": "Tides are the regular rise and fall of the sea along the shore.",
+    "F02": "They're caused by the pull of gravity of the Moon and the Sun.",
+    "F03": "A tide is really a wave, a very long one that takes a long time to pass.",
+    "F04": "These waves move through the ocean because of the pull of the Moon and the Sun.",
+    "F05": "They start in the ocean and travel towards the coast. There you see them as the sea's surface going up and down.",
+    "F06": "The highest part of a wave is its crest. When the crest reaches a place, it's high tide there.",
+    "F07": "The lowest part is the trough. When that arrives, it's low tide.",
+    "F08": "The difference in height between high tide and low tide is called the tidal range.",
+    "F09": "Tides are among the most reliable things in the world. As surely as the Sun rises in the east and the stars come out at night, the sea will rise and fall.",
+    "F10": "Tides matter in nature, and to people who work on or by the sea.",
+    "F11": "The United States has a tide station in San Francisco that has been working for more than 150 years."
+   }
+  },
+  "K8b": {
+   "piece": "a short lesson for children of about nine",
+   "words": "600 to 780",
+   "scope": "What insects have in common: the parts of an insect's body.",
+   "reader": "A child of about nine who has found a small creature in the garden and wants to know what its parts are for.",
+   "source": "Insects – physical characteristics, Science Learning Hub, University of Waikato, New Zealand, 1 Nov 2019, https://www.sciencelearn.org.nz/resources/2842-insects-physical-characteristics",
+   "real_pieces": [
+    "https://spaceplace.nasa.gov/tsunami/en/",
+    "https://spaceplace.nasa.gov/thermosphere/en/"
+   ],
+   "form": "A lesson of this kind has a title that asks a question, short sections, and speaks to the child. Tell it in the order a child would ask: how big insects are, what holds them up, how they grow, what the head does, what the legs and wings are for, and how they breathe.",
+   "limits": "Don't say that all insects have wings or can fly, how often they shed their skeleton, or how long they live. Don't tell the child to catch or touch insects.",
+   "facts": {
+    "F01": "Insects can be large or tiny. New Zealand's bush giant dragonfly is 130 mm from wing tip to wing tip. The West Coast blackfly is 2 mm.",
+    "F02": "Whatever their size, insects all over the world have the same main body parts: a head, a thorax in the middle and an abdomen at the back.",
+    "F03": "An insect's skeleton is on the outside. It's called an exoskeleton. It protects the body and holds it up.",
+    "F04": "It has two layers. The outer one is thin, waxy and keeps water out. The inner one is much thicker and made of chitin.",
+    "F05": "The exoskeleton isn't alive, so it can't grow. The insect sheds it, gets bigger and waits for the new one to harden. This is called moulting.",
+    "F06": "In spring you can find the empty shells of cicadas on trees and fences.",
+    "F07": "On the head is a pair of antennae. With them insects can smell, feel, sense hot and cold, listen or notice movement.",
+    "F08": "Insects have two compound eyes, each made of thousands of lenses. They let the insect see a wide area, which helps when it flies or hunts.",
+    "F09": "Some also have simple eyes with one lens each, called ocelli, which tell light from dark. A wasp has three.",
+    "F10": "Mouths differ with the food. Beetles and grasshoppers chew. Butterflies and moths suck liquids through a proboscis. Mosquitoes pierce. Houseflies dissolve their food in saliva and then suck it up.",
+    "F11": "The thorax has three parts, each with a pair of jointed legs, so an insect has six.",
+    "F12": "Legs suit the way the insect lives: long thin ones for running (cockroaches), strong back legs for jumping (grasshoppers, fleas), front legs for grabbing prey (praying mantises), legs for swimming (water boatmen) and broad flat ones for digging (mole crickets).",
+    "F13": "If an insect has wings, they're attached to the thorax. The honi of New Zealand is the only mole cricket in the world without wings.",
+    "F14": "Along the abdomen are pairs of small openings called spiracles. Insects open them to let air in and close them so they don't lose water."
+   }
+  },
+  "K9a": {
+   "piece": "a product description for a manufacturer's catalogue",
+   "words": "460 to 620",
+   "scope": "The Canon PowerShot A510, a compact digital camera that came out in March 2005.",
+   "reader": "Someone in 2005 choosing a small camera for the family who wants to know what it can do and what else they need to buy.",
+   "source": "PowerShot A510, Canon Camera Museum, Canon Inc., outline and specifications, https://global.canon/en/c-museum/product/dcc510.html",
+   "real_pieces": [
+    "https://www.specialized.com/us/en/turbo-como-20-650b/p/133846",
+    "https://www.specialized.com/us/en/roubaix-elite/p/128886"
+   ],
+   "form": "A product description is a few short paragraphs and then the figures as a list. Tell the reader what they would want to know in the order they would ask it: what it is, how close it gets, what situations it's ready for, how much you can do yourself, what films it makes, and what it runs on. Then the figures.",
+   "limits": "No price, no battery life, no size of memory card. Don't say that a memory card is included, or point out that this isn't said. Don't call it the smallest, lightest or best.",
+   "facts": {
+    "F01": "It's a compact digital camera of Canon's PowerShot A series, with a 3.2-megapixel sensor and Canon's DIGIC image processor.",
+    "F02": "The lens is a new one that folds into the camera. It zooms 4 times, from 35 to 140 mm in terms of a 35 mm film camera. With the digital zoom that makes about 13 times.",
+    "F03": "In macro mode it focuses from 5 cm away at the wide end of the zoom.",
+    "F04": "It has 20 shooting modes. Among them are portrait, landscape, night scene, snow, beach, fireworks, and kids and pets.",
+    "F05": "You can also set the shutter speed, the aperture or both yourself.",
+    "F06": "It takes about 2.3 pictures a second at the largest size, with the screen off.",
+    "F07": "The self-timer waits about 2 or 10 seconds, or as you set it.",
+    "F08": "Films have sound. At 640 × 480 pixels they run at 10 pictures a second for about 30 seconds; at 320 × 240 or 160 × 120, at 15 pictures a second for about 3 minutes.",
+    "F09": "It prints straight to any PictBridge printer, whatever the make.",
+    "F10": "It runs on two AA batteries. Alkaline ones are in the box. Canon's rechargeable NB4-200 batteries and the ACK800 mains adapter are sold separately.",
+    "F11": "It stores pictures on an SD memory card or a MultiMediaCard.",
+    "F12": "Figures: sensor 1/2.5 inch CCD, about 3.2 million effective pixels; largest picture 2048 × 1536 pixels; aperture f/2.6 (wide) to f/5.5 (telephoto).",
+    "F13": "Figures: shutter 15 to 1/2000 second, with noise reduction from 1.3 seconds; sensitivity automatic or ISO 50, 100, 200, 400.",
+    "F14": "Figures: screen 1.8 inches, about 115,000 dots, and an optical viewfinder that zooms with the lens.",
+    "F15": "Figures: 90.7 × 64.0 × 38.4 mm without the parts that stick out; about 180 g, body only; for use at 0 to 40°C."
+   }
+  },
+  "K9b": {
+   "piece": "a product description for a manufacturer's catalogue",
+   "words": "480 to 640",
+   "scope": "The Trek FX 2 Disc, model years 2020 to 2021, a hybrid bicycle.",
+   "reader": "Someone who wants one bicycle for going to work and for exercise and wants to know what they'd be getting.",
+   "source": "FX 2 Disc, model 584151, Trek Bicycle Corporation, archived catalogue page, https://www.trekbikes.com/us/en_US/bikes/hybrid-bikes/active-fitness-bikes/fx/fx-2-disc/a/27991/",
+   "real_pieces": [
+    "https://www.specialized.com/us/en/turbo-como-20-650b/p/133846",
+    "https://www.specialized.com/us/en/roubaix-elite/p/128886"
+   ],
+   "form": "A product description is a few short paragraphs and then the figures as a list. Tell the reader what they would want to know in the order they would ask it: what kind of bicycle it is, what the frame can carry, how it stops, what gears it has, what it rolls on, and which size. Then the figures.",
+   "limits": "No price and no guarantee. Say that the rack, the mudguards and the DuoTrap S sensor aren't part of the bicycle only by saying that it's made to take them. Don't call it the lightest, fastest or best, and don't say how it rides.",
+   "facts": {
+    "F01": "It's a hybrid bicycle of Trek's FX line, listed among the active fitness bikes.",
+    "F02": "The frame is Trek's Alpha Gold aluminium, with the cables running inside it.",
+    "F03": "The frame has mounts for a rack and mudguards and takes Trek's DuoTrap S sensor. The fork is alloy and also has mounts for a rack.",
+    "F04": "The brakes are Tektro HD-R280 hydraulic discs, with 160 mm rotors.",
+    "F05": "It has 24 gears: three chainrings (48, 38 and 28 teeth) and eight sprockets (11 to 32 teeth).",
+    "F06": "The shifters are Shimano, Altus M310 or M315; the derailleurs are Shimano Tourney TY710 at the front and Acera M360 at the back. The crank has a chain guard.",
+    "F07": "The tyres are Bontrager H2 Comp, 700 × 35 mm. There's room for tyres up to 38 mm, or 35 mm with mudguards.",
+    "F08": "The rims are double-walled alloy with 32 stainless steel spokes, and take Schrader valves.",
+    "F09": "It comes with Bontrager City pedals, a Bontrager Sport saddle and Bontrager Satellite grips.",
+    "F10": "There are five sizes: S, M, L, XL and XXL. The handlebar is 600 mm wide on S and M and 660 mm on the larger ones.",
+    "F11": "It came in two colours, Matte Dnister Black and Alpine Blue.",
+    "F12": "Figures: weight 11.95 kg (26.34 lb) in size L.",
+    "F13": "Figures: most it may carry, bicycle, rider and load together: 136 kg (300 lb).",
+    "F14": "Figures: cassette Shimano HG31; chain KMC Z7; cranks 170 mm; stem 90 mm on S and M, 100 mm on the larger ones; seatpost 27.2 mm across, 330 mm long."
+   }
+  },
+  "K10a": {
+   "piece": "a FAQ of six questions for the public",
+   "words": "600 to 780",
+   "scope": "Joining the National Library of Australia, in Canberra.",
+   "reader": "Someone who wants to look at a book or a newspaper there, or read online from home, and doesn't know whether they have to join.",
+   "source": "Join the Library, National Library of Australia, 18 Dec 2026, https://www.library.gov.au/research/guides-and-resources/join-library",
+   "real_pieces": [
+    "https://www.usgs.gov/water-science-school/science/water-qa-floods",
+    "https://19january2021snapshot.epa.gov/hwp/basic-information-and-answers-frequent-questions_.html"
+   ],
+   "form": "A FAQ is a list of questions as a member of the public would ask them, each with its answer straight after it. Put them in the order this reader would ask: whether they have to join, how to join and what it costs, whether they need a card, how to see something from the collection, what they can read online from home, and what a visitor from abroad can do.",
+   "limits": "It isn't a lending library, so don't speak of borrowing. Don't give delivery times, opening hours, age limits or prices, or point out that they aren't given. No contact details.",
+   "facts": {
+    "F01": "You don't have to join to search the catalogue, visit the reading rooms or use the other facilities in the building in Canberra.",
+    "F02": "You need a library login to request books and other items for the reading rooms, and to use some online databases from anywhere in Australia.",
+    "F03": "Joining is free for all Australian residents. You do it online with a name, an email address, a postcode and a telephone number, and the login works at once.",
+    "F04": "If you don't want to use the physical collections, the login is enough and you don't need a card.",
+    "F05": "To use the collections in the building you need a library card. Staff in the reading rooms give you one when they've seen proof of identity, such as a driver's licence or a student card.",
+    "F06": "The card is also used to collect what you've requested, and to top up money for printing, copying and scanning.",
+    "F07": "A lost card is replaced in person in the Main Reading Room. Bring proof of identity.",
+    "F08": "You request items by logging in to the catalogue. You can request up to 15.",
+    "F09": "They're kept for you for 7 days, but items with special storage conditions for 1 day only. Order before you come, so that they're waiting for you.",
+    "F10": "Your requests page says where they've been delivered: the Main Reading Room on the ground floor or the Special Collections Reading Room on level 1.",
+    "F11": "Items may be used only in the reading room they were delivered to. They can't be taken to other parts of the building or out of it.",
+    "F12": "Online resources are in the eResources portal. A yellow key beside one means you can use it from anywhere; a small building means only in the library in Canberra.",
+    "F13": "Two popular ones are NewsBank, with newspapers from over 200 countries, and PressReader, with 7,000 newspapers and magazines.",
+    "F14": "Visitors from overseas can apply for a login while they're living in Australia or shortly before they come, and need proof of identity for a card.",
+    "F15": "Once they've gone home they can't use the login for eResources."
+   }
+  },
+  "K10b": {
+   "piece": "a FAQ of six questions for the public",
+   "words": "560 to 740",
+   "scope": "Booking a barbecue pit in Singapore's public parks.",
+   "reader": "Someone planning a barbecue in a park with family or friends who wants to know how to book and what isn't allowed.",
+   "source": "Barbecuing, National Parks Board (NParks), Singapore, updated 23 Sep 2026, https://www.nparks.gov.sg/visit/activities/barbecuing",
+   "real_pieces": [
+    "https://19january2021snapshot.epa.gov/schools/frequent-questions-about-state-school-environmental-health-guidelines_.html",
+    "https://www.usgs.gov/water-science-school/science/water-qa-floods"
+   ],
+   "form": "A FAQ is a list of questions as a member of the public would ask them, each with its answer straight after it. Put them in the order this reader would ask: how and when to book, what it costs, which parks have pits, what hours they can use it, what they may cook with, and what else isn't allowed there.",
+   "limits": "Don't speak of refunds, cancelling, numbers of guests, or what is supplied at the pit, or point out that these aren't mentioned.",
+   "facts": {
+    "F01": "You can book up to 2 months ahead. Pits go to whoever applies first.",
+    "F02": "You apply online with Singpass, or at any AXS station.",
+    "F03": "Jurong Lake Gardens is different: you book by email, at nparks_jlg@1-host.sg, and not at an AXS station.",
+    "F04": "A pit costs $12 to $20 a day, depending on the place.",
+    "F05": "East Coast Park has the most pits of the parks listed, 74 along the coast. Pasir Ris Park has 65 and Changi Beach Park 20.",
+    "F06": "Smaller ones: Sembawang Park, by the sea, has 10, West Coast Park 9, and Labrador Nature Reserve and Nature Park 5.",
+    "F07": "You can use the pit from 12 noon to 10.30 pm on the day you booked. The hours can't be changed.",
+    "F08": "Bring your permit, printed or on your phone, because it may be checked.",
+    "F09": "No open fire or naked flame outside the pit.",
+    "F10": "No LPG cylinders, refillable gas cylinders, portable stoves or generators.",
+    "F11": "Put your rubbish in the bins, but never hot charcoal.",
+    "F12": "Don't block the footpaths, walkways and access paths or hold activities on them. No sound systems, and no selling at the pit.",
+    "F13": "Don't fasten anything, such as banners or exercise equipment, to plants or park structures.",
+    "F14": "Don't put up tents, tables or chairs around the pit. Tents aren't allowed even if it rains."
+   }
+  }
+ }
+}
