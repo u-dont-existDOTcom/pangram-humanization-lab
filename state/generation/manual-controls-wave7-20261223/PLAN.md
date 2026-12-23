@@ -43,3 +43,12 @@ One separate fresh chat reads each piece cold, then checks it against the facts 
 ## Limits
 
 At most 9 checks. Small, hand-picked development samples, not a rate for all manuals. Well-known texts such as the GNU manual may be familiar to the detector, which would make them read Human for a reason that has nothing to do with the writing; C3 to C5 are there partly for that. Everything the chats write is labelled model-written.
+
+## Stage C, added 23 December 2026 at 01:15 UTC, after stages A and B and before any stage C draft (2 checks, so 11 in all)
+
+Stage B left one case open: `git diff` read 0% Human the current way and about 34% Human with real manuals shown. [The side-by-side reading](SIDE-BY-SIDE.md) names a difference that can be written to: real command manuals describe what the program does, ours take the reader through goals. Two more fresh chats write with that said in the brief, everything else as in arm 2:
+
+- **A3:** the same `git diff` facts. Real passages shown: `uniq` and `wc`.
+- **U3:** the `uniq` facts frozen in wave 6 (U01 to U11), whose guide MT read 0% Human. Real passages shown: `wc` and the scanning guide, never the real `uniq` section.
+
+Both are known failures, so a pass shows the change can work, not how often. If both read Human, the next step is new command subjects. If neither does, one paragraph goes to Joel to correct.
