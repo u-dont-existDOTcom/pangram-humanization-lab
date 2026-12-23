@@ -12,4 +12,5 @@ Where things are:
 | Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
 |---|---|---|---|---|
 | 10:42 | Subjects (P4, P5 and second choices), temporary chat, tab `seed` | "Très élevé", not personalized | 10:52 | answered; the second choices are used ([why](targets.json)) |
-| 10:47 | Seven writers, one temporary chat each, three at a time | same | 11:05 | briefs pushed first |
+| 10:47 | Seven writers, one temporary chat each, three at a time | same | 11:05 | all seven back at 10:54; in [drafts](drafts.json) |
+| 10:56 | Two readers (RA, RB), three and four texts | same | 11:05 | sent after this push |
