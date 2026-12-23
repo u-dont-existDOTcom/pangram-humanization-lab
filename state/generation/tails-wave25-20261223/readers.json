@@ -1,0 +1,53 @@
+{
+ "chats": {
+  "RA": [
+   "T3B1",
+   "T4C1",
+   "S4B1"
+  ],
+  "RB": [
+   "T3C1",
+   "T4B1",
+   "S4C1"
+  ],
+  "RC": [
+   "T3B2",
+   "T4C2",
+   "S4B2"
+  ],
+  "RD": [
+   "T3C2",
+   "T4B2",
+   "S4C2"
+  ]
+ },
+ "stops": {
+  "T3B1": "nothing",
+  "T4C1": "nothing",
+  "S4B1": "how the handles give the bag its shape; how it saves space",
+  "T3C1": "nothing",
+  "T4B1": "which setting is a middle one",
+  "S4C1": "how it saves space",
+  "T3B2": "nothing",
+  "T4C2": "'without steps' sounds like no instructions; what 'fronts' are; the 500 g hopper beside the 250 g one",
+  "S4B2": "how the handles give the bag its shape; how it saves space",
+  "T3C2": "'from the side at an angle of up to 178 degrees'",
+  "T4B2": "which setting is a middle one; the 500 g hopper beside the 250 g one",
+  "S4C2": "nothing"
+ },
+ "changed": [
+  {
+   "text": "T3C2",
+   "was": "The picture can be viewed from the side at an angle of up to 178 degrees.",
+   "is": "The picture can be viewed from the side, with a viewing angle of 178 degrees.",
+   "why": "the reader stopped: 178 degrees is the whole viewing angle, not the angle from the side"
+  },
+  {
+   "text": "T4C2",
+   "was": "to set the grind fineness without steps.",
+   "is": "to set the grind fineness without fixed steps.",
+   "why": "the reader took 'without steps' for 'without instructions'"
+  }
+ ],
+ "left": "The rest are gaps in the source: the page doesn't say what the fronts look like, what a middle setting is, how the handles shape the bag or how it saves space. Not writing faults, so nothing else was changed."
+}
