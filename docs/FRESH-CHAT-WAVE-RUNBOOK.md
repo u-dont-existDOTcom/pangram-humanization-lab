@@ -39,4 +39,5 @@ All read 100% Human. Give a writer two, never one on its own subject.
 ## Recording
 
 - `lesson_closeout.py record` rewrites the whole ledger with sorted keys. Append only the new entries to the old file (`json.dumps(..., indent=2, ensure_ascii=False)`), so the change shows just them.
-- `pangram_ledger.py` wants a different, specific note for every sentence, list numbers and option names included.
+- `pangram_ledger.py` wants a different, specific note for every sentence, list numbers and option names included. `chance` is the chance of 100% Human whatever the call, so an AI call has 0.5 or less.
+- Put the checked texts on a page people can read (wave 8's `TEXTS.md`), with the sentences that read AI marked. A JSON file isn't one.

@@ -1,0 +1,23 @@
+{
+ "chat_A": {
+  "P": "D1",
+  "Q": "D2",
+  "R": "D3",
+  "cold": "D1: the no-delimiter rule comes back in every entry, useful under --complement and --output-delimiter, a drag elsewhere (two repeats cut); empty fields and a field that isn't there are not covered. D2: whether num counts matching lines, several matches in one line with -o, -n with -o, and how groups form with -o are not covered; the repeated -o rule didn't get in the way. D3: the quoting rules, whether an overridden option leaves -x on, -I with no replace-str in the command, and what counts as blank input for -r are not covered. All of these except the repeating are missing from the facts.",
+  "facts": "All three faithful to every note, limits respected."
+ },
+ "chat_B": {
+  "P": "K1",
+  "cold": "Eleven points, all missing from the policy itself: how long an absence counts, what EDGE Learning is, whether entering the information on the invoice replaces the e-doc, how to record goods that are wrong, who files the claim and with whom, damage found after the carrier has gone, where the Exception Report is, who gives the return number, who ships a return, no area code. No fault in the writing.",
+  "facts": "Faithful to all twelve notes. Noted that the text says Accounts Payable receives the invoice, which the note leaves open; the policy page says the same as the text."
+ },
+ "coordinator": {
+  "commands": "every example and every option rule in D1 and D3 run again on the final texts' claims (cut 9.4, xargs 4.9): all hold. D2 was run on GNU grep 3.11 before its brief was frozen.",
+  "seven_word_runs_shared_with_the_real_manual": {
+   "D1": 0,
+   "D2": 0,
+   "D3": 6,
+   "note": "D3's six overlap in two places: the option line for -n with the words after it, and \"Use at most max-lines nonblank input lines per\", which the xargs page has word for word. uniq had three. None of the three shares a run with the uniq or wc sections its writer was shown."
+  }
+ }
+}

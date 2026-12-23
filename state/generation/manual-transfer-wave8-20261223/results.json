@@ -1,0 +1,162 @@
+[
+ {
+  "id": "D1",
+  "sha256": "f670dd3862699fbb35bbe345ed4418118d5259f08f88fc626e1568f8d4890be9",
+  "link": "https://www.pangram.com/history/9bb4586d-6900-40e6-898e-dbf4101e183d",
+  "version": "4.1",
+  "route": "web app",
+  "headline": "Human Written",
+  "ai_likelihood": 0.0,
+  "words": 305,
+  "at": "2026-12-23T01:52:29Z",
+  "windows": [
+   {
+    "label": "Human",
+    "confidence": "High",
+    "words": 305,
+    "where": "whole text"
+   }
+  ]
+ },
+ {
+  "id": "D2",
+  "sha256": "fd6c37cf62ef167b79e9456720c76e75e309bd9b1a5b635bb6375f3e93879314",
+  "link": "https://www.pangram.com/history/bcb5d0d7-9729-444b-8624-0ff8cbee35c3",
+  "version": "4.1",
+  "route": "web app",
+  "headline": "Human Written",
+  "ai_likelihood": 0.0,
+  "words": 336,
+  "at": "2026-12-23T01:52:41Z",
+  "windows": [
+   {
+    "label": "Human",
+    "confidence": "High",
+    "words": 336,
+    "where": "whole text"
+   }
+  ]
+ },
+ {
+  "id": "D3",
+  "sha256": "42b7499082dac0a27c39302dc779fa9b23393e826daa021b76f46bb07fc4a77f",
+  "link": "https://www.pangram.com/history/021fe382-a44a-4e4b-8a20-e76455bcfa51",
+  "version": "4.1",
+  "route": "web app",
+  "headline": "AI Detected",
+  "ai_likelihood": 0.3253,
+  "words": 359,
+  "at": "2026-12-23T01:52:51Z",
+  "windows": [
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 37,
+    "where": "opening paragraph"
+   },
+   {
+    "label": "AI-Generated",
+    "confidence": "Low",
+    "words": 38,
+    "where": "xargs separates arguments ... size limit."
+   },
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 16,
+    "where": "-n: Use at most max-args ... per run."
+   },
+   {
+    "label": "AI-Generated",
+    "confidence": "Low",
+    "words": 41,
+    "where": "xargs may use fewer ... issues a warning."
+   },
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 10,
+    "where": "The exception is that xargs ignores -n 1 after -I."
+   },
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 13,
+    "where": "-L: Use at most max-lines ... per run."
+   },
+   {
+    "label": "AI-Generated",
+    "confidence": "Low",
+    "words": 18,
+    "where": "If a line ends in a blank ..."
+   },
+   {
+    "label": "AI-Generated",
+    "confidence": "Low",
+    "words": 15,
+    "where": "This option turns on -x, so xargs stops ..."
+   },
+   {
+    "label": "AI-Generated",
+    "confidence": "Low",
+    "words": 10,
+    "where": "It overrides an earlier -n or -I, with a warning."
+   },
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 66,
+    "where": "-I entry up to its last sentence"
+   },
+   {
+    "label": "Human",
+    "confidence": "Medium",
+    "words": 33,
+    "where": "xargs ignores a subsequent -n 1., -x, and -r: Do not run ..."
+   },
+   {
+    "label": "Human",
+    "confidence": "Low",
+    "words": 13,
+    "where": "Without -r ..."
+   },
+   {
+    "label": "Human",
+    "confidence": "High",
+    "words": 49,
+    "where": "the example"
+   }
+  ]
+ },
+ {
+  "id": "K1",
+  "sha256": "5849ae97442d0ff1fb8f2ad74c9513e7bab5a44d4ef68f925f4c3944cb758e3d",
+  "link": "https://www.pangram.com/history/6a803074-a4ae-4e2f-a7c3-cb7ce43d7bc9",
+  "version": "4.1",
+  "route": "web app",
+  "headline": "Human Written",
+  "ai_likelihood": 0.0,
+  "words": 337,
+  "at": "2026-12-23T01:53:03Z",
+  "windows": [
+   {
+    "label": "Human",
+    "confidence": "High",
+    "words": 274,
+    "where": "opening to the freight bill"
+   },
+   {
+    "label": "Human",
+    "confidence": "Medium",
+    "words": 4,
+    "where": "Keep all packing material."
+   },
+   {
+    "label": "Human",
+    "confidence": "High",
+    "words": 59,
+    "where": "the rest"
+   }
+  ]
+ }
+]

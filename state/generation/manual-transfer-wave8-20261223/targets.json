@@ -1,0 +1,92 @@
+{
+ "selected_by": "two fresh ChatGPT temporary chats, personalization off, told no results; commands then checked by running them (cut 9.4, GNU grep on Joel's laptop, xargs 4.9), the desk procedure against the policy page",
+ "packets": {
+  "D1": {
+   "scope": "The cut command, used to print chosen fields of each line: -f, -d, -s, --complement and --output-delimiter.",
+   "reader": "Someone at a shell who wants columns out of simple delimited text and needs to know exactly what cut will print.",
+   "sources": [
+    "GNU Coreutils manual, 'cut: Print selected parts of lines', https://www.gnu.org/software/coreutils/manual/coreutils.html"
+   ],
+   "facts": {
+    "D01": "cut prints chosen parts of each input line to standard output. Here the parts are fields.",
+    "D02": "No file name, or a file name of -, means standard input.",
+    "D03": "-f list, --fields=list: which fields to print. Fields are numbered from 1.",
+    "D04": "A list is numbers and ranges with commas between them. n-m is field n to field m. n- is field n to the end of the line. -m is field 1 to field m.",
+    "D05": "The order of the list, and repeats in it, change nothing: each chosen field is printed once, in the order it has in the line.",
+    "D06": "Fields are separated by a tab. -d delim, --delimiter=delim: another character separates them. One character only.",
+    "D07": "A line with no delimiter in it is printed whole.",
+    "D08": "-s, --only-delimited: lines with no delimiter are left out.",
+    "D09": "--complement: prints the fields that aren't in the list.",
+    "D10": "--output-delimiter=string: puts string between the printed fields. Without it, the input delimiter goes there.",
+    "D11": "Example: the input is two lines, aa:bb:cc and solo. cut -d: -f3,1,1 prints aa:cc and then solo. cut -d: -f3,1,1 -s prints aa:cc only."
+   },
+   "limits": "Fields only: nothing on bytes, characters or -z. Don't say cut can rearrange or repeat fields, treat a run of spaces as one separator, or read quoted CSV values."
+  },
+  "D2": {
+   "scope": "Context lines in grep: -A, -B, -C, the separator between groups, and how they work with -n and -o.",
+   "reader": "Someone at a shell searching a log or a settings file who needs to see the lines around each match.",
+   "sources": [
+    "GNU Grep manual 3.12, sections 2.1.4 and 2.1.5, https://www.gnu.org/software/grep/manual/grep.html"
+   ],
+   "facts": {
+    "D01": "Context means lines near a matching line that don't match themselves. Without a context option grep prints the matching lines only.",
+    "D02": "-A num, --after-context=num: also num lines after each match.",
+    "D03": "-B num, --before-context=num: also num lines before each match.",
+    "D04": "-C num, --context=num, or just -num: num lines on both sides.",
+    "D05": "No input line is printed twice, however close the matches are.",
+    "D06": "Lines that are next to each other in the input come out as one group, so matches that are close share a group.",
+    "D07": "With a context option, a line holding -- goes between groups that aren't next to each other.",
+    "D08": "--group-separator=string: string goes there instead of --.",
+    "D09": "--no-group-separator: nothing goes there.",
+    "D10": "-n, --line-number: each line starts with its number in the input, counted from 1. After the number, matching lines have a colon and context lines have a hyphen.",
+    "D11": "With -o, --only-matching, grep prints only the parts that match, so no context lines appear. The separator between groups still does.",
+    "D12": "Example: the input is seven lines, a, hit, b, c, d, hit, e. grep -n -C1 hit prints 1-a, 2:hit, 3-b, --, 5-d, 6:hit, 7-e. With --no-group-separator the -- line is gone and the rest is the same."
+   },
+   "limits": "One text input. Nothing on patterns, several files, binary files or exit status. Don't say each group holds one match."
+  },
+  "D3": {
+   "scope": "How xargs divides its input into runs of a command: -n, -L, -I, -x and -r.",
+   "reader": "Someone at a shell building a pipeline who needs to know how many times the command will run and with what.",
+   "sources": [
+    "xargs(1), GNU Findutils, https://man7.org/linux/man-pages/man1/xargs.1.html"
+   ],
+   "facts": {
+    "D01": "xargs reads arguments from standard input and runs a command with them, as many times as it takes. With no command given it runs echo.",
+    "D02": "Blanks and newlines separate arguments. Quotes or a backslash keep a blank inside an argument. Blank lines are skipped.",
+    "D03": "Arguments written after the command come first; those read from the input follow them.",
+    "D04": "With no limiting option, each command line is filled up to the system's size limit.",
+    "D05": "-n max-args, --max-args=max-args: at most that many input arguments a run. It can be fewer, if the size limit comes first.",
+    "D06": "-x, --exit: xargs stops if the size limit would be exceeded.",
+    "D07": "-L max-lines: at most that many nonblank input lines a run. A line ending in a blank continues on the next line. Turns on -x.",
+    "D08": "-I replace-str: wherever replace-str stands in the arguments written after the command, the input goes there. Only newlines separate the input then, not blanks. Turns on -x and -L 1.",
+    "D09": "-n, -L and -I exclude each other. The last one given counts, and xargs gives a warning. Exception: -n 1 after -I is ignored.",
+    "D10": "With empty input the command still runs once. -r, --no-run-if-empty: it doesn't run if the input holds nothing but blanks.",
+    "D11": "Example: the input is two lines, a b c and d e. xargs -n 2 prints a b, c d and e on three lines. xargs -L 1 prints a b c and d e on two lines. xargs -I '{}' echo '[{}]' prints [a b c] and [d e] on two lines."
+   },
+   "limits": "These options only: nothing on running commands in parallel, -0 or -s. Don't say every run gets exactly the number asked for, that the three options add up, or that xargs is safe with any file name."
+  },
+  "K1": {
+   "scope": "What a University of Arizona department does with goods it receives: inspecting them, recording them, and dealing with mistakes, shortages, damage and returns.",
+   "reader": "A member of staff or stockroom assistant in a department who has a delivery in front of them.",
+   "sources": [
+    "PPM 5.2 Inspection of Items Received by Departments, University of Arizona, last revised 1 November 2011, https://policy.arizona.edu/procurement-policy/ppm-52-inspection-items-received-departments"
+   ],
+   "facts": {
+    "K01": "Every delivery is inspected promptly after it arrives, for its contents and for damage. This goes for every University location, off campus and abroad too.",
+    "K02": "Someone who will be away for a significant time arranges for another person to receive, unpack and inspect deliveries.",
+    "K03": "Most kinds of purchase order need a Line Item Receiving e-doc for goods received in the department, so that the invoice can be paid. It is needed when the purchase order's Document Overview says Receiving Required: Yes. How to fill it in: EDGE Learning, section 7a.",
+    "K04": "If an invoice comes in and the receiving information is missing from UAccess Financials, Accounts Payable emails the department, and keeps emailing until it is there. The department can see the invoice in UAccess Financials and enter the information.",
+    "K05": "Shipping mistake: tell the vendor promptly, with the purchase order number and enough detail to get it put right.",
+    "K06": "The mistake also goes promptly into the Notes and Attachments tab of the purchase order in UAccess Financials, with enough detail to keep Accounts Payable from paying wrongly.",
+    "K07": "Shortage, or more than was ordered: contact the vendor immediately. Claims have to be filed within seven days, under government regulations; a late one may be denied.",
+    "K08": "Damage: write it on the freight bill when the goods are received.",
+    "K09": "Damage: keep all the packing material.",
+    "K10": "Damage: as soon as possible, fill in an Exception Report for Central Receiving or AHSC Receiving, so their staff can arrange a freight inspection and file the claim.",
+    "K11": "Return: the department packs, seals and labels the item and gets a return authorization number.",
+    "K12": "Help: Central Receiving, 621-3890."
+   },
+   "limits": "Don't say every purchase order needs the e-doc, that damaged goods must be refused, that a claim will be paid, or when the seven days start. Don't explain how to use the software."
+  }
+ },
+ "corrected": "D2 fact D11. The manual says context options have no effect with -o and that grep warns. GNU grep 3.11 (tested on 23 December 2026: grep -o -C1 hit) gives no warning and prints the separator. The fact follows the program."
+}
