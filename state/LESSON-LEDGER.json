@@ -2554,6 +2554,39 @@
       "source_path": "state/generation/tails-wave25-20261223/RESULTS.md",
       "source_ref": "working-tree",
       "source_sha256": "493e6e1891ddd2b81985ffe07394fdb16135b62240ce5ce254ee234b9b927f49"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Joel's article rules in GPT 6.3 Astra's hands keep nearly every claim and pass 0 of 10 on Pangram 4.2.",
+      "id": "L-62614e7d5c-01",
+      "promoted_to": [],
+      "reason": "One detector version, English, ten inputs or fewer. Rechecked when Pangram changes or a trained writer is tried.",
+      "recorded_at_utc": "2026-12-23T22:11:46.540381+00:00",
+      "source_path": "state/generation/emulate-wave27-20261223/RESULTS-C.md",
+      "source_ref": "working-tree",
+      "source_sha256": "62614e7d5c68eb9061361b5118f4bd4e93bd63740b5d391a34f29c62f9f9aded"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Four ChatGPT models and a talk-first way of working all read 100% AI on 4.2 with the same brief; a person's own sentences in a new order improved.",
+      "id": "L-fe08d64d8b-01",
+      "promoted_to": [],
+      "reason": "One detector version, English, ten inputs or fewer. Rechecked when Pangram changes or a trained writer is tried.",
+      "recorded_at_utc": "2026-12-23T22:11:46.595906+00:00",
+      "source_path": "state/generation/writer-wave28-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "fe08d64d8b839da348c9545ddd095814ef41a04f482b0b3ce53e70f725d9a753"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Pangram 4.2 passes 1 of the 20 locked texts that passed 17 of 20 on 4.1, letter for letter; Emulate keeps 9 of 10 and WriteHuman 10 of 10. After a new version, recheck the last locked set before anything else.",
+      "id": "L-fd9a94cd3b-01",
+      "promoted_to": [],
+      "reason": "One new version so far. The step is in the wave runbook; it becomes a rule if the next version does the same.",
+      "recorded_at_utc": "2026-12-23T22:12:57.494561+00:00",
+      "source_path": "state/generation/emulate-wave27-20261223/RESULTS-AB.md",
+      "source_ref": "working-tree",
+      "source_sha256": "fd9a94cd3ba39968cbd48f122a5fe20d18f0cd25b46788431a7ce6c0bf0e9570"
     }
   ],
   "schema_version": 1
