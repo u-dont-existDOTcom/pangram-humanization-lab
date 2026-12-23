@@ -1,0 +1,53 @@
+This is an isolated test prompt. Do not load saved instructions, memory or repositories, and do not search the web. Everything you need is here.
+
+Below is a section of a command manual. Someone who works at a shell read it and stopped at four places. Each is marked [[number: words]], and their questions come after the section.
+
+Rewrite only the marked places so that the questions don't come up. Say when a thing happens and what xargs then does, as the rest of the section does, instead of naming how one option acts on another. Use the notes at the end, all of them, with their conditions, and add nothing else. A marked place may become longer or shorter, and may be split between the entries it belongs to. Leave every word outside the marks exactly as it is. Then read the whole section once as that reader and fix what would still stop them, inside the marked places only.
+
+SECTION
+
+xargs reads arguments from standard input and runs a command with them as many times as necessary. If no command is given, xargs runs echo. The arguments written after the command precede those read from the input.
+
+[[1: xargs separates arguments at blanks and newlines, but quotes or a backslash keep a blank within an argument. It skips blank lines. With no limiting option, xargs fills each command line up to the system's size limit.]]
+
+-n max-args, --max-args=max-args
+
+Use at most max-args input arguments per run. [[2: xargs may use fewer if it reaches the size limit first, but stops if the limit would be exceeded with -x in effect.]]
+
+[[3: Of the options -n, -L and -I, xargs honors only the last one given and issues a warning.]] The exception is that xargs ignores -n 1 after -I.
+
+-L max-lines
+
+Use at most max-lines nonblank input lines per run. [[4: If a line ends in a blank, xargs treats the next line as a continuation of that line. This option turns on -x, so xargs stops if the size limit would be exceeded. It overrides an earlier -n or -I, with a warning.]]
+
+-I replace-str
+
+Substitute the input wherever replace-str occurs in the arguments written after the command. xargs now separates the input at newlines only, not at blanks. This option turns on -L 1 and -x, so xargs uses at most one nonblank input line per run and stops if the size limit would be exceeded. It overrides an earlier -n or -L, with a warning. xargs ignores a subsequent -n 1.
+
+-x, --exit
+
+Stop if the size limit would be exceeded.
+
+-r, --no-run-if-empty
+
+Do not run the command if the input contains nothing but blanks. Without -r, xargs runs the command once even if the input is empty.
+
+For input consisting of the two lines a b c and d e, xargs -n 2 prints three lines: a b, c d and e. xargs -L 1 prints two lines: a b c and d e. xargs -I '{}' echo '[{}]' prints two lines: [a b c] and [d e].
+
+QUESTIONS
+
+1. Which quotes? Are they taken off the argument? What happens to what doesn't fit on one command line?
+2. When exactly does it take fewer, and when does it stop? "With -x in effect": does that mean I typed -x?
+3. Is the ignored option ignored altogether? What is the warning about, and does the command still run?
+4. How long does "continuation" go on: is the next line part of the same line? If lines don't fit, what do I see? Which option wins if I give two?
+
+NOTES
+
+X01. Arguments are separated by blanks and newlines. Single quotes, double quotes or a backslash keep a blank inside an argument, and are taken off it. Blank lines are skipped.
+X02. With none of -n, -L and -I, each command line is filled up to the system's size limit, and the rest goes to the next run.
+X03. -n max-args: if that many arguments don't fit within the size limit, xargs runs the command with as many as fit. With -x as well, it stops instead.
+X04. Only one of -n, -L and -I can hold. If two are given, the last one counts, the other is ignored, and xargs prints a warning. (-n 1 after -I is the exception, already in the text.)
+X05. -L max-lines: a line that ends in a blank and the line after it count as one line.
+X06. -L acts as if -x had been given: if the lines for one run don't fit within the size limit, xargs stops.
+
+Give me the whole section as plain text, without the marks and with nothing before or after it.

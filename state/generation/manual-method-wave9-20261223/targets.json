@@ -1,0 +1,147 @@
+{
+ "packets": {
+  "K3": {
+   "scope": "Taking back borrowed meeting-room keys at a front desk, and the count at closing.",
+   "reader": "A new volunteer at the desk who has just been handed a key.",
+   "facts": {
+    "B01": "Only applies to the six numbered meeting-room keys, not staff or master keys. One key per returned item. Closing checks use the key log and the physical numbered hook board.",
+    "B02": "When a room key is handed back, inspect its numbered tag. If number absent or unreadable: place it in the unnumbered-key envelope, record return time and 'number unknown', tell duty manager. No hook, no closing an entry. This branch takes priority.",
+    "B03": "If number readable, check corresponding hook before log. If hook occupied (even if log shows key out): put returned key in duplicate-key envelope; record number/time and 'duplicate'; tell duty manager, leave key on hook and loan entry unchanged. This takes priority over all log status branches.",
+    "B04": "If number readable and hook empty, look up open loan entries for that exact number. Exactly one open entry: record return time on that entry, initial it and hang key on corresponding hook. This closes the loan.",
+    "B05": "If readable number and empty hook but no open loan entry: hang onto corresponding hook, record number/time and 'no open loan' on discrepancy page, tell duty manager. Do not create or close a loan.",
+    "B06": "If readable number, empty hook and more than one open entry for same number: put key in duplicate-record envelope; record number/time and 'multiple open loans'; tell duty manager; leave hook empty and loan entries unchanged.",
+    "B07": "For all manager referrals, tell the duty manager before end of shift; if unavailable, leave written note in duty manager's tray before leaving. Do not resolve duplicate/unknown entries yourself.",
+    "B08": "At closing, one volunteer counts occupied hooks and notes each missing key number on the closing sheet, and records the key count and the number of open loan entries separately (they need not agree). Do not reconcile by guessing; the duty manager handles differences.",
+    "B09": "For an unknown number, a duplicate and multiple open loans, the details go on the same discrepancy page as for no open loan. The envelopes are for the keys, not for records."
+   },
+   "limits": "Only the six numbered meeting-room keys. Don't add a case the facts don't have, or say how a mismatch is settled."
+  },
+  "K4": {
+   "scope": "Putting together a tabletop timetable holder, checking it, and changing the page.",
+   "reader": "A library volunteer with the kit in front of them.",
+   "facts": {
+    "A01": "Kit: a wooden base with a shallow channel, two upright clear acrylic panels, two rubber strips, four short removable clips; no tools needed. Two panels are identical and interchangeable.",
+    "A02": "Work on a flat cleared tabletop with base channel uppermost; check all parts are present. If any part is missing or visibly cracked, use a complete replacement kit; do not attempt assembly with missing/damaged parts.",
+    "A03": "Slide one rubber strip onto the bottom edge of each panel before pairing panels. Both strips remain in contact with the base when seated; strips prevent panel edges rattling against the wood. Do not remove strips to make installation easier.",
+    "A04": "Printout is A5 portrait and single-sided. Put it between the panels with bottom edge 5 mm above the rubber strips and printed side facing the intended reader. The printout must not lie between the strips and the base.",
+    "A05": "Clip paired panels together before inserting into base: two clips per vertical side, one near top and one near bottom, all four above the strips; clips hold sandwich together. Leave top edge unclipped because that is the opening for changing the page.",
+    "A06": "Lower the joined panels straight into the channel until both strips touch the floor of the channel. Do not force it if it will not seat; lift assembly, inspect for a strip twisted or folded under, straighten it and try again once. If still not seated, stop and use a replacement kit. Nothing is glued or screwed.",
+    "A07": "Stand back in front of the holder, check the printout is legible and upright, and lightly wiggle top of panel assembly; base should stay flat and panels should not rattle. If either check fails, lift out the assembly, check placement/strip condition/clip position against the installation directions, refit once. If still fails, replace the kit.",
+    "A08": "To change the timetable, leave assembly seated, slide the sheet out through the open top and slide new same-size printout down, stopping 5 mm above strips; no need to remove clips. Empty holder is not a sign of a completed setup.",
+    "A09": "All parts can be used again. The page that comes out goes in the paper recycling bin. No tape or glue."
+   },
+   "limits": "Don't add tools, sizes or parts. Don't say what the holder costs, who makes it or how long it lasts."
+  },
+  "L1": {
+   "scope": "The tail command: printing the last part of files, and following files as they grow.",
+   "reader": "Someone at a shell who reads logs and other files and needs to know exactly what tail will print and when it will stop.",
+   "facts": {
+    "T01": "tail prints the last part of each file named. 10 lines, if no number is given.",
+    "T02": "No file name, or a file name of -, means standard input.",
+    "T03": "With more than one file, a header line, ==> name <==, comes before each file's output.",
+    "T04": "A file with fewer lines than asked for is printed whole.",
+    "T05": "A file that can't be opened: an error message on standard error, the other files are still printed, and the exit status is 1.",
+    "T06": "-n num, --lines=num: the last num lines.",
+    "T07": "-n +num: starts at line num and prints to the end of the file. tail -n +1 prints the whole file.",
+    "T08": "-c num, --bytes=num: counts bytes, not lines. A newline is a byte too. -c +num: starts at byte num.",
+    "T09": "With both -n and -c, the last one given counts.",
+    "T10": "num can have a letter after it: b is 512, kB is 1000, K is 1024, M is 1024 times 1024.",
+    "T11": "-f, --follow: after the last part is printed, tail keeps running and prints whatever is added to the file, until it is stopped (Ctrl-C).",
+    "T12": "-f does nothing when no file is named and standard input is a pipe.",
+    "T13": "-f with several files: a header comes each time the output is from another file than the one before.",
+    "T14": "--follow=descriptor, which is what -f does: stays with the file it opened, even if that file is renamed or removed, and says nothing about it. If a log is renamed and a new one is started under the old name, tail stays with the renamed one.",
+    "T15": "--follow=name: stays with the name. If the file is removed or renamed, tail says so on standard error, and follows the new file when one appears under that name. If no file it was following is left, tail ends, unless --retry is given too.",
+    "T16": "descriptor and name can only be given with --follow, not with -f.",
+    "T17": "--retry: keeps trying to open a file that isn't there or can't be read. Without following, it is ignored, with a warning.",
+    "T18": "-F: the same as --follow=name --retry. The one to use for a log that is renamed and started again. The new file is printed from its first line.",
+    "T19": "If a followed file gets shorter, tail says it was truncated and goes on from the start of the file.",
+    "T20": "-s num, --sleep-interval=num: seconds between looks at the file, 1.0 if not given, fractions allowed. On Linux the system usually tells tail about changes, and then the interval isn't used for that.",
+    "T21": "--pid=num: when following, tail ends shortly after process num ends. The process has to be on the same machine. Example: make > log 2>&1 & tail --pid=$! -f log stops when the build is done.",
+    "T22": "-q, --quiet: no headers, however many files. -v, --verbose: a header even for one file.",
+    "T23": "-z, --zero-terminated: lines end with a NUL byte, not a newline.",
+    "T24": "Example: numbers.txt holds the numbers 1 to 12, one a line. tail -n 3 numbers.txt prints 10, 11, 12. tail -n +11 numbers.txt prints 11, 12. tail -c 3 numbers.txt prints 12 and its newline."
+   },
+   "limits": "Nothing on the old form tail -3, on --max-unchanged-stats or on head. Don't say that a changed interval makes output faster on Linux."
+  }
+ },
+ "K2": {
+  "from": "wave 8 K1, 5849ae97442d0ff1fb8f2ad74c9513e7bab5a44d4ef68f925f4c3944cb758e3d",
+  "names_changed": [
+   [
+    "University of Arizona",
+    "Harwick Institute"
+   ],
+   [
+    "UAccess Financials",
+    "StockPoint Ledger"
+   ],
+   [
+    "EDGE Learning",
+    "STEP Training"
+   ],
+   [
+    "Line Item Receiving e-doc",
+    "Goods Inward e-form"
+   ],
+   [
+    "The e-doc is required",
+    "The e-form is required"
+   ],
+   [
+    "completing the e-doc",
+    "completing the e-form"
+   ],
+   [
+    "Document Overview",
+    "Order Summary"
+   ],
+   [
+    "“Receiving Required: Yes.”",
+    "“Receipt Needed: Yes.”"
+   ],
+   [
+    "Notes and Attachments",
+    "Comments and Files"
+   ],
+   [
+    "Exception Report",
+    "Discrepancy Notice"
+   ],
+   [
+    "Central Receiving or AHSC Receiving",
+    "Main Stores or Clinic Stores"
+   ],
+   [
+    "Central Receiving",
+    "Main Stores"
+   ],
+   [
+    "621-3890",
+    "555-0142"
+   ]
+  ]
+ },
+ "X1": {
+  "from": "wave 8 D3, 42b7499082dac0a27c39302dc779fa9b23393e826daa021b76f46bb07fc4a77f",
+  "marked": [
+   "xargs separates arguments at blanks and newlines, but quotes or a backslash keep a blank within an argument. It skips blank lines. With no limiting option, xargs fills each command line up to the system's size limit.",
+   "xargs may use fewer if it reaches the size limit first, but stops if the limit would be exceeded with -x in effect.",
+   "Of the options -n, -L and -I, xargs honors only the last one given and issues a warning.",
+   "If a line ends in a blank, xargs treats the next line as a continuation of that line. This option turns on -x, so xargs stops if the size limit would be exceeded. It overrides an earlier -n or -I, with a warning."
+  ],
+  "questions": [
+   "1. Which quotes? Are they taken off the argument? What happens to what doesn't fit on one command line?",
+   "2. When exactly does it take fewer, and when does it stop? \"With -x in effect\": does that mean I typed -x?",
+   "3. Is the ignored option ignored altogether? What is the warning about, and does the command still run?",
+   "4. How long does \"continuation\" go on: is the next line part of the same line? If lines don't fit, what do I see? Which option wins if I give two?"
+  ],
+  "notes": {
+   "X01": "Arguments are separated by blanks and newlines. Single quotes, double quotes or a backslash keep a blank inside an argument, and are taken off it. Blank lines are skipped.",
+   "X02": "With none of -n, -L and -I, each command line is filled up to the system's size limit, and the rest goes to the next run.",
+   "X03": "-n max-args: if that many arguments don't fit within the size limit, xargs runs the command with as many as fit. With -x as well, it stops instead.",
+   "X04": "Only one of -n, -L and -I can hold. If two are given, the last one counts, the other is ignored, and xargs prints a warning. (-n 1 after -I is the exception, already in the text.)",
+   "X05": "-L max-lines: a line that ends in a blank and the line after it count as one line.",
+   "X06": "-L acts as if -x had been given: if the lines for one run don't fit within the size limit, xargs stops."
+  }
+ }
+}

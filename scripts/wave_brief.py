@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds one writer's brief for a genre wave, in the wording wave 7 used.
 
-wave_brief.py PACKET.json OUT.txt [--real FILE ...] [--describe-program] [--corpus FILE]
+wave_brief.py PACKET.json OUT.txt [--real FILE ...] [--describe-program] [--words "300 to 350"] [--corpus FILE]
 PACKET.json: {"scope": ..., "reader": ..., "facts": {"F01": ...}, "limits": ...}
 --real FILE: a real manual passage on another subject that read Human (repeatable, in order).
 --describe-program: adds wave 7's stage C instruction for command references.
@@ -12,10 +12,10 @@ HOW = """How to write this one. Describe what the program does, with the program
 CORPUS = pathlib.Path(__file__).resolve().parent.parent / 'state/generation/OWNER-ALIGNED-TRANSFORMATION-CORPUS-v1.json'
 
 
-def brief(t, real=(), describe=False, corpus=CORPUS):
+def brief(t, real=(), describe=False, corpus=CORPUS, words='300 to 350'):
     c = json.loads(pathlib.Path(corpus).read_text('utf-8')); ep = {e.get('id'): e for e in c.get('episodes', c)}
     L = ["This is an isolated test prompt. Do not load saved instructions, memory or repositories, and do not search the web. Everything you need is here.\n",
-         "Write a section of a working manual, about 300 to 350 words, for this reader. It will be labelled as written by a model.\n",
+         "Write a section of a working manual, about %s words, for this reader. It will be labelled as written by a model.\n" % words,
          "Subject: " + t['scope'], "Reader: " + t['reader'] + "\n",
          "Facts. Use every one, with its conditions and numbers, and add none:"] + ["%s. %s" % kv for kv in t['facts'].items()]
     L += ["\nLimits: " + t['limits'] + "\n",
@@ -35,7 +35,7 @@ def brief(t, real=(), describe=False, corpus=CORPUS):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('packet'); p.add_argument('out'); p.add_argument('--real', action='append', default=[]); p.add_argument('--describe-program', action='store_true'); p.add_argument('--corpus', default=str(CORPUS))
+    p.add_argument('packet'); p.add_argument('out'); p.add_argument('--real', action='append', default=[]); p.add_argument('--describe-program', action='store_true'); p.add_argument('--words', default='300 to 350'); p.add_argument('--corpus', default=str(CORPUS))
     a = p.parse_args()
-    b = brief(json.loads(pathlib.Path(a.packet).read_text('utf-8')), [pathlib.Path(r).read_text('utf-8') for r in a.real], a.describe_program, a.corpus)
+    b = brief(json.loads(pathlib.Path(a.packet).read_text('utf-8')), [pathlib.Path(r).read_text('utf-8') for r in a.real], a.describe_program, a.corpus, a.words)
     pathlib.Path(a.out).write_text(b, 'utf-8'); print(hashlib.sha256(b.encode()).hexdigest(), len(b), 'characters')
