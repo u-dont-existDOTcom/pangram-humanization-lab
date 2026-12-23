@@ -1,0 +1,56 @@
+{
+ "madeAt": "2026-12-23T09:07:55Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "K1": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Plain results in order, conditions kept; 'the same was true of' and passive repetition are the risk."
+  },
+  "K2": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "'What does this mean for scientists' and 'One of the ways' are stock turns; headings with neat themes."
+  },
+  "K3": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Long, uneven, tells the reader what to do about each fault; a few hedging links."
+  },
+  "K4": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Release notes with settings and paths; short entries give little to read."
+  },
+  "K5": {
+   "chance": 0.6,
+   "call": "Human",
+   "why": "Long official sentences that carry their reasons, as such letters do."
+  },
+  "K6": {
+   "chance": 0.65,
+   "call": "Human",
+   "why": "Fixed form, names and resolutions."
+  },
+  "K7": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "General sentences about what the project was to do; 'with the intention that'."
+  },
+  "K8": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "'Imagine' twice, a question before every answer."
+  },
+  "K9": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "Smooth benefit sentences and a list of figures written out as sentences."
+  },
+  "K10": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Official answers with conditions; closing cautions are the risk."
+  }
+ }
+}
