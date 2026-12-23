@@ -9,3 +9,8 @@ Practical notes from waves 17 to 19:
 - Leaving a page through a redirect to another site can wipe `window.name`. Collect the real pieces in one pass and put them in localStorage on chatgpt.com.
 - Pangram's window positions count a blank line as one character, not two.
 - The tools in joel-articles (`early_read.py`, `pangram_ledger.py`, the page helpers) aren't open to the scheduled task. Predictions go in predictions.json; each text is pasted into the dashboard's box, checked for equality, and sent once. The page's own history (`/api/check-history/`, then `/api/history/<uuid>/`) gives the windows.
+
+| Sent (UTC, 23 Dec) | Chat | Setting | Expected back by | State |
+|---|---|---|---|---|
+| 08:44 | Subjects A (K1 to K5), temporary chat, the watcher's tab `seed` | "Très élevé", not personalized | 08:56 | running |
+| 08:44 | Subjects B (K6 to K10), temporary chat, the watcher's tab `tab-1` | same | 08:56 | running |
