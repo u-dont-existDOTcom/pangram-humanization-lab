@@ -20,4 +20,5 @@ Practical notes from wave 20:
 |---|---|---|---|---|
 | 09:41 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 09:55 | answered in under 8 minutes |
 | 09:41 | Subjects B (K6 to K10, two of each), temporary chat | same | 09:55 | answered in under 8 minutes |
-| 09:51 | Subjects C (new K5a and K7a), temporary chat | same | +10 min | being sent |
+| 09:51 | Subjects C (new K5a and K7a), temporary chat | same | 10:02 | answered; K7a used. K5a: one page is gone, one is behind a check for humans |
+| 10:00 | Subject D (K5a on ombudsman.ie), temporary chat | same | +8 min | being sent |
