@@ -17,6 +17,121 @@
     "A11": "Example: notes.txt has eight lines, the numbers 1 to 8, and is committed. Line 2 is changed to two and staged. Line 7 is changed to seven and not staged. git diff prints -7 and +seven. git diff --staged prints -2 and +two. git diff HEAD prints both."
    },
    "limits": "Nothing on staging, committing, restoring or deleting, on comparing branches, or on merge conflicts. Don't say an empty git diff means everything is committed."
+  },
+  "R1": {
+   "scope": "Taking back temporary keys at the front desk of a university's Business Center, and the deposits that go with them.",
+   "reader": "Someone at the front desk who has just been handed a key that was out on loan.",
+   "source": "Temporary key checkout policy, FM 301, Weber State University Facilities Management, as of 26 March 2004, https://www.weber.edu/facilities/personnel_policies/temporary_key_checkout_policy.html",
+   "facts": {
+    "R01": "Temporary keys are lent from two places. The front desk of the Business Center does it during normal University hours. On holidays, evenings and weekends it is the heat plant operator. If neither is there, the University locksmith is called.",
+    "R02": "Every key that goes out or comes back is written in the log.",
+    "R03": "The number in the log is the one stamped on the key itself, not the number on its tag.",
+    "R04": "When a key comes back, the number stamped on it is checked against the number logged when it went out.",
+    "R05": "The date and time of return go in the log, and the person checking the key in initials it.",
+    "R06": "The key goes back in the safe immediately.",
+    "R07": "Keys are due back the day they go out, unless there are very good reasons to keep one longer. If a key is kept overnight, the reason is written in the purpose section of the log.",
+    "R08": "People who don't work for Facilities Management pay a deposit of $100 for each key. A contractor can leave a standing deposit that any of its employees may use.",
+    "R09": "If the key is late, past the date and time it was due, the deposit is lost, and a new one is needed the next time.",
+    "R10": "If the key is on time, the deposit is refunded. If it is still in the Business Center, it is handed back. Deposits don't stay there longer than 36 hours; after that they go to the University Cashier, and the desk starts a check request form instead.",
+    "R11": "That refund comes as a check from Accounting Services, and not immediately."
+   },
+   "limits": "Don't say what to do if the numbers don't match, if a key is lost or damaged, or if someone disputes the time: the policy doesn't. Don't say when the 36 hours start or how long the check takes."
+  },
+  "R2": {
+   "scope": "Putting together a table-top display for the Slick Plate, with its flyer and a sample plate, from kit 104785.",
+   "reader": "Someone at a dealer's counter with the box in front of them.",
+   "words": "200 to 250",
+   "source": "Instructions for Slick Plate Table Top Display Kit 104785, document 104789, Minimizer, 25 June 2019, https://www.minimizer.com/wp-content/uploads/2019/08/104789.pdf",
+   "facts": {
+    "M01": "The box is unpacked, the parts are laid out and they are compared with the drawing for kit 104785.",
+    "M02": "The kit has a flyer printed on both sides, a clear plastic sign holder, three round Velcro hook discs, three round loop discs and a sample of the Slick Plate.",
+    "M03": "The sign holder is cleaned and stood upright.",
+    "M04": "The holder has two layers. They are pulled apart a little and the Slick Plate flyer goes in between.",
+    "M05": "The flyer is slid down to the bottom of the holder.",
+    "M06": "With the flyer in place, the backing is taken off the three hook discs. They go on the outside of the holder, each over one of the three white circles printed on the flyer.",
+    "M07": "The loop discs are pressed onto the hook discs, and then the backing is taken off the loop discs.",
+    "M08": "The sample goes on last. The side with grooves and recessed holes faces the customer.",
+    "M09": "Its three holes are lined up with the discs, and it is pressed firmly so that the discs stick to it."
+   },
+   "limits": "Don't say what to clean the holder with, how long the glue takes, how to get the sample off again or what to do if a part is missing. No tools or screws."
+  },
+  "S1": {
+   "scope": "When an airline ticket is refunded, as the U.S. Department of Transportation explained it in May 2020, during the COVID-19 emergency.",
+   "reader": "A passenger with a ticket for a flight that was cancelled or that they no longer want to take.",
+   "piece": "a question-and-answer page for the public",
+   "source": "Frequently Asked Questions Regarding Airline Ticket Refunds, U.S. Department of Transportation, 12 May 2020, https://www.transportation.gov/sites/dot.gov/files/2020-05/Refunds%20-%20Second%20Enforcement%20Notice%20(May%2012%202020).pdf",
+   "facts": {
+    "Q01": "The Department usually gets about 1,500 complaints and inquiries about air travel a month. In March and April 2020 together it got more than 25,000, many of them about refunds.",
+    "Q02": "An airline owes a refund when it cancels a flight or changes it significantly and the passenger doesn't take the alternative it offers.",
+    "Q03": "No law or rule says what counts as a cancellation or a significant change. Each airline can set a reasonable definition, and has to keep to it.",
+    "Q04": "With a non-refundable ticket, a passenger who decides not to fly while the flight still goes, without a significant change, generally gets neither a refund nor a voucher. That includes staying home because of COVID-19.",
+    "Q05": "Many airlines give such passengers a credit or a voucher anyway. They don't have to.",
+    "Q06": "A ticket agent has to refund when three things are true: the airline cancelled or significantly changed the flight, the airline says the passenger is owed a refund, and the agent has the passenger's money.",
+    "Q07": "The refund policy that counts is the one in force when the ticket was bought. A later change can't be used against the passenger.",
+    "Q08": "An airline or agent can offer a voucher in place of a refund that is owed, but only if it also offers the refund and says so clearly. It has to say what limits and fees the voucher has.",
+    "Q09": "Airlines have seven business days to refund a credit card payment, and 20 days for cash or a check.",
+    "Q10": "There is no set number of days for ticket agents. How many requests they have and what they are doing about them counts.",
+    "Q11": "The Department won't penalize an airline that misses those times if it is making a real effort to refund in good time."
+   },
+   "limits": "Don't say how many hours make a change significant, that every passenger who cancels gets money back, or how long a voucher lasts. Say it is the position of May 2020. No advice on how to complain."
+  },
+  "S2": {
+   "scope": "Carbon monoxide from portable generators and charcoal during a power cut.",
+   "reader": "Someone at home without power who is thinking of running a generator or lighting charcoal.",
+   "piece": "a page of safety information for the public",
+   "source": "Protect Your Family During the Catastrophic Winter Storms, release 21-084, U.S. Consumer Product Safety Commission, 18 February 2021, https://www.cpsc.gov/Newsroom/News-Releases/2021/Protect-Your-Family-During-the-Catastrophic-Winter-Storms",
+   "facts": {
+    "C01": "The warning came out in February 2021, when winter storms had left millions of people in the United States without power in dangerous cold.",
+    "C02": "Carbon monoxide, CO, is a poison that can't be seen or smelled. What comes out of a portable generator can kill within minutes.",
+    "C03": "More than 400 people a year die of CO poisoning in the United States, by the Centers for Disease Control and Prevention's figures. The Consumer Product Safety Commission estimates that about 70 of them die from portable generators.",
+    "C04": "A generator is run outdoors only, at least 20 feet from the house, with the exhaust pointing away from it and from any building someone could go into.",
+    "C05": "It is never run in a house, garage, basement, crawlspace or shed, or on a porch. Opening doors or windows doesn't let in enough air to prevent a deadly build-up.",
+    "C06": "The signs are nausea, dizziness and weakness, but people can pass out before they notice any of them.",
+    "C07": "CO alarms belong on every floor and outside each separate sleeping area. They run on batteries or have a battery as backup.",
+    "C08": "Pressing the test button shows whether a CO or smoke alarm works. Batteries are replaced if needed.",
+    "C09": "If either alarm sounds, everyone gets outside immediately, and then calls 911.",
+    "C10": "Charcoal is never burned indoors, because it can give off deadly amounts of CO. That goes for a garage too, even with the door open."
+   },
+   "limits": "Don't give a safe time for running a generator indoors, a safe level of CO, how often to test an alarm, when to go back in, or medical treatment. Nothing on candles."
+  },
+  "S3": {
+   "scope": "Roadworks at the junction of Grafton Road, Violet Way and Beaufort Road in Brizlincote, summer 2021.",
+   "reader": "A household that lives near the junction.",
+   "piece": "a letter to a household",
+   "source": "Letter to residents regarding upcoming roadworks, Brizlincote Parish Council, 8 July 2021, https://brizlincote-pc.gov.uk/news-article/letter-to-residents-regarding-upcoming-roadworks/",
+   "facts": {
+    "L01": "The letter is dated 8 July 2021. The work starts on Monday 12 July 2021. It is planned to take eight weeks and be finished by 31 August 2021.",
+    "L02": "The mini roundabout where the three roads meet is taken out, and a raised stretch of road is built there to slow traffic. A bus stop on the north side of Grafton Road is moved and improved.",
+    "L03": "From 12 to 25 July there are temporary three-way lights at the junction.",
+    "L04": "From 26 July to 31 August the junction is closed. Signs show the way round.",
+    "L05": "The road and pavement of Tutbury Drive, which leads to the Encore housing development, are resurfaced from 9 August to 3 September, with parking restrictions. In that time there are temporary three-way lights where it meets Grafton Road.",
+    "L06": "Strata Homes, who are building the houses, get in touch with the people directly affected on Tutbury Drive.",
+    "L07": "People can get to their homes the whole time. There is a way through on foot from the junction towards Woods Lane.",
+    "L08": "During the closure Midland Classic runs extra number 18 buses at peak times. People on Grafton Road take the walkway to Woods Lane and Springfarm Road to catch it. The company puts notices at the stops, including any that are out of use.",
+    "L09": "The closure was put in the summer holidays because the roads are quieter then.",
+    "L10": "Details, the way round and bus times are at www.staffordshire.gov.uk/brizlincotediversion.",
+    "L11": "If something is wrong with the diversion signs, the number to call is on the temporary signs."
+   },
+   "limits": "Don't make up a name, a signature, working hours, the streets of the diversion, bus times or what the parking restrictions are. Don't tell everyone to move their car."
+  },
+  "S4": {
+   "scope": "Finding a percentage of an amount, with a restaurant tip as the example.",
+   "reader": "A beginner who can multiply decimals but hasn't used percentages.",
+   "piece": "a short lesson",
+   "source": "6.2 Solve General Applications of Percent, Prealgebra 2e, OpenStax, 11 March 2020, https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent (CC BY 4.0)",
+   "facts": {
+    "T01": "Percentages turn up in tips, sales tax, discounts and interest.",
+    "T02": "The amount a percentage is taken of is called the base.",
+    "T03": "To find a percentage of the base, the percentage is written as a decimal and multiplied by the base.",
+    "T04": "The example: Dezohn and his girlfriend have had dinner in a restaurant, and the bill is $68.50. They want to leave a tip of 18% of the bill. How much is the tip?",
+    "T05": "First comes what has to be found, with a letter for it: t is the tip.",
+    "T06": "Then a sentence that says what is known: the tip is 18% of the bill.",
+    "T07": "The sentence becomes an equation: t = 0.18 × 68.50. The base is 68.50.",
+    "T08": "The answer is t = 12.33, so the tip is $12.33.",
+    "T09": "To see whether that makes sense, the bill is rounded to $70 and the percentage to 20%. That gives $14, so $12.33 is reasonable.",
+    "T10": "The last step is a full sentence that answers the question: the couple should leave a tip of $12.33."
+   },
+   "limits": "Don't say that 18% is the usual or right tip, and don't bring in tax. The $14 is a check, not the answer. Only percentages of a known amount."
   }
  }
 }
