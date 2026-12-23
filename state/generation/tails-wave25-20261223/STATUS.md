@@ -1,6 +1,6 @@
 # Wave 25: where it is
 
-**HANDED OFF, 23 December 2026, about 13:05 UTC: planned, and the briefs are locked, but nobody is working on it. The next check should start the writers at once,** however recent the last commit is.
+**RUNNING since 13:41 UTC, 23 December 2026,** by the RSI watcher (claim in owner-pages rsi-watch/humanization-rsi.json). Writers sent three at a time; expected done by 14:15 UTC.
 
 Next: twelve writers, one fresh temporary chat each, three at a time, from [prompts.json](prompts.json). Each brief goes to two chats: T3B1 and T3B2 get `T3B`, T3C1 and T3C2 get `T3C`, and so on. Then four readers: RA gets T3B1, T4C1, S4B1; RB gets T3C1, T4B1, S4C1; RC gets T3B2, T4C2, S4B2; RD gets T3C2, T4B2, S4C2. Then corrections, the count of tails, predictions, the push, and the checks. Pangram checks used: 0 of 12.
 
