@@ -2,7 +2,7 @@
 
 Pangram 4.1, four checks, one each. All model-written: [read the texts](TEXTS.md). [Plan](PLAN.md), [the reader's questions](readers.json), [prompts](prompts.json), [drafts](drafts.json), [predictions](predictions.json), [results by window](results.json).
 
-**Correction, 08:00 UTC: these repairs broke Joel's rule.** He had said, in another session at about the same time, "Fewer facts per piece isn't permitted. Humanization must be possible without eliminating the original facts." Three of the four had lost facts: the binoculars, how to choose between the two models; the review, its two dates, how the versions differ and that it does nothing for stains; the grant summary, growers' concern about sustainability, the burden of plastics and what the project is meant to lead to. **So the binoculars' 100% doesn't count as a pass, and none of the four is solved.** They get fresh texts with every fact in [wave 19](../full-facts-wave19-20261223/PLAN.md).
+**Correction, 07:48 UTC: these repairs broke Joel's rule.** He had said, in another session at about the same time, "Fewer facts per piece isn't permitted. Humanization must be possible without eliminating the original facts." Three of the four had lost facts: the binoculars, how to choose between the two models; the review, its two dates, how the versions differ and that it does nothing for stains; the grant summary, growers' concern about sustainability, the burden of plastics and what the project is meant to lead to. **So the binoculars' 100% doesn't count as a pass, and none of the four is solved.** They get fresh texts with every fact in [wave 19](../full-facts-wave19-20261223/PLAN.md).
 
 | Text | Wave 17 | After one repair |
 |---|---|---|
