@@ -2466,6 +2466,28 @@
       "source_path": "state/generation/locked-test-wave21-20261223/RESULTS.md",
       "source_ref": "working-tree",
       "source_sha256": "bedc85f98755985b187d74f563f67a3373b2b52e4bf6e5ade6c9358bb8894c7c"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A fresh whole text, briefed again with what the reader had asked and what the source answered, closed both non-product misses of the locked test, with every fact in.",
+      "id": "L-d25d8d7731-01",
+      "promoted_to": [],
+      "reason": "Two texts, one writer model and one detector.",
+      "recorded_at_utc": "2026-12-23T10:57:32.980816+00:00",
+      "source_path": "state/generation/product-figures-wave22-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "d25d8d77314cc0c730732194b2c4794fdf895050922bb4d332c67b0e9969fc00"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Giving a product's figures as a plain list, label and value, isn't enough to make a product description read Human: two of five passed, both new and simple, and three technical ones that had failed before failed again.",
+      "id": "L-d25d8d7731-02",
+      "promoted_to": [],
+      "reason": "Five products; whether being technical or having failed before explains it is untested. Wave 23 tests it.",
+      "recorded_at_utc": "2026-12-23T10:57:33.015430+00:00",
+      "source_path": "state/generation/product-figures-wave22-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "d25d8d77314cc0c730732194b2c4794fdf895050922bb4d332c67b0e9969fc00"
     }
   ],
   "schema_version": 1
