@@ -1,6 +1,6 @@
 # Genre-generalization programme — from editorial method to trainable model
 
-**Newest checkpoint: [wave 7, 23 December 2026](manual-controls-wave7-20261223/RESULTS.md).** Start there for what is done and what comes next. Wave 8 is planned: [plan](manual-transfer-wave8-20261223/PLAN.md), [how to run it](../../docs/FRESH-CHAT-WAVE-RUNBOOK.md).
+**Newest checkpoint: [wave 8, 23 December 2026](manual-transfer-wave8-20261223/RESULTS.md).** Start there for what is done and what comes next (its "Next" lists wave 9: at most 4 checks, not started). [How to run a wave](../../docs/FRESH-CHAT-WAVE-RUNBOOK.md). Before it: [wave 7](manual-controls-wave7-20261223/RESULTS.md).
 
 ## Owner aim and boundary
 
