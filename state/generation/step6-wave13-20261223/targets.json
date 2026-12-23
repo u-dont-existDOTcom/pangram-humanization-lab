@@ -1,0 +1,21 @@
+{
+ "packets": {
+  "G4": {
+   "scope": "git diff, used to look at changes that aren't committed yet, shown on two small files.",
+   "reader": "Someone who knows the basic Git commands, has edited files, and wants to see exactly what changed before committing.",
+   "facts": {
+    "B01": "The repository has two files, both committed. walk.txt has three lines: Bring water. / Meet at 9. / Park behind the hall. names.txt has two: Anna / Tomas.",
+    "B02": "In walk.txt, 9 is changed to 10. git diff prints -Meet at 9. and +Meet at 10. and, with a space in front, the two lines that didn't change.",
+    "B03": "git add walk.txt. Now git diff prints nothing. git diff --staged prints the change from 9 to 10. --cached is the same option under another name.",
+    "B04": "Then 10 is changed to 10:30 in walk.txt and Priya is added to names.txt. Neither is staged. git diff prints +Priya and, for walk.txt, -Meet at 10. and +Meet at 10:30. The minus line is what was staged, not what was committed. git diff --staged still prints 9 to 10.",
+    "B05": "git diff HEAD prints +Priya and, for walk.txt, -Meet at 9. and +Meet at 10:30. It compares the files with the last commit. The 10 that was staged isn't in it.",
+    "B06": "git diff HEAD --stat prints three lines: names.txt | 1 + and walk.txt | 2 +- and 2 files changed, 2 insertions(+), 1 deletion(-). The one line changed in walk.txt counts as two, one out and one in.",
+    "B07": "Above the changes in each file, git diff prints a few lines that name the file, the first starting with diff --git, and then a line between @@ marks. For names.txt that line is @@ -1,2 +1,3 @@: two lines from line 1 before, three lines from line 1 after.",
+    "B08": "A new file, bus.txt, isn't in git diff, git diff --staged or git diff HEAD until it is added with git add. git status --short prints it as ?? bus.txt. After git add bus.txt it is in git diff --staged.",
+    "B09": "git diff -- names.txt prints only the change in names.txt. The same ending works after --staged and HEAD."
+   },
+   "limits": "Nothing on committing, restoring or deleting, on comparing branches, or on merge conflicts. Don't say an empty git diff means everything is committed. Don't give the files a story or an owner."
+  }
+ },
+ "how": "B01 to B09 were run in a new repository with git 2.43.0 on 23 December 2026 and read off the output."
+}

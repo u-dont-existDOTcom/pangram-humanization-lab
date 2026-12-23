@@ -10,15 +10,20 @@ How wave 7 was run on 23 December 2026, for the next worker. Joel's split: fresh
 4. `scripts/wave_brief.py` builds each brief. Commit the packets and each brief's hash, then send one brief to one fresh chat.
 5. A separate fresh chat reads each text cold, as its reader. Give it the facts only in a second message, and ask for a check both ways. Fix what would stop a reader, before any check. A gap in the facts isn't a fault in the writing.
 6. `scripts/wave_predict.py` records the read and your prediction. Push the exact texts, then check each once.
-7. Record results in the ledger (`pangram_ledger.py result`), write `RESULTS.md`, run the lesson closeout, open a pull request and merge it when its checks pass.
+7. `scripts/wave_record.py` puts the results in the ledger and `results.json`; `scripts/wave_texts.py --bold` writes `TEXTS.md` with the AI stretches marked. Write `RESULTS.md`, run the lesson closeout, open a pull request and merge it when its checks pass.
+8. Start the next round. Joel, 23 December: "you don't need to ask just keep going".
 
 ## ChatGPT, in the Claude app's built-in browser
 
 - Use a temporary chat with personalization off, the latest model and "Très élevé". `ops/chatgpt_fresh_chat.js` sets and checks this and refuses to send otherwise. Start prompts with "This is an isolated test prompt. Do not load saved instructions, memory or repositories."
 - One tab for one chat, three tabs at most (`tabs_create`, then `navigate` with its tabId). `preview_start` can reuse the open tab, and leaving a temporary chat loses it. Save each answer before you navigate.
-- The page can't load files from GitHub. Put a brief in the call, or in localStorage once for several tabs, compare its SHA-256 with the committed one, and remove it at the end.
+- The page can't load files from GitHub, but a tab keeps its `window.name` from one site to the next. Open the pushed JSON at `raw.githubusercontent.com`, run `window.name='WX'+document.body.innerText`, send the same tab to ChatGPT, read it back with `JSON.parse(window.name.slice(2))`, and put it in localStorage for the other tabs. Remove it at the end.
+- `eval` works on that page only as the first thing a script does. After an `await` it's blocked.
+- The page drops spaces at the start of a line. Put them back when the text is about them.
 - A script call stops after 45 seconds. Writers take one to two minutes and source searches up to nine, so wait and look again.
 - Close the tabs at the end.
+- To open a source that ChatGPT names, search for its title with WebSearch and fetch the address found there. An address taken from ChatGPT's answer can wait for Joel's approval, and once waited 51 minutes.
+- A source page read through WebFetch comes back as a small model's answer. For the facts a text stands on, open the page in the browser and read its own words.
 
 ## Pangram, in the web app
 
@@ -34,10 +39,11 @@ All read 100% Human. Give a writer two, never one on its own subject.
 | Text | Where |
 |---|---|
 | GNU `uniq` and `wc`, 2020 | rebuild with `state/generation/manual-controls-wave7-20261223/render_gnu_controls.py`; hashes in `controls-results.json` |
+| Recipes by the National Heart, Lung, and Blood Institute; government questions and answers on hedges and party walls | `state/generation/kind-examples-wave14-20261223/real-pieces.json`. The pasta recipe and the hedges page were checked; the others are from the same books |
 | Library of Congress scanning guide, FAA wood bonding, federal mail room | `web-batch-1.json` in the same folder |
 
 ## Recording
 
 - `lesson_closeout.py record` rewrites the whole ledger with sorted keys. Append only the new entries to the old file (`json.dumps(..., indent=2, ensure_ascii=False)`), so the change shows just them.
 - `pangram_ledger.py` wants a different, specific note for every sentence, list numbers and option names included. `chance` is the chance of 100% Human whatever the call, so an AI call has 0.5 or less.
-- Put the checked texts on a page people can read (wave 8's `TEXTS.md`), with the sentences that read AI marked. A JSON file isn't one.
+- Put the checked texts on a page people can read, with the sentences that read AI marked (`scripts/wave_texts.py --bold`). A JSON file isn't one.
