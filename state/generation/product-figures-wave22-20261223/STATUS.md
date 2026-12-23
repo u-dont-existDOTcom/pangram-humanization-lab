@@ -1,6 +1,6 @@
 # Wave 22: where it is
 
-**HANDED OFF, 23 December 2026, about 10:30 UTC: nobody is working on it. The next check should start it at once,** however recent the last commit is.
+**STARTED, 23 December 2026, 10:45 UTC, by the hourly check** (claim in owner-pages, rsi-watch/humanization-rsi.json).
 
 Next: one subject chat for P4 and P5 (two ordinary products, two makers, from the maker's own specification page; taken: the binoculars, the printer, the PowerShot A510, the Trek FX 2 Disc). Check both sources, build all seven briefs, push them, then the writers. Pangram checks used: 0 of 7.
 
