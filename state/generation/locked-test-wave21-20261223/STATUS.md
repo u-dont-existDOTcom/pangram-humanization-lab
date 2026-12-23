@@ -6,6 +6,8 @@ Next: two subject chats (K1 to K5, K6 to K10, two subjects of each kind), then c
 
 It's twice wave 20, which took 35 minutes. Stop at a pushed point if a run gets long, and say here what's done.
 
+**Training waits for this result.** Joel, 23 December 2026, about 09:29 UTC, asked whether training a model should wait until the locked test is in: "yes". No training work before then; afterwards, put it to him again with the result.
+
 Practical notes from wave 20:
 - Don't load on the laptop: lgo.org.uk. Has a check for humans: ombudsman.parliament.nz. Tell the subject chats to avoid both.
 - Open without trouble, besides wave 19's list: journals.plos.org, techradar.com, tomsguide.com, vivaldi.com, thunderbird.net, firefox.com (its own address, not mozilla.org), cordis.europa.eu, imls.gov, global.dnp, raspberrypi.com, gov.uk, uksa.statisticsauthority.gov.uk, the parish sites on lincolnshire.gov.uk, reedparishcouncil.gov.uk.
