@@ -1,5 +1,7 @@
 # Writing method, version 2 (23 December 2026)
 
+**Superseded by [version 3](WRITING-METHOD-V3.md).**
+
 For non-fiction from facts. It isn't Joel's article workflow, which has its own rules in joel-articles. [Version 1](WRITING-METHOD-V1.md) passed 4 of 8 kinds on the first check and 6 of 8 after one repair ([wave 12](../state/generation/method-v1-wave12-20261223/RESULTS.md), [wave 13](../state/generation/step6-wave13-20261223/RESULTS.md)). What changed is marked **new**.
 
 1. **Take the facts from one real source and check each one.** Open the source, or run the command. Keep its odd details and its gaps. Never fill a gap. Facts a model made up have mostly read AI so far, but those texts never had this whole method, so don't blame the facts.
