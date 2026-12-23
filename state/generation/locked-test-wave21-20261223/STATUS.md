@@ -2,9 +2,9 @@
 
 **UNDER WAY since 23 December 2026, 09:40 UTC,** the hourly watcher's 09:39 session. Claim: owner-pages `rsi-watch/humanization-rsi.json`.
 
-Next: two subject chats (K1 to K5, K6 to K10, two subjects of each kind), then check every source and push all twenty briefs before any writing. Pangram checks used: 0 of 20.
+**Locked at this commit:** all twenty subjects, checked facts and briefs ([targets](targets.json), [briefs](prompts.json), [hashes](brief-hashes.txt)). From here no subject is swapped and no fact list changed, except a fact found to be wrong, which is recorded.
 
-It's twice wave 20, which took 35 minutes. Stop at a pushed point if a run gets long, and say here what's done.
+Next: twenty writers, one brief each. The real pieces are in the laptop's browser (localStorage `wave21real` on chatgpt.com, keys like K1a1 and K1a2). Pangram checks used: 0 of 20.
 
 **Training waits for this result.** Joel, 23 December 2026, about 09:29 UTC, asked whether training a model should wait until the locked test is in: "yes". No training work before then; afterwards, put it to him again with the result.
 
@@ -21,4 +21,4 @@ Practical notes from wave 20:
 | 09:41 | Subjects A (K1 to K5, two of each), temporary chat | "Très élevé", not personalized | 09:55 | answered in under 8 minutes |
 | 09:41 | Subjects B (K6 to K10, two of each), temporary chat | same | 09:55 | answered in under 8 minutes |
 | 09:51 | Subjects C (new K5a and K7a), temporary chat | same | 10:02 | answered; K7a used. K5a: one page is gone, one is behind a check for humans |
-| 10:00 | Subject D (K5a on ombudsman.ie), temporary chat | same | +8 min | being sent |
+| 10:00 | Subject D (K5a on ombudsman.ie), temporary chat | same | 10:08 | answered; first choice used |

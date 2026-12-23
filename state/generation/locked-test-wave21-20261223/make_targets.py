@@ -365,7 +365,7 @@ add("K9b", "a product description for a manufacturer's catalogue", "480 to 640",
      "It has 24 gears: three chainrings (48, 38 and 28 teeth) and eight sprockets (11 to 32 teeth).",
      "The shifters are Shimano, Altus M310 or M315; the derailleurs are Shimano Tourney TY710 at the front and Acera M360 at the back. The crank has a chain guard.",
      "The tyres are Bontrager H2 Comp, 700 × 35 mm. There's room for tyres up to 38 mm, or 35 mm with mudguards.",
-     "The rims are double-walled alloy with 32 stainless steel spokes, and take Schrader valves, the kind used on car tyres.",
+     "The rims are double-walled alloy with 32 stainless steel spokes, and take Schrader valves.",
      "It comes with Bontrager City pedals, a Bontrager Sport saddle and Bontrager Satellite grips.",
      "There are five sizes: S, M, L, XL and XXL. The handlebar is 600 mm wide on S and M and 660 mm on the larger ones.",
      "It came in two colours, Matte Dnister Black and Alpine Blue.",
@@ -410,7 +410,7 @@ add("K10b", "a FAQ of six questions for the public", "560 to 740",
      "Jurong Lake Gardens is different: you book by email, at nparks_jlg@1-host.sg, and not at an AXS station.",
      "A pit costs $12 to $20 a day, depending on the place.",
      "East Coast Park has the most pits of the parks listed, 74 along the coast. Pasir Ris Park has 65 and Changi Beach Park 20.",
-     "Smaller ones: Sembawang Park, by the sea, has 10, West Coast Park 9, and Labrador Nature Reserve 5.",
+     "Smaller ones: Sembawang Park, by the sea, has 10, West Coast Park 9, and Labrador Nature Reserve and Nature Park 5.",
      "You can use the pit from 12 noon to 10.30 pm on the day you booked. The hours can't be changed.",
      "Bring your permit, printed or on your phone, because it may be checked.",
      "No open fire or naked flame outside the pit.",
@@ -424,7 +424,7 @@ if (H / 'late_targets.py').exists():
     exec((H / 'late_targets.py').read_text('utf-8'))
 o = dict(sorted(P.items(), key=lambda kv: (int(kv[0][1:-1]), kv[0][-1])))
 (H / 'targets.json').write_text(json.dumps({
-    "checked": "Each fact checked by the coordinator against the source page's own words, opened in the laptop's browser on 23 Dec 2026, 09:49 to 10:10 UTC. The picks came from three fresh chats; the coordinator corrected the notes and added what the reader would ask and the source answers.",
-    "swaps": "Before the lock: the first K5a (Scottish Public Services Ombudsman) is behind a check for humans and the first K7a (National Lottery Heritage Fund) answers 403, so a third fresh chat was asked for others. Real pieces changed by the coordinator: K2a's were interviews, so wave 20's two CSIRO profiles are used; K6b's second and both of K7b's are wave 20's, because the chat's repeated one or didn't open.",
+    "checked": "Each fact checked by the coordinator against the source page's own words, opened in the laptop's browser on 23 Dec 2026, 09:49 to 10:04 UTC. The picks came from four fresh chats; the coordinator corrected the notes and added what the reader would ask and the source answers.",
+    "swaps": "Before the lock: the first K5a (Scottish Public Services Ombudsman) is behind a check for humans and the first K7a (National Lottery Heritage Fund) answers 403, so a third fresh chat was asked for others. Of its two complaints one page is gone and one is behind a check for humans, so a fourth chat was asked for a case on ombudsman.ie, as in wave 20. K7a: the source writes Te Whati Ora once for Te Whatu Ora; the notes use the right spelling. Real pieces changed by the coordinator: K2a's were interviews, so wave 20's two CSIRO profiles are used; K6b's second and both of K7b's are wave 20's, because the chat's repeated one or didn't open.",
     "packets": o}, indent=1, ensure_ascii=False), 'utf-8')
 for k, v in o.items(): print(k, len(v['facts']), v['words'])
