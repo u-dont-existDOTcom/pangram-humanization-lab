@@ -2312,6 +2312,28 @@
       "source_path": "state/generation/method-v2-wave16-20261223/RESULTS.md",
       "source_ref": "c5c8ba8505598aa0732394979fe166fdedcd8e1c",
       "source_sha256": "50575867bc74ae923ca639c5b19c8621e5eca41e4885a1b206d87b0e170f8d90"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Method version 2, frozen, passed on six of ten kinds it had never met: methods, profile, release notes, complaint reply, minutes and FAQ read 100% Human on the first check; a product review, a grant summary, a children's lesson and a product description didn't.",
+      "id": "L-321afc70f1-01",
+      "promoted_to": [],
+      "reason": "One text for each kind; the true rate could be anywhere from about 30% to 85%.",
+      "recorded_at_utc": "2026-12-23T07:38:21.359390+00:00",
+      "source_path": "state/generation/new-kinds-wave17-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "321afc70f14a194feefcd2202bb1135522028c9f51459f764845178946563e42"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "The four misses all sum something up for a reader; the kinds with a fixed job or real events passed.",
+      "id": "L-321afc70f1-02",
+      "promoted_to": [],
+      "reason": "Seen after the results, not predicted; wave 18 and new subjects test it.",
+      "recorded_at_utc": "2026-12-23T07:38:21.410261+00:00",
+      "source_path": "state/generation/new-kinds-wave17-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "321afc70f14a194feefcd2202bb1135522028c9f51459f764845178946563e42"
     }
   ],
   "schema_version": 1
