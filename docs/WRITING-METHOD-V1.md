@@ -1,5 +1,7 @@
 # Writing method, version 1 (23 December 2026)
 
+**Replaced by [version 2](WRITING-METHOD-V2.md).** Kept as the version wave 12 measured.
+
 What waves 7 to 11 left standing, written down so that it can be tested as one thing and changed on evidence. It covers non-fiction from facts. It isn't Joel's article workflow, which has its own rules in joel-articles.
 
 1. **Take the facts from one real source and check each one.** Open the source, or run the command. Keep its odd details and its gaps. Never fill a gap. Facts a model makes up read AI whatever the brief, the writer or the style of the notes ([wave 10](../state/generation/note-style-wave10-20261223/RESULTS.md), [wave 11](../state/generation/real-sources-wave11-20261223/RESULTS.md)).

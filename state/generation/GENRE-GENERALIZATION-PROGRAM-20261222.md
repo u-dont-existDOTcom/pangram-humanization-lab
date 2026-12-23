@@ -1,6 +1,8 @@
 # Genre-generalization programme — from editorial method to trainable model
 
-**Newest checkpoint: [wave 8, 23 December 2026](manual-transfer-wave8-20261223/RESULTS.md).** Start there for what is done and what comes next (its "Next" lists wave 9: at most 4 checks, not started). [How to run a wave](../../docs/FRESH-CHAT-WAVE-RUNBOOK.md). Before it: [wave 7](manual-controls-wave7-20261223/RESULTS.md).
+**Newest checkpoint: [wave 15, 23 December 2026](form-wave15-20261223/RESULTS.md).** Start there for what is done and what comes next (its "Next": how many facts one piece can take). The method as it stands: [version 2](../../docs/WRITING-METHOD-V2.md). [How to run a wave](../../docs/FRESH-CHAT-WAVE-RUNBOOK.md). Before it: [14](kind-examples-wave14-20261223/RESULTS.md), [13](step6-wave13-20261223/RESULTS.md), [12](method-v1-wave12-20261223/RESULTS.md), [11](real-sources-wave11-20261223/RESULTS.md), [10](note-style-wave10-20261223/RESULTS.md), [9](manual-method-wave9-20261223/RESULTS.md), [8](manual-transfer-wave8-20261223/RESULTS.md), [7](manual-controls-wave7-20261223/RESULTS.md).
+
+Joel, 23 Dec 2026, asked whether to run the next round: "yes you don't need to ask just keep going that's the point of RSI". So a finished round starts the next one without asking him, inside the limits already set for checks and accounts.
 
 ## Owner aim and boundary
 
