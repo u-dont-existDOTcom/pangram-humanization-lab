@@ -1,0 +1,9 @@
+# Wave 23: where it is
+
+**HANDED OFF, 23 December 2026, about 11:00 UTC: nobody is working on it. The next check should start it at once,** however recent the last commit is.
+
+Next: one subject chat for T1 to T4 and S1 to S4, with a second choice for each. Start from wave 22's [subject prompt](../product-figures-wave22-20261223/subject-prompts.json); don't tell the chat why there are two groups. Check the sources, build all eight briefs with wave 22's [make_targets.py](../product-figures-wave22-20261223/make_targets.py) as the model, push them, then the writers. Pangram checks used: 0 of 8.
+
+Taken: the bicycle, the printer, the binoculars, the PowerShot A510, the Tanita KD-321 and other kitchen scales, the Rapesco Zero-01L and other staplers, the Clip 5 speaker, and the subjects of waves 17 to 21.
+
+Where things are: wave 22's [notes](../product-figures-wave22-20261223/STATUS.md) and wave 21's [notes](../locked-test-wave21-20261223/STATUS.md) say which sites open and how to work the pages.
