@@ -12,4 +12,6 @@ I wrote my reading down before seeing the second one. The second reader was a fr
 | Reasons | Said where the user could get caught: "so you should not depend on a particular field width" | The rule without the reason: "field widths vary" | me |
 | After a command | Goes on to the next fact | Says what the result is again: "The resulting summary includes a graph." | me |
 
+The second reader weighed the reasons row too and dropped it, because our texts also explain some consequences. It is the weakest of the five.
+
 This is a reading of five texts, not a rule. Our physical how-tos (the kettle, Apple Preview, Firefox export) are written around the reader's goal and read Human or mostly Human, so goal-first writing is not a fault everywhere.
