@@ -1,0 +1,46 @@
+{
+ "madeAt": "2026-12-23T12:01:07Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "T1": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Close to a real catalogue and hardly any filler; the lists of three and 'As a result' are the risk."
+  },
+  "T2": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Plain sentences with their conditions; 'If you're short of floor space' and 'If you'd rather' in a row are the risk."
+  },
+  "T3": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "Many bare specifications turned into sentences, each with a helpful use added."
+  },
+  "T4": {
+   "chance": 0.05,
+   "call": "AI",
+   "why": "Says the same things two and three times, and explains its own list of figures."
+  },
+  "S1": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Reads like the two that passed in wave 22, with a reason for each part."
+  },
+  "S2": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "Thin facts stretched with 'If you' and 'When you' sentences."
+  },
+  "S3": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "The paper clips example and the 'For those who' sentence are stock."
+  },
+  "S4": {
+   "chance": 0.05,
+   "call": "AI",
+   "why": "Repeats itself in every paragraph and describes its own figures."
+  }
+ }
+}
