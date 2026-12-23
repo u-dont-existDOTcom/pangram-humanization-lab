@@ -1,16 +1,17 @@
 # Wave 21: where it is
 
-**UNDER WAY since 23 December 2026, 09:40 UTC,** the hourly watcher's 09:39 session. Claim: owner-pages `rsi-watch/humanization-rsi.json`.
+**FINISHED, 23 December 2026, 10:24 UTC:** 17 of 20 on the first check. [RESULTS.md](RESULTS.md). Next: [wave 22](../product-figures-wave22-20261223/STATUS.md).
 
-**Locked at this commit:** all twenty subjects, checked facts and briefs ([targets](targets.json), [briefs](prompts.json), [hashes](brief-hashes.txt)). From here no subject is swapped and no fact list changed, except a fact found to be wrong, which is recorded.
+Pangram checks used: 20 of 20.
 
-Texts, readers, repairs and predictions are in ([texts](web-batch-1.json), [predictions](predictions.json)). Next: twenty Pangram checks, one each, in Chrome. Before sending one, look in the history for a check already made.
+**Training:** Joel's "yes" of 23 December, about 09:29 UTC, made it wait for this result. It's in, so the question goes back to him; no training work before his answer.
 
-Pangram checks used: 0 of 20.
+Practical notes from this wave:
+- Don't load on the laptop: spso.org.uk and ombudsman.wa.gov.au (checks for humans; leave them alone), heritagefund.org.uk (refuses). Open without trouble: amt.copernicus.org, technology.nasa.gov, road.cc, curl.se, postgresql.org, gimp.org, ruby-lang.org, ombudsman.vic.gov.au, civicweb.net, democracy.york.gov.uk, hrc.govt.nz, jrsbiodiversity.org, oceanservice.noaa.gov, sciencelearn.org.nz, global.canon, trekbikes.com, specialized.com, library.gov.au, nparks.gov.sg, usgs.gov, the EPA's January 2021 snapshot.
+- Let each tab remember which subject it was sent (sessionStorage), and save an answer under that name. A script that timed out once put three answers under the next subject's name; they were put right by their content.
+- After a check on pangram.com the page doesn't always load the result's address. Click the text in the list of recent checks; the address then appears in the page's list of requests. Compare the stored text with yours. Don't send again.
 
-**Training waits for this result.** Joel, 23 December 2026, about 09:29 UTC, asked whether training a model should wait until the locked test is in: "yes". No training work before then; afterwards, put it to him again with the result.
-
-Practical notes from wave 20:
+From wave 20:
 - Don't load on the laptop: lgo.org.uk. Has a check for humans: ombudsman.parliament.nz. Tell the subject chats to avoid both.
 - Open without trouble, besides wave 19's list: journals.plos.org, techradar.com, tomsguide.com, vivaldi.com, thunderbird.net, firefox.com (its own address, not mozilla.org), cordis.europa.eu, imls.gov, global.dnp, raspberrypi.com, gov.uk, uksa.statisticsauthority.gov.uk, the parish sites on lincolnshire.gov.uk, reedparishcouncil.gov.uk.
 - In the built-in browser, `window.name` carries text between sites. In Chrome it's wiped: on pangram.com, `fetch` the pushed JSON from raw.githubusercontent.com instead.
