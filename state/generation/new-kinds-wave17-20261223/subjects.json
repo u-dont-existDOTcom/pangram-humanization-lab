@@ -28,8 +28,9 @@
   "source": "https://www.sqlite.org/releaselog/3_46_0.html",
   "real_pieces": [
    "https://docs.djangoproject.com/en/3.2/releases/3.2/",
-   "https://www.mozilla.org/en-US/firefox/90.0/releasenotes/"
-  ]
+   "https://raw.githubusercontent.com/git/git/master/Documentation/RelNotes/2.30.0.txt"
+  ],
+  "note": "The coordinator swapped the second real piece (Firefox 90, whose page redirects and drops the tab's data) for Git 2.30's release notes, December 2020."
  },
  "N5": {
   "subject": "Reply to a complaint: withdrawal of emergency accommodation, Irish Ombudsman case summary, 11 Jul 2024",
@@ -72,11 +73,12 @@
   ]
  },
  "N10": {
-  "subject": "FAQ: Auckland Council rates, 15 Jul 2025",
-  "source": "https://ourauckland.aucklandcouncil.govt.nz/news/2024/06/your-rates-faqs/",
+  "subject": "FAQ: recycling household waste in Australia, Department of Climate Change, Energy, the Environment and Water, updated 30 Apr 2026",
+  "source": "https://www.dcceew.gov.au/environment/protection/waste/tips-recycling-home",
   "real_pieces": [
-   "https://ourauckland.aucklandcouncil.govt.nz/news/2020/10/trees-at-canal-road-avondale/",
-   "https://ourauckland.aucklandcouncil.govt.nz/news/2020/08/planning-ahead-for-the-weekend-think-local/"
-  ]
+   "https://www.who.int/news-room/questions-and-answers/item/healthy-diet-keys-to-eating-well",
+   "https://www.mom.gov.sg/newsroom/press-releases/2020/1016-enabling-targeted-quarantining-through-contact-tracing-devices"
+  ],
+  "replaces": "Auckland Council rates FAQ, whose page sits behind a browser check. Picked by a third fresh chat, before any writing."
  }
 }
