@@ -2345,6 +2345,83 @@
       "source_path": "state/generation/note-style-wave10-20261223/RESULTS.md",
       "source_ref": "20e26020bf69803c0bc85b86b38cf9b39b54cd9e",
       "source_sha256": "940816b42bfcbbd57b1b79720dd25db81273227e9fa492ada75168763c0f9a2c"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Method version 2, frozen, passed on six of ten kinds it had never met: methods, profile, release notes, complaint reply, minutes and FAQ read 100% Human on the first check; a product review, a grant summary, a children's lesson and a product description didn't.",
+      "id": "L-321afc70f1-01",
+      "promoted_to": [],
+      "reason": "One text for each kind; the true rate could be anywhere from about 30% to 85%.",
+      "recorded_at_utc": "2026-12-23T07:38:21.359390+00:00",
+      "source_path": "state/generation/new-kinds-wave17-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "321afc70f14a194feefcd2202bb1135522028c9f51459f764845178946563e42"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "The four misses all sum something up for a reader; the kinds with a fixed job or real events passed.",
+      "id": "L-321afc70f1-02",
+      "promoted_to": [],
+      "reason": "Seen after the results, not predicted; wave 18 and new subjects test it.",
+      "recorded_at_utc": "2026-12-23T07:38:21.410261+00:00",
+      "source_path": "state/generation/new-kinds-wave17-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "321afc70f14a194feefcd2202bb1135522028c9f51459f764845178946563e42"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "One step-6 repair brought one of four mixed texts to 100% Human and another from 60% to 7% AI; both had a source with more to say. The two whose source couldn't answer the reader got worse.",
+      "id": "L-e06123756a-01",
+      "promoted_to": [],
+      "reason": "Four texts, seen after the results; wave 19 tests it on new subjects.",
+      "recorded_at_utc": "2026-12-23T07:45:13.557776+00:00",
+      "source_path": "state/generation/repairs-wave18-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "e06123756a5209728b52f2f36de5473ae7a7cdc0ac7300551ec24bdd9d864a77"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Adding sentences that say what the source leaves out turned a grant summary from 59% AI into one with no Human stretch at all.",
+      "id": "L-e06123756a-02",
+      "promoted_to": [],
+      "reason": "One text.",
+      "recorded_at_utc": "2026-12-23T07:45:13.629062+00:00",
+      "source_path": "state/generation/repairs-wave18-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "e06123756a5209728b52f2f36de5473ae7a7cdc0ac7300551ec24bdd9d864a77"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A repair that cuts a fact doesn't count, even at 100% Human: three of wave 18's four repairs had lost facts, one of them the only pass. Check every fact off by number after a repair.",
+      "id": "L-c80709b803-01",
+      "promoted_to": [],
+      "reason": "Joel, 23 December: every fact stays.",
+      "recorded_at_utc": "2026-12-23T07:48:52.189408+00:00",
+      "source_path": "state/generation/repairs-wave18-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "c80709b803b66cc39f02b64df8c4b6d97568754eaa67e5bfa1036a9f2cfbab62"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Fit the word range to the facts, 38 to 50 words a fact: three texts that read 12 to 60% AI at 240 to 360 words passed on the first check with every fact in.",
+      "id": "L-f72d59d1a4-01",
+      "promoted_to": [],
+      "reason": "Four texts; order and wording of the brief changed with the room. Wave 20 tests it on new subjects.",
+      "recorded_at_utc": "2026-12-23T08:00:26.159643+00:00",
+      "source_path": "state/generation/full-facts-wave19-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "f72d59d1a42c8f3033648f4b8fd75f698a365b2a2f767c4ffc69a42f9f18b520"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Repairs longer than a corrected fact go to a writer: two of three sentences marked AI in one text were the coordinator's own rewrites.",
+      "id": "L-f72d59d1a4-02",
+      "promoted_to": [],
+      "reason": "One text and one sentence in wave 17; other rewrites by the coordinator read Human.",
+      "recorded_at_utc": "2026-12-23T08:00:26.230493+00:00",
+      "source_path": "state/generation/full-facts-wave19-20261223/RESULTS.md",
+      "source_ref": "HEAD",
+      "source_sha256": "f72d59d1a42c8f3033648f4b8fd75f698a365b2a2f767c4ffc69a42f9f18b520"
     }
   ],
   "schema_version": 1

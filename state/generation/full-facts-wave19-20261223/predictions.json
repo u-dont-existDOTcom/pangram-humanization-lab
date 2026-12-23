@@ -1,0 +1,32 @@
+{
+ "madeAt": "2026-12-23T07:55:07Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "F1": {
+   "chance": 0.7,
+   "call": "Human",
+   "why": "Plain statements in the order a buyer asks; no closing verdict."
+  },
+  "F2": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "Room for each fact, but the first paragraph and the purpose paragraph are still general statements."
+  },
+  "F3": {
+   "chance": 0.5,
+   "call": "Human",
+   "why": "Short steps told to the child; \"Imagine\" and \"Think about\" are the risk."
+  },
+  "F4": {
+   "chance": 0.65,
+   "call": "Human",
+   "why": "Reasons for the odd design choices, then a long list of figures."
+  },
+  "F4b": {
+   "chance": 0.4,
+   "call": "AI",
+   "why": "Real comparisons now, but 'without recommending', 'intended to accommodate' and 'deliberately set' are official filler.",
+   "madeAt": "2026-12-23T07:59:11Z"
+  }
+ }
+}

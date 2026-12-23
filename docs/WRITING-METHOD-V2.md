@@ -1,5 +1,7 @@
 # Writing method, version 2 (23 December 2026)
 
+**Superseded by [version 3](WRITING-METHOD-V3.md).**
+
 For non-fiction from facts. It isn't Joel's article workflow, which has its own rules in joel-articles. [Version 1](WRITING-METHOD-V1.md) passed 4 of 8 kinds on the first check and 6 of 8 after one repair ([wave 12](../state/generation/method-v1-wave12-20261223/RESULTS.md), [wave 13](../state/generation/step6-wave13-20261223/RESULTS.md)). What changed is marked **new**.
 
 1. **Take the facts from one real source and check each one.** Open the source, or run the command. Keep its odd details and its gaps. Never fill a gap. Facts a model made up have mostly read AI so far, but those texts never had this whole method, so don't blame the facts.
@@ -17,7 +19,9 @@ For non-fiction from facts. It isn't Joel's article workflow, which has its own 
 
 On new subjects, first check, with everything above in the brief: **6 of 6** ([wave 16](../state/generation/method-v2-wave16-20261223/RESULTS.md) and the last recipe of [wave 15](../state/generation/form-wave15-20261223/RESULTS.md)): two rules, two recipes, an abstract, an opinion. These are the kinds version 1 failed. A third rule passed in [wave 14](../state/generation/kind-examples-wave14-20261223/RESULTS.md), and `git diff` passed there after one repair.
 
-Six is a small number, and all from kinds already studied. News, troubleshooting, a short life and a letter passed under version 1 and haven't been tried again. Kinds nobody has tried are the next test.
+**On ten kinds nobody had tried: 6 of 10** ([wave 17](../state/generation/new-kinds-wave17-20261223/RESULTS.md)). Methods, profile, release notes, complaint reply, minutes and FAQ passed. A product review, a grant summary, a lesson for children and a product description didn't.
+
+Before wave 17: six is a small number, and all from kinds already studied. News, troubleshooting, a short life and a letter passed under version 1 and haven't been tried again.
 
 **The page on high hedges** failed four times, twice under a word limit of ours that squeezed its facts. With room for all twelve it passed on the first check ([results](../state/generation/full-facts-hedges-20261223/RESULTS.md)). The word range in a brief has to fit the facts, never the other way round.
 
