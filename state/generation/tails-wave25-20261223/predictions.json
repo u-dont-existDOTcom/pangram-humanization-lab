@@ -1,0 +1,66 @@
+{
+ "madeAt": "2026-12-23T13:52:02Z",
+ "detector": "Pangram 4.1 (web app)",
+ "predictions": {
+  "T3B1": {
+   "chance": 0.15,
+   "call": "AI",
+   "why": "Even short sentences in a row and one tail; the monitor has read AI three times."
+  },
+  "T3B2": {
+   "chance": 0.2,
+   "call": "AI",
+   "why": "The barest of the monitors, cut into very short sentences, one of them empty."
+  },
+  "T3C1": {
+   "chance": 0.3,
+   "call": "AI",
+   "why": "No tails, but 'featuring' and 'providing' and the same order as the failed ones."
+  },
+  "T3C2": {
+   "chance": 0.3,
+   "call": "AI",
+   "why": "No tails; 'Colour reproduction covers' and 'Audio is available through' are stock."
+  },
+  "T4B1": {
+   "chance": 0.03,
+   "call": "AI",
+   "why": "The most padded grinder: three tails, and the fronts told twice."
+  },
+  "T4B2": {
+   "chance": 0.1,
+   "call": "AI",
+   "why": "Explains stepless in a sentence of its own, and says twice that the fronts are included."
+  },
+  "T4C1": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "No tails, only the facts; smooth throughout."
+  },
+  "T4C2": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "The shortest grinder, facts only, and its sentences vary in length."
+  },
+  "S4B1": {
+   "chance": 0.45,
+   "call": "AI",
+   "why": "Close to the notes, without tails; 'The bag saves space.' stands alone."
+  },
+  "S4B2": {
+   "chance": 0.03,
+   "call": "AI",
+   "why": "Five tails in under 200 words."
+  },
+  "S4C1": {
+   "chance": 0.55,
+   "call": "Human",
+   "why": "Only the facts, in plain sentences, and very short."
+  },
+  "S4C2": {
+   "chance": 0.35,
+   "call": "AI",
+   "why": "Mostly plain, but 'space-saving design makes it a practical addition to the home' is stock."
+  }
+ }
+}
