@@ -1,5 +1,9 @@
 # Wave 26: where it is
 
+**STOPPED, 23 December 2026, about 21:45 UTC, before any check (0 of 16 used).** Pangram 4.2 came out today, and version 3's locked twenty went from 17 passes on 4.1 to 1 on 4.2 ([wave 27](../emulate-wave27-20261223/RESULTS-AB.md)). This wave asked how to tune version 3's brief for its hardest kind, so its answer no longer decides anything, and its 65 credits go to finding a method that holds on 4.2. ChatGPT was signed in again at 21:14 and the last two texts (P3C2, P3L2) were written; they weren't read by a second reader or kept. The question about lists can come back once a method passes on 4.2.
+
+What follows is the state before the stop.
+
 **WAITING, 23 December 2026, 14:57 UTC: 14 of the 16 texts are written; ChatGPT in the Claude app's built-in browser got signed out.** Joel has to sign in there again; a worker never does. Once chatgpt.com opens without the login page, go on at once. Pangram checks used: 0 of 16.
 
 Done: fourteen writers, one fresh temporary chat each, latest model, "Très élevé", not personalized, briefs' hashes checked in the page against [brief-hashes.txt](brief-hashes.txt). Their raw answers, copied by script and checked by SHA-256: [answers.json](answers.json).
