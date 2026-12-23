@@ -1,8 +1,8 @@
 # Wave 20: where it is
 
-**RUNNING, 23 December 2026, from 08:41 UTC:** the hourly watcher holds the claim (owner-pages `rsi-watch/humanization-rsi.json`). Subject prompts are in subject-prompts.json.
+**FINISHED, 23 December 2026, 09:11 UTC:** [RESULTS.md](RESULTS.md). Next: [wave 21](../locked-test-wave21-20261223/STATUS.md).
 
-Ten drafts are written (drafts.json); next, three cold readers, then predictions and one check each. Pangram checks used: 0 of 10.
+Pangram checks used: 10 of 10.
 
 Practical notes from waves 17 to 19:
 - The browser opens these without trouble: nature.com, csiro.au, sqlite.org, ombudsman.ie, linton-pc.gov.uk, projects.sare.org, asc-csa.gc.ca, nikon.com, rtings.com, hackaday.com, who.int, spaceplace.nasa.gov, dcceew.gov.au. Auckland Council has a browser check, and the Guardian needs Joel's word. Tell the subject chats to avoid such pages.

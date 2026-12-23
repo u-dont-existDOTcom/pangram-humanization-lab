@@ -14,6 +14,6 @@ For non-fiction from facts. [Version 2](WRITING-METHOD-V2.md) with the changes m
 
 ## Where it stands
 
-It comes from repairing texts that had failed: four of five passed on the first check with every fact in ([hedges](../state/generation/full-facts-hedges-20261223/RESULTS.md), [wave 19](../state/generation/full-facts-wave19-20261223/RESULTS.md)). It hasn't been tested on subjects that weren't used to find it. [Wave 20](../state/generation/version3-wave20-20261223/PLAN.md) does that.
+It comes from repairing texts that had failed: four of five passed on the first check with every fact in ([hedges](../state/generation/full-facts-hedges-20261223/RESULTS.md), [wave 19](../state/generation/full-facts-wave19-20261223/RESULTS.md)). On ten subjects that weren't used to find it, [nine passed](../state/generation/version3-wave20-20261223/RESULTS.md) on the first check. Product descriptions haven't passed yet. [Wave 21](../state/generation/locked-test-wave21-20261223/PLAN.md) tests it on twenty more, fixed in advance.
 
 A change to any step is a new version.
