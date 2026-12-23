@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "wave": 6,
+  "base": "e84060c8c941d272e594924a66ea3a458f95ed87",
+  "completed_new_api_checks": 3,
+  "prior_unresolved_gui_reservations": 1,
+  "total_reserved_or_completed_attempts": 4,
+  "actual_charges_not_independently_reconciled": true,
+  "MR": {
+    "sha256": "b2fa1d528ede34d4a9eeb224539f6573b8fc43b76e641f45b80d5999c8d6d421",
+    "forecast": "AI",
+    "forecast_confidence": 0.65,
+    "status": "unresolved_previous_GUI_reservation_no_score_no_repeat"
+  },
+  "records": [
+    {
+      "name": "MT",
+      "input_sha256": "d36326044f9a8c0d7121ec9fa7246de4017c0fa630f90704672d2d075d4b80e6",
+      "words": 314,
+      "forecast": "Human",
+      "forecast_confidence": 0.55,
+      "forecast_correct": false,
+      "task_id": "e718c508-d721-45e3-96f1-726aadfbc52e",
+      "key_number": 1,
+      "api_version": "4.1",
+      "status": "completed_new",
+      "timestamp_utc": "2026-12-23T00:31:23Z",
+      "headline": "AI Generated",
+      "prediction_short": "AI",
+      "fraction_ai": 1.0,
+      "fraction_ai_assisted": 1.3302125599091787e-24,
+      "fraction_human": 1.5079935930073333e-14,
+      "windows": [
+        {
+          "label": "AI-Generated",
+          "confidence": "High",
+          "word_count": 281,
+          "start_index": 0,
+          "end_index": 1612
+        },
+        {
+          "label": "AI-Generated",
+          "confidence": "Medium",
+          "word_count": 17,
+          "start_index": 1612,
+          "end_index": 1722
+        },
+        {
+          "label": "AI-Generated",
+          "confidence": "High",
+          "word_count": 29,
+          "start_index": 1722,
+          "end_index": 1889
+        }
+      ],
+      "receipt_path": "api-20261223/cache/d36326044f9a8c0d7121ec9fa7246de4017c0fa630f90704672d2d075d4b80e6.json",
+      "receipt_sha256": "7115179cb46cdbad1cdc1d9a8738ee5ff5501ccd9848d43aa2673fbd8776dfe2",
+      "public_dashboard_requested": false
+    },
+    {
+      "name": "F1",
+      "input_sha256": "8bd75268cdea791ca89c1b428b58cc62550a054ed27165d274295cbeeedccadd",
+      "words": 328,
+      "forecast": "Human",
+      "forecast_confidence": 0.7,
+      "forecast_correct": true,
+      "task_id": "e6c9f1c6-bf7a-4401-9f32-9ac5df967b3f",
+      "key_number": 1,
+      "api_version": "4.1",
+      "status": "completed_new",
+      "timestamp_utc": "2026-12-23T00:31:51Z",
+      "headline": "Human Written",
+      "prediction_short": "Human",
+      "fraction_ai": 2.607112337898929e-22,
+      "fraction_ai_assisted": 2.281126597091801e-24,
+      "fraction_human": 1.0,
+      "windows": [
+        {
+          "label": "Human Written",
+          "confidence": "High",
+          "word_count": 342,
+          "start_index": 0,
+          "end_index": 1718
+        }
+      ],
+      "receipt_path": "api-20261223/cache/8bd75268cdea791ca89c1b428b58cc62550a054ed27165d274295cbeeedccadd.json",
+      "receipt_sha256": "1fda349c2ba65f48b82600c16f777aa3d497a8407b7f54a4f298019cd923779c",
+      "public_dashboard_requested": false
+    },
+    {
+      "name": "F2",
+      "input_sha256": "ea684592f3e3bacb738078c08e3fa560cfbed1624fc747e1e2f24e45eac73dcb",
+      "words": 328,
+      "forecast": "Human",
+      "forecast_confidence": 0.65,
+      "forecast_correct": true,
+      "task_id": "b3b71ed0-f503-4934-afc2-d36d112e5192",
+      "key_number": 1,
+      "api_version": "4.1",
+      "status": "completed_new",
+      "timestamp_utc": "2026-12-23T00:32:18Z",
+      "headline": "Human Written",
+      "prediction_short": "Human",
+      "fraction_ai": 4.2368379675543316e-19,
+      "fraction_ai_assisted": 6.582709589887269e-32,
+      "fraction_human": 1.0,
+      "windows": [
+        {
+          "label": "Human Written",
+          "confidence": "High",
+          "word_count": 333,
+          "start_index": 0,
+          "end_index": 1595
+        }
+      ],
+      "receipt_path": "api-20261223/cache/ea684592f3e3bacb738078c08e3fa560cfbed1624fc747e1e2f24e45eac73dcb.json",
+      "receipt_sha256": "63277fe415a56ecb6124e254d6730d3a3440097e13761ffa220a3b3a447cab69",
+      "public_dashboard_requested": false
+    }
+  ],
+  "correct_forecasts": 2,
+  "comparability": "Same source facts and example, but MR not measured. No matched detector contrast.",
+  "receipt_text_check": "Whitespace-normalized provider-returned text equals original frozen payload for all three; exact submitted SHA-256 derives from inputs.json, not provider-normalized text.",
+  "editorial": "No text or source lock changed; prior independent editorial and fidelity reviews remain controlling; no score-only edit."
+}

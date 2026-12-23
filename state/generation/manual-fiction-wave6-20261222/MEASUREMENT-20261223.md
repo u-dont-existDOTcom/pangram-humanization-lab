@@ -1,0 +1,30 @@
+# Wave 6 measurement continuation — 23 December 2026
+
+Status: **MEASUREMENT CONTINUATION FINISHED — three new exact receipts; MR reservation still unresolved.**
+
+Base e84060c8c941d272e594924a66ea3a458f95ed87. Existing wave 6 editorial gate, source locks, exact inputs and forecasts remain untouched. The restored short-input API route returned non-charging HTTP 404 for both configured keys. Exact local files match the frozen hashes and canonical inputs and ledger. No open wave-specific PR, active wave process or in-progress workflow was found; no matching MT/F1/F2 cache/pending file found in the existing wave cache or /tmp. MR remains reserved and excluded, with its original unresolved GUI attempt and earlier pre-network API ambiguity preserved. No public dashboard requested.
+
+Preflight decision purpose: measure the already-reviewed goal-based guide (MT), then if the result is successfully preserved use the two independent fiction modes to assess transfer beyond the prior bus-stop, speculative, and letter cases. MT alone cannot establish the paired format contrast. One prior MR reservation plus at most three new distinct checks; no edits/repeats. The first reservation in this continuation is MT (d36326044f9a8c0d7121ec9fa7246de4017c0fa630f90704672d2d075d4b80e6). No API task created at this preflight. In case of interruption, reconcile exact local canonical client cache and pending/ambiguity records before any continuation.
+
+MT completed once, Pangram 4.1 AI Generated (1.0 AI; negligible Human and AI-assisted fractions). All windows AI (two High, one Medium). Frozen Human forecast missed. The negative result makes goal-oriented architecture insufficient on this particular technically dense guide; the reference remains unknown. Retain the useful and faithful procedure without score edits. Raw receipt and summary preserved. Proceed to first check of F1 (8bd75268cdea791ca89c1b428b58cc62550a054ed27165d274295cbeeedccadd) because its dialogue-driven transactional comedy tests a different reader experience, independent of the manual outcome. F1 is now reserved for the next attempt.
+
+F1 completed once, Human Written (1.0 Human; negligible AI and AI-assisted fractions), 4.1, one High Human window spanning the passage. Frozen Human forecast correct. The transactional scene remained coherent after preserving Ada's precise price-writing action. This is positive development evidence for the whole passage, not causal evidence for any chosen device or actual authorship. Proceed to the distinct retrospective F2 (ea684592f3e3bacb738078c08e3fa560cfbed1624fc747e1e2f24e45eac73dcb), where childhood recollection, physical observation and unresolved quiet ending test a different narrative mode. F2 is now reserved for the next attempt.
+
+F2 completed once, Human Written (1.0 Human; negligible AI and AI-assisted fractions), 4.1, one High Human window spanning the passage. Frozen Human forecast correct. The childhood recollection works as a scene with a small immediate goal and a quietly unfinished object trajectory, without explanatory aftercare. This is whole-passage evidence, not a causal isolation of those properties.
+
+## Final findings and stop
+
+| Frozen case | Forecast | Pangram 4.1 outcome | Human fraction | Windows |
+|---|---|---|---:|---|
+| MR lookup reference | AI | Unresolved earlier GUI reservation | — | No report |
+| MT task guide | Human | AI Generated | 1.5079935930073333e-14 | AI High / Medium / High |
+| F1 estate-sale comedy | Human | Human Written | 1.0 | One Human High |
+| F2 laundromat recollection | Human | Human Written | 1.0 | One Human High |
+
+Two of three observable binary forecasts correct; MR unavailable and excluded. Three unique new API tasks, one earlier unresolved GUI reservation, four total reserved-or-completed attempts; no repeat. Actual account billing was not independently reconciled. The provider returned the original text with whitespace normalization; all three receipts matched frozen input after whitespace normalization, while exact submitted-byte hashes/counts match the original prediction ledger. No public dashboards requested or created. See [machine-readable measurement records](measurement-results-20261223.json), [raw receipts](api-20261223/cache) and [summary](api-20261223/results.jsonl). Model-authored development passages; no claims of human authorship. Independent prose/factual reviews and GNU spot checks are preserved in the prior [wave report](RESULTS.md). No edits to the frozen candidates or owner-final prose.
+
+Compared with the prior selected counts (7 manuals, 7 fiction), there are now eight measured manuals: 1 Human Written, 1 Mostly Human, 1 AI Detected, 5 AI Generated. Nine measured fiction passages: 7 Human Written and 2 AI Detected. Three of the selected fiction cases now have all-High Human windows (one earlier, both here). These are small, nonrepresentative development samples. The task guide's negative result is an important counterexample to assuming that turning a reference into a task guide will suffice: the fully retained technical material and useful worked example still received AI windows. MR is unmeasured and the paired architecture contrast remains unknown. Preserve both manual forms; do not generalize from this result, strip technical detail, or resubmit to chase scores.
+
+Both positive fiction cases support extending evaluation beyond the earlier scene successes: dialogue-driven mistaken referents and a retrospective narrative can succeed in their own native forms. One all-High result is not a guarantee for another boundary, and neither the independent repairs nor specific sentence choices are causally isolated. Keep all negative evidence as well.
+
+**Status: STOP — all three previously unsubmitted eligible boundaries checked once. MR remains unresolved.** Do not start another wave to bypass the reserved reference. Reconcile it via an authenticated exact stored report or obtain an explicit owner decision on the prior reservation before any repeat; a decision to close the unmatched comparison without a repeat is also possible. No further paid work justified in this iteration.
