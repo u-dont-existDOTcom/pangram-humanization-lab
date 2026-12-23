@@ -1,6 +1,6 @@
 # Wave 23: where it is
 
-**HANDED OFF, 23 December 2026, about 11:00 UTC: nobody is working on it. The next check should start it at once,** however recent the last commit is.
+**UNDER WAY, 23 December 2026, from 11:40 UTC,** in the watcher's 11:39 session (claim in owner-pages, `rsi-watch/humanization-rsi.json`).
 
 Next: one subject chat for T1 to T4 and S1 to S4, with a second choice for each. Start from wave 22's [subject prompt](../product-figures-wave22-20261223/subject-prompts.json); don't tell the chat why there are two groups. Check the sources, build all eight briefs with wave 22's [make_targets.py](../product-figures-wave22-20261223/make_targets.py) as the model, push them, then the writers. Pangram checks used: 0 of 8.
 
