@@ -14,6 +14,7 @@ How wave 7 was run on 23 December 2026, for the next worker. Joel's split: fresh
 6. `scripts/wave_predict.py` records the read and your prediction. Push the exact texts, then check each once.
 7. `scripts/wave_record.py` puts the results in the ledger and `results.json`; `scripts/wave_texts.py --bold` writes `TEXTS.md` with the AI stretches marked. Write `RESULTS.md`, run the lesson closeout, open a pull request and merge it when its checks pass.
 8. Start the next round. Joel, 23 December: "you don't need to ask just keep going". And later that day, asked about one wave's checks: "Yes don't stop the waves don't stop checks on pangram". So neither a wave nor its Pangram checks wait for him; each wave's frozen limit still holds, and nothing is bought.
+9. No model training until waves have no fails, consistently. Joel, 23 December: "Don't ask."
 
 ## ChatGPT, in the Claude app's built-in browser
 
