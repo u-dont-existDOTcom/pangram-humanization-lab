@@ -1,0 +1,15 @@
+# Wave 21: where it is
+
+**HANDED OFF, 23 December 2026, about 09:15 UTC: nobody is working on it. The next check should start it at once,** however recent the last commit is.
+
+Next: two subject chats (K1 to K5, K6 to K10, two subjects of each kind), then check every source and push all twenty briefs before any writing. Pangram checks used: 0 of 20.
+
+It's twice wave 20, which took 35 minutes. Stop at a pushed point if a run gets long, and say here what's done.
+
+Practical notes from wave 20:
+- Don't load on the laptop: lgo.org.uk. Has a check for humans: ombudsman.parliament.nz. Tell the subject chats to avoid both.
+- Open without trouble, besides wave 19's list: journals.plos.org, techradar.com, tomsguide.com, vivaldi.com, thunderbird.net, firefox.com (its own address, not mozilla.org), cordis.europa.eu, imls.gov, global.dnp, raspberrypi.com, gov.uk, uksa.statisticsauthority.gov.uk, the parish sites on lincolnshire.gov.uk, reedparishcouncil.gov.uk.
+- In the built-in browser, `window.name` carries text between sites. In Chrome it's wiped: on pangram.com, `fetch` the pushed JSON from raw.githubusercontent.com instead.
+- Pangram's history now answers at `https://web.pangram.com/api/history/<uuid>/` with `credentials: 'include'`; the uuid is in the page's own list of requests after a check. `/api/check-history/` on www.pangram.com is gone.
+- To get a long text out of the page exactly, return it in base64 followed by 120,000 dots: the result is then saved to a file instead of shown.
+- Limits in a brief can leak into the text ("No duties were allocated"). Look for them when checking the facts.

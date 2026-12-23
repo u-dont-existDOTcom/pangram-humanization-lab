@@ -2422,6 +2422,28 @@
       "source_path": "state/generation/full-facts-wave19-20261223/RESULTS.md",
       "source_ref": "HEAD",
       "source_sha256": "f72d59d1a42c8f3033648f4b8fd75f698a365b2a2f767c4ffc69a42f9f18b520"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Version 3, with room for every fact, passed nine of ten new subjects of ten kinds on the first check.",
+      "id": "L-c3d37903cd-01",
+      "promoted_to": [],
+      "reason": "Ten texts, one writer model and one detector; the true rate could be 55% to nearly 100%. Wave 21 tests it on twenty fixed in advance.",
+      "recorded_at_utc": "2026-12-23T09:12:01.544117+00:00",
+      "source_path": "state/generation/version3-wave20-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "c3d37903cdb0eb6b7018ecfeef3b888e372ee149022f11d2c63e6b006cefe642"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Product descriptions haven't passed: two products, features each tied to a benefit and figures written out as sentences.",
+      "id": "L-c3d37903cd-02",
+      "promoted_to": [],
+      "reason": "Two products only; the printer's real examples were launch articles, so the examples may be the cause.",
+      "recorded_at_utc": "2026-12-23T09:12:01.593246+00:00",
+      "source_path": "state/generation/version3-wave20-20261223/RESULTS.md",
+      "source_ref": "working-tree",
+      "source_sha256": "c3d37903cdb0eb6b7018ecfeef3b888e372ee149022f11d2c63e6b006cefe642"
     }
   ],
   "schema_version": 1
