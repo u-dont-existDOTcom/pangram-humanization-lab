@@ -1,0 +1,32 @@
+{
+ "C1": [
+  "Human",
+  0.7,
+  "GNU coreutils 8.32 manual (March 2020), uniq section, heading through option -d, unwrapped from its Texinfo source",
+  "Real reference manual with the same facts as MT, which read 0% Human. Its sentences explain compatibility and portability cases a model leaves out. Flat option entries could still read AI.",
+  [
+   "\"perhaps you want to use sort -u\" (a model writes \"use sort -u instead\")",
+   "\"For example, use uniq ./+10 or uniq -s 10 rather than the ambiguous uniq +10\" (a model leaves the odd old syntax out)"
+  ]
+ ],
+ "C2": [
+  "Human",
+  0.7,
+  "GNU coreutils 8.32 manual (March 2020), wc section, heading through option -L, unwrapped from its Texinfo source",
+  "Real reference manual with the same facts as wave 5 M1, which read 0% Human.",
+  [
+   "\"so you should not depend on a particular field width\" (a model writes \"field widths vary\")",
+   "\"Options do not undo others previously given\" (a model writes \"Options can be combined\")"
+  ]
+ ],
+ "C3": [
+  "Human",
+  0.88,
+  "Mike Ashenfelder, Library of Congress, The Signal, 27 March 2014, section 'Step 2: Set Scan Properties', as published",
+  "Real how-to with the same facts as the four-genre wave's M, which read 69% Human. Conversational, repeats itself, gives reasons.",
+  [
+   "\"You can only scan so much detail from a photo.\" (a model writes \"higher settings may not capture more detail\")",
+   "\"or where the quality of the outcome is not such a big deal\" (a model writes \"for routine scans with little editing\")"
+  ]
+ ]
+}

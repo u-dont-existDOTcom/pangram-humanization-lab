@@ -1,0 +1,42 @@
+{
+ "selected_by": "fresh ChatGPT temporary chat, personalization off, latest model at 'Très élevé', told nothing of earlier results; facts then checked by the coordinator (A by running git; B against the manufacturer's PDF)",
+ "A": {
+  "scope": "Using git diff to look at uncommitted changes in a local repository: staged changes, unstaged changes, both against the last commit, and narrowing to one file.",
+  "reader": "Someone who knows the basic Git commands, has edited files, and wants to see exactly what changed before committing.",
+  "sources": ["git-diff documentation, Git project, https://git-scm.com/docs/git-diff/2.48.0", "Pro Git, second edition, Recording Changes to the Repository, https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"],
+  "facts": {
+   "A01": "Three versions of the files matter: the working files as they are now, the snapshot prepared for the next commit (the index), and the last commit (HEAD).",
+   "A02": "git status: which files are in which state, not which lines changed. It also lists new untracked files, unless they are ignored.",
+   "A03": "Untracked files don't appear in any of the three git diff comparisons here.",
+   "A04": "git diff: working files against the index, so changes not staged yet.",
+   "A05": "git diff --staged and git diff --cached: the same command. Index against the last commit.",
+   "A06": "Repository with no commit yet: git diff --staged shows everything that is staged.",
+   "A07": "git diff HEAD: working files against the last commit, if there is one. Net difference, not a staged report and an unstaged report.",
+   "A08": "One file can have staged and unstaged changes at once, if it was edited again after staging. The separate comparisons tell them apart.",
+   "A09": "-- followed by a path limits any of the three comparisons to that file.",
+   "A10": "Default output: + for added lines, - for removed lines, a space before unchanged lines around them; normally three such lines of context.",
+   "A11": "--stat added to a comparison: a short per-file overview with a graph instead of the detailed changes."
+  },
+  "limits": "No staging, committing, restoring or deleting. No branch comparisons or merge conflicts. Don't say an empty git diff means everything is committed, or that git diff HEAD tells what is staged."
+ },
+ "B": {
+  "scope": "Descaling a Philips HD9303 or HD9306 electric kettle with white vinegar.",
+  "reader": "Someone at home whose kettle has scale in it, or whose boiled water is cloudy, and who wants the scale gone without damaging the kettle.",
+  "sources": ["HD9303 / HD9306 user manual, Philips, https://www.documents.philips.com/assets/20210428/b7f839e6f3654035b2bead1800cfb954.pdf"],
+  "facts": {
+   "B01": "Regular descaling makes the kettle last longer. Cloudy water with scale in it means it needs descaling.",
+   "B02": "How often, for use up to 5 times a day: every 3 months with soft water (up to 18 dH), every month with hard water (above 18 dH).",
+   "B03": "Never use scouring pads, abrasive cleaners, or harsh liquids such as petrol or acetone. Never put the kettle or its base in water.",
+   "B04": "Fill with water to three-quarters of the maximum level. Lid properly closed before boiling. Boil.",
+   "B05": "The kettle switches off by itself when the water boils and its light goes out. Vinegar goes in only after that.",
+   "B06": "White vinegar, 8% acetic acid, added up to the maximum level.",
+   "B07": "The mixture stays in the kettle overnight.",
+   "B08": "Empty it and rinse the inside thoroughly.",
+   "B09": "Fill with fresh water and boil again.",
+   "B10": "Empty it and rinse again with fresh water.",
+   "B11": "If scale is still there, do the whole thing again.",
+   "B12": "A suitable commercial descaler can be used instead, following its own instructions and not these."
+  },
+  "limits": "These two models only. No other vinegar strength, soaking time or mixture. No interval for use above 5 times a day. No repairs, and no promise that descaling fixes other faults."
+ }
+}

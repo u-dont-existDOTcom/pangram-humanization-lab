@@ -2070,6 +2070,61 @@
       "source_path": "state/generation/manual-fiction-wave6-20261222/MEASUREMENT-20261223.md",
       "source_ref": "da0602366b375d34b46a9ee4d3e4ac7e9873f5c8",
       "source_sha256": "376ce7f8230751a1decbf7fcb4396751407e0c7fab6203756d4a2e7b513ea7f7"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Five of five real human-written manuals from 1998 to 2020 read 100% Human in Pangram 4.1, two of them with the same facts as model manuals that read 0% Human.",
+      "id": "L-75768d65cd-01",
+      "promoted_to": [],
+      "reason": "Five hand-picked texts. It rules out a blanket detector problem with manuals; it doesn't measure a rate. Well-known texts may be familiar to the detector.",
+      "recorded_at_utc": "2026-12-23T01:21:33.446240+00:00",
+      "source_path": "state/generation/manual-controls-wave7-20261223/RESULTS.md",
+      "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
+      "source_sha256": "75768d65cd8b3125238969c20130408ea8aa8fbe201f7f42fab2709a97c2c15e"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A uniq reference written by a fresh chat from the facts that read 0% Human in wave 6 read 100% Human once its brief showed two real manuals and asked it to describe what the program does. The same brief took git diff from 0% to about 45%, not a pass.",
+      "id": "L-75768d65cd-02",
+      "promoted_to": [],
+      "reason": "One pass and one partial result, both on known failures, with two changes at once and some wording shared with the real GNU section. Needs new command subjects.",
+      "recorded_at_utc": "2026-12-23T01:21:33.618378+00:00",
+      "source_path": "state/generation/manual-controls-wave7-20261223/RESULTS.md",
+      "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
+      "source_sha256": "75768d65cd8b3125238969c20130408ea8aa8fbe201f7f42fab2709a97c2c15e"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A model-written kettle descaling section read 100% Human on its first check with and without real manuals in the brief.",
+      "id": "L-75768d65cd-03",
+      "promoted_to": [],
+      "reason": "One subject. The earlier failures of this kind used invented objects or workplaces, which is a guess to test.",
+      "recorded_at_utc": "2026-12-23T01:21:33.777167+00:00",
+      "source_path": "state/generation/manual-controls-wave7-20261223/RESULTS.md",
+      "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
+      "source_sha256": "75768d65cd8b3125238969c20130408ea8aa8fbe201f7f42fab2709a97c2c15e"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Real command manuals make the program the one acting and give each option an entry readable alone; ours took the reader through goals, one per command.",
+      "id": "L-b5d22a9bf4-01",
+      "promoted_to": [],
+      "reason": "Two readings of five texts agree. Goal-led physical how-tos read Human, so this is only claimed for command references.",
+      "recorded_at_utc": "2026-12-23T01:21:33.947423+00:00",
+      "source_path": "state/generation/manual-controls-wave7-20261223/SIDE-BY-SIDE.md",
+      "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
+      "source_sha256": "b5d22a9bf4b2996a8a392cffcd935b575baf49321d4c4b3d575d282c7f36db84"
+    },
+    {
+      "disposition": "no-new-lesson",
+      "finding": "Wave 6's reserved MR attempt ran in a signed-out browser and left no record in the owner's signed-in history, so nothing was charged; it was closed without a repeat.",
+      "id": "L-aa33851c03-01",
+      "promoted_to": [],
+      "reason": "Applies the existing access lesson L-ece25c1950-01 to one reservation.",
+      "recorded_at_utc": "2026-12-23T01:21:34.109084+00:00",
+      "source_path": "state/generation/manual-fiction-wave6-20261222/MR-RECONCILED-20261223.md",
+      "source_ref": "aec9dee522b797f6a88f7abeab535e4852b798ac",
+      "source_sha256": "aa33851c033698fa299c1949432e02a0251e73f875fde19ab224f84978ca71d4"
     }
   ],
   "schema_version": 1

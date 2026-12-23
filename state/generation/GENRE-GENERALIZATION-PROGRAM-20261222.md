@@ -1,5 +1,7 @@
 # Genre-generalization programme — from editorial method to trainable model
 
+**Newest checkpoint: [wave 7, 23 December 2026](manual-controls-wave7-20261223/RESULTS.md).** Start there for what is done and what comes next.
+
 ## Owner aim and boundary
 
 Joel, 22 Dec 2026: test predetermined difficult passages including the original Nora bus story with full fact preservation, and design a workflow to determine whether the method actually generalizes across purposes and genres, even if it takes days; only then train a model on the final algorithm; save lessons as we go. Current method: sense first, full fidelity, user-facing genre purpose, no Pangram until no credible problem remains. See the current Joel Articles rule tree, owner correction corpus, and the current regression sprint in joel-articles/docs/lessons/predetermined-regressions-20261222/STUDY.md. Earlier real-record results: all 12 were classified 100% Human, 11/12 all-High; this selected sample is not a generalization estimate. Earlier eight-genre tests had many initial failures, and fixed-fact synthetic news tests were especially difficult. Do not hide those failures.
