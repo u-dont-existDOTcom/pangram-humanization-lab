@@ -28,3 +28,9 @@ The rewriter makes three versions of every sentence of five sections (T26, T23, 
 ## Predictions
 
 The judge catches 8 in 10 changed versions on T18 and T25, so it misses the bar on the first prompt and passes after one change. Sections: 9 of 10 Human, 2 claims changed in all. Long texts: both Human, 3 claims changed in all, none of them a number.
+
+## Amendment, 24 December 2026, 01:59 UTC (after the tuning sections, before the measuring ones)
+
+The first judge prompt (list the differences, then a verdict) took about 30 seconds a version and contradicted itself: it listed differences and then said "same". It was stopped after six. The one change made: the judge now answers SAME or CHANGED in one word, once with the source first and once with the rewrite first, and the higher of its two probabilities of CHANGED counts. **A version is refused above 0.20.** On T26, T23 and T20 that refuses 21 of the 22 versions Claude had labelled changed (missed: "to heal" left out), all 6 borderline ones, and 9 of 20 good ones, which only costs tries. Claude's labels were written first (`labels.txt`, sha256 6342eb4171eb).
+
+Added to the code check: before the run the judge model lists each text's own terms ("little one", "Protector"), and a version that swaps one is refused. The rewriter turned "your little one" into "your child", which only the text's own usage shows to be wrong.
