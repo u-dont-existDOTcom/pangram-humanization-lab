@@ -2,7 +2,22 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 20:10 UTC: the method fails on texts it hasn't seen. Two whole texts of about 600 words, chosen with a strong judge, kept every claim, and both read 100% AI, nearly all High.** Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 7](PLAN-V7.md), whether the rewriter can move these two texts at all.
+**Where it stands on 24 December, 20:40 UTC: the method fails on texts it hasn't seen, and the judge isn't the reason.** Two whole texts of about 600 words, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)). With nobody holding the rewriter back, three of four versions of them still read 100% AI and the fourth 25% (version 7). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 8](PLAN-V8.md), the same free run on two long texts that passed before.
+
+## Version 7: the rewriter left free on the same two texts
+
+A diagnosis: nobody checked these for meaning, claims shift and some are invented, and none is for use.
+
+| Way | E09, bicycle | E07, vaccination |
+|---|---|---|
+| W, whole text in one pass at 1.0 | [100% AI](https://www.pangram.com/history/0517af25-234a-4997-9100-e5552eb5fd66): H 730 | [100% AI](https://www.pangram.com/history/bbbe9ea7-7cc5-433e-89c7-fb8f9cce8284): L 176, M 11, H 434 |
+| L, sentence by sentence at 1.0, first version the rules let through | [100% AI](https://www.pangram.com/history/26fca613-db29-4980-8cd6-d7eeb70c65b8): H 658 | [25% AI](https://www.pangram.com/history/3b123f82-4a2a-4e59-980f-ffb2992a2a4a): Human H 352, M 77, L 92; AI H 87, M 34, L 37 |
+
+- **The strong judge isn't what costs the pass on E09:** free, it reads just as AI. On E07 choosing may cost something, since the free version is Human for its first three quarters.
+- **One pass at 1.0 gave 10 of 10 on Joel's sections** of 60 to 180 words. On these two long texts it gives 0 of 2. Length and source both differ, so this doesn't say which.
+- **By the rule fixed in advance** (not both W Human): no more judging work on these two sources. Find out whether it is the source. [Version 8](PLAN-V8.md) first makes sure the same way still passes on K3a and K3b, the long reviews that passed.
+
+**Limits.** One run and one reading each. Predicted: W Human on both (wrong), L Human on one (wrong, 25% AI at best). 29 credits used, 216 left.
 
 ## Version 6: two whole texts it had never seen
 
@@ -26,7 +41,7 @@
 
 - **Copying alone doesn't explain it:** K5b copies more and passes. Three things differ at once and can't be told apart from this run: the strong judge picks the version that says exactly the same; each version was written after a text so far nobody had chosen, the one nearest the source; and these two sources are by GPT 6.3 Astra under Joel's article rules, the passing ones by other ChatGPT models.
 
-**By the rule fixed in advance** step 1 of [the product route](../PRODUCT-ROUTE-20261224.md) isn't passed, so the hosted judge isn't put to Joel. Next: [version 7](PLAN-V7.md), which lets the rewriter go free on the same two texts.
+**By the rule fixed in advance** step 1 of [the product route](../PRODUCT-ROUTE-20261224.md) isn't passed, so the hosted judge isn't put to Joel. Next was [version 7](PLAN-V7.md), which lets the rewriter go free on the same two texts.
 
 **Limits.** Two texts, one reading each; judge and blind reader are the same ChatGPT model. Predicted: E09 Human (wrong), E07 mixed (wrong, all AI), 12 sentences without a version after the first round (got 5) and 4 after the second (got 1), 1 claim changed by my count (got 0). 14 credits used, 245 left.
 
