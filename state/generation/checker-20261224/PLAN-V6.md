@@ -23,3 +23,19 @@ Version 5 missed its own bar for the paragraphs (4 of 6, needed 5), so the long 
 **Prediction:** E09 Human, E07 mixed, because it has many fixed terms; 12 of 71 sentences without a faithful version after the first round and 4 after the second; 1 claim changed by my count.
 
 **Started** 24 December 2026, 15:53 UTC, as unit `hip-v6` on Joel's laptop, from commit 45874f6. When `v6-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v6-h.json`. Expected about 18:45 UTC; later if the laptop is busy.
+
+
+## Choices and claims counted before the second reader and before the checks (24 December 2026)
+
+The laptop finished the first round at 17:29 UTC (`v6-h.json`, sha256 `e785caf6630a890926bb85cc4b1f1706672e135e8531a9649a1a592cb32644ff`) and the second at 20:00 UTC (`v6r2-h.json`, sha256 `dad29b41f47164622463f7973eae291a93636e76202d1d0ad9c1db9e30498c09`). The judge was ChatGPT's latest model at "Très élevé" in three temporary chats, personalization off: one for each text, sent about 19:43 UTC, and a fresh one for the second round, sent about 20:03 UTC. Prompts: [v6-judge-packets.json](v6-judge-packets.json), [v6r2-judge-packets.json](v6r2-judge-packets.json). Choices: [v6-choices.txt](v6-choices.txt), [v6r2-choices.txt](v6r2-choices.txt), sentence by sentence in [v6-picks.json](v6-picks.json). Texts: [batch-v6.json](batch-v6.json). Scripts: [v6-packets.py](v6-packets.py), [v6b.py](v6b.py), [v6-final.py](v6-final.py).
+
+**First round: 66 of 71 sentences got a version** (E09: 29 of 34; E07: all 37). For three the judge took none (E09-1, 7, 26). E09-5 and E09-8 had nothing to judge: the small model had listed "clip-on kind" and "complete change of clothes" as fixed terms, so the plain-code rule refused every rewording. **Second round: four of the five got one**; E09-5 keeps the source. So **70 of 71 are new, one is the source's.** Group B holds only versions refused by the small-word rules alone, near-copies left out.
+
+Counted by the watcher session (Claude), which knows the source and which version is which:
+
+- **Changed: none.**
+- **Slight (13):** E09-1 "what part of the water" (how much); E09-3 "biggest change" (biggest improvement); E09-20 "make sure your brakes are working consistently" (keep them working); E09-23 "wash the chain clean", "thoroughly" is gone; E07-1 "when it encounters it" (by the time), "recognize" (know how to recognize); E07-4 "itself" is gone; E07-6 "alert the rest of the immune system" (sound the alarm); E07-11 "the first immune response" (this first response); E07-17 "selection" isn't named; E07-25 "soon" (quickly); E07-30 "do not match up" (no longer fit); E07-34 "focus on different aspects" (differ in which they emphasize); E07-35 "the immune system keeps" (the body's).
+- **Clumsy but not broken:** E09-2 "drenches you as well as the dirty water"; E07-37 has the British "recognise".
+- Every figure and name is right.
+
+The second reader's packet is [v6-second-packet.json](v6-second-packet.json); the hash of its order is in [v6-second-order.sha256](v6-second-order.sha256), pushed before the packet is sent.
