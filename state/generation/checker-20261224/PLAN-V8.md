@@ -18,3 +18,5 @@
 **Prediction:** L Human on both; W Human on one of the two.
 
 **Started** 24 December 2026, 20:35 UTC, as unit `hip-v8`, from commit 3d8431f. When `v8-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v8-h.json`, push the texts, then check. Expected about 21:10 UTC; later if the laptop is busy.
+
+**Written** 24 December 2026, 20:36 to 21:08 UTC (`v8-h.json`, sha256 `bb688a4b0d0af76567c52164061430425654d4c7a7af46c11f6d3d6ab4f006d2`, saved as [v8-tries.json](v8-tries.json)). Texts: [batch-v8.json](batch-v8.json), pushed before the checks. Both W texts ended by themselves (824 and 685 words); L kept no source sentence (779 and 805 words). None of these texts is for use.
