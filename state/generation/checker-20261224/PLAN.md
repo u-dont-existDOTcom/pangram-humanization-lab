@@ -66,3 +66,11 @@ Eight of the nine sections read Human, T24 among them, although 98% of its words
 5. Tries: six at 0.8, six at 1.0, two at 0.6. The judge and its 0.20 don't change.
 
 **Test:** K3b (802 words) and K5b (a reply to a complaint), both from wave 21, both 100% AI on 4.2, both with straight apostrophes. One run, both checked once, 13 credits, which goes over this plan's 50 by 13. **Pass:** both Human with no claim changed. **Prediction:** K3b under 10% AI, K5b Human; two claims changed in the two together.
+
+**Result, 04:14 UTC:** both unseen texts 100% Human ([K3b](https://www.pangram.com/history/f09f4e85-9a21-40b5-9ade-532188087c94), [K5b](https://www.pangram.com/history/e4ec7ab4-e4a7-4780-9b5c-cabcba685663)). By Claude's count five small shifts of meaning in 60 sentences, so the bar isn't met. Details in [RESULTS](RESULTS.md).
+
+## Version 2.1, 04:15 UTC (frozen before its run)
+
+Only the word rules change, for the shifts found in K3b: "a few" and "a couple" don't stand for each other; "about", "over" or "up to" before a number needs a counterpart; and where the source says whose claim it is ("Zefal quotes"), the version has to as well. The new rules catch four of those five.
+
+**Run:** the ten sections again (T17 to T26, quotes made straight; the rules were made on them, so this is the gate and not a fresh test), K9b (Trek bicycle, 513 words, unseen, 100% AI on 4.2, no curly apostrophes) and K3a again (33% AI in the first version). One run, each checked once, about 33 credits. **Pass:** at least 9 of 10 sections, K9b and K3a Human, with no claim changed. **Prediction:** 9 of 10 sections, K9b and K3a Human; three claims changed in all.
