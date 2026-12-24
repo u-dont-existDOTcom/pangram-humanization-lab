@@ -42,7 +42,7 @@ My guess for the money before knowing whether it beats Phrasly: $100 to $200, be
 
 **My odds, as guesses:** better than Phrasly at keeping facts in long texts, about 7 in 10. Level with it on passing, across several detectors, about 4 in 10.
 
-**Pangram only, for now (Joel, 24 December 2026, 01:18 UTC):** "for now i'm not interested in passing anything other than pangram, i've found the other detectors to be too unreliable. but i guess if users demand that we can look at that at some point." So the odds above for "several detectors" aren't the target any more, and step 1 has started: [plan](checker-20261224/PLAN.md).
+**Pangram only, for now (Joel, 24 December 2026, 01:18 UTC):** "for now i'm not interested in passing anything other than pangram, i've found the other detectors to be too unreliable. but i guess if users demand that we can look at that at some point." So the odds above for "several detectors" aren't the target any more, and step 1 has started: [plan](checker-20261224/PLAN.md), [first results](checker-20261224/RESULTS.md). **Where it stands at 04:15 UTC:** the second version of the checker, with a free local judge, turned two unseen texts that read 100% AI into 100% Human, one of them 802 words, with every figure right and five small shifts of meaning in 60 sentences. It took 3.6 versions a sentence, so the running costs above hold. The ten sections are being redone with stricter word rules; that decides step 1.
 
 **Running risk:** detectors move. When GPTZero released 5.0b, Phrasly's pass rate there fell to 63.4% until it retrained ([its post](https://phrasly.ai/blog/phrasly-ultra-november-2026-update)). A product means retraining a few times a year.
 
