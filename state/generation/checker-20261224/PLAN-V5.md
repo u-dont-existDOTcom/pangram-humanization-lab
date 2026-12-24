@@ -21,3 +21,20 @@
 **Known in advance:** P08M has none of the 29 sentences, so it stays 100% AI, and 5 of 6 is the most the paragraphs can reach.
 
 **Prediction:** 19 of 29 get a faithful version that isn't a near-copy; 9 of 10 sections and 4 of 6 paragraphs Human; 1 claim changed by my count.
+
+## Choices and claims counted before the second reader and before the checks (24 December 2026, 15:46 UTC)
+
+The judge was ChatGPT's latest model at "Très élevé" in two temporary chats, personalization off. Prompts in [v5-judge-packets.json](v5-judge-packets.json), versions in [v5-versions.json](v5-versions.json), choices in [v5-choices.txt](v5-choices.txt), sentence by sentence in [v5-picks.json](v5-picks.json), texts in [batch-v5.json](batch-v5.json). The laptop's output, `v5-h.json`, has sha256 `039984ae9e3f5501644510eeb7566a0cb0bc27fb121392609092fb2882eadb8e`.
+
+**One slip:** the paragraphs packet was sent twice. The first chat's tab was replaced by a new page seconds after sending and couldn't be reopened. Nobody saw an answer from it; the same packet then went to a fresh chat.
+
+**What it chose:** a new faithful version for **21 of the 29** sentences, all from group A; none for P10M-3, T17-2, T18-5, T19-5, T20-7, T23-2, T24-1 and T25-2. Eleven texts change; P08M, P10M, T17, T24 and T26 stay as in version 4 and aren't sent again.
+
+Counted by the watcher session (Claude), which knows the source and which version is which. Only the 21 new sentences; the other 62 are version 4's and were counted there.
+
+- **Changed: none.**
+- **Slight (6):** P05M-5 "primarily documented in" (mostly shown in), and "though" is gone; P12M-6 "your mind blank" (the source leaves open what is blank); T20-5 "be effective" (actually work), "right back" is gone; T21-1 "your fear" (some fear); T25-1 "the financial problems" (the mess you're in); T25-3 "even the smallest of promises" (even a small promise).
+- **Clumsy but not broken:** T20-5 "then you are where you started"; P05M-2 has single quotes, also around "downshift", where the source has none.
+- Every figure and name is right.
+
+The second reader's packet is [v5-second-packet.json](v5-second-packet.json); the hash of its order is in [v5-second-order.sha256](v5-second-order.sha256), pushed before the packet is sent.
