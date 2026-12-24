@@ -19,3 +19,5 @@
 **Limits known beforehand.** Two subjects of one kind. Wave 27's drafts were by other models; these are Astra's own. The rules in joel-articles may have changed since 23 December.
 
 **Prediction:** three of the four K3 versions Human; E09 and E07 both AI.
+
+**Sent** 24 December 2026, about 23:46 UTC: https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2daeb2-7a7c-83e8-a66f-2b251f0a048c, GPT 6.3 Astra, "Très élevé". Expected back within 30 minutes. New chats must go back to 6.2 Sol Maximum afterwards.
