@@ -8,7 +8,7 @@ Joel, 24 December 2026, 01:18 UTC: "for now i'm not interested in passing anythi
 
 - **Rewriter:** as in [the HIP test](../hip-test-20261223/RESULTS.md): Qwen3-4B-Base at 8 bits with the released adapter, llama.cpp, Joel's laptop.
 - **One source sentence at a time.** The rewriter sees the source only up to the current sentence (at most eight before it) and its own accepted text so far, and writes until it stops. So every rewritten sentence belongs to one source sentence, and a long text is never read at once.
-- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted key has credit, and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
+- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted model key is set up here (corrected 05:15 UTC: this first said the keys were out of credit, but those are the Pangram ones), and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
 - **Before the judge,** plain code refuses a version whose numbers or names differ from the source sentence's.
 - **Choice:** the first version that passes both, never the best of several. Four tries at temperature 0.8, four at 0.6, two at 0.4, then the source sentence stays as it is and is counted as stuck.
 
@@ -83,3 +83,9 @@ Only the word rules change, for the shifts found in K3b: "a few" and "a couple" 
 **Slight (6):** T18 "very strict" (harsh); T21 "may actually be foreign" (turns out to be); T22 "are designed to take away" (deliberately undermine); T23 "be safe" (get safe); T23 "still active in your life" (stays active); T25 "end up running away from the problem" (go right back to avoiding it).
 **Also:** "Protector" lost its capital, T17's second sentence starts with a small letter after "By the way...", and T19 repeats a phrase.
 Three sentences are the source's own (T19, T21, T25) and one or two are near-copies.
+
+### The other three, counted before their check (06:09 UTC)
+
+79 sentences. **Changed (2):** K9b "There are mounts on the bike to carry what you need" (the rack is gone); K3a "The main benefit of using a rucksack" (the advantage of the clip when you take a rucksack out). **Slight (9):** T26 "official number" (recommendation); K9b "perfect if you want" (praise added), "We use Shimano Acera M360 at the rear" (doesn't say it's the derailleur), "have Schrader valves" (take); K3a "very easy to open", "pretty well", "any detail", "didn't seem to remove", "good bass" (depth of its bass). Every figure and name is right in all three.
+
+**So version 2.1 stands at 8 changed claims in 126 sentences** (6 in the 47 of Joel's sections, 2 in the 79 others), before a second reader. In all six of Joel's the rewriter had also offered a version that kept the claim; the judge refused it or scored another one lower.
