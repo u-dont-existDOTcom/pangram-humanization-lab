@@ -24,3 +24,5 @@
 **Astra's texts,** 24 December 2026, 21:47 to 21:50 UTC, GPT 6.3 Astra, "Très élevé", one fresh ordinary chat each, first answers: [as written](v9-astra-raw.json), [as used](long9.json) (731 and 725 words). All 17 and 18 facts are there with their conditions, by the coordinator's reading. K3a came with a title and five headings. The text by the earlier model had none, and the rewriter goes sentence by sentence, so they are taken out, before the run; nothing else is changed but the quotes.
 
 **Started** 24 December 2026, 21:50 UTC, as unit `hip-v9`, from commit 067b5d0. When `v9-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v9-h.json`, push the texts, then check. Expected about 22:30 UTC; later if the laptop is busy.
+
+**Collected** 24 December 2026, 23:40 UTC: the run finished at 22:23. [Every try](v9-tries.json), [the four texts as sent](batch-v9.json): 754, 709, 788 and 738 words, none broken off.
