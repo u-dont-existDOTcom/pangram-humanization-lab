@@ -2,7 +2,36 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 12:05 UTC: with a strong judge no claim changes, but fewer texts pass: 8 of 10 sections and 3 of 6 unseen paragraphs Human (version 3, small judge: 10 and 4, with 14 claims changed).** The small judge was why claims shifted. Now the rewriter is short of faithful versions: for 29 of 83 sentences it offered none, or only a near-copy. Next: [version 5](PLAN-V5.md), more versions for those sentences.
+**Where it stands on 24 December, 16:00 UTC: with a strong judge and more tries, 10 of 10 sections and 4 of 6 unseen paragraphs read Human, and no claim changed for both readers.** Version 3, with a small judge, had the same pass rate with 14 claims changed. The paragraphs miss their bar by one, and all sixteen texts have been worked on before. Next: [version 6](PLAN-V6.md), two whole texts it has never seen.
+
+## Version 5: 32 more tries for the 29 sentences without a good version
+
+| Text | Version 4 | Version 5 | Words by confidence |
+|---|---|---|---|
+| P05M | Human | [Human](https://www.pangram.com/history/6b94371d-bc26-458a-b40d-cd4a9061157d) | H 108, M 9 |
+| P06M | Human | [48% AI](https://www.pangram.com/history/6849c668-6bb3-4191-8586-5ee691ffb02a) | Human L 39, H 27; AI L 53 |
+| P07M | 100% AI | [Human](https://www.pangram.com/history/22a609c0-5f04-4c9d-9dcf-3aad61a66039) | M 26, L 87 |
+| P12M | 64% AI | [Human](https://www.pangram.com/history/635f58d3-8888-4ddb-b731-ffee8fbda419) | H 24, M 34, L 82 |
+| T18 | 100% AI | [Human](https://www.pangram.com/history/4ae65c2f-d4af-4efe-ba57-eb5319670abd) | H 26, M 11, L 94 |
+| T19 | Human | [Human](https://www.pangram.com/history/f9509949-0f90-4960-bb2b-b142ea59ab3d) | H 110 |
+| T20 | Human | [Human](https://www.pangram.com/history/79617f03-763c-4e99-888a-2c238d09500e) | H 165 |
+| T21 | Human | [Human](https://www.pangram.com/history/ef3a3249-aa0b-43b5-a577-1804a3a47202) | H 164 |
+| T22 | 96% AI | [Human](https://www.pangram.com/history/50de6663-b3cd-4418-a0e3-a957d432afdd) | H 66 |
+| T23 | Human | [Human](https://www.pangram.com/history/bdb74700-916f-4576-a98f-73ad0bf0b82f) | H 131, L 20 |
+| T25 | Human | [Human](https://www.pangram.com/history/08ae28b8-d6fe-40b0-b8ce-d2a4ab5c32c8) | H 100 |
+
+P08M (100% AI), P10M, T17, T24 and T26 (Human) didn't change and weren't sent again.
+
+- **Sections: 10 of 10 Human** (version 4: 8). **Paragraphs: 4 of 6** (version 4: 3), one short of the bar.
+- **21 of the 29 sentences got a new faithful version**; for eight the judge took none of 32. Predicted 19.
+- **No new sentence changed a claim**, for either reader. The fresh ChatGPT chat, blind to the order, marked all 21 "same"; I had six with a shade moved, written down before ([plan](PLAN-V5.md)). It did mark one sentence kept from version 4 as changed: P07M-2, where "you get dizziness, palpitations" became "makes you dizzy, palpitate". Yesterday's reader called that a shade and I call it broken English, so no claim counts as changed by both, but it isn't clean.
+- **P06M went from Human to 48% AI** on one sentence, where "3 a.m. waking" became "waking up at 3 a.m.". In version 4 that stretch was already Human only at Low. Its last two sentences now read AI at Low.
+- **P08M, the list of medical signs,** stays AI. As with K9b's parts list, a list of terms leaves the rewriter little to change.
+- **How much is copied doesn't explain the two failures:** 56% and 60% of their words stand in runs of three or more from the source, against 58% to 82% in the texts that pass.
+
+**By the rule fixed in advance** the method doesn't pass (4 of 6, needed 5), though 21 sentences got a version (needed 15), so the step was to look at what reads AI; that is the two points above. Next: [version 6](PLAN-V6.md), the same method on two whole texts it has never seen, about 600 words each.
+
+**Limits.** These sixteen texts have now been worked on in three versions and the retries went to the sentences that had failed, so 10 of 10 is a result on known texts, not a pass rate. One reading each, and three of the passes (P07M, P12M, T18) are mostly Low. Judge and blind reader are the same ChatGPT model. Predicted: 9 of 10 sections (got 10), 4 of 6 paragraphs (got 4), 1 claim changed by my count (got 0). 20 credits used, 259 left.
 
 ## Version 4: a strong judge chooses from the same versions
 
