@@ -24,3 +24,5 @@ At most 43 more credits, inside the 60. **Prediction:** the picks read Human in 
 ## Second amendment, 24 December 2026, 00:32 UTC
 
 Joel, 00:28 UTC: "instead of just trying to get lucky and then fix it afterwards what about diagnosing the issue ... what does the model need? can we takewhat's working and figure out how to reduce the drift even if it means using it to build with a smarter larger model? brainstorm it". So picking the best of six is dropped, and the drift gets diagnosed. First cause to test: temperature. The first sample at 0.6 of all ten sections (`batch-r2t06.json`) is checked whole, none chosen. **Prediction:** Human in 5 of 10, since the texts stay much closer to the source; claims kept about 95 in 100, against about 70 at 1.0.
+
+Third batch, 00:50 UTC: all ten sections at 0.8, and the first sample at 0.6 of three sections whose sentences Claude had spelled out first (T126, T120, T118 are T26, T20, T18 spelled out, `inputs3.json`). None chosen. **Prediction:** at 0.8, Human in 9 of 10, six all High; spelled out, 2 of 3 Human.
