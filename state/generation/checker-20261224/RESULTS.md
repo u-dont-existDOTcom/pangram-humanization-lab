@@ -2,7 +2,37 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands at 10:50 UTC: version 3 passes Pangram on Joel's sections (10 of 10) but not on the unseen paragraphs (4 of 6), and it changes more claims, not fewer: 14 in 83 sentences. Step 1 isn't passed with this judge.** The rewriter is still not what fails: for nine of the thirteen sentences with a changed claim it had offered a faithful version. Next: [version 4](PLAN-V4.md), the same saved versions chosen by a much stronger judge, to learn whether the judge's size is the whole problem.
+**Where it stands on 24 December, 12:05 UTC: with a strong judge no claim changes, but fewer texts pass: 8 of 10 sections and 3 of 6 unseen paragraphs Human (version 3, small judge: 10 and 4, with 14 claims changed).** The small judge was why claims shifted. Now the rewriter is short of faithful versions: for 29 of 83 sentences it offered none, or only a near-copy. Next: [version 5](PLAN-V5.md), more versions for those sentences.
+
+## Version 4: a strong judge chooses from the same versions
+
+| Text | Reading | Words by confidence | Source kept or near-copied |
+|---|---|---|---|
+| P05M | [Human](https://www.pangram.com/history/63b2f845-a668-482e-a7d2-dfb9d27a56ff) | H 74, M 29, L 9 | 47% |
+| P06M | [Human](https://www.pangram.com/history/74c54d52-06b1-415b-a21b-9238fad86d0a) | H 27, M 15, L 74 | 19% |
+| P07M | [100% AI](https://www.pangram.com/history/cd902828-342e-44d5-8336-a0bc71a4dcd1) | AI H 105 | 77% |
+| P08M | [100% AI](https://www.pangram.com/history/4575827d-d669-4ab0-beba-26ac7eec419e) | AI H 105, L 8 | 0% |
+| P10M | [Human](https://www.pangram.com/history/ccfc82b8-912c-4540-a081-1bc86fb2700f) | H 59, M 10, L 7 | 41% |
+| P12M | [64% AI](https://www.pangram.com/history/3b29b796-55c4-4b55-adf1-e1f28da5770b) | Human L 48; AI M 25, L 63 | 40% |
+| T17 | [Human](https://www.pangram.com/history/5bbda0ef-5226-43d8-9792-b668a5a67952) | H 71 | 48% |
+| T18 | [100% AI](https://www.pangram.com/history/e9cc0b8e-3db1-48d5-bf42-2b7859400fc9) | AI L 134 | 72% |
+| T19 | [Human](https://www.pangram.com/history/83084970-1e0c-411b-9ba7-f4e163e5e66a) | H 112 | 59% |
+| T20 | [Human](https://www.pangram.com/history/0662af0e-d748-46a8-be5c-cc9c68501b54) | H 168 | 49% |
+| T21 | [Human](https://www.pangram.com/history/7008dda4-8759-4b7c-b4c2-51d03adda0b9) | H 159 | 36% |
+| T22 | [96% AI](https://www.pangram.com/history/f2836ba1-910a-4643-bba8-656f08e673d6) | AI M 50, L 16 | 72% |
+| T23 | [Human](https://www.pangram.com/history/7bce77b2-597d-4a96-b5ab-5d4eb1225309) | H 135, M 14 | 36% |
+| T24 | [Human](https://www.pangram.com/history/dee34958-d706-4c6f-950a-a7a093a1182a) | H 121 | 30% |
+| T25 | [Human](https://www.pangram.com/history/7acb437e-e17b-4709-bd63-fd5afc5fa92a) | H 81, M 18 | 84% |
+| T26 | [Human](https://www.pangram.com/history/a1c96789-1a6e-4fb3-862c-616a06e8417f) | H 102 | 0% |
+
+The last column is the share of the text's words in sentences where the judge kept the source or took a near-copy.
+
+- **No claim changed by both readers, in 83 sentences.** The fresh ChatGPT chat that compared every sentence blind, without knowing what the texts are for, found **none** changed in version 4 and 10 with a shade moved; in version 3 it found 17 changed and 23 with a shade. My own count, pushed before that, had 2 changed in version 4 (T21-4 and T21-5: "I'd lean toward" became "that's likely"); the chat calls both a shade. Every figure and name is right. Two sentences are broken English: "makes you … palpitate" (P07M) and "who to marry up to the elders" (T18).
+- **Sections: 8 of 10 Human** (version 3: 10), seven of the eight almost wholly High. **Paragraphs: 3 of 6** (version 3: 4). Under both bars.
+- **Why it fails:** in 19 sentences of 83 none of the versions was faithful, so the source stayed, and in 10 more only a near-copy was. T18, T22 and P07M, Human in version 3 and AI now, are 72% to 77% source or near-copy. But T25 is 84% and passes, so the share alone doesn't decide it. P08M, the list of medical signs, has no kept sentence at all and is still 100% AI: there the rewriter itself changes too little.
+- **What it decides** (rule fixed in advance): claims kept, fewer Human, so faithful choice costs the pass. The judge's size was the reason claims shifted; the shortage of faithful versions is the reason texts now fail. Next: [version 5](PLAN-V5.md), more versions for those 29 sentences, same judge.
+
+**Limits.** Judge and blind reader are the same ChatGPT model in separate chats, so they may share blind spots; I'm the only other reader and I knew which was which. One reading each. In my note before the checks, "In 6 of the 10 from C or A the wording is nearly the source's own" was badly put: the point was only that 29 sentences are the source or nearly so. Predicted: 2 claims changed by my count (got 2), 9 of 10 sections (got 8), 4 of 6 paragraphs (got 3), 10 sentences from B, C or the source (got 30).
 
 ## Version 3: the 9B judge compares versions side by side
 
