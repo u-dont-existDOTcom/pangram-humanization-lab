@@ -2,7 +2,22 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 20:35 UTC: the method fails on texts it hasn't seen, and the judge isn't the reason.** Two whole texts of about 600 words, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)). With nobody holding the rewriter back, three of four versions of them still read 100% AI and the fourth 25% (version 7). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 8](PLAN-V8.md), the same free run on two long texts that passed before.
+**Where it stands on 24 December, 22:00 UTC: whether the rewriter works depends on the source text.** Two whole texts of about 600 words by GPT 6.3 Astra under Joel's article rules, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)); left free, three of four versions of them still did (version 7). The same free run on two longer reviews by an earlier ChatGPT model reads Human four times of four ([version 8](PLAN-V8.md)). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 9](PLAN-V9.md), the same two reviews written by Astra.
+
+## Version 8: the same free run on two long texts that passed before
+
+The control for version 7. As there, nobody checks these for meaning and none is for use.
+
+| Way | K3a, a speaker | K3b, a bicycle light |
+|---|---|---|
+| W, whole text in one pass at 1.0 | [Human](https://www.pangram.com/history/ecc44b34-6ec3-4777-b30d-22cc9e1c57cb): H 849 | [Human](https://www.pangram.com/history/c87abc43-6165-486e-8886-458118db7096): H 713 |
+| L, sentence by sentence at 1.0, first version the rules let through | [Human](https://www.pangram.com/history/2be2e222-29c9-45f4-ba0f-e55b0f7e5ccf): H 742, M 63 | [Human](https://www.pangram.com/history/f5d2cbd8-d041-476d-a460-87b7381aa7c8): H 578, M 83, L 178 |
+
+- **Four of four, against none of four on E09 and E07 by exactly the same two ways.** These texts are longer (824, 685, 779 and 805 words), so length isn't what makes E09 and E07 fail, and neither is the way.
+- **What is left is the source:** E09 and E07 were written by GPT 6.3 Astra under Joel's article rules, K3a and K3b by an earlier ChatGPT model from a list of facts; and the subjects and kinds differ (advice and an explanation, against reviews full of names and figures).
+- **By the rule fixed in advance:** Astra writes K3a and K3b from the same facts and briefs, and both go the same two ways: [version 9](PLAN-V9.md).
+
+**Limits.** Two sources, one run and one reading each. Predicted: L Human on both (right), W on one of the two (wrong, both). 33 credits used, 183 left.
 
 ## Version 7: the rewriter left free on the same two texts
 
