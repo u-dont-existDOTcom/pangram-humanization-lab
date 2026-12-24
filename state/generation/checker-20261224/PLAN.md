@@ -50,3 +50,7 @@ Eight of the nine sections read Human, T24 among them, although 98% of its words
 **Result of the first half, 02:57 UTC:** T24 as it was: 100% AI again. Straight apostrophes only: T17, T24 and T25 Human, T19 and T23 still 100% AI. T26 from the checker: Human, all Low.
 
 **Second half, 02:58 UTC:** T18, T20 and T21 straightened; last night's T19, T20 and T23 (temperature 1.0, all High) with curly quotes put in; and the nibbāna section Joel checked on 23 December (Human, but mostly Low), unchanged except for straight quotes (sha256 51807a49b4b4), since his two Phrasly versions of it, both all High, have straight ones. About 15 credits. **Prediction:** T21 Human, T18 and T20 AI; the three curly rewrites still Human but with lower windows; the nibbāna section mostly High.
+
+**Result of the second half, 03:00 UTC:** T18 100% AI, T20 83% AI, T21 45% AI; the three curly rewrites still Human and High but for 11 words; the nibbāna section still mostly Low. So apostrophes decide only the borderline sections, and Phrasly's result wasn't the quotes.
+
+**The long texts, 03:17 UTC:** the apostrophe test has used 26 of the 50 credits, so only K3a gets checked (8 credits). Its source already had straight apostrophes and read 100% AI. K3b isn't written: the laptop goes to a test of the judge instead (below). 4 of K3a's 40 sentences are the source's own. **Prediction:** mixed, about a third AI.
