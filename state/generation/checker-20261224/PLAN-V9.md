@@ -18,3 +18,5 @@
 **Limits known beforehand.** Two subjects of one kind, one run and one reading each. The effort setting can differ from wave 21's.
 
 **Prediction:** one of the four Human (an L).
+
+**Amended before anything was written, 24 December 2026:** ChatGPT offers GPT 6.3 Astra in ordinary chats only; a temporary chat has just the newest model, GPT-6.2, GPT-6 and GPT-5.6 Luna. So each text gets a fresh ordinary chat outside any project, Astra at "Très élevé". Saved memory and custom instructions are on for the account and stay so; the prompt's first line tells the writer not to use them. Wave 27's Astra texts came from an ordinary chat too, wave 21's from temporary ones.
