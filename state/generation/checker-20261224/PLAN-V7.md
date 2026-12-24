@@ -25,3 +25,5 @@
 A text counts as Human only when Pangram's headline says so. One reading each, so two texts that disagree within a way count as "not both".
 
 **Prediction:** W Human on both (7 in 10); L Human on one of the two.
+
+**Written** 24 December 2026, 20:10 to 20:32 UTC (`v7-h.json`, sha256 `35c16f221fa01d49fca5a0a7c39dc35f547a8398e35c250233c93569710c350a`, saved as [v7-tries.json](v7-tries.json)). Texts: [batch-v7.json](batch-v7.json), pushed before the checks. Both W texts ended by themselves (706 and 619 words). L kept the source for one sentence in each text (E09-10, E07-29) and needed 67 and 69 tries. As expected with nobody judging, claims shift and some are invented ("best ridden at 60 PSI" in W-E09; "much slower than naive T cells" in L-E07). None of these texts is for use.
