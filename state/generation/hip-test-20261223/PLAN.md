@@ -11,3 +11,12 @@ Joel, 23 December 2026, 23:26 UTC: "yes", to downloading the released 4B model t
 - **Not for use in his articles:** the authors ask that the adapters not be used to evade authorship checks in the real world.
 
 **Prediction:** Human (any confidence) for 4 of 10 after round 1, 5 after round 3, 6 after round 5; all High in 1, 2 and 2; about 3 claims in 4 kept after round 1 and half after round 5.
+
+## Amendment, 24 December 2026, 00:23 UTC (after round 1's checks, before any text it covers)
+
+Round 1 read Human in 10 of 10 on 4.2, so rounds 3 and 5 aren't needed: they could only lose more meaning. They are dropped, unchecked. The open question is meaning. In the same laptop time the model writes five more one-pass versions of each section (`run2.py`: three at temperature 1.0, two at 0.6). Then, for each section:
+1. Claude picks the most faithful of the six by comparing every claim, before any check of the new ones.
+2. That pick is checked as it is.
+3. Where it still changes a claim, only that clause is repaired, with the original's own words where they fit, and the repaired text is checked.
+
+At most 43 more credits, inside the 60. **Prediction:** the picks read Human in 9 of 10; about 9 claims in 10 kept before repair; repaired, all claims kept, and 6 of 10 still Human, since one clause of a model's sank whole paragraphs in wave 29.
