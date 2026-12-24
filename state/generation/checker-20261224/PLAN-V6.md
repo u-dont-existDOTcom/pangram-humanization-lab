@@ -21,3 +21,5 @@ Version 5 missed its own bar for the paragraphs (4 of 6, needed 5), so the long 
 - More than 3 claims changed by both: the clean results of versions 4 and 5 don't carry over.
 
 **Prediction:** E09 Human, E07 mixed, because it has many fixed terms; 12 of 71 sentences without a faithful version after the first round and 4 after the second; 1 claim changed by my count.
+
+**Started** 24 December 2026, 15:53 UTC, as unit `hip-v6` on Joel's laptop, from commit 45874f6. When `v6-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v6-h.json`. Expected about 18:45 UTC; later if the laptop is busy.

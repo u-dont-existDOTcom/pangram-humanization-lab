@@ -2,7 +2,7 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 16:00 UTC: with a strong judge and more tries, 10 of 10 sections and 4 of 6 unseen paragraphs read Human, and no claim changed for both readers.** Version 3, with a small judge, had the same pass rate with 14 claims changed. The paragraphs miss their bar by one, and all sixteen texts have been worked on before. Next: [version 6](PLAN-V6.md), two whole texts it has never seen.
+**Where it stands on 24 December, 15:50 UTC: with a strong judge and more tries, 10 of 10 sections and 4 of 6 unseen paragraphs read Human, and no claim changed for both readers.** Version 3, with a small judge, had the same pass rate with 14 claims changed. The paragraphs miss their bar by one, and all sixteen texts have been worked on before. Next: [version 6](PLAN-V6.md), two whole texts it has never seen.
 
 ## Version 5: 32 more tries for the 29 sentences without a good version
 
@@ -24,7 +24,7 @@ P08M (100% AI), P10M, T17, T24 and T26 (Human) didn't change and weren't sent ag
 
 - **Sections: 10 of 10 Human** (version 4: 8). **Paragraphs: 4 of 6** (version 4: 3), one short of the bar.
 - **21 of the 29 sentences got a new faithful version**; for eight the judge took none of 32. Predicted 19.
-- **No new sentence changed a claim**, for either reader. The fresh ChatGPT chat, blind to the order, marked all 21 "same"; I had six with a shade moved, written down before ([plan](PLAN-V5.md)). It did mark one sentence kept from version 4 as changed: P07M-2, where "you get dizziness, palpitations" became "makes you dizzy, palpitate". Yesterday's reader called that a shade and I call it broken English, so no claim counts as changed by both, but it isn't clean.
+- **No new sentence changed a claim**, for either reader. The fresh ChatGPT chat, blind to the order, marked all 21 "same"; I had six with a shade moved, written down before ([plan](PLAN-V5.md)). It did mark one sentence kept from version 4 as changed: P07M-2, where "you get dizziness, palpitations" became "makes you dizzy, palpitate". Version 4's reader called that a shade and I call it broken English, so no claim counts as changed by both, but it isn't clean.
 - **P06M went from Human to 48% AI** on one sentence, where "3 a.m. waking" became "waking up at 3 a.m.". In version 4 that stretch was already Human only at Low. Its last two sentences now read AI at Low.
 - **P08M, the list of medical signs,** stays AI. As with K9b's parts list, a list of terms leaves the rewriter little to change.
 - **How much is copied doesn't explain the two failures:** 56% and 60% of their words stand in runs of three or more from the source, against 58% to 82% in the texts that pass.
