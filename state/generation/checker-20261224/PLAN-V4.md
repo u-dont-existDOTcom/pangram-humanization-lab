@@ -20,3 +20,16 @@
 - Claims still changed in more than 3 sentences: the judge isn't enough. No paid judge; next, change what the rewriter offers.
 
 **Prediction:** 2 claims changed by my count; 9 of 10 sections and 4 of 6 paragraphs Human; 10 sentences from groups B, C or the source.
+
+## Claims counted before the second reader and before the checks (24 December 2026, 11:52 UTC)
+
+The judge was ChatGPT's latest model at "Très élevé" in two temporary chats, personalization off. Its prompts are in [v4-judge-packets.json](v4-judge-packets.json), its choices in [v4-choices.txt](v4-choices.txt), sentence by sentence in [v4-picks.json](v4-picks.json), the texts in [batch-v4.json](batch-v4.json).
+
+**What it chose, of 83 sentences:** 53 from group A, 1 from B, 10 from C, and 19 times none, so the source sentence stays. Predicted 10 from B, C or the source; got 30. In 6 of the 10 from C or A the wording is nearly the source's own, so expect the texts to read less Human than version 3's.
+
+Counted by the watcher session (Claude), which knows the source and which version is which.
+
+- **Changed (2):** T21-4 "that's likely a shadow" and T21-5 "that's likely an entity" (I'd *lean toward*: his own leaning became a likelihood).
+- **Slight (11):** P06M-2 "almost identical" (almost the same); P06M-5 "raising" (props up); P08M-6 "abnormally strong" (brisk); P12M-5 "do its job" (finish the job); T19-1 "determined by" (depends on); T20-3 "learn how to love yourself" (develop that love); T20-6 "It's like the door", "doesn't care"; T21-2 "Sometimes some of what you think of as"; T21-6 "likely" (liable); T24-3 "from the ways they were raised" (added); T24-2 "But" is gone.
+- **Broken English (2):** P07M-2 "makes you … palpitate"; T18-2 "who to marry up to the elders".
+- Every figure and name is right.
