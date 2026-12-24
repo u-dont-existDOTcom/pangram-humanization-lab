@@ -2,7 +2,24 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 22:00 UTC: whether the rewriter works depends on the source text.** Two whole texts of about 600 words by GPT 6.3 Astra under Joel's article rules, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)); left free, three of four versions of them still did (version 7). The same free run on two longer reviews by an earlier ChatGPT model reads Human four times of four ([version 8](PLAN-V8.md)). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 9](PLAN-V9.md), the same two reviews written by Astra.
+**Where it stands on 24 December, 23:55 UTC: long texts pass when the rewriter takes the whole text in one pass, on four of the six sources tried.** On two reviews full of names and figures that way reads Human whoever wrote them, an earlier ChatGPT model ([version 8](PLAN-V8.md)) or GPT 6.3 Astra ([version 9](PLAN-V9.md)). On two texts Astra wrote under Joel's article rules (E09, E07) it reads 100% AI. So the writer isn't the reason; those rules or the subject are what is left. Sentence by sentence is less sure: Human on the earlier model's reviews, 21% and 16% AI on Astra's. None of these free runs is checked for meaning. Version 6, chosen with a strong judge, kept every claim and read 100% AI. Next: [version 10](PLAN-V10.md).
+
+## Version 9: the same two reviews, written by Astra
+
+A diagnosis, as before: nobody checks these for meaning and none is for use.
+
+| Way | K3a, a speaker | K3b, a bicycle light |
+|---|---|---|
+| W, whole text in one pass at 1.0 | [Human](https://www.pangram.com/history/e6fcc7c8-c123-4ab9-9421-50fd8aa85d03): H 725, M 8, L 53 | [Human](https://www.pangram.com/history/d54f06cd-92d8-4359-9465-846add4bc998): H 731 |
+| L, sentence by sentence at 1.0, first version the rules let through | [21% AI](https://www.pangram.com/history/e0ef09e8-3992-46ff-95f9-d81883238d14): Human H 606, L 31; AI H 63, M 40, L 70 | [16% AI](https://www.pangram.com/history/2fc91160-7155-4038-96f3-ff5d0615e1b1): Human H 191, M 162, L 286; AI M 29, L 94 |
+
+- **Two of four, and the two ways split cleanly.** By the rule fixed in advance the next run uses W.
+- **Astra as the writer doesn't stop W.** Against E09 and E07, what still differs is Joel's article rules and the subject.
+- **It may cost L something:** L read Human on the same reviews by the earlier model, and AI in part here. One run each, so this is a lead.
+- **The two sources weren't checked,** because the plan allowed that only from three Human up. So it isn't known that Astra's own two reviews read AI. Version 10 can check them.
+- W changes facts. In K3a, for example, a price list became "US retail list prices", and it says the reviewer had "no problems finding ways to hang" the speaker.
+
+**Limits.** Two subjects of one kind, one run and one reading each. Predicted: one of four, an L (wrong: two, both W). 32 credits used, 151 left.
 
 ## Version 8: the same free run on two long texts that passed before
 
