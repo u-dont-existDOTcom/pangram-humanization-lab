@@ -27,6 +27,15 @@ One sample of each section at each setting, none chosen. "Claims changed" is Cla
 | T25 | [Human](https://www.pangram.com/history/f782b852-705d-4ea1-a62a-0888def36e56): H 61, M 18 | [Human](https://www.pangram.com/history/3853fd92-0444-448e-bc5f-07d513e5ec89): H 99 | [Human](https://www.pangram.com/history/0ec910b5-a3e0-4bc9-a3b2-bf65febcd249): M 50, L 42 |
 | T26 | [Human](https://www.pangram.com/history/f5d467d5-8dea-4eb7-a214-4aaff81e7ac5): H 131 | [Human](https://www.pangram.com/history/f29d433e-b931-4283-bae4-b8cecfe95164): H 147 | [Human](https://www.pangram.com/history/f712110f-56e4-4fad-893b-3790458290ea): H 114 |
 
+## Control added on 24 December: the apostrophes
+
+Eight of the ten sources have curly apostrophes and this model always types straight ones, which nobody had controlled for. Tested at 02:55 to 03:00 UTC ([texts and predictions](../checker-20261224/PLAN.md), [results](../checker-20261224/RESULTS.md)):
+
+- **The sources with nothing changed but straight quotes:** T17, T24 and T25 read Human. T18, T19 and T23 stay 100% AI, T20 83%, T21 45%. T22 has no apostrophes and T26 always had straight ones; both are 100% AI.
+- **Three of the 1.0 rewrites with curly quotes put in** (T19, T20, T23): still Human, High in all but 11 words.
+
+So the 10 of 10 stands for the seven sections that are AI either way. T17, T24 and T25 prove nothing.
+
 ## What the drift is
 
 1. **Mostly the dice.** At 1.0 the model often takes an unlikely word, and the next words follow from it. "Somebody who'd never practiced it" became "An entity that had never practiced the love".

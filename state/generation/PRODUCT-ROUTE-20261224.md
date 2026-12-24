@@ -36,11 +36,13 @@ Token prices from [Fireworks](https://docs.fireworks.ai/serverless/specialized-m
 1. **Automate the sentence checker** with an open model as the judge, on the ten sections and on two texts of 600 to 900 words. About 50 Pangram credits and a dollar or two. Go on if at least 9 of 10 sections and both long texts read Human with no claim changed.
 2. **Make our own pairs** (needs the rule lifted): human text licensed for commercial use, with advice to a reader in it, and the AI side by an open model. Step 1's faithful and drifted versions become the second round.
 3. **Train on Qwen 3.8 27B.** About $25 a run at Fireworks' August price for a similar model; expect several.
-4. **Test on 50 texts**, on Pangram and at least GPTZero and Originality.ai, with every claim compared. About 350 Pangram credits.
+4. **Test on 50 texts** on Pangram, with every claim compared. About 350 Pangram credits. (Other detectors only if users ask for them: see below.)
 
 My guess for the money before knowing whether it beats Phrasly: $100 to $200, besides the Pangram credits.
 
 **My odds, as guesses:** better than Phrasly at keeping facts in long texts, about 7 in 10. Level with it on passing, across several detectors, about 4 in 10.
+
+**Pangram only, for now (Joel, 24 December 2026, 01:18 UTC):** "for now i'm not interested in passing anything other than pangram, i've found the other detectors to be too unreliable. but i guess if users demand that we can look at that at some point." So the odds above for "several detectors" aren't the target any more, and step 1 has started: [plan](checker-20261224/PLAN.md), [first results](checker-20261224/RESULTS.md). **Where it stands at 04:15 UTC:** the second version of the checker, with a free local judge, turned two unseen texts that read 100% AI into 100% Human, one of them 802 words, with every figure right and five small shifts of meaning in 60 sentences. It took 3.6 versions a sentence, so the running costs above hold. The ten sections are being redone with stricter word rules; that decides step 1.
 
 **Running risk:** detectors move. When GPTZero released 5.0b, Phrasly's pass rate there fell to 63.4% until it retrained ([its post](https://phrasly.ai/blog/phrasly-ultra-november-2026-update)). A product means retraining a few times a year.
 

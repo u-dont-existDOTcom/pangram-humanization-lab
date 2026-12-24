@@ -1,0 +1,3 @@
+{"judge": "Qwen3.5-9B Q4_K_M (unsloth GGUF, sha256 03b74727a860a563...)", "rule": "refused when the higher of P(CHANGED) source-first and rewrite-first is above 0.20", "labels": "labels.txt: S same, C changed, B borderline; one row per source sentence, three versions",
+ "tuning": {"sections": ["T26", "T23", "T20"], "changed_caught": "21 of 22", "good_kept": "11 of 20", "borderline_refused": "6 of 6"},
+ "measuring": {"sections": ["T18", "T25"], "changed_caught": "13 of 13", "good_kept": "10 of 15", "borderline_refused": "1 of 2"}}

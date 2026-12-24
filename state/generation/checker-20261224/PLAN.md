@@ -1,0 +1,76 @@
+# Step 1: the sentence checker, run without Claude (plan, before any result)
+
+Joel, 24 December 2026, 01:18 UTC: "for now i'm not interested in passing anything other than pangram, i've found the other detectors to be too unreliable. but i guess if users demand that we can look at that at some point. yes begin work as you stated". So this is step 1 of [the product route](../PRODUCT-ROUTE-20261224.md), with Pangram 4.2 as the only detector. No training. Nothing here goes into an article.
+
+**The question:** the small published rewriter (HIP, 4B) passes 4.2 but changes claims. When Claude chose each sentence, two sections came out Human with no claim changed. Can an open model do Claude's part?
+
+## How it runs
+
+- **Rewriter:** as in [the HIP test](../hip-test-20261223/RESULTS.md): Qwen3-4B-Base at 8 bits with the released adapter, llama.cpp, Joel's laptop.
+- **One source sentence at a time.** The rewriter sees the source only up to the current sentence (at most eight before it) and its own accepted text so far, and writes until it stops. So every rewritten sentence belongs to one source sentence, and a long text is never read at once.
+- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted key has credit, and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
+- **Before the judge,** plain code refuses a version whose numbers or names differ from the source sentence's.
+- **Choice:** the first version that passes both, never the best of several. Four tries at temperature 0.8, four at 0.6, two at 0.4, then the source sentence stays as it is and is counted as stuck.
+
+## Judge check first
+
+The rewriter makes three versions of every sentence of five sections (T26, T23, T20, T18, T25) at 0.8. Claude labels each one kept or changed before the judge sees it. The judge's prompt may be adjusted on T26, T23 and T20 only; T18 and T25 measure it. It is used if it catches at least 9 in 10 of the changed ones there. If it doesn't, that is reported before anything goes to Pangram.
+
+## Texts and checks
+
+- The ten sections of the HIP test (T17 to T26), 1,099 words, each 100% AI alone.
+- Two whole reviews from [wave 21](../locked-test-wave21-20261223/TEXTS.md): the JBL Clip 5 (K3a) and the Zefal light (K3b), 790 and 802 words without their headings, both 100% AI on 4.2. They are full of numbers and talk to the reader.
+- One run each with fixed seeds, all twelve checked once and counted. About 32 credits, 50 at most.
+- **Meaning:** every claim compared with the source by hand after the run.
+
+**Go on if** at least 9 of the 10 sections and both long texts read Human with no claim changed.
+
+## Predictions
+
+The judge catches 8 in 10 changed versions on T18 and T25, so it misses the bar on the first prompt and passes after one change. Sections: 9 of 10 Human, 2 claims changed in all. Long texts: both Human, 3 claims changed in all, none of them a number.
+
+## Amendment, 24 December 2026, 01:59 UTC (after the tuning sections, before the measuring ones)
+
+The first judge prompt (list the differences, then a verdict) took about 30 seconds a version and contradicted itself: it listed differences and then said "same". It was stopped after six. The one change made: the judge now answers SAME or CHANGED in one word, once with the source first and once with the rewrite first, and the higher of its two probabilities of CHANGED counts. **A version is refused above 0.20.** On T26, T23 and T20 that refuses 21 of the 22 versions Claude had labelled changed (missed: "to heal" left out), all 6 borderline ones, and 9 of 20 good ones, which only costs tries. Claude's labels were written first (`labels.txt`, sha256 6342eb4171eb).
+
+Added to the code check: before the run the judge model lists each text's own terms ("little one", "Protector"), and a version that swaps one is refused. The rewriter turned "your little one" into "your child", which only the text's own usage shows to be wrong.
+
+## Second amendment, 24 December 2026, 02:52 UTC (after the nine sections were written, before any check)
+
+Nothing in the run changed. What it shows already: the judge favours near-copies. Share of each output's words copied from the source in runs of four or more: T17 0.88, T18 0.60, T19 0.56, T20 0.73, T21 0.72, T22 0.36, T23 0.68, T24 0.98, T25 0.79. Five sentences stayed as they were, and after one of those the rewriter tends to copy the rest (T24). **New prediction, sections:** Human for T18, T19, T20, T22 and T23; AI or mixed for T17, T21, T24 and T25.
+
+The run was stopped once, at 02:30 UTC, when the laptop ran short of memory and its system closed the Claude app with both models in it. It went on from the saved sentence with the same seeds, in a memory-capped unit without the weight copies (`--no-repack`).
+
+## Third amendment, 24 December 2026, 02:56 UTC: a possible flaw in the HIP test itself
+
+Eight of the nine sections read Human, T24 among them, although 98% of its words are the source's and the source read 100% AI. What differs in T24: three apostrophes went from curly to straight and "They're" became "They are". Eight of the ten sources have curly apostrophes, and the rewriter always types straight ones. So some of last night's 10 of 10 may be the apostrophes and not the wording. (The pairs of wave 29 are not affected: both sides of each pair used the same kind.)
+
+**Test:** five sources unchanged except for straight quotes and apostrophes (T17, T19, T23, T24, T25), T24's source once more exactly as it was, and T26 from the checker, whose source already had straight ones. About 10 credits. **Prediction:** T24 as it was 100% AI again; T24 straight Human; one of the other four Human; T26 AI.
+
+**Result of the first half, 02:57 UTC:** T24 as it was: 100% AI again. Straight apostrophes only: T17, T24 and T25 Human, T19 and T23 still 100% AI. T26 from the checker: Human, all Low.
+
+**Second half, 02:58 UTC:** T18, T20 and T21 straightened; last night's T19, T20 and T23 (temperature 1.0, all High) with curly quotes put in; and the nibbāna section Joel checked on 23 December (Human, but mostly Low), unchanged except for straight quotes (sha256 51807a49b4b4), since his two Phrasly versions of it, both all High, have straight ones. About 15 credits. **Prediction:** T21 Human, T18 and T20 AI; the three curly rewrites still Human but with lower windows; the nibbāna section mostly High.
+
+**Result of the second half, 03:00 UTC:** T18 100% AI, T20 83% AI, T21 45% AI; the three curly rewrites still Human and High but for 11 words; the nibbāna section still mostly Low. So apostrophes decide only the borderline sections, and Phrasly's result wasn't the quotes.
+
+**The long texts, 03:17 UTC:** the apostrophe test has used 26 of the 50 credits, so only K3a gets checked (8 credits). Its source already had straight apostrophes and read 100% AI. K3b isn't written: the laptop goes to a test of the judge instead (below). 4 of K3a's 40 sentences are the source's own. **Prediction:** mixed, about a third AI.
+
+**Result, 03:18 UTC:** K3a 33% AI. Its AI windows are 85% copied wording (runs of three words or more), its High ones 58%. The judge allowed to think first was tried on two slips: 160 seconds each and no verdict within 900 tokens. Stopped.
+
+## Version 2, 03:23 UTC (rules made on the ten sections and K3a, tested on texts they haven't seen)
+
+1. **No near-copies.** In a sentence of eight words or more, at most 75% of the version may be copied in runs of three words. 38 of the 80 sentences accepted in the first run break this.
+2. **Small words.** Words of amount, time and certainty ("most", "early", "may", "lean") need a counterpart in the version, and strong ones ("every", "only", "always") may not come in. Plain code with a word list, no model. It refuses 15 of the 35 versions labelled changed, 5 of the 38 good ones, and all the slips Claude found in the first run's output that involve such a word.
+3. **Marks.** Every "$", "£" and "%" stays; no quote marks the source doesn't have; a question stays a question.
+4. **The source sentence isn't put back** while any judged version scores 0.45 or less, because after one the rewriter copies the rest.
+5. Tries: six at 0.8, six at 1.0, two at 0.6. The judge and its 0.20 don't change.
+
+**Test:** K3b (802 words) and K5b (a reply to a complaint), both from wave 21, both 100% AI on 4.2, both with straight apostrophes. One run, both checked once, 13 credits, which goes over this plan's 50 by 13. **Pass:** both Human with no claim changed. **Prediction:** K3b under 10% AI, K5b Human; two claims changed in the two together.
+
+**Result, 04:14 UTC:** both unseen texts 100% Human ([K3b](https://www.pangram.com/history/f09f4e85-9a21-40b5-9ade-532188087c94), [K5b](https://www.pangram.com/history/e4ec7ab4-e4a7-4780-9b5c-cabcba685663)). By Claude's count five small shifts of meaning in 60 sentences, so the bar isn't met. Details in [RESULTS](RESULTS.md).
+
+## Version 2.1, 04:15 UTC (frozen before its run)
+
+Only the word rules change, for the shifts found in K3b: "a few" and "a couple" don't stand for each other; "about", "over" or "up to" before a number needs a counterpart; and where the source says whose claim it is ("Zefal quotes"), the version has to as well. The new rules catch four of those five.
+
+**Run:** the ten sections again (T17 to T26, quotes made straight; the rules were made on them, so this is the gate and not a fresh test), K9b (Trek bicycle, 513 words, unseen, 100% AI on 4.2, no curly apostrophes) and K3a again (33% AI in the first version). One run, each checked once, about 33 credits. **Pass:** at least 9 of 10 sections, K9b and K3a Human, with no claim changed. **Prediction:** 9 of 10 sections, K9b and K3a Human; three claims changed in all.
