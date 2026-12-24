@@ -40,3 +40,9 @@ Added to the code check: before the run the judge model lists each text's own te
 Nothing in the run changed. What it shows already: the judge favours near-copies. Share of each output's words copied from the source in runs of four or more: T17 0.88, T18 0.60, T19 0.56, T20 0.73, T21 0.72, T22 0.36, T23 0.68, T24 0.98, T25 0.79. Five sentences stayed as they were, and after one of those the rewriter tends to copy the rest (T24). **New prediction, sections:** Human for T18, T19, T20, T22 and T23; AI or mixed for T17, T21, T24 and T25.
 
 The run was stopped once, at 02:30 UTC, when the laptop ran short of memory and its system closed the Claude app with both models in it. It went on from the saved sentence with the same seeds, in a memory-capped unit without the weight copies (`--no-repack`).
+
+## Third amendment, 24 December 2026, 02:56 UTC: a possible flaw in the HIP test itself
+
+Eight of the nine sections read Human, T24 among them, although 98% of its words are the source's and the source read 100% AI. What differs in T24: three apostrophes went from curly to straight and "They're" became "They are". Eight of the ten sources have curly apostrophes, and the rewriter always types straight ones. So some of last night's 10 of 10 may be the apostrophes and not the wording. (The pairs of wave 29 are not affected: both sides of each pair used the same kind.)
+
+**Test:** five sources unchanged except for straight quotes and apostrophes (T17, T19, T23, T24, T25), T24's source once more exactly as it was, and T26 from the checker, whose source already had straight ones. About 10 credits. **Prediction:** T24 as it was 100% AI again; T24 straight Human; one of the other four Human; T26 AI.
