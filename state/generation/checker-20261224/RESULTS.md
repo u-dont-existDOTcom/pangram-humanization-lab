@@ -2,7 +2,7 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands at 06:40 UTC:** version 2 and 2.1 turn AI text of up to 808 words into text Pangram 4.2 calls 100% Human: 12 of 14 texts that read AI before, or 9 of 11 without the three that straight apostrophes alone turn Human. Claude wrote and chose nothing. **Claims still shift, 13 in 186 sentences by Claude's count besides some fifteen slighter ones, mostly in Joel's conversational lines, so step 1 isn't passed.** The rewriter nearly always offers a version that keeps the claim; the small judge picks the wrong one. Shown all versions side by side it picks better. Version 3, built on that, is running.
+**Where it stands at 06:30 UTC:** version 2 and 2.1 turn AI text of up to 808 words into text Pangram 4.2 calls 100% Human: 12 of 14 texts that read AI before, or 9 of 11 without the three that straight apostrophes alone turn Human. Claude wrote and chose nothing. **Claims still shift, 13 in 186 sentences by Claude's count besides some fifteen slighter ones, mostly in Joel's conversational lines, so step 1 isn't passed.** The rewriter nearly always offers a version that keeps the claim; the small judge picks the wrong one. Shown all versions side by side it picks better. Version 3, built on that, is running.
 
 ## Version 2 on two texts it hadn't seen
 
