@@ -2,7 +2,7 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 20:40 UTC: the method fails on texts it hasn't seen, and the judge isn't the reason.** Two whole texts of about 600 words, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)). With nobody holding the rewriter back, three of four versions of them still read 100% AI and the fourth 25% (version 7). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 8](PLAN-V8.md), the same free run on two long texts that passed before.
+**Where it stands on 24 December, 20:35 UTC: the method fails on texts it hasn't seen, and the judge isn't the reason.** Two whole texts of about 600 words, chosen with a strong judge, kept every claim and read 100% AI ([version 6](#version-6-two-whole-texts-it-had-never-seen)). With nobody holding the rewriter back, three of four versions of them still read 100% AI and the fourth 25% (version 7). Version 5's 10 of 10 sections and 4 of 6 paragraphs were on texts that rules and tries had been shaped on. Next: [version 8](PLAN-V8.md), the same free run on two long texts that passed before.
 
 ## Version 7: the rewriter left free on the same two texts
 

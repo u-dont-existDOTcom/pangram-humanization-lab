@@ -16,3 +16,5 @@
 - **Two or fewer Human in any other pattern:** the earlier passes on long texts were partly luck or due to version 2's tries at lower temperatures with a judge. Next: version 2's way once more on K3b with new seeds, before any new idea.
 
 **Prediction:** L Human on both; W Human on one of the two.
+
+**Started** 24 December 2026, 20:35 UTC, as unit `hip-v8`, from commit 3d8431f. When `v8-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v8-h.json`, push the texts, then check. Expected about 21:10 UTC; later if the laptop is busy.
