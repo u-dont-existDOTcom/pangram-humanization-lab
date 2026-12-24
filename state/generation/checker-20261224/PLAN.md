@@ -34,3 +34,9 @@ The judge catches 8 in 10 changed versions on T18 and T25, so it misses the bar 
 The first judge prompt (list the differences, then a verdict) took about 30 seconds a version and contradicted itself: it listed differences and then said "same". It was stopped after six. The one change made: the judge now answers SAME or CHANGED in one word, once with the source first and once with the rewrite first, and the higher of its two probabilities of CHANGED counts. **A version is refused above 0.20.** On T26, T23 and T20 that refuses 21 of the 22 versions Claude had labelled changed (missed: "to heal" left out), all 6 borderline ones, and 9 of 20 good ones, which only costs tries. Claude's labels were written first (`labels.txt`, sha256 6342eb4171eb).
 
 Added to the code check: before the run the judge model lists each text's own terms ("little one", "Protector"), and a version that swaps one is refused. The rewriter turned "your little one" into "your child", which only the text's own usage shows to be wrong.
+
+## Second amendment, 24 December 2026, 02:52 UTC (after the nine sections were written, before any check)
+
+Nothing in the run changed. What it shows already: the judge favours near-copies. Share of each output's words copied from the source in runs of four or more: T17 0.88, T18 0.60, T19 0.56, T20 0.73, T21 0.72, T22 0.36, T23 0.68, T24 0.98, T25 0.79. Five sentences stayed as they were, and after one of those the rewriter tends to copy the rest (T24). **New prediction, sections:** Human for T18, T19, T20, T22 and T23; AI or mixed for T17, T21, T24 and T25.
+
+The run was stopped once, at 02:30 UTC, when the laptop ran short of memory and its system closed the Claude app with both models in it. It went on from the saved sentence with the same seeds, in a memory-capped unit without the weight copies (`--no-repack`).
