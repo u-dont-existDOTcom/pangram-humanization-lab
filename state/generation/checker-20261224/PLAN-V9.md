@@ -20,3 +20,5 @@
 **Prediction:** one of the four Human (an L).
 
 **Amended before anything was written, 24 December 2026:** ChatGPT offers GPT 6.3 Astra in ordinary chats only; a temporary chat has just the newest model, GPT-6.2, GPT-6 and GPT-5.6 Luna. So each text gets a fresh ordinary chat outside any project, Astra at "Très élevé". Saved memory and custom instructions are on for the account and stay so; the prompt's first line tells the writer not to use them. Wave 27's Astra texts came from an ordinary chat too, wave 21's from temporary ones.
+
+**Astra's texts,** 24 December 2026, 21:47 to 21:50 UTC, GPT 6.3 Astra, "Très élevé", one fresh ordinary chat each, first answers: [as written](v9-astra-raw.json), [as used](long9.json) (731 and 725 words). All 17 and 18 facts are there with their conditions, by the coordinator's reading. K3a came with a title and six headings. The text by the earlier model had none, and the rewriter goes sentence by sentence, so they are taken out, before the run; nothing else is changed but the quotes.
