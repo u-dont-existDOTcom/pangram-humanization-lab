@@ -1,10 +1,10 @@
-# The sentence checker without Claude: two whole texts pass 4.2, with small slips left (24 December 2026)
+# The sentence checker without Claude: long texts pass 4.2, but some claims still shift (24 December 2026)
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Version 2 turned two unseen texts that read 100% AI on Pangram 4.2, one of them 802 words long, into 100% Human in one run each.** Claude wrote and chose nothing. By Claude's count five small shifts of meaning are left in their 60 sentences, so the bar (no claim changed) isn't met. Version 2.1 is running on the ten sections.
+**Where it stands at 06:30 UTC:** version 2 and 2.1 turn AI text of up to 808 words into text Pangram 4.2 calls 100% Human: 12 of 14 texts that read AI before, or 9 of 11 without the three that straight apostrophes alone turn Human. Claude wrote and chose nothing. **Claims still shift, 13 in 186 sentences by Claude's count besides some fifteen slighter ones, mostly in Joel's conversational lines, so step 1 isn't passed.** The rewriter nearly always offers a version that keeps the claim; the small judge picks the wrong one. Shown all versions side by side it picks better. Version 3, built on that, is running.
 
-## Version 2 on texts it hadn't seen
+## Version 2 on two texts it hadn't seen
 
 | Text | Reading | Words by confidence |
 |---|---|---|
@@ -22,6 +22,32 @@ K3b is a review of a bicycle light, 802 words, full of figures; K5b a reply to a
 This is Claude's own comparison, and Claude knew which text was which. Nobody has checked it blind.
 
 **How it works:** one source sentence at a time. The rewriter offers versions until one gets through plain code (figures, names, the text's own terms, signs, small words such as "most" and "may", no near-copy) and then the judge. 214 versions for 60 sentences, about 48 seconds a sentence on the laptop.
+
+## Version 2.1: Joel's ten sections and two product texts
+
+| Text | Reading | Words by confidence |
+|---|---|---|
+| T17 | [Human](https://www.pangram.com/history/ca0f2ca3-aef0-4856-bc81-70446755c09d) | H 71, M 3 |
+| T18 | [Human](https://www.pangram.com/history/f3107d0d-2cd5-4aaa-a72d-620ceefadb0a) | H 137 |
+| T19 | [Human](https://www.pangram.com/history/3f445c80-de29-4da2-b977-7bcd12ee80e6) | H 51, M 15, L 48 |
+| T20 | [Human](https://www.pangram.com/history/76bce194-bee6-4f93-90ac-c60aeb040ee1) | H 147, M 11 |
+| T21 | [Human](https://www.pangram.com/history/45fdd2bf-576e-45d0-8972-330fb79eea4e) | H 176 |
+| T22 | [19% AI](https://www.pangram.com/history/05cafedd-97a6-45bd-8706-75db457081b3) | both windows Human L, 71 |
+| T23 | [Human](https://www.pangram.com/history/1e481f30-35ce-4c0c-98e6-df9974c7831f) | H 108, M 19, L 17 |
+| T24 | [Human](https://www.pangram.com/history/0a5b6319-a196-4203-b13b-b327e66edb17) | H 89, M 29 |
+| T25 | [Human](https://www.pangram.com/history/e6e6e8ff-5533-4254-932f-643c50a08912) | H 58, M 27, L 19 |
+| T26 | [Human](https://www.pangram.com/history/a65c3fbb-3ae9-467c-b803-e7f7d024b16c) | L 98 |
+| K3a | [Human](https://www.pangram.com/history/ada59891-af98-4932-b518-34a1045ca584) | H 661, M 143, L 29 |
+| K9b | [63% AI](https://www.pangram.com/history/35c235f9-5473-43f2-8427-54cc7760fc73) | AI H 92, M 69, L 150; Human M 23, L 168 |
+
+- **Nine of ten sections Human**, seven of them mostly High. T22's page says "AI Detected", 19%, although both its windows say Human at Low.
+- **K3a, 790 words, went from 33% AI in version 1 to 100% Human** once near-copies were refused.
+- **K9b, a bicycle's specification sheet, fails**: 63% AI, all of it in the first two thirds, a run of parts and sizes.
+- **Eight claims changed in 126 sentences**, six of them in the 47 sentences of T17 to T25. The counts were written down before the checks ([plan](PLAN.md)). Every figure and name is right in all twelve.
+
+**The judge is what fails, not the rewriter.** For all six the rewriter had written a version that kept the claim, though for one of them only near-copies. For "I'm not saying RC's path is wrong", the judge refused "Just to be clear, I'm not saying that RC's choice is wrong" (0.205, limit 0.20) and took "I'm not saying that it's wrong for RC" (0.12).
+
+**Side by side it does better.** Asked to compare all versions of a sentence, say what each changes and name the best or none, the same model got four of its six wrong picks right and refused a fifth. Two hints in that prompt came from those very mistakes, so version 3 is tested without them, on six paragraphs it hasn't seen and then on the ten sections.
 
 ## Version 1, and why it wasn't enough
 
@@ -72,10 +98,10 @@ Eight of the ten sections have curly apostrophes and the rewriter types straight
 
 ## Limits
 
-Two unseen texts, one run and one reading each, both written by ChatGPT models. Pangram only, as Joel wants for now. The adapter is for tests: its authors ask that it not be used to get round authorship checks.
+One run and one reading each. K3a, K3b, K5b and K9b were written by ChatGPT models. Pangram only, as Joel wants for now. The adapter is for tests: its authors ask that it not be used to get round authorship checks.
 
 At 02:30 UTC, during version 1, the laptop ran short of memory with both models loaded and its system closed the Claude app, which restarted by itself. Runs now go in a unit capped at 12 GB, with weights left on disk (`--no-repack`) and a guard that stops both models when less than 3.5 GB is free.
 
 ## Predictions
 
-Judge on the measuring sections: 8 in 10 expected, 13 of 13 got. Sections, first guess 9 of 10 Human: got 9; the later guess that T17, T21, T24 and T25 would read AI was wrong, and T22, expected Human, read AI. K3a, a third AI: got 33%. Apostrophes, first half: T24 right both ways; of the other four, one was expected to turn Human and two did; T26 from the checker was expected to read AI and read Human. Second half: T21 expected Human, got 45% AI; the nibbāna section expected mostly High, stayed Low. Version 2: K3b under 10% AI and K5b Human expected, both got; two claims changed expected, five counted.
+Judge on the measuring sections: 8 in 10 expected, 13 of 13 got. Sections, first guess 9 of 10 Human: got 9; the later guess that T17, T21, T24 and T25 would read AI was wrong, and T22, expected Human, read AI. K3a, a third AI: got 33%. Apostrophes, first half: T24 right both ways; of the other four, one was expected to turn Human and two did; T26 from the checker was expected to read AI and read Human. Second half: T21 expected Human, got 45% AI; the nibbāna section expected mostly High, stayed Low. Version 2: K3b under 10% AI and K5b Human expected, both got; two claims changed expected, five counted. Version 2.1: 9 of 10 sections expected and got; K3a Human expected and got; K9b Human expected, got 63% AI; three changed claims expected, eight counted.

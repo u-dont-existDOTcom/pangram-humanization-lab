@@ -8,7 +8,7 @@ Joel, 24 December 2026, 01:18 UTC: "for now i'm not interested in passing anythi
 
 - **Rewriter:** as in [the HIP test](../hip-test-20261223/RESULTS.md): Qwen3-4B-Base at 8 bits with the released adapter, llama.cpp, Joel's laptop.
 - **One source sentence at a time.** The rewriter sees the source only up to the current sentence (at most eight before it) and its own accepted text so far, and writes until it stops. So every rewritten sentence belongs to one source sentence, and a long text is never read at once.
-- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted key has credit, and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
+- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted model key is set up here (corrected 05:15 UTC: this first said the keys were out of credit, but those are the Pangram ones), and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
 - **Before the judge,** plain code refuses a version whose numbers or names differ from the source sentence's.
 - **Choice:** the first version that passes both, never the best of several. Four tries at temperature 0.8, four at 0.6, two at 0.4, then the source sentence stays as it is and is counted as stuck.
 
@@ -74,3 +74,30 @@ Eight of the nine sections read Human, T24 among them, although 98% of its words
 Only the word rules change, for the shifts found in K3b: "a few" and "a couple" don't stand for each other; "about", "over" or "up to" before a number needs a counterpart; and where the source says whose claim it is ("Zefal quotes"), the version has to as well. The new rules catch four of those five.
 
 **Run:** the ten sections again (T17 to T26, quotes made straight; the rules were made on them, so this is the gate and not a fresh test), K9b (Trek bicycle, 513 words, unseen, 100% AI on 4.2, no curly apostrophes) and K3a again (33% AI in the first version). One run, each checked once, about 33 credits. **Pass:** at least 9 of 10 sections, K9b and K3a Human, with no claim changed. **Prediction:** 9 of 10 sections, K9b and K3a Human; three claims changed in all.
+
+### Version 2.1, the nine sections finished first: claims counted before their check (05:10 UTC)
+
+47 sentences. Claude's count, knowing the source.
+
+**Changed (6):** T17 "I'm not saying that it's wrong for RC" (RC's path isn't wrong); T18 "The family still gets to decide, but now you get a vote too" (gets its say); T19 "a feeling you are not allowed to feel" (you won't let yourself feel); T20 "still wouldn't have felt the love" (might have been unable to); T20 "will attach to anything that doesn't care about them" (even to an entity that doesn't give a damn); T21 "doesn't want to stand the love" (can't stand).
+**Slight (6):** T18 "very strict" (harsh); T21 "may actually be foreign" (turns out to be); T22 "are designed to take away" (deliberately undermine); T23 "be safe" (get safe); T23 "still active in your life" (stays active); T25 "end up running away from the problem" (go right back to avoiding it).
+**Also:** "Protector" lost its capital, T17's second sentence starts with a small letter after "By the way...", and T19 repeats a phrase.
+Three sentences are the source's own (T19, T21, T25) and one or two are near-copies.
+
+### The other three, counted before their check (06:09 UTC)
+
+79 sentences. **Changed (2):** K9b "There are mounts on the bike to carry what you need" (the rack is gone); K3a "The main benefit of using a rucksack" (the advantage of the clip when you take a rucksack out). **Slight (9):** T26 "official number" (recommendation); K9b "perfect if you want" (praise added), "We use Shimano Acera M360 at the rear" (doesn't say it's the derailleur), "have Schrader valves" (take); K3a "very easy to open", "pretty well", "any detail", "didn't seem to remove", "good bass" (depth of its bass). Every figure and name is right in all three.
+
+**So version 2.1 stands at 8 changed claims in 126 sentences** (6 in the 47 of Joel's sections, 2 in the 79 others), before a second reader. In all six of Joel's the rewriter had also offered a version that kept the claim; the judge refused it or scored another one lower.
+
+**Result, 05:12 and 06:11 UTC:** nine of the ten sections, K3a and K9b read 9 of 10 Human (T22 19% AI), Human, and 63% AI. With 8 claims changed, version 2.1 misses the gate.
+
+**The judge, side by side.** After that the same 9B judge was shown all the versions of one sentence together, asked for a line on what each changes, and then for the best or none (`listwise.json` on the laptop, 33 sentences of the ten sections). Of its six wrong picks it now got four right and refused one; the sixth had no better version to offer. **Not a fair test:** two of the hints in that prompt ("their say" is not "the decision", "can't" is not "doesn't want to") came from these very mistakes.
+
+## Version 3, 06:30 UTC (frozen before its run)
+
+1. Eight versions of each sentence, four at 0.8 and four at 1.0. Plain-code rules as in 2.1; near-copies are set aside.
+2. The judge sees what's left side by side and picks one or none. The two hints are out of its prompt. A pick is thrown out if the old one-by-one score is above 0.70.
+3. If none: eight more. If none again: the near-copies side by side, then the lowest one-by-one score up to 0.45, then the source sentence.
+
+**Test, unseen:** six paragraphs in the style of Joel's articles, all model-written, all 100% AI on 4.2 and later replaced by him (P05M, P06M, P07M, P08M, P10M, P12M of his [pairs](../pairs-wave29-20261223/RESULTS.md); 599 words, straight apostrophes). **Then the gate:** the ten sections once more. One run, each checked once, about 27 credits. **Pass:** at least 9 of the 10 sections and 5 of the 6 paragraphs Human, no claim changed. **Prediction:** 5 of 6 and 9 of 10 Human; two claims changed in the six, three in the ten.
