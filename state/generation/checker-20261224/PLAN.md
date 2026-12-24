@@ -74,3 +74,12 @@ Eight of the nine sections read Human, T24 among them, although 98% of its words
 Only the word rules change, for the shifts found in K3b: "a few" and "a couple" don't stand for each other; "about", "over" or "up to" before a number needs a counterpart; and where the source says whose claim it is ("Zefal quotes"), the version has to as well. The new rules catch four of those five.
 
 **Run:** the ten sections again (T17 to T26, quotes made straight; the rules were made on them, so this is the gate and not a fresh test), K9b (Trek bicycle, 513 words, unseen, 100% AI on 4.2, no curly apostrophes) and K3a again (33% AI in the first version). One run, each checked once, about 33 credits. **Pass:** at least 9 of 10 sections, K9b and K3a Human, with no claim changed. **Prediction:** 9 of 10 sections, K9b and K3a Human; three claims changed in all.
+
+### Version 2.1, the nine sections finished first: claims counted before their check (05:10 UTC)
+
+47 sentences. Claude's count, knowing the source.
+
+**Changed (6):** T17 "I'm not saying that it's wrong for RC" (RC's path isn't wrong); T18 "The family still gets to decide, but now you get a vote too" (gets its say); T19 "a feeling you are not allowed to feel" (you won't let yourself feel); T20 "still wouldn't have felt the love" (might have been unable to); T20 "will attach to anything that doesn't care about them" (even to an entity that doesn't give a damn); T21 "doesn't want to stand the love" (can't stand).
+**Slight (6):** T18 "very strict" (harsh); T21 "may actually be foreign" (turns out to be); T22 "are designed to take away" (deliberately undermine); T23 "be safe" (get safe); T23 "still active in your life" (stays active); T25 "end up running away from the problem" (go right back to avoiding it).
+**Also:** "Protector" lost its capital, T17's second sentence starts with a small letter after "By the way...", and T19 repeats a phrase.
+Three sentences are the source's own (T19, T21, T25) and one or two are near-copies.
