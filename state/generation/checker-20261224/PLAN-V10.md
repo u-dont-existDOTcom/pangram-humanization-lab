@@ -21,3 +21,5 @@
 **Prediction:** three of the four K3 versions Human; E09 and E07 both AI.
 
 **Sent** 24 December 2026, about 23:46 UTC: https://chatgpt.com/g/g-p-6a5d356ea2bc8191b535f9d0a0b13574-article-skill-latest/c/6b2daeb2-7a7c-83e8-a66f-2b251f0a048c, GPT 6.3 Astra, "Très élevé". Expected back within 30 minutes. New chats must go back to 6.2 Sol Maximum afterwards.
+
+**Astra's texts,** first answer, 6 minutes 13 seconds: [as written](v10-astra-raw.md), [as used](long10.json). No title, no headings, quotes already straight, so nothing was changed. All the facts are there by the coordinator's reading. It reordered both: K3a now opens on hanging the speaker, K3b on how much light the reviewer needed. One slip: K3a's first sentence says to hang the speaker "from the shelf", as if there were one named before. It stays.
