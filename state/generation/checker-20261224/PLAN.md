@@ -1,0 +1,30 @@
+# Step 1: the sentence checker, run without Claude (plan, before any result)
+
+Joel, 24 December 2026, 01:18 UTC: "for now i'm not interested in passing anything other than pangram, i've found the other detectors to be too unreliable. but i guess if users demand that we can look at that at some point. yes begin work as you stated". So this is step 1 of [the product route](../PRODUCT-ROUTE-20261224.md), with Pangram 4.2 as the only detector. No training. Nothing here goes into an article.
+
+**The question:** the small published rewriter (HIP, 4B) passes 4.2 but changes claims. When Claude chose each sentence, two sections came out Human with no claim changed. Can an open model do Claude's part?
+
+## How it runs
+
+- **Rewriter:** as in [the HIP test](../hip-test-20261223/RESULTS.md): Qwen3-4B-Base at 8 bits with the released adapter, llama.cpp, Joel's laptop.
+- **One source sentence at a time.** The rewriter sees the source only up to the current sentence (at most eight before it) and its own accepted text so far, and writes until it stops. So every rewritten sentence belongs to one source sentence, and a long text is never read at once.
+- **Judge:** Qwen3.5-9B (Apache 2.0) at 4 bits, on the same laptop. The plan named a hosted GLM; no hosted key has credit, and a local judge costs nothing. It is weaker, so if the judge is what fails, the same test is worth repeating with a bigger one.
+- **Before the judge,** plain code refuses a version whose numbers or names differ from the source sentence's.
+- **Choice:** the first version that passes both, never the best of several. Four tries at temperature 0.8, four at 0.6, two at 0.4, then the source sentence stays as it is and is counted as stuck.
+
+## Judge check first
+
+The rewriter makes three versions of every sentence of five sections (T26, T23, T20, T18, T25) at 0.8. Claude labels each one kept or changed before the judge sees it. The judge's prompt may be adjusted on T26, T23 and T20 only; T18 and T25 measure it. It is used if it catches at least 9 in 10 of the changed ones there. If it doesn't, that is reported before anything goes to Pangram.
+
+## Texts and checks
+
+- The ten sections of the HIP test (T17 to T26), 1,099 words, each 100% AI alone.
+- Two whole reviews from [wave 21](../locked-test-wave21-20261223/TEXTS.md): the JBL Clip 5 (K3a) and the Zefal light (K3b), 790 and 802 words without their headings, both 100% AI on 4.2. They are full of numbers and talk to the reader.
+- One run each with fixed seeds, all twelve checked once and counted. About 32 credits, 50 at most.
+- **Meaning:** every claim compared with the source by hand after the run.
+
+**Go on if** at least 9 of the 10 sections and both long texts read Human with no claim changed.
+
+## Predictions
+
+The judge catches 8 in 10 changed versions on T18 and T25, so it misses the bar on the first prompt and passes after one change. Sections: 9 of 10 Human, 2 claims changed in all. Long texts: both Human, 3 claims changed in all, none of them a number.
