@@ -54,3 +54,15 @@ Eight of the nine sections read Human, T24 among them, although 98% of its words
 **Result of the second half, 03:00 UTC:** T18 100% AI, T20 83% AI, T21 45% AI; the three curly rewrites still Human and High but for 11 words; the nibbāna section still mostly Low. So apostrophes decide only the borderline sections, and Phrasly's result wasn't the quotes.
 
 **The long texts, 03:17 UTC:** the apostrophe test has used 26 of the 50 credits, so only K3a gets checked (8 credits). Its source already had straight apostrophes and read 100% AI. K3b isn't written: the laptop goes to a test of the judge instead (below). 4 of K3a's 40 sentences are the source's own. **Prediction:** mixed, about a third AI.
+
+**Result, 03:18 UTC:** K3a 33% AI. Its AI windows are 85% copied wording (runs of three words or more), its High ones 58%. The judge allowed to think first was tried on two slips: 160 seconds each and no verdict within 900 tokens. Stopped.
+
+## Version 2, 03:23 UTC (rules made on the ten sections and K3a, tested on texts they haven't seen)
+
+1. **No near-copies.** In a sentence of eight words or more, at most 75% of the version may be copied in runs of three words. 38 of the 80 sentences accepted in the first run break this.
+2. **Small words.** Words of amount, time and certainty ("most", "early", "may", "lean") need a counterpart in the version, and strong ones ("every", "only", "always") may not come in. Plain code with a word list, no model. It refuses 15 of the 35 versions labelled changed, 5 of the 38 good ones, and all the slips Claude found in the first run's output that involve such a word.
+3. **Marks.** Every "$", "£" and "%" stays; no quote marks the source doesn't have; a question stays a question.
+4. **The source sentence isn't put back** while any judged version scores 0.45 or less, because after one the rewriter copies the rest.
+5. Tries: six at 0.8, six at 1.0, two at 0.6. The judge and its 0.20 don't change.
+
+**Test:** K3b (802 words) and K5b (a reply to a complaint), both from wave 21, both 100% AI on 4.2, both with straight apostrophes. One run, both checked once, 13 credits, which goes over this plan's 50 by 13. **Pass:** both Human with no claim changed. **Prediction:** K3b under 10% AI, K5b Human; two claims changed in the two together.
