@@ -1,8 +1,39 @@
-# The sentence checker without Claude: long texts pass 4.2, but some claims still shift (24 December 2026)
+# The sentence checker without Claude: long texts pass 4.2, but claims still shift (24 December 2026)
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands at 06:30 UTC:** version 2 and 2.1 turn AI text of up to 808 words into text Pangram 4.2 calls 100% Human: 12 of 14 texts that read AI before, or 9 of 11 without the three that straight apostrophes alone turn Human. Claude wrote and chose nothing. **Claims still shift, 13 in 186 sentences by Claude's count besides some fifteen slighter ones, mostly in Joel's conversational lines, so step 1 isn't passed.** The rewriter nearly always offers a version that keeps the claim; the small judge picks the wrong one. Shown all versions side by side it picks better. Version 3, built on that, is running.
+**Where it stands at 10:50 UTC: version 3 passes Pangram on Joel's sections (10 of 10) but not on the unseen paragraphs (4 of 6), and it changes more claims, not fewer: 14 in 83 sentences. Step 1 isn't passed with this judge.** The rewriter is still not what fails: for nine of the thirteen sentences with a changed claim it had offered a faithful version. Next: [version 4](PLAN-V4.md), the same saved versions chosen by a much stronger judge, to learn whether the judge's size is the whole problem.
+
+## Version 3: the 9B judge compares versions side by side
+
+| Text | Reading | Words by confidence |
+|---|---|---|
+| P05M | [Human](https://www.pangram.com/history/5302bbb4-324f-4eb6-91d1-e8051728c3c5) | M 39, H 75 |
+| P06M | [Human](https://www.pangram.com/history/6241a6c6-7fd9-455b-8245-cf1d37e6a985) | M 39, H 42, L 50 |
+| P07M | [Human](https://www.pangram.com/history/70df154e-35ed-4f9c-aac7-c9745a41decb) | H 126 |
+| P08M | [100% AI](https://www.pangram.com/history/44da5ac8-72a8-43b2-89a9-91ee1134543e) | L 39, M 35, H 33 |
+| P10M | [Human](https://www.pangram.com/history/3bacd687-fceb-4c8e-aee4-66d26cd44cd0) | H 75 |
+| P12M | [37% AI](https://www.pangram.com/history/5251498e-e736-486d-8796-cd51c9a8e28d) | Human L 56, M 24; AI L 53 |
+| T17 | [Human](https://www.pangram.com/history/3fe390a7-2585-4ff1-a5d6-0f31f05efe17) | H 66 |
+| T18 | [Human](https://www.pangram.com/history/72fe82b9-c6b2-465c-8435-0ea163e082cd) | H 121 |
+| T19 | [Human](https://www.pangram.com/history/ad03c7bd-028c-4ba7-808a-a5ce0fc53c9d) | H 106 |
+| T20 | [Human](https://www.pangram.com/history/f1697f9d-8e16-490e-8034-b92094048fcb) | H 164 |
+| T21 | [Human](https://www.pangram.com/history/fdac56c9-842c-40a3-a205-15c8180314a5) | H 166 |
+| T22 | [Human](https://www.pangram.com/history/a921824f-2be7-4b36-82bf-c5fff8e7ccb5) | L 71 |
+| T23 | [Human](https://www.pangram.com/history/3afb85e3-37a4-47cc-a4da-c816cde6c699) | H 135, M 6, L 14 |
+| T24 | [Human](https://www.pangram.com/history/8e5dc242-4ea1-40c4-a598-0d869ee149f7) | H 125 |
+| T25 | [Human](https://www.pangram.com/history/bdf2ae3c-057a-4167-9418-1f244edb0702) | H 104 |
+| T26 | [Human](https://www.pangram.com/history/b1da5801-ec05-48da-ac97-cde752adda48) | H 105 |
+
+- **Sections: 10 of 10 Human**, nine of them all or nearly all High (version 2.1: 9 of 10). All sections, sources too, have straight apostrophes, and three of the sources pass with those alone.
+- **Unseen paragraphs: 4 of 6 Human**, under the bar of 5. P08M, a list of medical signs, stays 100% AI: a list of terms leaves the rewriter little to change, as with K9b's parts list. P12M is 37% AI.
+- **Claims changed: 5 in the 34 sentences of the paragraphs and 9 in the 49 of the sections**, by one reader who knew which side was which. The list was pushed before the checks ([plan](PLAN.md)). Every figure and name is right. Version 2.1 had 8 in 126. The two counts come from different sessions, so the direction is safer than the size.
+- **Where the faithful version went**, for the 13 sentences:
+  - offered and passed over in nine. For "I don't think activism *alone* will ever get the village back" five offered versions kept "alone"; the judge took one without it.
+  - refused by the word rules in one: "some people" for "a few people" (P07M).
+  - never written, near enough, in three (T20's first sentence, T21's "I'd lean toward shadow", T23's wound going underground).
+
+So picking side by side makes the text pass better and the meaning drift more: with the hints from its own mistakes taken out, the small judge goes for the smoother sentence.
 
 ## Version 2 on two texts it hadn't seen
 
@@ -104,4 +135,4 @@ At 02:30 UTC, during version 1, the laptop ran short of memory with both models 
 
 ## Predictions
 
-Judge on the measuring sections: 8 in 10 expected, 13 of 13 got. Sections, first guess 9 of 10 Human: got 9; the later guess that T17, T21, T24 and T25 would read AI was wrong, and T22, expected Human, read AI. K3a, a third AI: got 33%. Apostrophes, first half: T24 right both ways; of the other four, one was expected to turn Human and two did; T26 from the checker was expected to read AI and read Human. Second half: T21 expected Human, got 45% AI; the nibbāna section expected mostly High, stayed Low. Version 2: K3b under 10% AI and K5b Human expected, both got; two claims changed expected, five counted. Version 2.1: 9 of 10 sections expected and got; K3a Human expected and got; K9b Human expected, got 63% AI; three changed claims expected, eight counted.
+Judge on the measuring sections: 8 in 10 expected, 13 of 13 got. Sections, first guess 9 of 10 Human: got 9; the later guess that T17, T21, T24 and T25 would read AI was wrong, and T22, expected Human, read AI. K3a, a third AI: got 33%. Apostrophes, first half: T24 right both ways; of the other four, one was expected to turn Human and two did; T26 from the checker was expected to read AI and read Human. Second half: T21 expected Human, got 45% AI; the nibbāna section expected mostly High, stayed Low. Version 2: K3b under 10% AI and K5b Human expected, both got; two claims changed expected, five counted. Version 2.1: 9 of 10 sections expected and got; K3a Human expected and got; K9b Human expected, got 63% AI; three changed claims expected, eight counted. Version 3: 5 of 6 paragraphs and 9 of 10 sections expected, got 4 and 10; two and three changed claims expected, five and nine counted.
