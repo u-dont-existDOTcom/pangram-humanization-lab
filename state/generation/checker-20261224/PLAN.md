@@ -89,3 +89,15 @@ Three sentences are the source's own (T19, T21, T25) and one or two are near-cop
 79 sentences. **Changed (2):** K9b "There are mounts on the bike to carry what you need" (the rack is gone); K3a "The main benefit of using a rucksack" (the advantage of the clip when you take a rucksack out). **Slight (9):** T26 "official number" (recommendation); K9b "perfect if you want" (praise added), "We use Shimano Acera M360 at the rear" (doesn't say it's the derailleur), "have Schrader valves" (take); K3a "very easy to open", "pretty well", "any detail", "didn't seem to remove", "good bass" (depth of its bass). Every figure and name is right in all three.
 
 **So version 2.1 stands at 8 changed claims in 126 sentences** (6 in the 47 of Joel's sections, 2 in the 79 others), before a second reader. In all six of Joel's the rewriter had also offered a version that kept the claim; the judge refused it or scored another one lower.
+
+**Result, 05:12 and 06:11 UTC:** nine of the ten sections, K3a and K9b read 9 of 10 Human (T22 19% AI), Human, and 63% AI. With 8 claims changed, version 2.1 misses the gate.
+
+**The judge, side by side.** After that the same 9B judge was shown all the versions of one sentence together, asked for a line on what each changes, and then for the best or none (`listwise.json` on the laptop, 33 sentences of the ten sections). Of its six wrong picks it now got four right and refused one; the sixth had no better version to offer. **Not a fair test:** two of the hints in that prompt ("their say" is not "the decision", "can't" is not "doesn't want to") came from these very mistakes.
+
+## Version 3, 06:30 UTC (frozen before its run)
+
+1. Eight versions of each sentence, four at 0.8 and four at 1.0. Plain-code rules as in 2.1; near-copies are set aside.
+2. The judge sees what's left side by side and picks one or none. The two hints are out of its prompt. A pick is thrown out if the old one-by-one score is above 0.70.
+3. If none: eight more. If none again: the near-copies side by side, then the lowest one-by-one score up to 0.45, then the source sentence.
+
+**Test, unseen:** six paragraphs in the style of Joel's articles, all model-written, all 100% AI on 4.2 and later replaced by him (P05M, P06M, P07M, P08M, P10M, P12M of his [pairs](../pairs-wave29-20261223/RESULTS.md); 599 words, straight apostrophes). **Then the gate:** the ten sections once more. One run, each checked once, about 27 credits. **Pass:** at least 9 of the 10 sections and 5 of the 6 paragraphs Human, no claim changed. **Prediction:** 5 of 6 and 9 of 10 Human; two claims changed in the six, three in the ten.
