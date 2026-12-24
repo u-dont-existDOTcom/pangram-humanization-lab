@@ -20,3 +20,7 @@ Round 1 read Human in 10 of 10 on 4.2, so rounds 3 and 5 aren't needed: they cou
 3. Where it still changes a claim, only that clause is repaired, with the original's own words where they fit, and the repaired text is checked.
 
 At most 43 more credits, inside the 60. **Prediction:** the picks read Human in 9 of 10; about 9 claims in 10 kept before repair; repaired, all claims kept, and 6 of 10 still Human, since one clause of a model's sank whole paragraphs in wave 29.
+
+## Second amendment, 24 December 2026, 00:32 UTC
+
+Joel, 00:28 UTC: "instead of just trying to get lucky and then fix it afterwards what about diagnosing the issue ... what does the model need? can we takewhat's working and figure out how to reduce the drift even if it means using it to build with a smarter larger model? brainstorm it". So picking the best of six is dropped, and the drift gets diagnosed. First cause to test: temperature. The first sample at 0.6 of all ten sections (`batch-r2t06.json`) is checked whole, none chosen. **Prediction:** Human in 5 of 10, since the texts stay much closer to the source; claims kept about 95 in 100, against about 70 at 1.0.
