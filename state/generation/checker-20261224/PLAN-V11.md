@@ -22,3 +22,5 @@
 **Prediction:** one of the four Human, an E07.
 
 **Sent** 25 December 2026, GPT 6.3 Astra, "Très élevé", one fresh ordinary chat each: E09 at 00:51 UTC (https://chatgpt.com/c/6b2dbe11-5dc0-83ea-8dc3-7e0c17de536e), E07 at 00:52 (https://chatgpt.com/c/6b2dbe48-c780-83e8-9cab-14253b6cc703). Expected back within 20 minutes. A first send of E09 failed in the page before it reached the model ("Exceeded maximum HTTP header buffer size": a long address after `#` stays attached to the page's own requests). So carry texts to ChatGPT that way only as far as localStorage, then open a clean page.
+
+**Astra's texts,** first answers, back by 00:55 UTC: [as written](v11-astra-raw.json), [as used](long11.json) (601 and 706 words). Title and headings are out (six in E09, five in E07) and quotes straight. All 18 and 17 facts are there by the coordinator's reading. E07 adds a little that wasn't in the facts: "one round of mutation after another" is the claim, but "weakened" and "Some vaccines contain ... Others contain instructions" are its own explanations. They stay.
