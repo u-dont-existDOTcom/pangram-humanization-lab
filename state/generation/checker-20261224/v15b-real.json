@@ -630,5 +630,1694 @@
    }
   ],
   "so_far": "It was as a result of these discussions that we agreed to write off the remaining €11,000."
+ },
+ "N2-1": {
+  "src": "Noise-cancelling headphones allow you to listen to music, watch films, or simply enjoy some quiet without being disturbed by the sounds around you.",
+  "para": true,
+  "before": [],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones are a set of headphones that let you listen to music, watch movies, or simply be quiet without hearing the noise around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.27
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones are devices that allow you to listen to music, watch films, or just enjoy some peace and quiet without any unwanted noise from your surroundings.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around"
+    ],
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones allow you to listen to music, watch movies, or just relax without being disturbed by the noise around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.68
+   },
+   {
+    "T": 1.0,
+    "out": "If you have noise cancelling headphones, you can listen to music, watch movies, and just relax without being bothered by the sounds around you.",
+    "why": "rules",
+    "rules": [
+     "term lost: noise-cancelling headphones",
+     "small word lost: some"
+    ],
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones are a device that enables you to play music, watch movies, or just be quiet without any distractions. Noise-cancelling headphones are great for those who want to listen to music but not worry about the surrounding noise.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.17
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones are a type of headphones that let you listen to music, watch movies, or just be alone without any sound being on around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.26
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones enable you to listen to music, watch movies, or just have some peace and quiet, without being bothered by the sounds around you.",
+    "why": "offered",
+    "copy": 0.65
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones make it possible to listen to music, watch films, and simply enjoy quiet without bothering you with sounds around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.52
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones let you hear music, watch movies, or relax without having to deal with ambient sounds.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some",
+     "small word lost: around"
+    ],
+    "copy": 0.17
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones enable you to listen to music, watch movies, or have a quiet time without being distracted by the sounds around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.58
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones can be used to listen to music, movies, or just to enjoy some quiet time without interference from the sounds around you.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 1.0,
+    "out": "Noise canceling headphones are a type of headphone that will enable you to listen to music or watch movies without being disturbed by sounds in your surroundings.",
+    "why": "rules",
+    "rules": [
+     "term lost: noise-cancelling headphones",
+     "small word lost: some"
+    ],
+    "copy": 0.33
+   },
+   {
+    "T": 0.8,
+    "out": "With noise-cancelling headphones, you are able to listen to music, watch movies, or just relax without having to worry about being disturbed by the sounds around you.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.54
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones are headphones that allow you to listen to music or watch films without having to worry about external noises. You can use these headphones to listen to music, watch films, or simply sit back and enjoy some peace and quiet.",
+    "why": "offered",
+    "copy": 0.26
+   },
+   {
+    "T": 0.8,
+    "out": "Noise cancelling headphones let you listen to music, watch movies, or just relax without being bothered by the noise around you.",
+    "why": "rules",
+    "rules": [
+     "term lost: noise-cancelling headphones",
+     "small word lost: some"
+    ],
+    "copy": 0.33
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones let you enjoy music, movies, or just peace and quiet while being protected from ambient noise.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some",
+     "small word lost: around"
+    ],
+    "copy": 0.16
+   }
+  ],
+  "so_far": "Noise-cancelling headphones enable you to listen to music, watch movies, or just have some peace and quiet, without being bothered by the sounds around you."
+ },
+ "N2-4": {
+  "src": "To understand how noise cancellation works, it helps to understand what sound actually is.",
+  "para": true,
+  "before": [
+   "Whether you are on a plane, in an office full of noise, or sitting next to a noisy road, these headphones can make the environment around you seem a lot quieter.",
+   "The technology might sound complicated, but it's based on the simple scientific principle that sound can be cancelled out by another sound."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "It may be easier to understand how noise-cancelling headphones work if we first learn what sound is.",
+    "why": "offered",
+    "copy": 0.22
+   },
+   {
+    "T": 1.0,
+    "out": "It is easier to comprehend how noise-cancelling headphones work if you can grasp how sound actually works.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "To learn how noise cancelling headphones work, it helps to understand the basics of sound.",
+    "why": "offered",
+    "copy": 0.27
+   },
+   {
+    "T": 1.0,
+    "out": "Let's try to understand how noise cancellation works.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 0.8,
+    "out": "We explain how noise-cancelling technology works.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "To understand how noise cancellation works, it's important to know how sound works.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 0.8,
+    "out": "To learn about how noise-cancelling headphones work, it may be useful to learn more about what sound is.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "How noise-cancelling headphones work will be easier to grasp if you know what sound actually is.",
+    "why": "offered",
+    "copy": 0.24
+   },
+   {
+    "T": 0.8,
+    "out": "To explain how noise cancelling works, we need to understand what sound is.",
+    "why": "offered",
+    "copy": 0.31
+   },
+   {
+    "T": 1.0,
+    "out": "Before we dive into how noise-canceling headphones work, let's first explore what sound is.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "In order to see how noise cancellation works, we need to understand what sound actually is.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "To see how noise-canceling headphones work, you need to know a bit about how sound works.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "To grasp how noise-cancelling headphones work, it is important to understand what sound is.",
+    "why": "offered",
+    "copy": 0.27
+   },
+   {
+    "T": 1.0,
+    "out": "To understand how noise cancellation works, it's helpful to understand what sound actually is.",
+    "why": "copy",
+    "copy": 0.86
+   },
+   {
+    "T": 0.8,
+    "out": "To understand how noise cancellation works, you need to understand what sound is.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 1.0,
+    "out": "To understand how noise-cancelling headphones work, we need to understand what sound actually is.",
+    "why": "offered",
+    "copy": 0.67
+   }
+  ],
+  "so_far": "Let's try to understand how noise cancellation works."
+ },
+ "N2-6": {
+  "src": "When someone speaks, for example, their vocal cords vibrate, producing sound waves that travel through the air and reach your ears.",
+  "para": false,
+  "before": [
+   "Let's try to understand how noise cancellation works.",
+   "Sound travels in the air in waves of pressure caused by vibrations."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "For example, when someone talks, their vocal cords vibrate, creating sound waves that travel through the air to our ears.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 1.0,
+    "out": "When someone is talking to you, their vocal cords vibrate and generate sound waves that travel through the air to your ears.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "When someone speaks, for instance, their vocal cords vibrate, making sound waves that travel through the air to your ears.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 1.0,
+    "out": "For instance, when someone speaks, their vocal cords vibrate and this creates waves of pressure that travel through the air and into your ears.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 0.8,
+    "out": "When someone speaks, for instance, their vocal cords vibrate to create sound waves that travel through the air to your ears.",
+    "why": "offered",
+    "copy": 0.71
+   },
+   {
+    "T": 1.0,
+    "out": "For example, when someone talks, the vibrations from the person's vocal chords cause air molecules to vibrate and form a sound wave that eventually travels through the air and reaches your ears.",
+    "why": "offered",
+    "copy": 0.12
+   },
+   {
+    "T": 0.8,
+    "out": "When someone speaks, their vocal chords vibrate and create sound waves that travel through the air and into your ears.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 1.0,
+    "out": "When you speak, the vibration of the vocal cords creates a pressure wave that travels through the air to your ears.",
+    "why": "offered",
+    "copy": 0.14
+   },
+   {
+    "T": 0.8,
+    "out": "When someone speaks, their vocal cords vibrate and create sound waves that travel through the air until they reach your ears.",
+    "why": "copy",
+    "copy": 0.81
+   },
+   {
+    "T": 1.0,
+    "out": "When people talk for example, the vibrations of the vocal cords create sound waves, which are then transmitted through the air to your ears.",
+    "why": "offered",
+    "copy": 0.12
+   },
+   {
+    "T": 0.8,
+    "out": "For example, when someone speaks, their vocal chords vibrate and create sound waves that travel through the air, reaching your ears.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "When a person talks, the vibrations of his or her vocal chords creates sound waves that travel through the air to your ears.",
+    "why": "offered",
+    "copy": 0.3
+   },
+   {
+    "T": 0.8,
+    "out": "When you talk to someone, for example, your vocal cords vibrate, creating sound waves that travel through the air and reach your ears.",
+    "why": "offered",
+    "copy": 0.61
+   },
+   {
+    "T": 1.0,
+    "out": "For example, when someone speaks, their vocal cords vibrate, creating sound waves that travel through the air and into your ears.",
+    "why": "offered",
+    "copy": 0.71
+   },
+   {
+    "T": 0.8,
+    "out": "For instance, when someone speaks, their vocal cords vibrate and produce sound waves that travel through the air to your ears.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "So if someone's speaking, they are actually vibrating their vocal cords, and these vibrations are picked up by the air to form waves, which travel to your ears and reach you.",
+    "why": "offered",
+    "copy": 0.1
+   }
+  ],
+  "so_far": "When someone speaks, for instance, their vocal cords vibrate, making sound waves that travel through the air to your ears."
+ },
+ "N2-7": {
+  "src": "These waves consist of alternating increases and decreases in air pressure.",
+  "para": false,
+  "before": [
+   "Sound travels in the air in waves of pressure caused by vibrations.",
+   "When someone speaks, for instance, their vocal cords vibrate, making sound waves that travel through the air to your ears."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "These waves have peaks and troughs, the areas where there is more and less air pressure respectively.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Sound waves are comprised of alternate peaks and troughs of air pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "These waves are made up of alternating increases and decreases in air pressure.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "These sound waves have alternating areas of high and low air pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "These sound waves are actually a series of increases and decreases in air pressure.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 1.0,
+    "out": "Sound waves have areas of high and low pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "Sound waves are made up of patterns of pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "These waves alternate between higher and lower pressures.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "These waves are made of a series of increases and decreases in air pressure.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 1.0,
+    "out": "Sound waves are made of pressure increases and decreases in the air.",
+    "why": "offered",
+    "copy": 0.33
+   },
+   {
+    "T": 0.8,
+    "out": "The sound waves are composed of alternating peaks and troughs of pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "The sound waves are made up of areas of high and low air pressure.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "These waves consist of alternating areas of higher and lower air pressure.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "Each sound wave increases and decreases air pressure.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 0.8,
+    "out": "These waves are made up of alternating increases and decreases in air pressure.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "This sound is essentially a series of increases and decreases in pressure.",
+    "why": "offered",
+    "copy": 0.33
+   }
+  ],
+  "so_far": "These waves are made up of alternating increases and decreases in air pressure."
+ },
+ "N2-8": {
+  "src": "Your ears detect these changes, and your brain interprets them as sound.",
+  "para": false,
+  "before": [
+   "When someone speaks, for instance, their vocal cords vibrate, making sound waves that travel through the air to your ears.",
+   "These waves are made up of alternating increases and decreases in air pressure."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Your ears detect these changes in pressure, and your brain interprets the pressure changes as sound.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears pick up on this pressure change, and your brain interprets this as sound.",
+    "why": "offered",
+    "copy": 0.27
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears are able to pick up on these differences, and your brain figures out what is happening.",
+    "why": "offered",
+    "copy": 0.17
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears detect these changes and your brain interprets them as sound.",
+    "why": "copy",
+    "copy": 1.0
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears pick up these changes, and your brain interprets them as sound waves.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears detect these changes and your brain processes these waves into sounds you can hear.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears detect these changes in pressure, and your brain interprets them as sound.",
+    "why": "copy",
+    "copy": 0.86
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears sense these changes in pressure and your brain interprets them as sound.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears sense these variations in air pressure, and your brain interprets them as sound.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears sense these changes in pressure, and your brain interprets these pressure changes as sound waves.",
+    "why": "offered",
+    "copy": 0.24
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears detect these changes and your brain interprets them as sound.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "The changes in air pressure are detected by your ears, and your brain translates this into sound.",
+    "why": "offered",
+    "copy": 0.18
+   },
+   {
+    "T": 0.8,
+    "out": "When these waves reach your ears, they are detected by changes in air pressure. Your brain then interprets this information as sound.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears sense these changes, and your brain interprets them as sound.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 0.8,
+    "out": "Your ears sense these changes in air pressure, and your brain turns them into sound.",
+    "why": "offered",
+    "copy": 0.2
+   },
+   {
+    "T": 1.0,
+    "out": "Your ears sense these changes in pressure and your brain perceives it as sound.",
+    "why": "offered",
+    "copy": 0.21
+   }
+  ],
+  "so_far": "Your ears sense these changes, and your brain interprets them as sound."
+ },
+ "N2-12": {
+  "src": "If the highest point of one wave meets the lowest point of another, they can flatten each other.",
+  "para": false,
+  "before": [
+   "This is when two identical sound waves cancel each other out if the waves are exactly out of phase.",
+   "Imagine two waves travelling across water."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "If the crest of one wave meets the trough of another, they can cancel each other out.",
+    "why": "offered",
+    "copy": 0.53
+   },
+   {
+    "T": 1.0,
+    "out": "If the peak of one wave hits the trough of another, they can cancel each other out and flatten the water surface.",
+    "why": "offered",
+    "copy": 0.32
+   },
+   {
+    "T": 0.8,
+    "out": "If the top of one wave meets with the bottom of another, the two waves will cancel each other out.",
+    "why": "offered",
+    "copy": 0.2
+   },
+   {
+    "T": 1.0,
+    "out": "If the wave with the highest point lands on the wave with the lowest point, they can destroy each other.",
+    "why": "offered",
+    "copy": 0.3
+   },
+   {
+    "T": 0.8,
+    "out": "If the highest point of one wave meets the lowest point of another wave, the two waves can cancel each other out.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 1.0,
+    "out": "If the peak of one wave meets the valley of another wave, they can cancel each other out.",
+    "why": "offered",
+    "copy": 0.28
+   },
+   {
+    "T": 0.8,
+    "out": "If the crest of one wave matches the trough of another, they can cancel each other out.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 1.0,
+    "out": "If the top of one wave meets the bottom of another, they could completely cancel each other out.",
+    "why": "rules",
+    "rules": [
+     "small word added: completely"
+    ],
+    "copy": 0.44
+   },
+   {
+    "T": 0.8,
+    "out": "If the peak of one wave meets the trough of another, they could cancel each other out.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 1.0,
+    "out": "If one wave's highest point meets the lowest point of another, they will flatten each other out.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 0.8,
+    "out": "If the highest point of one wave meets the lowest point of the other, they can cancel each other out.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 1.0,
+    "out": "If one wave's highest point collided with the lowest point of another wave, the two waves would flatten each other.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 0.8,
+    "out": "If the peak of one wave lands on the trough of another, the waves will cancel each other out.",
+    "why": "offered",
+    "copy": 0.16
+   },
+   {
+    "T": 1.0,
+    "out": "If the high point of one wave meets the low point of another, they can cancel each other out.",
+    "why": "offered",
+    "copy": 0.58
+   },
+   {
+    "T": 0.8,
+    "out": "If the highest point of one wave hits the lowest point of another, they can flatten each other out.",
+    "why": "copy",
+    "copy": 0.89
+   },
+   {
+    "T": 1.0,
+    "out": "If the top of one wave comes into contact with the bottom of another, they cancel each other out.",
+    "why": "offered",
+    "copy": 0.32
+   }
+  ],
+  "so_far": "If the highest point of one wave meets the lowest point of the other, they can cancel each other out."
+ },
+ "N2-18": {
+  "src": "When the unwanted sound and the opposing sound meet near your ears, they reduce each other's effect, making the background noise much less noticeable.",
+  "para": false,
+  "before": [
+   "An electronic processor then works out the sound waves and produces an opposing sound wave, sometimes called anti-noise.",
+   "The headphones have speakers that play this anti-noise along with the sounds you are listening to."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "When the unwanted sound and the anti-noise meet up near your ears, they cancel each other out, so the background noise is much less noticeable.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "This anti-noise then meets the unwanted sound in your ear and reduces its effect so you can't hear it.",
+    "why": "offered",
+    "copy": 0.15
+   },
+   {
+    "T": 0.8,
+    "out": "The headphones can then cancel out the unwanted sounds before they reach your ears.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "When the noise that you don't want to hear and the opposing sound meet up near your ears, they cancel each other out. Now the background noise is not so noisy.",
+    "why": "offered",
+    "copy": 0.39
+   },
+   {
+    "T": 0.8,
+    "out": "When the unwanted sounds and the opposing waves meet near your ears, they cancel each other out. This makes the unwanted noise less noticeable.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "The unwanted sounds and the opposing sound waves meet near your ears and this makes the background noise a lot quieter.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 0.8,
+    "out": "The two sounds meet near your ears, cancelling each other out so the background noise is not as loud.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 1.0,
+    "out": "The noise and anti-noise waves are closer together when they reach your ears, meaning they cancel each other out better, so you don't hear the background noise as much.",
+    "why": "offered",
+    "copy": 0.1
+   },
+   {
+    "T": 0.8,
+    "out": "When the unwanted sounds and the anti-noise are close enough together, they will cancel each other out, making the unwanted sounds less noticeable.",
+    "why": "offered",
+    "copy": 0.12
+   },
+   {
+    "T": 1.0,
+    "out": "When you put on your headphones, the opposing sound wave cancels the unwanted sound wave out before the sound reaches your ears, making the unwanted noise much less obvious.",
+    "why": "offered",
+    "copy": 0.21
+   },
+   {
+    "T": 0.8,
+    "out": "When the unwanted sound and the anti-noise reach your ears, they cancel each other out, making the background noise much less noticeable.",
+    "why": "offered",
+    "copy": 0.7
+   },
+   {
+    "T": 1.0,
+    "out": "The unwanted sound and the opposing sound cancel each other out when they get to your ears. This makes the unwanted noise much quieter.",
+    "why": "offered",
+    "copy": 0.29
+   },
+   {
+    "T": 0.8,
+    "out": "When the unwanted sound and the opposing sound meet near your ears, they cancel each other out, so you don't hear the background noise as much.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "When the unwanted sound and the anti-noise waves are close to your ears, they cancel each other out, making the background noise much less noticeable.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 0.8,
+    "out": "When the unwanted sounds and the anti-noise are close to your ears, they cancel each other out, so the background noise seems less loud.",
+    "why": "offered",
+    "copy": 0.36
+   },
+   {
+    "T": 1.0,
+    "out": "When the unwanted sound and the anti-noise mix together close to your ears, it reduces the effect of both sounds, so it can make the unwanted background sound less obvious.",
+    "why": "offered",
+    "copy": 0.19
+   }
+  ],
+  "so_far": "When the unwanted sound and the anti-noise reach your ears, they cancel each other out, making the background noise much less noticeable."
+ },
+ "N2-22": {
+  "src": "Steady, low-pitched sounds, such as the humming of an aeroplane engine, the rumbling of a train, or the noise of an air conditioner, are relatively easy to cancel.",
+  "para": false,
+  "before": [
+   "As the sounds around you change, the headphones adjust the opposing sound to match it.",
+   "However, active noise cancellation works better for some sounds than others."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "For example, it can easily cancel out steady low-frequency noises, like the sound of an aeroplane engine, a train or an air conditioner.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "For example, continuous low-pitched sounds like the humming of an aeroplane engine, the rumbling of a train, and the noises of an air conditioner are relatively easy to cancel.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 0.8,
+    "out": "For example, it works well for low-frequency sounds like the hum of an aeroplane engine, the rumble of a train or the blare of an air conditioner.",
+    "why": "rules",
+    "rules": [
+     "term lost: ANC"
+    ],
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "Low pitched, steady background sounds like the sound of an aeroplane engine, a train rumbling past, or an air conditioner are relatively easy to cancel.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 0.8,
+    "out": "Noise that is loud, steady and low-pitched, such as the sound of an aeroplane engine, a train, or an air conditioner, is relatively easy to cancel.",
+    "why": "offered",
+    "copy": 0.63
+   },
+   {
+    "T": 1.0,
+    "out": "For example, it works well for steady, low-frequency sounds, such as the hum of an aeroplane engine, the rumble of a train, or the whirr of an air conditioner.",
+    "why": "rules",
+    "rules": [
+     "term lost: ANC"
+    ],
+    "copy": 0.6
+   },
+   {
+    "T": 0.8,
+    "out": "Sounds that are continuous and low-pitched, like the hum of an aeroplane engine, the rumble of a train or the noise of an air conditioner, are easy to cancel.",
+    "why": "offered",
+    "copy": 0.63
+   },
+   {
+    "T": 1.0,
+    "out": "For example, low-pitched sounds that are constant, like the hum of an aeroplane engine, the rumble of a train, or the noise from an air-conditioner, are relatively easy to cancel.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 0.8,
+    "out": "It works well for constant low sounds, such as the humming of an aeroplane engine, the rumbling of a train or the noise of an air conditioner.",
+    "why": "rules",
+    "rules": [
+     "term lost: ANC"
+    ],
+    "copy": 0.78
+   },
+   {
+    "T": 1.0,
+    "out": "For example, it is relatively easy to cancel low, steady noises like the hum of a plane, the rumble of a train, or the whirr of an air conditioner.",
+    "why": "offered",
+    "copy": 0.31
+   },
+   {
+    "T": 0.8,
+    "out": "For example, it is relatively easy to cancel out a steady hum, such as the sound of an aeroplane engine, a train or an air conditioner.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "Steady low-pitched noises, such as the whine of an aeroplane engine, the rumble of a train, or the hiss of an air conditioner, are relatively easy to cancel out.",
+    "why": "copy",
+    "copy": 0.83
+   },
+   {
+    "T": 0.8,
+    "out": "For example, steady, low-pitched sounds, like the humming of an aeroplane engine, the rumble of a train or the sound of an air conditioner, are relatively easy to cancel out.",
+    "why": "copy",
+    "copy": 0.81
+   },
+   {
+    "T": 1.0,
+    "out": "For example, it is easy to cancel out steady low-pitched sounds, like the hum of an aeroplane engine, a train's rumble, or an air conditioning unit.",
+    "why": "offered",
+    "copy": 0.3
+   },
+   {
+    "T": 0.8,
+    "out": "Sounds that are steady and low pitched, for example the hum of an aeroplane engine, the rumble of a train or the noise from an air-conditioning unit, are relatively easy to cancel.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "Low-pitched sounds that are steady, such as the drone of an aeroplane engine, the rumble of a train, or the hissing of an air conditioner, are relatively easy to cancel out.",
+    "why": "copy",
+    "copy": 0.78
+   }
+  ],
+  "so_far": "For example, low-pitched sounds that are constant, like the hum of an aeroplane engine, the rumble of a train, or the noise from an air-conditioner, are relatively easy to cancel."
+ },
+ "N2-23": {
+  "src": "Sudden or unpredictable sounds, such as shouting, barking dogs, or car horns, are more difficult to eliminate completely.",
+  "para": false,
+  "before": [
+   "However, active noise cancellation works better for some sounds than others.",
+   "For example, low-pitched sounds that are constant, like the hum of an aeroplane engine, the rumble of a train, or the noise from an air-conditioner, are relatively easy to cancel."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "On the other hand, sudden or unpredictable sounds, like shouting, barking dogs, or car horns, are harder to completely cancel out.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 1.0,
+    "out": "For instance, shouting, dog-barking or car horns are more difficult to eliminate completely.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 0.8,
+    "out": "On the other hand, sudden or unpredictable sounds such as shouting, barking dogs, or car horns are harder to cancel completely.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "However, sudden or unpredictable sounds such as shouting, barking dogs, or car horns are more difficult to cancel completely.",
+    "why": "copy",
+    "copy": 0.84
+   },
+   {
+    "T": 0.8,
+    "out": "Other sounds, like shouting, barking dogs, or car horns, are more difficult to cancel out.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "But sudden or non-repeatable sounds such as shouting, barking dogs, or honking car horns are much harder to cancel out.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 0.8,
+    "out": "However, it is more difficult to get rid of sudden or unpredictable sounds, like someone shouting, barking dogs, or car horns.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "But more unpredictable sounds like shouting, barking dogs and car horns are harder to eliminate.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 0.8,
+    "out": "Sounds that are sudden or unpredictable, like shouting, barking dogs, or car horns, are much harder to cancel completely.",
+    "why": "offered",
+    "copy": 0.53
+   },
+   {
+    "T": 1.0,
+    "out": "But high-pitched sounds that are sudden or unpredictable, such as shouting, dogs barking, and car horns, are much harder to cancel out completely.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 0.8,
+    "out": "Sudden sounds, like shouting, barking dogs, or car horns, are more difficult to cancel out completely.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "Loud, unpredictable sounds such as shouting, dog-barking, or car-horn noises are much harder to eliminate completely.",
+    "why": "offered",
+    "copy": 0.44
+   },
+   {
+    "T": 0.8,
+    "out": "However, it is more difficult to cancel out sudden or unpredictable noises, such as shouting, barking dogs, or honking cars.",
+    "why": "offered",
+    "copy": 0.45
+   },
+   {
+    "T": 1.0,
+    "out": "Sudden and unpredictable sounds, such as shouting, barking dogs, or car horns, are harder to cancel out completely.",
+    "why": "offered",
+    "copy": 0.61
+   },
+   {
+    "T": 0.8,
+    "out": "Sudden and unpredictable sounds, such as shouting, barking dogs or car horns, are a lot more difficult to cancel completely.",
+    "why": "offered",
+    "copy": 0.7
+   },
+   {
+    "T": 1.0,
+    "out": "Sudden or unpredictable sounds, like the noise of shouting, barking dogs, or car horns, are more difficult to cancel completely.",
+    "why": "offered",
+    "copy": 0.7
+   }
+  ],
+  "so_far": "Sudden and unpredictable sounds, such as shouting, barking dogs or car horns, are a lot more difficult to cancel completely."
+ },
+ "N2-28": {
+  "src": "Combining passive noise isolation with active noise cancellation generally produces better results.",
+  "para": false,
+  "before": [
+   "It involves using physical materials, like padded ear cushions or earbuds that fit tightly in your ears, to block out sounds.",
+   "It works in a similar way to closing your hands over your ears."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Pairing passive noise isolation with active noise cancellation generally gives better results.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "Passive noise isolation is more effective when used alongside active noise cancellation.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "Passive noise isolation combined with active noise cancellation usually results in better performance.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 1.0,
+    "out": "Passive noise isolation works best when used in conjunction with active noise cancellation.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 0.8,
+    "out": "Passive noise isolation and active noise cancellation typically work better together.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 1.0,
+    "out": "Combining passive noise isolation with active noise cancellation usually has better results.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 0.8,
+    "out": "Combining passive noise isolation with active noise cancellation usually yields the best results.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "Combining passive noise isolation with active noise cancellation works best.",
+    "why": "copy",
+    "copy": 0.8
+   },
+   {
+    "T": 0.8,
+    "out": "Passive noise isolation combined with active noise cancellation usually works well.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 1.0,
+    "out": "Passive noise isolation combined with active noise cancellation usually gives the best results.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 0.8,
+    "out": "Passive noise isolation plus active noise cancellation is generally better.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 1.0,
+    "out": "Combining passive noise isolation with active noise cancellation is usually more effective.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 0.8,
+    "out": "Adding passive noise isolation to active noise cancellation usually improves the results.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "When you use passive noise isolation along with active noise cancellation, you can achieve a better result.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 0.8,
+    "out": "Combining passive noise isolation with active noise cancellation tends to produce better results.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "Combining passive noise isolation with active noise cancellation usually results in a better product.",
+    "why": "offered",
+    "copy": 0.57
+   }
+  ],
+  "so_far": "Pairing passive noise isolation with active noise cancellation generally gives better results."
+ },
+ "N2-29": {
+  "src": "Some modern headphones also offer a transparency mode.",
+  "para": true,
+  "before": [
+   "It works in a similar way to closing your hands over your ears.",
+   "Pairing passive noise isolation with active noise cancellation generally gives better results."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Some new headphones also include a \"transparency\" mode.",
+    "why": "rules",
+    "rules": [
+     "term lost: transparency mode",
+     "stray quote marks"
+    ],
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "Some newer headphones also have a transparency mode.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 0.8,
+    "out": "Some newer headphones also allow users to turn on a transparency mode.",
+    "why": "offered",
+    "copy": 0.25
+   },
+   {
+    "T": 1.0,
+    "out": "Some more recent headphones also feature transparency mode.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "Some modern headphones have transparency mode.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "Some new headphones have a transparency mode.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "Some noise-cancelling headphones have a transparency mode.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "Many modern headphones include a transparency mode.",
+    "why": "rules",
+    "rules": [
+     "small word lost: some"
+    ],
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "Some modern headphones have a transparency mode.",
+    "why": "copy",
+    "copy": 0.86
+   },
+   {
+    "T": 1.0,
+    "out": "Some newer headphones include a transparency mode.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "Some newer headphones also feature a transparency mode.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "Some headphones also have a \"transparency mode\".",
+    "why": "rules",
+    "rules": [
+     "stray quote marks"
+    ],
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "Some newer headphones include a transparency mode.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "Some of the latest headphones also incorporate transparency mode.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "Some modern headphones also have a feature called transparency mode.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 1.0,
+    "out": "Some modern headphones have a \"transparency\" mode.",
+    "why": "rules",
+    "rules": [
+     "term lost: transparency mode",
+     "stray quote marks"
+    ],
+    "copy": 0.86
+   }
+  ],
+  "so_far": "Some modern headphones have transparency mode."
+ },
+ "N2-30": {
+  "src": "This feature uses the microphones to let outside sounds through, allowing you to hear conversations, traffic, or important announcements without removing your headphones.",
+  "para": false,
+  "before": [
+   "Pairing passive noise isolation with active noise cancellation generally gives better results.",
+   "Some modern headphones have transparency mode."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "This mode involves using microphones to let outside sounds in, so you can still hear conversations, traffic, or important announcements without having to remove your headphones.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "This feature uses the headphones' microphones to let sounds from the outside in, so that you can hear conversations or traffic, or important announcements without removing your headphones.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 0.8,
+    "out": "This mode uses the microphones in the headphones to allow outside sounds to be heard, so you can hear conversations, traffic or important announcements without removing your headphones.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "This uses the microphones on the headphones to let outside sounds in, allowing you to hear people or sounds around you, like a conversation, traffic, or an announcement, without taking off your headphones.",
+    "why": "offered",
+    "copy": 0.33
+   },
+   {
+    "T": 0.8,
+    "out": "It uses the microphones to allow outside sounds to pass through so you can hear people talking, traffic, or important announcements, without having to take off your headphones.",
+    "why": "offered",
+    "copy": 0.32
+   },
+   {
+    "T": 1.0,
+    "out": "This mode uses the microphones to allow outside sounds through, so you can hear conversations, traffic or other important noises without having to take off your headphones.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 0.8,
+    "out": "This mode uses the microphones in your headphones to allow you to hear outside sounds, such as conversations, traffic or news announcements, without having to take your headphones off.",
+    "why": "offered",
+    "copy": 0.31
+   },
+   {
+    "T": 1.0,
+    "out": "This mode involves using the microphones to let sounds from the outside into the headphones. In this way, you can still hear conversations, traffic noise or important announcements without having to take your headphones off.",
+    "why": "offered",
+    "copy": 0.31
+   },
+   {
+    "T": 0.8,
+    "out": "They use the microphones to let outside sounds through, so you can still hear people talking to you, traffic, or important announcements without having to take off your headphones.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 1.0,
+    "out": "This uses the microphones built into the headphones to allow sounds from outside the headphones to be heard. Using this feature, you can still hear conversations, traffic sounds, or important announcements while you wear your headphones.",
+    "why": "offered",
+    "copy": 0.25
+   },
+   {
+    "T": 0.8,
+    "out": "This feature uses the headphones' microphones to let the sounds of the outside world through. It allows you to hear people talking, traffic noise, or important announcements without taking your headphones off.",
+    "why": "offered",
+    "copy": 0.44
+   },
+   {
+    "T": 1.0,
+    "out": "This feature works by using the microphones to let sounds from outside your headphones in. You can therefore have conversations, hear traffic, or notice important announcements without having to remove your headphones.",
+    "why": "offered",
+    "copy": 0.22
+   },
+   {
+    "T": 0.8,
+    "out": "This lets you listen to outside sounds, like conversations, car horns, or important announcements, through the microphones in the headphones. You don't need to take the headphones off.",
+    "why": "offered",
+    "copy": 0.11
+   },
+   {
+    "T": 1.0,
+    "out": "This mode uses the microphones in the headphones to let sounds through, letting you hear conversations, traffic or announcements without removing your headphones.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 0.8,
+    "out": "This feature uses the microphones to pass sounds outside the headphone through to your ears. It allows you to hear what's going on around you, like a conversation, a train, or an announcement on the radio, without taking off your headphones.",
+    "why": "offered",
+    "copy": 0.22
+   },
+   {
+    "T": 1.0,
+    "out": "This feature allows outside sounds to pass through the headphones so that you can hear other people, traffic or important announcements without having to take off your headphones. The feature uses microphones to detect these sounds.",
+    "why": "offered",
+    "copy": 0.14
+   }
+  ],
+  "so_far": "This feature uses the headphones' microphones to let sounds from the outside in, so that you can hear conversations or traffic, or important announcements without removing your headphones."
+ },
+ "N2-31": {
+  "src": "Active noise cancellation and transparency mode both require electrical power, which is why these headphones usually contain rechargeable batteries.",
+  "para": false,
+  "before": [
+   "Some modern headphones have transparency mode.",
+   "This feature uses the headphones' microphones to let sounds from the outside in, so that you can hear conversations or traffic, or important announcements without removing your headphones."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Both active noise cancellation and transparency mode require electricity to work, so these headphones usually have rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "Both active noise cancellation and transparency mode require electricity, which is why they typically have rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.53
+   },
+   {
+    "T": 0.8,
+    "out": "Both active noise cancellation and transparency mode need electricity, which is why these headphones typically have built-in rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 1.0,
+    "out": "Active noise cancellation and transparency mode both require electricity, which is why these headphones typically have a rechargeable battery.",
+    "why": "offered",
+    "copy": 0.68
+   },
+   {
+    "T": 0.8,
+    "out": "Active noise cancellation and transparency mode both require electrical power, which is why you'll find that these headphones have rechargeable batteries.",
+    "why": "rules",
+    "rules": [
+     "small word lost: usually"
+    ],
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "Both active noise cancellation and transparency mode require electricity, so these headphones usually include rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 0.8,
+    "out": "Both active noise cancellation and transparency mode need electricity, which is why headphones that have these features typically have rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 1.0,
+    "out": "Both active noise cancellation and transparency mode require electrical power, so most headphones of this type contain rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.63
+   },
+   {
+    "T": 0.8,
+    "out": "Active noise cancellation and transparency mode both require electrical power, which is why these headphones tend to have built-in rechargeable batteries.",
+    "why": "rules",
+    "rules": [
+     "small word lost: usually"
+    ],
+    "copy": 0.68
+   },
+   {
+    "T": 1.0,
+    "out": "Both active noise cancellation and transparency mode require electrical power, which is why these headphones usually have rechargeable batteries.",
+    "why": "copy",
+    "copy": 0.79
+   },
+   {
+    "T": 0.8,
+    "out": "Active noise cancellation and transparency mode both need electricity, which is why these headphones have batteries.",
+    "why": "rules",
+    "rules": [
+     "small word lost: usually"
+    ],
+    "copy": 0.75
+   },
+   {
+    "T": 1.0,
+    "out": "Active noise cancellation and transparency mode both require electricity, so these headphones usually have rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 0.8,
+    "out": "Active noise cancellation and transparency mode both use electrical power, so modern noise-cancelling headphones usually have rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 1.0,
+    "out": "Active noise cancellation and transparency mode both require electrical power, which is why these headphones often use rechargeable batteries.",
+    "why": "copy",
+    "copy": 0.79
+   },
+   {
+    "T": 0.8,
+    "out": "Both active noise cancellation and transparency mode require electricity, so these headphones generally include rechargeable batteries.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "Both active noise cancellation and transparency mode need electrical power, so these headphones will have a battery that can be recharged.",
+    "why": "rules",
+    "rules": [
+     "small word lost: usually"
+    ],
+    "copy": 0.29
+   }
+  ],
+  "so_far": "Active noise cancellation and transparency mode both require electricity, so these headphones usually have rechargeable batteries."
+ },
+ "N2-33": {
+  "src": "They can help you concentrate, relax, and enjoy audio without having to increase the volume excessively.",
+  "para": false,
+  "before": [
+   "Noise-cancelling headphones can't completely eliminate all sounds.",
+   "However, they can make noise-filled environments much more comfortable."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and enjoy music without having to crank up the volume.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "You can listen to audio, concentrate, and relax with noise-cancelling headphones without having to use too high of a volume.",
+    "why": "offered",
+    "copy": 0.14
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and enjoy sounds without having to crank the volume up too high.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 1.0,
+    "out": "They can help you focus on work, unwind, and listen to music without having to crank the volume up.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and listen to audio without having to crank up the volume too high.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "They may help you focus, relax, or enjoy audio without having to turn up the volume to uncomfortable levels.",
+    "why": "offered",
+    "copy": 0.26
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you concentrate, relax, and listen to audio without increasing the volume too much.",
+    "why": "offered",
+    "copy": 0.44
+   },
+   {
+    "T": 1.0,
+    "out": "They can help you focus, relax, and enjoy your audio, without having to crank up the volume.",
+    "why": "offered",
+    "copy": 0.65
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and enjoy audio without having to turn up the volume.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 1.0,
+    "out": "They can help you focus, relax, and listen to audio without having to crank up the volume.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and listen to audio without having to crank up the volume.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "They can help you concentrate, relax, and enjoy listening to music, without having to turn the volume up too much.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you concentrate, relax, and listen to music without needing to turn up the volume too much.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 1.0,
+    "out": "This can help you to focus, relax, and enjoy your music or other audio content without having to crank the volume up.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 0.8,
+    "out": "They can help you focus, relax, and enjoy listening to music without having to turn the volume all the way up.",
+    "why": "rules",
+    "rules": [
+     "small word added: all"
+    ],
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "With noise-cancelling headphones, you can focus, relax, and listen to your audio without having to turn your volume up too loud.",
+    "why": "offered",
+    "copy": 0.18
+   }
+  ],
+  "so_far": "They can help you focus, relax, and enjoy audio without having to turn up the volume."
+ },
+ "N2-34": {
+  "src": "By combining microphones, electronic processing, speakers, and the natural behaviour of sound waves, these headphones turn a fascinating scientific principle into a useful everyday technology.",
+  "para": false,
+  "before": [
+   "However, they can make noise-filled environments much more comfortable.",
+   "They can help you focus, relax, and enjoy audio without having to turn up the volume."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Microphones, electronic processing, speakers, and the way sound waves work come together to create a headphone that turns a fascinating scientific principle into an every-day technology.",
+    "why": "rules",
+    "rules": [
+     "small word added: every"
+    ],
+    "copy": 0.41
+   },
+   {
+    "T": 1.0,
+    "out": "These headphones make use of microphones, electronic components, speakers, and the natural physics of sound waves, taking an interesting science principle and making it a useful everyday technology.",
+    "why": "offered",
+    "copy": 0.39
+   },
+   {
+    "T": 0.8,
+    "out": "The combination of microphones, electronic processing, speakers, and the behaviour of sound waves make this an amazing scientific principle that becomes a practical every-day technology.",
+    "why": "rules",
+    "rules": [
+     "small word added: every"
+    ],
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "These headphones use microphones, electronic processing, speakers, and the physics of sound waves to turn a neat science experiment into a useful everyday device.",
+    "why": "offered",
+    "copy": 0.54
+   },
+   {
+    "T": 0.8,
+    "out": "Using the headphones' microphones, electronics, speakers, and the physics of sound waves, noise cancelling headphones demonstrate how a scientific concept can be translated into a useful everyday technology.",
+    "why": "offered",
+    "copy": 0.39
+   },
+   {
+    "T": 1.0,
+    "out": "With microphones, electronics, speakers, and the natural properties of sound waves, noise-cancelling headphones make a complex scientific idea turn into a useful piece of everyday technology.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 0.8,
+    "out": "The combination of microphones, electronics, speakers, and the natural behaviour of sound waves creates an interesting scientific principle that becomes useful everyday technology.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "The technology of noise-cancelling headphones uses microphones, electronic processing, speakers, and the physics of sound waves to make a surprisingly interesting scientific concept into a useful everyday technology.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 0.8,
+    "out": "Noise-cancelling headphones use microphones, electronic circuitry, speakers, and the natural properties of sound waves to turn a scientific theory into an everyday technology.",
+    "why": "offered",
+    "copy": 0.29
+   },
+   {
+    "T": 1.0,
+    "out": "Headphones work by using the sound waves from microphones, electronic processing, and speakers to take something complicated and turn it into useful technology.",
+    "why": "offered",
+    "copy": 0.13
+   },
+   {
+    "T": 0.8,
+    "out": "By using microphones, electronic circuitry, speakers, and the physics of sound waves, noise-cancelling headphones make a rather interesting scientific concept a useful everyday technology.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 1.0,
+    "out": "Noise-cancelling headphones make clever use of microphones, electronic processing, speakers, and the behaviour of sound waves. They turn a scientific phenomenon into a practical everyday technology.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 0.8,
+    "out": "Microphones, electronics, speakers, and the physics of sound waves combine to transform this fascinating scientific principle into a useful everyday technology.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "These headphones use microphones, electronic circuitry, speakers, and the properties of sound waves to put a complicated scientific concept to work in a very practical way.",
+    "why": "offered",
+    "copy": 0.23
+   },
+   {
+    "T": 0.8,
+    "out": "By using microphones, electronics, speakers, and the way that sound waves naturally behave, these headphones can take a rather interesting scientific concept and turn it into an everyday technology.",
+    "why": "offered",
+    "copy": 0.1
+   },
+   {
+    "T": 1.0,
+    "out": "They use microphones, electronic circuitry, speakers, and the natural characteristics of sound waves to create a fascinating scientific phenomenon into a practical everyday tool.",
+    "why": "offered",
+    "copy": 0.42
+   }
+  ],
+  "so_far": "Microphones, electronics, speakers, and the physics of sound waves combine to transform this fascinating scientific principle into a useful everyday technology."
  }
 }
