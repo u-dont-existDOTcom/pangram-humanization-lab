@@ -51,7 +51,7 @@ Finished 16:36 UTC, in 26 minutes. 5,278 texts written, 4,268 good by the check 
 
 **Weak spots known now:** much of it is civil servants writing about their work, which is friendlier than officialese but isn't a private person's blog. British spelling dominates. If the model turns American texts British, that is where it comes from.
 
-The training code ran through on a small sibling model on the laptop (0.6B, two steps, both variants, then writing), so what is untested is the rented machine itself.
+The training code ran through on a small sibling model on the laptop (0.6B, two steps, both variants, then writing). The rental script ran against a stand-in for Vast in four cases (all fine, training fails, upload fails, no machine answers) and gave the machine back each time. A real rental is still untested.
 
 ## Scripts
 

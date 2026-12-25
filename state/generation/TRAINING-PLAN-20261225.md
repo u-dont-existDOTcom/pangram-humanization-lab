@@ -1,5 +1,7 @@
 # Training our own rewriter: the first run (25 December 2026)
 
+**Done, 19:02 UTC: [results](training-pairs-20261225/RUN-1-RESULTS.md).** None of the four test texts passes. A person's content in AI wording does, with 2.5 times fewer changed claims than the published rewriter.
+
 **The rule is lifted.** Joel, 25 December 2026, 15:42 UTC: "No the training rule was lifted." This replaces his rule of 23 December ("Model training doesn't start until we have zero fails consistently"). Training work may start. Spending on a GPU still needs his word.
 
 **Started, 25 December, 16:10 UTC.** Joel, 15:58 UTC: "we can start now then with the small model it already worked on all that it was trained on". Then, on the AI side of the pairs: "I am not training a competing model to chatgpt" (15:59) and "No can use my openai or claude keys tho" (16:01). So:
@@ -47,6 +49,8 @@ The free pass on N1 to N4, on 4.2: about 25 units, $1.25, for variant A, and the
 
 No step needs an SSD on Joel's laptop. It has no NVIDIA GPU, so nothing is trained there; the texts are well under 1 GB and the trained 4B adapter is about 0.5 GB.
 
-## What is still needed
+**Why the training isn't done on the laptop** (Joel, 16:40 UTC: "Why not use the local model we have been using"). It is that model: the same 4B, and variant B goes on from the very adapter that runs on his laptop. Only the training step is rented; the result comes back and runs on the laptop as before. Measured there on 25 December: the 0.6B sibling needs 0.020 seconds a token, so the 5.36 million tokens would take it about 30 hours, and the 4B, six to seven times bigger, about 8 days a variant. That is an estimate from two steps. The 4B in full precision also needs 16 GB for its weights alone, with about 10 GB free.
 
-A key for Joel's Vast.ai account (credit of $9.80 on 30 September) in a file on his laptop. The limit is $10 of that credit, asked at 15:46 UTC and taken from his "we can start now".
+## What was still needed
+
+Joel put $10 on the Vast.ai account at 17:08 UTC on 25 December; the run cost $1.04.
