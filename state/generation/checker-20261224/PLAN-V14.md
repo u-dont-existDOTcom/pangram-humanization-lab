@@ -36,3 +36,9 @@ Claude's count, every sentence of the four finished texts against its source. C 
 | K10b | 0 | 4 | 8 "no AXS stations for booking pits at Jurong Lake Gardens"; 15 "the parks below also have fewer pits"; 19 "how long" for "how late"; 40 "if it rains" for "even if it rains" (39 bans tents outright) |
 
 No claim changed in any of the four by this count. K10b 40 and K10b 8 are the likeliest for the second reader to call a claim.
+
+## Step 4, the second reader (25 Dec 2026, 05:56 UTC, before Pangram)
+
+A fresh chat, blind; order in [v14-second-order.json](v14-second-order.json), answer in [v14-second.txt](v14-second.txt). Claims changed, before the repair → after it: K2b 9 → 1, K5a 2 → 1, K7b 2 → 0, K10b 3 → 0; 16 → 2 in all.
+
+The two that are left: K2b 7, "Michael's research includes trying to help the world … and helping people adapt" (the source has helping people adapt as an aim), and K5a 5, "You told us" for "You said". Neither is in Claude's count, so **no claim is changed by both readers.** K2b 7 was in the one-pass version all along and the first judge passed it; K5a 5 came in with a repair.
