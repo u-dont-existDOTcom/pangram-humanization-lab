@@ -47,6 +47,8 @@ The free pass on N1 to N4, on 4.2: about 25 units, $1.25, for variant A, and the
 
 No step needs an SSD on Joel's laptop. It has no NVIDIA GPU, so nothing is trained there; the texts are well under 1 GB and the trained 4B adapter is about 0.5 GB.
 
+**Why the training isn't done on the laptop** (Joel, 16:40 UTC: "Why not use the local model we have been using"). It is that model: the same 4B, and variant B goes on from the very adapter that runs on his laptop. Only the training step is rented; the result comes back and runs on the laptop as before. Measured there on 25 December: the 0.6B sibling needs 0.020 seconds a token, so the 5.36 million tokens would take it about 30 hours, and the 4B, six to seven times bigger, about 8 days a variant. That is an estimate from two steps. The 4B in full precision also needs 16 GB for its weights alone, with about 10 GB free.
+
 ## What is still needed
 
 A key for Joel's Vast.ai account (credit of $9.80 on 30 September) in a file on his laptop. The limit is $10 of that credit, asked at 15:46 UTC and taken from his "we can start now".
