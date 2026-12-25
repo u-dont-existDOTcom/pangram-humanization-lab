@@ -1,6 +1,6 @@
 # Which route could beat Phrasly and pay for itself (24 December 2026)
 
-Joel, 01:11 UTC: "which of these options is most likely to prodce something that can beat phrasly and be commercially viable (cost effective)? or some combination to end up at 3?" The options are the numbered ideas in the [HIP results](hip-test-20261223/RESULTS.md). This is a recommendation; nothing here has started. **Training still waits for Joel to lift his rule.**
+Joel, 01:11 UTC: "which of these options is most likely to prodce something that can beat phrasly and be commercially viable (cost effective)? or some combination to end up at 3?" The options are the numbered ideas in the [HIP results](hip-test-20261223/RESULTS.md). This is a recommendation; nothing here has started. **Joel lifted the training rule on 25 December: [collecting pairs](training-pairs-20261225/README.md).**
 
 **Recommendation: idea 1, then idea 3, keeping idea 1's checker in the finished product. Skip idea 2 unless both stall.**
 
