@@ -1,9 +1,9 @@
 # builds long13.json for version 13 from wave 21's texts: titles, date lines, headings (not a FAQ's questions), a letter's greeting and close, and lists of figures are out; quotes straight; nothing else changes
 import json,re
 B=dict(json.load(open('../locked-test-wave21-20261223/web-batch-1.json')))
-KEEPQ=('K10a','K10b'); CUT={'K9a':'Technical specifications','K9b':'Technical figures'}
+KEEPQ=('K10a','K10b'); CUT={'K9a':'Technical specifications'}
 out={}
-for k in ('K2a','K2b','K4a','K5a','K7b','K8a','K9a','K9b','K10a','K10b'):
+for k in ('K2a','K2b','K4a','K5a','K7b','K8a','K9a','K10a','K10b'):
     t=B[k]
     if k in CUT: assert CUT[k] in t; t=t[:t.index(CUT[k])]
     keep=[]

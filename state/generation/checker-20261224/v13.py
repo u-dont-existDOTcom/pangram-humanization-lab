@@ -1,7 +1,7 @@
 import json,os,hashlib
 from eng import *
 from rules21 import *
-# version 13: W only (the whole text in one pass at 1.0), one seed on each of ten texts of seven kinds (long13.json). No version is judged for meaning.
+# version 13: W only (the whole text in one pass at 1.0), one seed on each of nine texts of seven kinds (long13.json). No version is judged for meaning.
 D=json.load(open('long13.json'))
 fn='v13-h.json'; R=json.load(open(fn)) if os.path.exists(fn) else {}
 def seed(*a): return int(hashlib.sha256(('v13|'+'|'.join(map(str,a))).encode()).hexdigest()[:7],16)

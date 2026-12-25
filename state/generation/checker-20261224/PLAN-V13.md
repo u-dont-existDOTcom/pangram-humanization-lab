@@ -2,19 +2,19 @@
 
 **Question.** Long reviews read Human in one pass, eight of eight. The bicycle guide (E09) has never passed and the vaccination explainer (E07) passes sometimes. Those are three subjects. So this is a count: which kinds of long text pass in one pass, and what share? Nobody is added to a text who isn't in its facts (Joel, 25 December).
 
-**Sources.** Ten texts of [wave 21](../locked-test-wave21-20261223/TEXTS.md), of seven kinds: two profiles (K2a, K2b), release notes (K4a), a reply to a complaint (K5a), a grant summary (K7b), a lesson for children (K8a), two product descriptions (K9a, K9b) and two FAQs (K10a, K10b). They were written from checked facts with nobody added, and the rewriter has never had them, so nothing new has to be written. Chosen before any run, by this rule: every wave 21 text at 60% AI or more on 4.2 that the rewriter hasn't had. **Left out:** the three reviews and replies already used (K3a, K3b, K5b), the five texts at 8% to 43% AI and the one already Human, and K4b, because it contains database commands that a rewriter of prose would break. That makes 10.
+**Sources.** Nine texts of [wave 21](../locked-test-wave21-20261223/TEXTS.md), of seven kinds: two profiles (K2a, K2b), release notes (K4a), a reply to a complaint (K5a), a grant summary (K7b), a lesson for children (K8a), a product description (K9a) and two FAQs (K10a, K10b). They were written from checked facts with nobody added, and the rewriter has never had them, so nothing new has to be written. Chosen before any run, by this rule: every wave 21 text at 60% AI or more on 4.2 that the rewriter hasn't had. **Left out:** the four already used (K3a, K3b and K5b, and K9b, which an earlier version rewrote sentence by sentence), the five texts at 8% to 43% AI and the one already Human, and K4b, because it contains database commands that a rewriter of prose would break. That makes nine.
 
-Titles, headings, a letter's greeting and close, and the two lists of technical figures are out; a FAQ's questions stay; quotes are straight. [Script](v13-build.py), [texts](long13.json), 411 to 699 words.
+Titles, headings, a letter's greeting and close, and the list of technical figures are out; a FAQ's questions stay; quotes are straight. [Script](v13-build.py), [texts](long13.json), 418 to 699 words.
 
 **One way, W:** the whole text in one pass at 1.0, one seed each. [v13.py](v13.py), run by [v13-quiet.sh](v13-quiet.sh) as unit `hip-v13` on Joel's laptop: only while it is quiet, ends by itself after 10 hours. A diagnosis: nobody checks these for meaning and none is for use.
 
-**Pangram 4.2:** each version once, **ten checks and 60 credits at most.** The sources aren't checked again: [wave 27](../emulate-wave27-20261223/RESULTS-AB.md) has their readings on 4.2 with headings, 64% and 76% AI for the profiles and 92% to 100% for the others. A version that breaks off or is under 300 words isn't sent and counts as a fail. This account has 3 credits left, so the checks wait until Joel has signed in to his other one. Nothing is bought.
+**Pangram 4.2:** each version once, **nine checks and 55 credits at most.** The sources aren't checked again: [wave 27](../emulate-wave27-20261223/RESULTS-AB.md) has their readings on 4.2 with headings, 64% and 76% AI for the profiles and 92% to 100% for the others. A version that breaks off or is under 300 words isn't sent and counts as a fail. This account has 3 credits left, so the checks wait until Joel has signed in to his other one. Nothing is bought.
 
 **What decides.** A pass is Human for the whole text.
-- **8 or more of 10:** one pass works on most kinds, and E09 is the exception. Next: keep the claims, by letting a strong judge choose among whole-text versions.
-- **4 to 7:** it depends on the kind. A second seed on every text, then name the kinds that pass. Only those go on to the work on claims.
+- **7 or more of 9:** one pass works on most kinds, and E09 is the exception. Next: keep the claims, by letting a strong judge choose among whole-text versions.
+- **4 to 6:** it depends on the kind. A second seed on every text, then name the kinds that pass. Only those go on to the work on claims.
 - **3 or fewer:** one pass is a way for reviews, not for long texts. Stop building on it for the product, and compare what Emulate and WriteHuman do to these texts instead.
 
 **Limits known beforehand.** One seed each, and one or two texts of a kind. The sources were written by an earlier ChatGPT model. Taking out headings and lists changes the text a little from the one that was read. The two profiles started below 100% AI, so they are counted apart as well.
 
-**Prediction:** 6 of 10: both profiles, the lesson, the grant summary, the reply and one FAQ.
+**Prediction:** 6 of 9: both profiles, the lesson, the grant summary, the reply and one FAQ.
