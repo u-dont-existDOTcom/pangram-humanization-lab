@@ -8,7 +8,7 @@ Whole posts of 300 to 900 words, published before 30 November 2022, one line a t
 
 | Where | What | Licence |
 |---|---|---|
-| 30 blogs of the United Kingdom's government, by civil servants under their own names | opinion, advice, explainers, reports | Open Government Licence v3.0 |
+| 29 blogs of the United Kingdom's government, by civil servants under their own names | opinion, advice, explainers, reports | Open Government Licence v3.0 |
 | New Zealand's Department of Conservation | travel, walking, wildlife, volunteers' days out | CC BY 4.0 |
 | Creative Commons, Open Knowledge Foundation, Open Source Initiative | opinion | CC BY 4.0 |
 | Consumer Financial Protection Bureau, National Archives (United States) | advice, history | public domain |
