@@ -20,4 +20,4 @@
 
 **Prediction:** the best versions have claims moved in 20% to 30% of their sentences; three of four Human after repair; one claim changed by both readers.
 
-**Started** 25 December 2026, 03:44 UTC, as unit `hip-v14`, from commit 9b55831. When `v14-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v14-h.json` and go on with step 2. Expected about 05:00 UTC; later if the laptop is busy.
+**Started** 25 December 2026, 03:41 UTC, as unit `hip-v14`, from commit 9b55831. When `v14-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v14-h.json` and go on with step 2. Expected about 05:00 UTC; later if the laptop is busy.
