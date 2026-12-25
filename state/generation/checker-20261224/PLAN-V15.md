@@ -25,3 +25,9 @@
 **Amended 25 December 2026, 06:09 UTC, before any version of the new texts was read.** The terms a repaired sentence must keep word for word were to be listed by the small model, as in version 14. For N1 and N4 it listed ordinary phrases ("monthly budget", "energy prices", "definitive answer"), which would make the repairs copy the source. So the strong judge lists them, in one fresh chat, with [this prompt](v15-terms-packet.json). K5a keeps its list from version 14. The whole-text step doesn't use the terms.
 
 **How the judging of N1 to N4 went,** 25 December 2026, 07:48 to 08:05 UTC. The first three chats lost their connection before they showed any verdict; the same prompts went into fresh chats. Those broke off as well, after N1 A to C, N2 A and N3 A to C, each with its total line. These seven verdicts count. The other 25 rewrites, N4's among them, are judged in chats of two or three with the same instructions and letters ([packets](v15-judge-packets-N2.json)), written before any of them was sent. Nothing about choosing changes.
+
+## Step 3 and Claude's count, before the second reader and before Pangram (25 Dec 2026, about 08:30 UTC)
+
+**N1 to N4 stop here.** In every one of their versions the judge finds more than 40% of the sentences changed ([table](v15-judge.md)). By the rule above they count as fails, and nothing of them goes to Pangram.
+
+**K5a** goes on: the judge took a rewrite for four of the five sentences and none for S1, which carries the source sentence ([choices](v15-choices.txt), [text and hash](batch-v15.json)). 57% of its words are now in copied runs of six or more (47% before the repair, because the source's S1 went in). Claude's count: no claim changed, four shades moved: 5 "too large a proportion of" the pension for "out of" it; 11 "were" for "had been" unaware; 12, 13 and 15 "explanation" for "account"; 16 "at that time" for "at the time of these dealings … in 2001".

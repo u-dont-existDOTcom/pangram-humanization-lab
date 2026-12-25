@@ -19,7 +19,7 @@ for k,d in I.items():
 json.dump(B,open('batch-v15.json','w'),ensure_ascii=False,indent=1); json.dump(P,open('v15-picks.json','w'),ensure_ascii=False,indent=1)
 HEAD="""This is an isolated test prompt. Do not load saved instructions, memory or repositories. Don't search the web; everything you need is below.
 
-Below are %d texts. Each is given first as the ORIGINAL, with its sentences numbered S1, S2 and so on, then in two rewrites of the whole text, X and Y, with their own sentences numbered. The order of X and Y is random and changes from text to text. A rewrite may split, join and move sentences.
+@BELOW@ given first as the ORIGINAL, with its sentences numbered S1, S2 and so on, then in two rewrites of the whole text, X and Y, with their own sentences numbered. The order of X and Y is random and changes from text to text. A rewrite may split, join and move sentences.
 
 For each rewrite, find every place where it differs in meaning from the original: who, what, how much, how many, how sure, why, when, under what condition, what is lost, what is added. Wording, order, tone and contractions may differ freely. Mark each place:
 C = a claim changed, was lost or was added: a careful reader would now believe something different from what the original says
@@ -33,7 +33,7 @@ The fourth field is the rewrite's sentence, or - for something lost; the fifth t
 K00 | X | total | C 2 | M 3 | B 0
 Give a total line for both rewrites of all %d texts, also when the counts are 0.
 """
-HEAD=HEAD.replace('%d',str(len(I)))
+HEAD=HEAD.replace('@BELOW@','Below is 1 text. It is' if len(I)==1 else 'Below are %d texts. Each is'%len(I)).replace('of all %d texts','of the text' if len(I)==1 else 'of all %d texts'%len(I))
 salt=secrets.token_hex(8); rng=random.Random(salt); X={k:rng.choice(['new','old']) for k in I}; b=HEAD
 num=lambda L,t:'\n'.join('%s%d. %s'%(L,i+1,x) for i,(x,_) in enumerate(m.sents(t)))
 for k in I:
