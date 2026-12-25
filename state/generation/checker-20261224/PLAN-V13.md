@@ -18,3 +18,5 @@ Titles, headings, a letter's greeting and close, and the list of technical figur
 **Limits known beforehand.** One seed each, and one or two texts of a kind. The sources were written by an earlier ChatGPT model. Taking out headings and lists changes the text a little from the one that was read. The two profiles started below 100% AI, so they are counted apart as well.
 
 **Prediction:** 6 of 9: both profiles, the lesson, the grant summary, the reply and one FAQ.
+
+**Started** 25 December 2026, 02:46 UTC, as unit `hip-v13`, from commit f767d47. When `v13-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v13-h.json`, push the texts, then check once Joel has signed in to his other Pangram account. Expected about 03:20 UTC; later if the laptop is busy.
