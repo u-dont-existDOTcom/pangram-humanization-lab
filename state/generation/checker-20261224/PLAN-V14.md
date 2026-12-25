@@ -21,3 +21,18 @@
 **Prediction:** the best versions have claims moved in 20% to 30% of their sentences; three of four Human after repair; one claim changed by both readers.
 
 **Started** 25 December 2026, 03:41 UTC, as unit `hip-v14`, from commit 9b55831. When `v14-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v14-h.json` and go on with step 2. Expected about 05:00 UTC; later if the laptop is busy.
+
+## Step 3 and Claude's count, written before the second reader and before Pangram (25 Dec 2026, about 05:55 UTC)
+
+The judge took a rewrite for 14 of the 17 sentences (12 from the first group, 2 from the second) and none for 3; those three carry the source sentence (K2b-8, K2b-15, K10b-25). Of the 106 source sentences, 89 come from the one-pass rewrite, 14 from the repair, 3 from the source. Lines in `v14-choices.txt`, texts and hashes in `batch-v14.json`.
+
+Claude's count, every sentence of the four finished texts against its source. C = a careful reader would believe something different; M = a shade moved.
+
+| Text | C | M | Which |
+|---|---|---|---|
+| K2b | 0 | 4 | 5 "studying the past" for the climate's past; 9 "high" for "particularly high" sea levels; 20 "among the places" lost; 22 "informed" decisions for informing decisions |
+| K5a | 0 | 1 | 1 the balance is now "on your … overpayment complaint": clumsy, the sum and the decision are the same |
+| K7b | 0 | 3 | 8 the distinction matters "because" the two were approached differently; 9 "often" for "commonly" and "tends to"; 10 "relatively" lost |
+| K10b | 0 | 4 | 8 "no AXS stations for booking pits at Jurong Lake Gardens"; 15 "the parks below also have fewer pits"; 19 "how long" for "how late"; 40 "if it rains" for "even if it rains" (39 bans tents outright) |
+
+No claim changed in any of the four by this count. K10b 40 and K10b 8 are the likeliest for the second reader to call a claim.
