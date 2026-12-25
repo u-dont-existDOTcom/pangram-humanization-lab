@@ -19,3 +19,5 @@
 **Limits known beforehand.** One text of a kind, one reading each. Judge and second reader are the same model that wrote the sources. K5a's eight versions have been read before.
 
 **Prediction:** K5a Human; two of the four new ones Human, N3 and N4; no claim changed by both readers.
+
+**The four texts,** 25 December 2026, 06:00 to 06:04 UTC: [as used](long15.json), 508 to 531 words, straight quotes the only change. The first answer to N2 was lost before anyone read it (its tab was reused), so N2 is the second one.
