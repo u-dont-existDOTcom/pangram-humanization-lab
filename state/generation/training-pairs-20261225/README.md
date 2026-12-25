@@ -1,6 +1,8 @@
 # Training pairs for our own rewriter: collecting (25 December 2026)
 
-Joel, about 14:53 UTC: "Yes lift the rule", to: "Do you want to lift the rule, so we start collecting the training examples now and spend nothing until you approve a price?" This ends the rule of 23 December. **Collecting is free and running. Nothing is trained, and no paid service is used before he approves a price.**
+**A reserve for round two, not the first run (18:20 UTC).** The first run uses [the 3,897 whole texts](WHOLE-TEXTS.md) by [the training plan](../TRAINING-PLAN-20261225.md), from another of Joel's chats. This set holds what that one is short of: short, chatty advice by private people. `heldout.jsonl` stays untouched as a final test. **The price below isn't being asked of Joel any more.**
+
+Joel, about 14:53 UTC, 25 December: "Yes lift the rule". Everything here was free: nothing trained, nothing paid.
 
 ## Why
 The published rewriter fails on advice, travel and opinion ([versions 15 and 17](../checker-20261224/RESULTS.md)). 126 of its 10,581 example pairs talk to a reader. So the human side here is that kind of text.
@@ -29,24 +31,10 @@ Tried with Qwen3.5-9B on the laptop, on a few answers, read by Claude. Not a mea
 
 This matters because the rewriter learns the pair backwards, from the AI text to the human one. If the AI text holds claims the human text lacks, it learns to **drop claims**. If the two are nearly alike, it learns to change little.
 
-**So the AI side needs a bigger open model, which this laptop can't run.** Two steps, facts first. A pair counts only if every claim is in both texts, nothing is added, and the lengths are within 20% of each other.
+**So the laptop's model can't write the AI side.** The first run then found, with a stronger model on 40 texts, that one step and one repair keeps claims better than facts first (37 against 14 of 40), so that is the way to use for this set too. A pair counts only if every claim is in both texts, nothing is added, and the lengths are within 20% of each other.
 
-## What the first round costs (prices read 25 December)
-
-| Part | How it is counted | Estimate |
-|---|---|---|
-| AI side, two steps, 15,000 tries for 10,000 good pairs | about 1,100 tokens in and 830 out a try; half GLM-5.3-Flash ($0.15 / $0.50 a million), half DeepSeek V4.1 Flash ($0.24 / $0.96) | $12 |
-| Claim check, both directions | about 1,000 in and 400 out a try, DeepSeek V4.1 Flash | $9 |
-| One training run, Qwen 3.8 27B | 10,000 pairs of about 750 tokens, 3 passes, 22.5 million tokens at $1.05 (minimum $4) | $24 |
-| Pangram on 50 finished texts | about 20,000 words at $0.05 per 100 | $10 |
-| **Together** | | **about $55; ask for a cap of $60** |
-
-Prices: [Together AI](https://www.together.ai/pricing). It bills training tokens times passes, and the trained adapter [can be downloaded](https://docs.together.ai/docs/fine-tuning/deployment). Fireworks charges $4.10 a million for training the same model, about four times as much, but [serves adapters by the token](https://docs.fireworks.ai/serverless/pricing) at $0.35 and $1.50. Whether it takes an adapter trained elsewhere isn't checked. Token counts are estimates; the pilot below measures them. A second training run would be about $24 more.
-
-**Not checked yet:** the licences of the two writing models and what they say on training with their output.
+## If this set is used
+A 27B run on about 10,000 such pairs was estimated here at $24 by the token ([Together AI](https://www.together.ai/pricing), $1.05 a million, 25 December). The training plan's rented machine is estimated at $10 to $30. Neither is asked for now: the 4B run decides first.
 
 ## Next
-1. Joel's yes to the price, and an account with a key (his to make).
-2. 50 pairs first, under a dollar, read by hand. Go on only if at least 40 hold every claim both ways with nothing added.
-3. The other pairs, then one training run, then 50 held-back texts on Pangram with every claim compared.
-4. Free, meanwhile: clean the blog texts, and find more travel and opinion.
+Free, and only if the first run shows the pairs were the reason: clean the blog texts, and find more travel and opinion.
