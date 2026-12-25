@@ -42,7 +42,7 @@ The same small checker on every rewriter, differences counted in both directions
 
 Copied share and length are the same for all three on the ten posts (0.21 to 0.22 and 1.08). The checker is a small model and misses things: A's Porto text puts the city in the south of Portugal. The ten posts come from the same sites as the training texts, which favours A and B.
 
-**A is the rewriter to keep.** B, which starts from the published one, keeps its habit of changing claims.
+**A is the rewriter to keep.** B, which starts from the published one, keeps its habit of changing claims. A's adapter is on Joel's laptop, 16-bit, 528 MB, SHA-256 `2465abf0ee43bc305d261ba7c26cb0cb9997228cdfbe1c7555a9784c9111c137`; converted for llama.cpp it runs there like the published one.
 
 ## What follows
 
@@ -52,7 +52,7 @@ Copied share and length are the same for all three on the ten posts (0.21 to 0.2
 
 ## Money and mishaps
 
-COSTS_HERE
+Vast.ai: $1.04 of the $10 Joel put in at 17:08 UTC, all three rentals together; $8.96 is left and nothing is rented. OpenAI: about $0.02 for the extra texts and claim checks ($7.85 of $8 in all).
 
 Pangram: 60 units, $3.00; 2 units are left on the key.
 

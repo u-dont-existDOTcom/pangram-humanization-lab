@@ -1,5 +1,7 @@
 # Training our own rewriter: the first run (25 December 2026)
 
+**Done, 19:02 UTC: [results](training-pairs-20261225/RUN-1-RESULTS.md).** None of the four test texts passes. A person's content in AI wording does, with 2.5 times fewer changed claims than the published rewriter.
+
 **The rule is lifted.** Joel, 25 December 2026, 15:42 UTC: "No the training rule was lifted." This replaces his rule of 23 December ("Model training doesn't start until we have zero fails consistently"). Training work may start. Spending on a GPU still needs his word.
 
 **Started, 25 December, 16:10 UTC.** Joel, 15:58 UTC: "we can start now then with the small model it already worked on all that it was trained on". Then, on the AI side of the pairs: "I am not training a competing model to chatgpt" (15:59) and "No can use my openai or claude keys tho" (16:01). So:
@@ -49,6 +51,6 @@ No step needs an SSD on Joel's laptop. It has no NVIDIA GPU, so nothing is train
 
 **Why the training isn't done on the laptop** (Joel, 16:40 UTC: "Why not use the local model we have been using"). It is that model: the same 4B, and variant B goes on from the very adapter that runs on his laptop. Only the training step is rented; the result comes back and runs on the laptop as before. Measured there on 25 December: the 0.6B sibling needs 0.020 seconds a token, so the 5.36 million tokens would take it about 30 hours, and the 4B, six to seven times bigger, about 8 days a variant. That is an estimate from two steps. The 4B in full precision also needs 16 GB for its weights alone, with about 10 GB free.
 
-## What is still needed
+## What was still needed
 
-**Credit on the Vast.ai account whose key is on Joel's laptop.** He saved a key at 17:05 UTC on 25 December. It works and may rent machines, but its account was only created at 17:03 that day and holds $0. September's account, with $9.80 at its last check, has another sign-in. Either a key from that one replaces this one, or this one gets the smallest top-up, $5. Everything else is ready: `scripts/gpu/rent.py` rents, trains, brings the results back and gives the machine back, with a limit of $4 a run inside the $10 he was asked about at 15:46 UTC.
+Joel put $10 on the Vast.ai account at 17:08 UTC on 25 December; the run cost $1.04.
