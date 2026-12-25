@@ -3,14 +3,14 @@
 #   python3 rent.py --offers                                       only shows what is for rent (needs no key)
 # Limits: MAX_USD for the whole rental (default 4), MAX_HOURS (default 5). The key is read at run time and never printed. The machine also gives itself back after MAX_HOURS if this laptop is gone.
 import json, os, subprocess as sp, sys, time, urllib.request, urllib.error
-API='https://console.vast.ai/api/v0/'; MAXU=float(os.environ.get('MAX_USD','4')); MAXH=float(os.environ.get('MAX_HOURS','5'))
+API=os.environ.get('VAST_API','https://console.vast.ai/api/v0/'); MAXU=float(os.environ.get('MAX_USD','4')); MAXH=float(os.environ.get('MAX_HOURS','5'))
 IMAGE='pytorch/pytorch:2.9.1-cuda12.8-cudnn9-runtime'
 def log(*a): print(time.strftime('%H:%M:%S',time.gmtime()),*a,flush=True)
 def api(meth,path,body=None,auth=True,tries=4):
     H={'Content-Type':'application/json'}
     if auth: H['Authorization']='Bearer '+open(os.environ['VAST_KEY_FILE']).read().split()[-1].strip()
     for i in range(tries):
-        try: return json.load(urllib.request.urlopen(urllib.request.Request(API+path,None if body is None else json.dumps(body).encode(),H,method=meth),timeout=60))
+        try: return json.load(urllib.request.urlopen(urllib.request.Request((API+path).replace('/v0/../v1/','/v1/'),None if body is None else json.dumps(body).encode(),H,method=meth),timeout=60))
         except urllib.error.HTTPError as e:
             if e.code in (429,502,503,504) and i<tries-1: time.sleep(10*(i+1)); continue
             raise RuntimeError('%s %s: %d %s'%(meth,path.split('?')[0],e.code,e.read(300).decode('utf-8','ignore')))
@@ -65,4 +65,6 @@ if __name__=='__main__':
             for _ in range(6):
                 try: api('DELETE','instances/%d/'%iid,{}); log('machine given back; about $%.2f'%((time.time()-t0)/3600*rate)); break
                 except Exception as e: log('giving back failed, trying again',str(e)[:150]); time.sleep(20)
-            L=[x['id'] for x in api('GET','instances/?owner=me').get('instances',[]) if x.get('label')=='pairs-run']; log('still rented under this label:',L)
+            try:
+                L=[x['id'] for x in api('GET','../v1/instances/?limit=25').get('instances') or [] if x.get('label')=='pairs-run']; log('STILL RENTED, look at once:' if L else 'nothing of this run is still rented',L or '')
+            except Exception as e: log('could not list what is still rented',str(e)[:150])
