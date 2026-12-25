@@ -1,4 +1,6 @@
-# First training run: the texts ChatGPT thought up still fail; a person's text in ChatGPT's wording passes, with far fewer changed claims (25 December 2026)
+# First training run: whole ChatGPT texts still fail; a person's text in ChatGPT's wording passes (25 December 2026)
+
+**Corrected 25 December, 20:40 UTC.** The explanation below, that Pangram reacts to who chose the content, is withdrawn, and so is the idea of a product that asks the user for points. Commercial tools pass 4.2 on such texts with nothing added ([wave 27](../emulate-wave27-20261223/RESULTS-AB.md)), and variant A did it on a short passage the same evening ([plain wording](../plain-wording-20261225/RESULTS.md)). By Joel's rules every fact stays, passing never needs anything added, and a failure is put down to what the writing does.
 
 [Plan](../TRAINING-PLAN-20261225.md), [pairs](WHOLE-TEXTS.md). Two variants of the 4B on 3,897 pairs, one pass each, 650 steps, on a rented RTX 5090: **A** from the bare model, **B** on top of the published rewriter.
 
@@ -15,7 +17,7 @@ Seed 1 of the free pass, Pangram 4.2.
 
 The plan said B gets all four if A fails. After A's readings the units went to finding out why instead, and B got one.
 
-## Why: Pangram reacts to who chose the content, more than to the wording
+## What was checked to find out why (the first reading of it, "Pangram reacts to who chose the content", is withdrawn)
 
 | Text | Who chose the content | Who worded it | Pangram 4.2 |
 |---|---|---|---|
@@ -31,7 +33,7 @@ So the pairs taught what was in them: how to undo AI wording on a person's conte
 
 **What it isn't:** how predictable the words are. Under the bare model, texts that read Human have 1.6 to 2.1 of mean surprise a token, texts that read AI 1.5 to 2.6, a person's posts 2.4 and Luna's versions of them 2.5.
 
-## What got better: claims kept
+## What got better on posts like the training ones: claims kept
 
 The same small checker on every rewriter, differences counted in both directions.
 
@@ -40,15 +42,34 @@ The same small checker on every rewriter, differences counted in both directions
 | Ten posts kept apart from training | 91 | **37** | 70 |
 | N1 to N4 | 50 | **12** | 23 |
 
-Copied share and length are the same for all three on the ten posts (0.21 to 0.22 and 1.08). The checker is a small model and misses things: A's Porto text puts the city in the south of Portugal. The ten posts come from the same sites as the training texts, which favours A and B.
+Copied share and length are the same for all three on the ten posts (0.21 to 0.22 and 1.08). The checker is a small model and misses things: A's Porto text puts the city in the south of Portugal. The ten posts come from the same sites as the training texts, which favours A and B, and the next section shows by how much.
 
 **A is the rewriter to keep.** B, which starts from the published one, keeps its habit of changing claims. A's adapter is on Joel's laptop, 16-bit, 528 MB, SHA-256 `2465abf0ee43bc305d261ba7c26cb0cb9997228cdfbe1c7555a9784c9111c137`; converted for llama.cpp it runs there like the published one.
 
+## On Joel's own sections the gain mostly disappears (19:10 to 19:25 UTC)
+
+The ten sections of [23 December](../hip-test-20261223/RESULTS.md), whole section at a time, on the laptop, seed 1, nothing chosen ([texts](ten-sections/a.json), [the published rewriter's](ten-sections/published.json), [counts](ten-sections/claims.json)). Differences counted by the same small checker:
+
+| Temperature | Published rewriter | A |
+|---|---|---|
+| 1.0 | 56 | 39 |
+| 0.8 | 26 | 34 |
+| 0.6 | 21 | 18 |
+
+Claude's reading agrees: at 1.0, A garbles the forgiveness and promise sections and again turns "somebody who'd never practiced it" into "an entity". The potassium section comes out right, which the published one got wrong. None of A's versions was checked on Pangram: the key has 2 units left.
+
+So the 37 against 91 above holds for posts like those A was trained on, and not for Joel's prose, which talks to a reader about inner life. The pairs hold little of that: 1,114 of the first 7,373 collected posts speak to a reader much, and nearly all are by public bodies.
+
+For his articles the way that works today is still [the sentence checker](../checker-20261224/RESULTS.md): 10 of 10 Human, no claim changed by both readers.
+
 ## What follows
 
-1. **A works for texts whose ideas are a person's:** an article drafted with AI from someone's own notes. Next to show: ten of Joel's own sections that 4.2 marks, with the claims compared by a strong reader.
-2. **For texts ChatGPT thought up, the pairs need another AI side:** human posts on everyday subjects whose points are the ones ChatGPT would pick too, so that ChatGPT's version reads AI and the person's version reads Human. How to find them without using Pangram: let a model write from the topic alone and keep the posts whose points mostly turn up in its text.
-3. A second mode worth having in a product: **the user gives points, not a finished ChatGPT text.** That passes today, in one test.
+1. **The next pairs need two kinds the first ones lacked:**
+   - **People advising or telling a reader something personal.** The other chat's Stack Exchange answers (10,878, [pull request 256](https://github.com/u-dont-existDOTcom/pangram-humanization-lab/pull/256)) are that. Their licence is CC BY-SA, so a rewriter to be sold needs a decision on it first; a test doesn't.
+   - **Everyday subjects whose points ChatGPT would pick too,** so that its version reads AI and the person's reads Human. Found without Pangram: a model writes from the topic alone, and the posts are kept whose points mostly turn up in its text.
+2. **Then the same run again,** about $1, with the same tests: N1 to N4, the ten posts kept apart, Joel's ten sections.
+
+Needed from Joel: Pangram credit, and his yes to about $10 more on the OpenAI key.
 
 ## Money and mishaps
 

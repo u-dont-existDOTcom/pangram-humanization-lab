@@ -1,6 +1,6 @@
 # Training our own rewriter: the first run (25 December 2026)
 
-**Done, 19:02 UTC: [results](training-pairs-20261225/RUN-1-RESULTS.md).** None of the four test texts passes. A person's content in AI wording does, with 2.5 times fewer changed claims than the published rewriter.
+**Done, 19:02 UTC: [results](training-pairs-20261225/RUN-1-RESULTS.md).** None of the four test texts passes. Next, if Joel agrees to the cost: [pairs whose AI side is a polished article](plain-wording-20261225/RESULTS.md). A person's content in AI wording does, with 2.5 times fewer changed claims than the published rewriter.
 
 **The rule is lifted.** Joel, 25 December 2026, 15:42 UTC: "No the training rule was lifted." This replaces his rule of 23 December ("Model training doesn't start until we have zero fails consistently"). Training work may start. Spending on a GPU still needs his word.
 
