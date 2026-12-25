@@ -23,3 +23,5 @@
 **Sent** 25 December 2026, GPT 6.3 Astra, "Très élevé", one fresh ordinary chat each, as text in the message box: E09 at 01:46 UTC (https://chatgpt.com/c/6b2dcaec-237c-83e8-9a6c-e34ca49ea7c8), E07 at 01:47 (https://chatgpt.com/c/6b2dcb0b-e880-83ea-8eae-04d38f06750b). Expected back within 20 minutes.
 
 **Astra's texts,** first answers, back by 01:51 UTC: [as written](v12-astra-raw.json), [as used](long12.json) (640 and 708 words), matching the hashes taken in the page. Title and four headings are out of each and quotes straight. All 18 and 17 facts are there by the coordinator's reading, and both say the person is fictional. Telling it through Alex makes some general advice into things Alex did or recommends, for example choosing a supple rubber compound; no new number or event was added. They stay.
+
+**Started** 25 December 2026, 01:52 UTC, as unit `hip-v12`, from commit 1695d1d. When `v12-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v12-h.json`, push the texts, then check. Expected about 02:20 UTC; later if the laptop is busy.
