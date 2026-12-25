@@ -19,3 +19,5 @@
 **Limits known beforehand.** One text of a kind, one seed. The writer, the prompt and the real pieces change together, as in version 11.
 
 **Prediction:** one of four, N2.
+
+**How it went,** 25 December 2026. Facts at 09:13 UTC, 22, 21, 22 and 22 of them; nothing that matters is missing. The four texts at 09:16, first answers, 583 to 655 words ([as written](v17-raw.json), [as used](long17.json)). The free passes were done at 09:31 and pushed before the check at 09:35: N2 Human, N1, N3 and N4 100% AI. **By the rule above the way is closed for ordinary prose.** [Results](RESULTS.md).
