@@ -2,7 +2,27 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 24 December, 23:43 UTC: long texts pass when the rewriter takes the whole text in one pass, on four of the six sources tried.** On two reviews full of names and figures that way reads Human whoever wrote them, an earlier ChatGPT model ([version 8](PLAN-V8.md)) or GPT 6.3 Astra ([version 9](PLAN-V9.md)). On two texts Astra wrote under Joel's article rules (E09, E07) it reads 100% AI. So the writer isn't the reason; those rules or the subject are what is left. Sentence by sentence is less sure: Human on the earlier model's reviews, 21% and 16% AI on Astra's. None of these free runs is checked for meaning. Version 6, chosen with a strong judge, kept every claim and read 100% AI. Next, running: [version 10](PLAN-V10.md).
+**Where it stands on 25 December, 00:50 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight.** The writer (an earlier ChatGPT model or GPT 6.3 Astra) makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), and neither do Joel's article rules ([version 10](PLAN-V10.md)); Astra's own four texts read 100% AI, so the rewriter does it. A guide and an explainer (E09, E07) have read AI on all four such passes. So the subject or the kind of text is what is left. None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next, running: [version 11](PLAN-V11.md), the guide and the explainer written anew from their claims.
+
+## Version 10: the same two reviews, under Joel's article rules
+
+A diagnosis, as before: nobody checks these for meaning and none is for use. W only: the whole text in one pass at 1.0.
+
+| Text | First seed | Second seed | Astra's text, before the rewriter |
+|---|---|---|---|
+| K3a, a speaker, article rules | [Human](https://www.pangram.com/history/3f4c6c4e-e133-4c2d-bd3b-b73fca02e657): H 841, M 7 | [Human](https://www.pangram.com/history/d9a8bf02-6c4b-4302-94b8-1251ca79defe): H 794 | [100% AI](https://www.pangram.com/history/5907d5ed-1ae5-4218-a93e-e9c9dfa6d903): H 380, M 269, L 37 |
+| K3b, a bicycle light, article rules | [Human](https://www.pangram.com/history/73a0b811-efd2-4276-b05a-10d2696ed665): H 663 | [Human](https://www.pangram.com/history/d63c6118-d96d-4e36-9191-dd8b019763be): H 650, M 8 | [100% AI](https://www.pangram.com/history/3274ef15-f303-467e-8b9d-9752342e6f4f): H 509, M 115, L 89 |
+| E09, wet-weather bicycle | [100% AI](https://www.pangram.com/history/6e795db7-f383-4507-8ab7-f9111fb1d273): H 687, M 6 | | known: 100% AI |
+| E07, vaccination | [19% AI](https://www.pangram.com/history/0dfc443d-38db-4723-ac56-fba9b31765fb): Human H 452, M 30, L 73; AI L 116 | | known: 100% AI |
+
+Version 9's two sources, checked now: K3a [100% AI](https://www.pangram.com/history/8fde4bd3-fdb9-4eb8-991b-1e897baf4f62) (H 474, M 240, L 49), K3b [100% AI](https://www.pangram.com/history/0e0702e5-ab1c-4b74-9d52-7850ff631cfe) (H 751, M 6).
+
+- **Four of four Human and all sources AI:** by the rule fixed in advance the article rules aren't the reason either; the subject or the kind is. This also settles version 9's open point: its passes were the rewriter's work.
+- **E07 moved from 100% to 19% AI with another seed,** and only its last part reads AI, at Low confidence. So one run on such a text is partly chance, and later runs take two seeds.
+- **E09 stays at 100%,** High in nearly every word.
+- W changes and invents facts. In K3a's first seed it made up a quotation by the reviewer. Nothing here is usable as it is.
+
+**Limits.** Two subjects of one kind; one reading each. Predicted: three of four, E09 and E07 both AI (four; the second part right). 75 credits used, 76 left.
 
 ## Version 9: the same two reviews, written by Astra
 

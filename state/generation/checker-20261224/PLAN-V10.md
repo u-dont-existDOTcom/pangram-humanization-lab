@@ -25,3 +25,5 @@
 **Astra's texts,** first answer, 6 minutes 13 seconds: [as written](v10-astra-raw.md), [as used](long10.json). No title, no headings, quotes already straight, so nothing was changed. All the facts are there by the coordinator's reading. It reordered both: K3a now opens on hanging the speaker, K3b on how much light the reviewer needed. One slip: K3a's first sentence says to hang the speaker "from the shelf", as if there were one named before. It stays.
 
 **Started** 24 December 2026, 23:54 UTC, as unit `hip-v10`, from commit e1a51e5. When `v10-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v10-h.json`, push the texts, then check.
+
+**Collected** 25 December 2026, 00:42 UTC: the run finished at 00:16. [Every try](v10-tries.json), [the six texts as sent](batch-v10.json): 819, 634, 676, 668, 765 and 627 words, none broken off.
