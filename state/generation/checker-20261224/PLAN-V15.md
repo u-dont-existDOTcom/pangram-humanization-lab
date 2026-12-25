@@ -19,3 +19,27 @@
 **Limits known beforehand.** One text of a kind, one reading each. Judge and second reader are the same model that wrote the sources. K5a's eight versions have been read before.
 
 **Prediction:** K5a Human; two of the four new ones Human, N3 and N4; no claim changed by both readers.
+
+**The four texts,** 25 December 2026, 06:00 to 06:04 UTC: [as used](long15.json), 508 to 531 words, straight quotes the only change. The first answer to N2 was lost before anyone read it (its tab was reused), so N2 is the second one.
+
+**Amended 25 December 2026, 06:09 UTC, before any version of the new texts was read.** The terms a repaired sentence must keep word for word were to be listed by the small model, as in version 14. For N1 and N4 it listed ordinary phrases ("monthly budget", "energy prices", "definitive answer"), which would make the repairs copy the source. So the strong judge lists them, in one fresh chat, with [this prompt](v15-terms-packet.json). K5a keeps its list from version 14. The whole-text step doesn't use the terms.
+
+**How the judging of N1 to N4 went,** 25 December 2026, 07:48 to 08:05 UTC. The first three chats lost their connection before they showed any verdict; the same prompts went into fresh chats. Those broke off as well, after N1 A to C, N2 A and N3 A to C, each with its total line. These seven verdicts count. The other 25 rewrites, N4's among them, are judged in chats of two or three with the same instructions and letters ([packets](v15-judge-packets-N2.json)), written before any of them was sent. Nothing about choosing changes.
+
+## Step 3 and Claude's count, before the second reader and before Pangram (25 Dec 2026, about 08:30 UTC)
+
+**N1, N3 and N4 stop here.** In every one of their versions the judge finds half or more of the sentences changed ([table](v15-judge.md)). By the rule above they count as fails, and nothing of them goes to Pangram.
+
+**N2 is a close call.** Its best version has 17 problems, in 13 of 34 sentences (38%); with the two sentences that carry something invented it is 15 (44%). The rule doesn't say how to count those, so it goes on, and a pass would be reported with that note.
+
+**K5a** goes on: the judge took a rewrite for four of the five sentences and none for S1, which carries the source sentence ([choices](v15-choices.txt), [text and hash](batch-v15.json)). 57% of its words are now in copied runs of six or more (47% before the repair, because the source's S1 went in). Claude's count: no claim changed, four shades moved: 5 "too large a proportion of" the pension for "out of" it; 11 "were" for "had been" unaware; 12, 13 and 15 "explanation" for "account"; 16 "at that time" for "at the time of these dealings … in 2001".
+
+**K5a, the second reader** (08:31 UTC, before Pangram; [answer](v15-second-K5a.txt), [order](v15-second-order-K5a.json)): claims changed 4 before the repair, 0 after it. With Claude's 0, no claim is changed by both readers.
+
+**N2, Claude's count** (09:02 UTC, before the second reader and before Pangram). The judge took a rewrite for 14 of the 15 sentences and none for S18, which carries the source sentence. 34% of the words are in copied runs of six or more. No claim changed; six shades moved: 3 "simple" for "surprisingly simple"; 13 "the same principle" for "a similar idea", and "sounds" for "unwanted sounds"; 16 "works out" for "analyses"; 19 "very" for "extremely" quickly; 34 "crank up the volume" for "increase the volume excessively".
+
+**N2, the second reader** (09:01 UTC, before Pangram; [its lines on the finished text](v15-second-N2.txt) and the total for the other, [order](v15-second-order-N2.json)): claims changed 16 before the repair, 0 after it. With Claude's 0, no claim is changed by both readers.
+
+## Step 4, Pangram 4.2 (25 Dec 2026, 08:31 to 09:03 UTC)
+
+K5a 100% Human. N2 100% AI, and so is the version it was made from. [Readings](v15-readings.json), 17 units. The best free passes of N1, N3 and N4 were then checked under [version 16's amended plan](PLAN-V16.md), 20 units: all three 100% AI ([readings](v16-readings.json)). By the rule above: K5a's copy was the reason, and none of the four new texts passes. [Results](RESULTS.md).
