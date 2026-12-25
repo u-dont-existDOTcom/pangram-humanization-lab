@@ -37,3 +37,5 @@
 **K5a, the second reader** (08:31 UTC, before Pangram; [answer](v15-second-K5a.txt), [order](v15-second-order-K5a.json)): claims changed 4 before the repair, 0 after it. With Claude's 0, no claim is changed by both readers.
 
 **N2, Claude's count** (09:02 UTC, before the second reader and before Pangram). The judge took a rewrite for 14 of the 15 sentences and none for S18, which carries the source sentence. 34% of the words are in copied runs of six or more. No claim changed; six shades moved: 3 "simple" for "surprisingly simple"; 13 "the same principle" for "a similar idea", and "sounds" for "unwanted sounds"; 16 "works out" for "analyses"; 19 "very" for "extremely" quickly; 34 "crank up the volume" for "increase the volume excessively".
+
+**N2, the second reader** (09:01 UTC, before Pangram; [its lines on the finished text](v15-second-N2.txt) and the total for the other, [order](v15-second-order-N2.json)): claims changed 16 before the repair, 0 after it. With Claude's 0, no claim is changed by both readers.
