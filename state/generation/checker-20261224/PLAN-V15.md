@@ -33,3 +33,5 @@
 **N2 is a close call.** Its best version has 17 problems, in 13 of 34 sentences (38%); with the two sentences that carry something invented it is 15 (44%). The rule doesn't say how to count those, so it goes on, and a pass would be reported with that note.
 
 **K5a** goes on: the judge took a rewrite for four of the five sentences and none for S1, which carries the source sentence ([choices](v15-choices.txt), [text and hash](batch-v15.json)). 57% of its words are now in copied runs of six or more (47% before the repair, because the source's S1 went in). Claude's count: no claim changed, four shades moved: 5 "too large a proportion of" the pension for "out of" it; 11 "were" for "had been" unaware; 12, 13 and 15 "explanation" for "account"; 16 "at that time" for "at the time of these dealings … in 2001".
+
+**K5a, the second reader** (08:31 UTC, before Pangram; [answer](v15-second-K5a.txt), [order](v15-second-order-K5a.json)): claims changed 4 before the repair, 0 after it. With Claude's 0, no claim is changed by both readers.
