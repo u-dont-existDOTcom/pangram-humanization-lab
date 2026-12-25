@@ -2,6 +2,13 @@
 
 **The rule is lifted.** Joel, 25 December 2026, 15:42 UTC: "No the training rule was lifted." This replaces his rule of 23 December ("Model training doesn't start until we have zero fails consistently"). Training work may start. Spending on a GPU still needs his word.
 
+**Started, 25 December, 16:10 UTC.** Joel, 15:58 UTC: "we can start now then with the small model it already worked on all that it was trained on". Then, on the AI side of the pairs: "I am not training a competing model to chatgpt" (15:59) and "No can use my openai or claude keys tho" (16:01). So:
+
+- **The AI side is written by GPT-6 Luna through his own OpenAI key**, paid by the token, at most $8. Not Venice, and not his ChatGPT account: OpenAI's terms bar pulling output out of ChatGPT automatically. This replaces the older line "no GPT output in training data". Whether a humanizer competes with OpenAI is his call as the account's owner, and he has made it.
+- **No Claude output** goes into the pairs. That line stays.
+- **Two variants on the same rented machine**, about a dollar more: **A**, our pairs on the bare model; **B**, our pairs on top of the published rewriter, which already handles the kinds it was trained on. A is the one a product could use, since the published one's authors ask that it not be used against authorship checks. B tells whether more pairs on top is enough.
+- Another chat of his collected texts at the same time ([pull request 256](https://github.com/u-dont-existDOTcom/pangram-humanization-lab/pull/256)). One run, one bill: this one. What is in the pairs and how they were made: [the pairs](training-pairs-20261225/WHOLE-TEXTS.md).
+
 **Why train.** The published 4B rewriter passes 4.2 on texts written from facts and fails on ordinary ChatGPT prose, four of four ([versions 14 to 17](checker-20261224/RESULTS.md)). Of its 10,581 training pairs 1.2% talk to a reader, and none of the collections they come from is of advice, travel or opinion. That is a comparison, not a test. The first run is the test.
 
 **Question.** Same small model, same recipe, other pairs: does its free pass then turn ordinary ChatGPT prose Human on Pangram 4.2, with the claims kept?
@@ -14,13 +21,17 @@
 ## The pairs
 
 1. **Human side.** Advice to a reader, explainers, travel and opinion, with a smaller share of profiles, reports and FAQs so that what passes now isn't lost. Published before 30 November 2022. Licence must allow commercial use: works of the United States government (public domain), CC0, CC BY, the UK's Open Government Licence. Address, date, author where given, and licence are kept for every text. Nothing by Joel, nothing private.
-2. **AI side.** The same text rewritten by an open model whose licence allows training on its output, through Joel's Venice account, which he approved for this in the autumn. **No Claude or GPT output in any training pair,** and neither picks the pairs.
-3. **Filter.** An open model scores whether the two sides say the same, with retries, as the published pairs were made. September's pilot stopped here: its rules (no shared run over 10 words, every claim in both directions) let 24 of 40 through where 28 was the bar. This time 40 texts are tried first and the share that gets through decides how many texts have to be collected, not whether to stop.
+2. **AI side.** The same text written anew by GPT-6 Luna in one step, like the published pairs, whose AI side a GPT model wrote too.
+3. **Filter.** A second call compares both texts claim by claim, in both directions; one repair; a second check. A pair counts when at most one small difference is left, the length is within 80 to 125%, at most 30% stands in copied runs of six words, and every quotation is untouched. September's pilot stopped at this point with 24 of 40.
 4. **Kept out:** the four texts of version 15 (N1 to N4), the long texts of versions 13 to 15, and every site or author of theirs. Pangram is no training signal and picks no pair; its terms bar that.
 
 ## The test
 
-The free pass, one seed at 1.0, on N1 to N4, once each on 4.2: about 25 units, $1.25. With the published rewriter it was none of four.
+The free pass on N1 to N4, on 4.2: about 25 units, $1.25, for variant A, and the same again for B. About 62 units are left. With the published rewriter it was none of four. Fixed before any text is written:
+- Each variant writes four versions of each text on the rented machine (seeds 1 to 4, temperature 1.0). **Seed 1 is the one checked,** unless it didn't end, runs under 70% or over 140% of the source's length, or is over 50% copied; then the next seed that holds. No choosing by eye.
+- A is checked first. B is checked only if A gets fewer than four.
+- Both also write K2b, K5a (the published rewriter passes), E09 and E07 (it mostly doesn't). Read for changed claims, not checked on Pangram unless units are left.
+
 - **Two or more Human:** the pairs were the reason. The checker and repairs go on top, then the bigger model.
 - **None or one:** the pairs weren't enough. The next thing to look at is how the AI side was made and how much of it there was, before any bigger model.
 
@@ -28,9 +39,9 @@ The free pass, one seed at 1.0, on N1 to N4, once each on 4.2: about 25 units, $
 
 | Step | Time | Where | Cost |
 |---|---|---|---|
-| Collecting the human texts | 2 to 4 hours, mostly slow, polite downloading | laptop | nothing |
-| Making and filtering the AI side | 4 to 8 hours, mostly waiting | Venice | a few dollars |
-| Training the 4B | 1 to 2 hours with setting up; about 6 million tokens | rented 24 GB GPU | $1 to $2 |
+| Collecting the human texts | done: about 7,500 texts in 25 minutes | laptop | nothing |
+| Making and filtering the AI side | about an hour | OpenAI API | at most $8 |
+| Training the 4B, both variants | 2 to 4 hours with setting up | rented 24 GB GPU, $0.20 to $0.50 an hour on 25 December | $1 to $2 |
 | Test on N1 to N4 | about an hour | laptop, Pangram | $1.25 |
 | Later: training a 27B to 30B | 4 to 8 hours a run | rented 80 GB GPU | $10 to $30 |
 
@@ -38,4 +49,4 @@ No step needs an SSD on Joel's laptop. It has no NVIDIA GPU, so nothing is train
 
 ## What is still needed
 
-A rented GPU: Joel's Vast.ai account (credit of $9.80 on 30 September), a key for it in a file on his laptop, and his yes to a limit. Everything before that step needs neither.
+A key for Joel's Vast.ai account (credit of $9.80 on 30 September) in a file on his laptop. The limit is $10 of that credit, asked at 15:46 UTC and taken from his "we can start now".
