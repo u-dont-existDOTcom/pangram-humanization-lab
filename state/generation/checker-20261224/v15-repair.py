@@ -4,7 +4,7 @@ import json,collections,importlib.util
 s=importlib.util.spec_from_file_location('q','v15-packets.py'); q_=importlib.util.module_from_spec(s); s.loader.exec_module(q_)
 J=json.load(open('v5-judge-packets.json'))['v5-sections']; h=J[:J.index('=== TEXT')]
 D=q_.texts(); I=json.load(open('v15b-in.json')); R=json.load(open('v15b-real.json')); n=len(R)
-for a,b in (('Below are 9 short texts.','Below are %d texts.'%len(I)),('20 in all','%d in all'%n),('P00-1','K00-1'),
+for a,b in (('Below are 9 short texts. Each is given whole first.','Below is 1 text. It is given whole first.' if len(I)==1 else 'Below are %d texts. Each is given whole first.'%len(I)),('20 in all','%d in all'%n),('P00-1','K00-1'),
             ('Then, for some of its sentences, you get the original sentence and numbered rewrites of it in up to two groups: A and B.','Then, for some of its sentences, you get the original sentence, the two sentences a rewrite of the whole text has just before that place, and numbered rewrites of the sentence in up to two groups: A and B. The one you choose goes in at that place.')):
     assert h.count(a)==1,a; h=h.replace(a,b)
 V={}; b=[]
