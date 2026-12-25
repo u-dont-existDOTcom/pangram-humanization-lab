@@ -2,7 +2,29 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 25 December, 02:45 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight; the vaccination explainer passes sometimes and the bicycle guide never has.** The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew from its claims ([version 11](PLAN-V11.md)), nor telling it through a named person ([version 12](PLAN-V12.md)). None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next: [version 13](PLAN-V13.md), a count over nine long texts of seven kinds.
+**Where it stands on 25 December, 03:40 UTC: when the rewriter takes a whole text in one pass, it comes out 100% Human: nine of nine texts of seven kinds ([version 13](PLAN-V13.md)), after eight of eight long reviews.** The vaccination explainer passes sometimes and the bicycle guide never has; what sets them apart isn't known. The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew ([11](PLAN-V11.md), [12](PLAN-V12.md)). **But one pass changes and invents facts.** Chosen sentence by sentence with a strong judge, version 6 kept every claim and read 100% AI. Next: [version 14](PLAN-V14.md), which keeps the free pass and redoes only the sentences where a claim moved.
+
+## Version 13: nine long texts of seven kinds, one pass each
+
+A count, not a product: the whole text in one pass at 1.0, one seed each, nobody judged them for meaning. [Plan](PLAN-V13.md), [texts](batch-v13.json). Checked on 25 December, 03:36 to 03:38 UTC, through Pangram's API with the model `pangram-4.2`.
+
+| Text | Source on 4.2, with headings | One pass | Words by confidence |
+|---|---|---|---|
+| K2a, profile | 64% AI | [Human](https://www.pangram.com/history/b2188989-0f71-4f64-8907-1d1c168f6639) | H 607 |
+| K2b, profile | 76% AI | [Human](https://www.pangram.com/history/4a587e3c-e9cf-4a45-9027-22028b092101) | H 464 |
+| K4a, release notes | 100% AI | [Human](https://www.pangram.com/history/5b654fcf-b94e-4338-9002-2859b3dcb5e1) | H 402, M 54 |
+| K5a, reply to a complaint | 100% AI | [Human](https://www.pangram.com/history/1d836274-e3e1-4a3a-aa4e-1515681bf20b) | H 380, M 51, L 32 |
+| K7b, grant summary | 95% AI | [Human](https://www.pangram.com/history/bf0a4a86-adb4-47a1-9fc1-0a844c506a7f) | H 430 |
+| K8a, lesson for children | 100% AI | [Human](https://www.pangram.com/history/aaf02503-1964-42b2-8c52-bad7f9dce10f) | H 90, M 326, L 46 |
+| K9a, product description | 100% AI | [Human](https://www.pangram.com/history/ca7e7dc8-cba7-41bf-92f6-235b64b00b5f) | H 495 |
+| K10a, FAQ | 97% AI | [Human](https://www.pangram.com/history/168e3b45-6d21-4557-bb61-66bfc915566b) | H 664 |
+| K10b, FAQ | 92% AI | [Human](https://www.pangram.com/history/4df6b9a7-b27d-4ffe-9f59-f92659872c34) | H 441, M 62, L 13 |
+
+- **Nine of nine read 100% Human.** By the rule fixed in advance (7 or more) one pass works on most kinds, and the bicycle guide E09 is the exception.
+- **Control:** K7b's source, untouched, went through the same key and reads [95% AI](https://www.pangram.com/history/49fa6084-1df8-4c7c-b144-d16b8cfc1774). So the API isn't lenient, and that pass is the rewriter's work. The other eight sources weren't checked again without their headings.
+- **None is usable.** Claude read them beside their sources, without counting. The release notes got 17 invented bug numbers. The profile K2a says the oil is drawn to the solvent (the solvent is drawn into the oil) and leaves out where the train derailed. The lesson has the water growing "as it came down". The FAQ K10b loses question marks and makes a heading out of half a sentence.
+
+**Limits.** One seed and one reading each, all nine sources by an earlier ChatGPT model, so this says nothing about Astra's texts or Joel's. Predicted: 6 of 9 (wrong, better). 55 units of 100 words, $2.75 at the listed price.
 
 ## Version 12: the same claims, told through one named, fictional person
 

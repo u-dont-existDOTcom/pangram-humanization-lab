@@ -20,3 +20,7 @@ Titles, headings, a letter's greeting and close, and the list of technical figur
 **Prediction:** 6 of 9: both profiles, the lesson, the grant summary, the reply and one FAQ.
 
 **Started** 25 December 2026, 02:46 UTC, as unit `hip-v13`, from commit f767d47. When `v13-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v13-h.json`, push the texts, then check once Joel has signed in to his other Pangram account. Expected about 03:20 UTC; later if the laptop is busy.
+
+**Amended before any check, 25 December 2026, 03:36 UTC.** The rewriter finished at 03:09 UTC; all nine stopped by themselves, 426 to 637 words. Joel gave an API key with $10 on it (03:34 UTC), so the checks go through Pangram's API instead of his other account's web app: model `pangram-4.2`, one POST a text, never repeated, with a public result page. 50 units of 100 words, about $2.50. Nothing else in the plan changes. This session does the checks.
+
+The texts as the rewriter left them in `v13-h.json` (start of each sha256, words): K2a 5ffd915b7f77d4cd 603, K2b ffae5fede3895404 454, K4a c8ebcf692d325d76 444, K5a 68e8c9e02c06fa86 459, K7b 536da31474aff367 426, K8a 543e37c759e317f7 461, K9a 3a0929c2966ae493 486, K10a ba452c4917e47157 637, K10b 53ff316f45f43763 508.
