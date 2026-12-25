@@ -19,3 +19,9 @@
 **Limits known beforehand.** Four texts by one model, one of each kind, one reading each. Judge, second reader and writer are the same model in different chats.
 
 **Prediction:** at 0.6 the best versions have a third as many problems as at 1.0; two of the four finished texts Human.
+
+**Amended 25 December 2026, 09:05 UTC, before any version of this run exists.** Version 15's headphones text (N2) reads 100% AI after its repair, and so does the version it was made from, at 1.0 and with 16 claims changed. In the first test the share of Human never rose as the randomness fell. So the first question is whether the free pass at 1.0 passes on the other three at all. **Before the laptop run:** the version the judge found best at 1.0 for N1 (seed 2), N3 (seed 7) and N4 (seed 5) goes to Pangram 4.2 once, as it is, about 20 units, out of the 45.
+- **None Human:** the run is called off. At no setting does this rewriter pass on this kind of text, and that is what goes to Joel.
+- **One or more Human:** the run goes ahead, on those texts only.
+
+Prediction: N3 Human, the other two AI.
