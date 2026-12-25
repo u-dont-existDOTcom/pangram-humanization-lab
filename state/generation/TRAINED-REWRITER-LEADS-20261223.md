@@ -1,6 +1,6 @@
 # Training a rewriter: what was tried, and what has been published since (23 December 2026)
 
-Joel, 23:16 UTC: "how difficult would it be to train a model tho bc we did try that before and failed if you recall", and 23:18: "i think GPT is the one that tried it tho not you". This note answers him. **It starts no training.** His rule stands: none until waves pass with zero fails, and he isn't asked for it.
+Joel, 23:16 UTC: "how difficult would it be to train a model tho bc we did try that before and failed if you recall", and 23:18: "i think GPT is the one that tried it tho not you". This note answers him. **It starts no training.** (Joel lifted the rule against training on 25 December 2026: [plan](TRAINING-PLAN-20261225.md).) His rule stands: none until waves pass with zero fails, and he isn't asked for it.
 
 ## What was tried
 
