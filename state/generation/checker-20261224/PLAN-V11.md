@@ -26,3 +26,5 @@
 **Astra's texts,** first answers, back by 00:55 UTC: [as written](v11-astra-raw.json), [as used](long11.json) (601 and 706 words). Title and headings are out (six in E09, five in E07) and quotes straight. All 18 and 17 facts are there by the coordinator's reading. E07 adds a little that wasn't in the facts: "one round of mutation after another" is the claim, but "weakened" and "Some vaccines contain ... Others contain instructions" are its own explanations. They stay.
 
 **Started** 25 December 2026, 00:56 UTC, as unit `hip-v11`, from commit b992a7d. When `v11-h.log` in `~/claude-work/hip-test` ends in DONE, collect `v11-h.json`, push the texts, then check. Expected about 01:20 UTC; later if the laptop is busy.
+
+**Collected** 25 December 2026, 01:40 UTC: the run finished at 01:16. [Every try](v11-tries.json), [the four texts as sent](batch-v11.json): 658, 769, 674 and 660 words, none broken off. Checked 01:41 to 01:43 UTC: [results](RESULTS.md).
