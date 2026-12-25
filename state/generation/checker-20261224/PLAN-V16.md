@@ -25,3 +25,5 @@
 - **One or more Human:** the run goes ahead, on those texts only.
 
 Prediction: N3 Human, the other two AI.
+
+**Called off, 25 December 2026, 09:04 UTC.** All three read 100% AI, High in every word but 13. The laptop run never started and its unit is stopped.

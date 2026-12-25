@@ -2,7 +2,31 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 25 December, 06:10 UTC: with the free pass kept and only its wrong sentences redone, three of four texts read 100% Human and no claim is changed by both readers ([version 14](PLAN-V14.md)).** The fourth, a reply to a complaint, reads 100% AI because the version the judge liked best was hardly rewritten: 82% of its words are in runs of six or more taken from the source, where no other long text that was checked has more than 47%. Before that: one pass over a whole text reads 100% Human in nine of nine texts of seven kinds ([version 13](PLAN-V13.md)) and in eight of eight long reviews, but changes and invents facts; chosen sentence by sentence, every claim stays and both long texts read 100% AI (version 6). The vaccination explainer passes sometimes and the bicycle guide never has, and copying isn't why. The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew ([11](PLAN-V11.md), [12](PLAN-V12.md)). Next: [version 15](PLAN-V15.md), the same method with near-copies left out before the judge, on the reply again and on four texts it has never seen.
+**Where it stands on 25 December, 09:10 UTC. On texts written from a list of facts the method works: a profile, a letter, a grant summary and an FAQ all read 100% Human on 4.2, and no claim is changed by both readers ([versions 14](PLAN-V14.md) and [15](PLAN-V15.md)). On four ordinary ChatGPT texts, written from one plain sentence as a customer would, the rewriter fails at the first step:** its free pass changes 38% to 75% of the sentences even in its best version, and all four read 100% AI, High. A judge and a repair bring back every claim (16 changed before, 0 after, on the one text taken through) but can't bring a pass that was never there. So what decides is the kind of text the rewriter was trained on, and no better judge, setting or number of versions changes that. **Step 1 of [the product route](../PRODUCT-ROUTE-20261224.md) can't be passed on ordinary prose with this rewriter.** [Version 16](PLAN-V16.md), the same pass with less randomness, was called off before its run for that reason.
+
+## Version 15: near-copies left out, and four texts nobody picked for passing
+
+[Plan, counts and how the judging went](PLAN-V15.md), [the judge's counts](v15-judge.md), [finished texts](batch-v15.json), [new sources](long15.json). Checked on 25 December, 08:31 to 09:03 UTC, through the API.
+
+| Text | What was checked | Pangram 4.2 | Words by confidence | Claims changed, second reader: before → after the repair |
+|---|---|---|---|---|
+| K5a, reply to a complaint | finished, 421 words | [Human](https://www.pangram.com/history/92be377b-437b-482c-94c0-8a2ebfc70816) | H 425 | 4 → 0 |
+| N2, how noise-cancelling headphones work | finished, 559 words | [100% AI](https://www.pangram.com/history/5b0c466a-c8ff-4169-9410-1a23110c22d0) | AI H 574 | 16 → 0 |
+| N2 | the free pass it was made from | [100% AI](https://www.pangram.com/history/5da8ee8e-34a5-4399-acff-1c3c4bfa4dbb) | AI H 572 | |
+| N1, cutting the electricity bill | best free pass | [100% AI](https://www.pangram.com/history/2d32f861-f707-496d-9ebf-6fe2a1fbdfea) | AI H 645, M 13 | stopped: 50% of its sentences changed |
+| N3, a weekend in Porto | best free pass | [100% AI](https://www.pangram.com/history/8e3b5b4e-b2a3-47ac-bcde-907a33cbd4d5) | AI H 610 | stopped: 71% |
+| N4, small teams hold too many meetings | best free pass | [100% AI](https://www.pangram.com/history/17011a13-9521-4ff1-b96b-abdc2e2636d5) | AI H 607 | stopped: 72% |
+
+- **The near-copy was the reason for K5a in version 14.** With copies left out the judge's next choice, repaired in five sentences, reads Human, High in every word. The limit stays.
+- **The free pass treats the two kinds of text differently.** On the fact texts it keeps 28% to 47% of the words in copied runs of six or more (copies aside) and the best version has 3 to 9 problems. On the new ones it keeps 0% to 26%, and the best version has 17 to 39. More rewriting, and still 100% AI.
+- **None of the new texts passes, so nothing was lost in the repair.** N2 read 100% AI with its 16 changed claims and reads 100% AI without them.
+- **What sets the kinds apart.** The rewriter's training pairs are news, Wikipedia, abstracts, books and summaries ([first test](../hip-test-20261223/RESULTS.md)). A profile, a grant summary, an FAQ and a review are close to that. A blog post, an explainer, a travel piece and a column aren't, and neither was the bicycle guide. This is the likeliest reason, not a tested one: subject, style and writer's prompt changed together.
+
+**By the plan** (none or one of four): more versions and better judges won't change it, and the rewriter itself has to. That is training, which waits for Joel.
+
+**What it would cost to run where it works** (an estimate from version 14's real sizes and [Fireworks' prices](https://docs.fireworks.ai/serverless/specialized-model-inference/overview) as in the product route): about 6 cents per 1,000 words, against the 2 to 3 cents planned, because of eight whole versions and 16 tries a sentence. A user with 50,000 words a month would cost about $3. The judge's length of thinking is a guess in that.
+
+**Limits.** One text of each kind and one reading each. The free passes of N1, N3 and N4 are one version of eight, the most faithful; another might pass. Judge, second reader and writer are the same model. N2 was a close call against the 40% limit and went on, as the plan notes. Predicted: K5a Human (right); N3 and N4 Human (wrong, none); no claim changed by both readers (right). 37 units, $1.85; about $4.35 of Joel's $10 left.
 
 ## Version 14: the free pass kept, only the wrong sentences redone
 
