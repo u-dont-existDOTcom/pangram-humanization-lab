@@ -21,3 +21,5 @@
 **Prediction:** K5a Human; two of the four new ones Human, N3 and N4; no claim changed by both readers.
 
 **The four texts,** 25 December 2026, 06:00 to 06:04 UTC: [as used](long15.json), 508 to 531 words, straight quotes the only change. The first answer to N2 was lost before anyone read it (its tab was reused), so N2 is the second one.
+
+**Amended 25 December 2026, 06:12 UTC, before any version of the new texts was read.** The terms a repaired sentence must keep word for word were to be listed by the small model, as in version 14. For N1 and N4 it listed ordinary phrases ("monthly budget", "energy prices", "definitive answer"), which would make the repairs copy the source. So the strong judge lists them, in one fresh chat, with [this prompt](v15-terms-packet.json). K5a keeps its list from version 14. The whole-text step doesn't use the terms.
