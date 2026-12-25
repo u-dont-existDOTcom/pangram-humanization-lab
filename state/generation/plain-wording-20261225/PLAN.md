@@ -9,3 +9,9 @@ Joel, 20:14 UTC: "no, you're going wrong, none of this is required, check my rul
 **The try, on one passage at a time (his rule for a new strategy):** N1, the electricity bill, 100% AI in every version so far. Paragraphs 3 and 4 together, and paragraph 5, said again in plain words by Claude with every fact kept and nothing added. `S` is ChatGPT's paragraph by itself, `P` the plain one. One check each, 4.2, web app.
 
 **Predictions:** S34 and S5 AI. P34 Human, 3 in 10. P5 Human, 3 in 10. General models have passed 1 of 30 so far, so a pass would be news and a miss would not.
+
+## Added 20:34 UTC: the same rewriter on short passages
+
+Variant A turned one 120-word passage of N1 Human and failed on two others, so length is the next thing to look at. N1 to N4, two paragraphs at a time, one try each at 1.0, nothing chosen, then put back together. Checked: each passage alone and each whole text. `short.py` lost paragraphs 5 and 6 of N1 and N4 through a mistake with a list; `short2.py` wrote them, same setting and seed.
+
+**Predictions, before the checks:** 5 of 16 passages Human, none of the four whole texts Human from end to end.
