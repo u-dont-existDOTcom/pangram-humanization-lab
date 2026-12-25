@@ -8,7 +8,7 @@ Whole posts of 300 to 900 words, published before 30 November 2022, one line a t
 
 | Where | What | Licence |
 |---|---|---|
-| 24 blogs of the United Kingdom's government, by civil servants under their own names | opinion, advice, explainers, reports | Open Government Licence v3.0 |
+| 30 blogs of the United Kingdom's government, by civil servants under their own names | opinion, advice, explainers, reports | Open Government Licence v3.0 |
 | New Zealand's Department of Conservation | travel, walking, wildlife, volunteers' days out | CC BY 4.0 |
 | Creative Commons, Open Knowledge Foundation, Open Source Initiative | opinion | CC BY 4.0 |
 | Consumer Financial Protection Bureau, National Archives (United States) | advice, history | public domain |
@@ -38,7 +38,20 @@ So the one-step way with a repair is used. A bigger model (GPT-6.1 Terra) checke
 
 ## Result
 
-Being made (16:30 UTC); the numbers follow in this page.
+Finished 16:36 UTC, in 26 minutes. 5,278 texts written, 4,268 good by the check (81%), 311 of those dropped because a quotation was reworded.
+
+- **3,897 pairs to train on, 2.26 million human words** (the published set: 10,581 pairs, 2.05 million). 3,162 of them have no difference left, the rest one small one.
+- By kind: opinion 1,726, explainers 784, advice 583, travel 428, reports 376. By licence, the 60 kept apart included: Open Government Licence 2,891, CC BY 691, public domain 266, CC0 109.
+- 60 more pairs are kept apart, for reading the finished model on texts it hasn't seen.
+- The AI side runs to 93% of the human length in the middle, with 17% in copied runs of six words or more. In the published set those are 89% and 7%.
+- Cost by the token counts and list prices: $7.83, trials included. The invoice is what counts.
+- Training file: `gpu/train.jsonl`, SHA-256 `979b6fdd98965a2613fe02c19f5c9370478b554ae3f17bf0732895c13a27c500`.
+
+**What differs from the published pairs besides the kinds:** whole texts of 300 to 900 words where theirs stop at 400, empty lines between paragraphs, more words copied, and fewer, longer pairs. So if A passes, it is these pairs as a whole that did it, not the kinds alone.
+
+**Weak spots known now:** much of it is civil servants writing about their work, which is friendlier than officialese but isn't a private person's blog. British spelling dominates. If the model turns American texts British, that is where it comes from.
+
+The training code ran through on a small sibling model on the laptop (0.6B, two steps, both variants, then writing), so what is untested is the rented machine itself.
 
 ## Scripts
 
