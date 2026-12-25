@@ -42,3 +42,7 @@ No claim changed in any of the four by this count. K10b 40 and K10b 8 are the li
 A fresh chat, blind; order in [v14-second-order.json](v14-second-order.json), answer in [v14-second.txt](v14-second.txt). Claims changed, before the repair → after it: K2b 9 → 1, K5a 2 → 1, K7b 2 → 0, K10b 3 → 0; 16 → 2 in all.
 
 The two that are left: K2b 7, "Michael's research includes trying to help the world … and helping people adapt" (the source has helping people adapt as an aim), and K5a 5, "You told us" for "You said". Neither is in Claude's count, so **no claim is changed by both readers.** K2b 7 was in the one-pass version all along and the first judge passed it; K5a 5 came in with a repair.
+
+## Step 5, Pangram 4.2 (25 Dec 2026, 05:56 UTC)
+
+K2b, K7b and K10b 100% Human, K5a 100% AI. [Readings](v14-readings.json), 21 units. Three of four, no claim changed by both readers: by the rule above, the repaired share is compared. It doesn't tell them apart (7 of 29, 3 of 20 and 4 of 38 against 3 of 19). The copied wording does: [results](RESULTS.md). Next: [version 15](PLAN-V15.md).
