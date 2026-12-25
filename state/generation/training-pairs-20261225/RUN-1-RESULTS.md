@@ -1,4 +1,6 @@
-# First training run: the texts ChatGPT thought up still fail; a person's text in ChatGPT's wording passes (25 December 2026)
+# First training run: whole ChatGPT texts still fail; a person's text in ChatGPT's wording passes (25 December 2026)
+
+**Corrected 25 December, 20:40 UTC.** The explanation below, that Pangram reacts to who chose the content, is withdrawn, and so is the idea of a product that asks the user for points. Commercial tools pass 4.2 on such texts with nothing added ([wave 27](../emulate-wave27-20261223/RESULTS-AB.md)), and variant A did it on a short passage the same evening ([plain wording](../plain-wording-20261225/RESULTS.md)). By Joel's rules every fact stays, passing never needs anything added, and a failure is put down to what the writing does.
 
 [Plan](../TRAINING-PLAN-20261225.md), [pairs](WHOLE-TEXTS.md). Two variants of the 4B on 3,897 pairs, one pass each, 650 steps, on a rented RTX 5090: **A** from the bare model, **B** on top of the published rewriter.
 
@@ -15,7 +17,7 @@ Seed 1 of the free pass, Pangram 4.2.
 
 The plan said B gets all four if A fails. After A's readings the units went to finding out why instead, and B got one.
 
-## Why: Pangram reacts to who chose the content, more than to the wording
+## What was checked to find out why (the first reading of it, "Pangram reacts to who chose the content", is withdrawn)
 
 | Text | Who chose the content | Who worded it | Pangram 4.2 |
 |---|---|---|---|
@@ -66,7 +68,6 @@ For his articles the way that works today is still [the sentence checker](../che
    - **People advising or telling a reader something personal.** The other chat's Stack Exchange answers (10,878, [pull request 256](https://github.com/u-dont-existDOTcom/pangram-humanization-lab/pull/256)) are that. Their licence is CC BY-SA, so a rewriter to be sold needs a decision on it first; a test doesn't.
    - **Everyday subjects whose points ChatGPT would pick too,** so that its version reads AI and the person's reads Human. Found without Pangram: a model writes from the topic alone, and the posts are kept whose points mostly turn up in its text.
 2. **Then the same run again,** about $1, with the same tests: N1 to N4, the ten posts kept apart, Joel's ten sections.
-3. **Worth having in a product already:** the user gives points instead of a finished ChatGPT text. That passes today, in one test.
 
 Needed from Joel: Pangram credit, and his yes to about $10 more on the OpenAI key.
 
