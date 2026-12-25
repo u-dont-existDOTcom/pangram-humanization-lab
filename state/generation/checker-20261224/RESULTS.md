@@ -2,7 +2,23 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 25 December, 00:50 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight.** The writer (an earlier ChatGPT model or GPT 6.3 Astra) makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), and neither do Joel's article rules ([version 10](PLAN-V10.md)); Astra's own four texts read 100% AI, so the rewriter does it. A guide and an explainer (E09, E07) have read AI on all four such passes. So the subject or the kind of text is what is left. None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next, running: [version 11](PLAN-V11.md), the guide and the explainer written anew from their claims.
+**Where it stands on 25 December, 01:45 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight; a guide and an explainer mostly don't.** The writer (an earlier ChatGPT model or GPT 6.3 Astra) makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), and neither do Joel's article rules ([version 10](PLAN-V10.md)); Astra's own four review texts read 100% AI, so the rewriter does it. Written anew from their claims ([version 11](PLAN-V11.md)), the bicycle guide (E09) still reads 100% AI twice, and the vaccination explainer (E07) once 69% AI and once Human. None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next, running: [version 12](PLAN-V12.md), the same claims told through one named person.
+
+## Version 11: the guide and the explainer, written anew from their claims
+
+A diagnosis, as before: nobody checks these for meaning and none is for use. W only: the whole text in one pass at 1.0.
+
+| Text | First seed | Second seed |
+|---|---|---|
+| E09, wet-weather bicycle | [100% AI](https://www.pangram.com/history/21803cc0-5a19-4dcb-b7f2-92db352d47e2): H 683 | [100% AI](https://www.pangram.com/history/2c042d86-83bf-446b-9011-e4cf7ec743f0): H 689 |
+| E07, vaccination | [69% AI](https://www.pangram.com/history/a8761804-8407-4bdf-b8ef-ef86aed8c412): Human H 86, M 81, L 66; AI H 209, M 183, L 150 | [Human](https://www.pangram.com/history/b2b85dfc-ceb5-4231-aadb-a896888afd53): H 389, M 159, L 116 |
+
+- **One of four Human.** By the rule fixed in advance the rewriter can't be relied on for this kind of text, one that explains or instructs without people, names or figures, and [version 12](PLAN-V12.md) tells the same claims through one named person. So how the two texts were written wasn't what stopped it.
+- **The two aren't alike.** E09 reads AI at High in every word, whoever wrote it and whatever the seed. E07 moves with the seed: 100%, 19%, 69% and 0% AI in this way so far, over two sources. A single pass on E07 says little.
+- **The sources weren't checked,** because the plan allowed that only from two Human up. So it isn't known that Astra's E07 reads AI by itself, and the one pass isn't proven to be the rewriter's work.
+- W changes facts here too. In E09 "broken glass" came from "broken glass roofs", and "a grinding paste" became "a nasty grease paste".
+
+**Limits.** One subject of each kind; one reading each. Predicted: one of four, an E07 (right). 29 credits used, 47 left.
 
 ## Version 10: the same two reviews, under Joel's article rules
 
