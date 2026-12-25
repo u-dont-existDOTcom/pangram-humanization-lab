@@ -2,7 +2,22 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 25 December, 01:45 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight; a guide and an explainer mostly don't.** The writer (an earlier ChatGPT model or GPT 6.3 Astra) makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), and neither do Joel's article rules ([version 10](PLAN-V10.md)); Astra's own four review texts read 100% AI, so the rewriter does it. Written anew from their claims ([version 11](PLAN-V11.md)), the bicycle guide (E09) still reads 100% AI twice, and the vaccination explainer (E07) once 69% AI and once Human. None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next, running: [version 12](PLAN-V12.md), the same claims told through one named person.
+**Where it stands on 25 December, 02:45 UTC: long reviews pass when the rewriter takes the whole text in one pass, eight times of eight; the vaccination explainer passes sometimes and the bicycle guide never has.** The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew from its claims ([version 11](PLAN-V11.md)), nor telling it through a named person ([version 12](PLAN-V12.md)). None of these free runs is checked for meaning. Version 6, chosen sentence by sentence with a strong judge, kept every claim and read 100% AI. Next: [version 13](PLAN-V13.md), a count over ten long texts of seven kinds.
+
+## Version 12: the same claims, told through one named, fictional person
+
+A diagnosis only: Joel says a fictional person isn't necessary, so nothing is built on it. Nobody checked these for meaning. W only: the whole text in one pass at 1.0.
+
+| Text | First seed | Second seed | Astra's text, before the rewriter |
+|---|---|---|---|
+| E09, wet-weather bicycle | [100% AI](https://www.pangram.com/history/440a1888-ecc7-4b2b-ae0f-dd19de305a89): H 713 | [100% AI](https://www.pangram.com/history/5947fa8f-5d6a-4ed8-8d4c-58267da99b07): H 715 | [100% AI](https://www.pangram.com/history/4bc31c30-ad94-445e-a0d2-63d9f8f22823): H 649 |
+| E07, vaccination | [Human](https://www.pangram.com/history/a9f497d6-ce32-4738-930b-d70823c2d67b): H 99, M 233, L 360 | [Human](https://www.pangram.com/history/bb7c0885-9bd6-421b-909e-0dea53046cca): H 723 | [100% AI](https://www.pangram.com/history/6f0be18c-8679-4b81-9b32-9400d5bbd6e1): H 686, M 27 |
+
+- **E09 never Human.** By the rule fixed in advance a person in the text doesn't help it, and work on these two texts stops. E09 has now read 100% AI in all of its one-pass runs since version 10.
+- **E07 Human twice is a lead only,** as fixed in advance. Its source reads 100% AI, so here the passes are the rewriter's work. One of the two is mostly at Low confidence.
+- W drops things here too: the first E07 no longer says that Marta Lindqvist is fictional, and it left out that vaccination doesn't always protect.
+
+**Limits.** One subject of each kind; one reading each. Predicted: two of four, both E07 (right). 44 credits used, 3 left.
 
 ## Version 11: the guide and the explainer, written anew from their claims
 
