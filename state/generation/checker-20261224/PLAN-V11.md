@@ -20,3 +20,5 @@
 **Limits known beforehand.** One subject of each kind. The writer, the prompt and the example pieces change together against wave 27's texts. Seeds matter: E07 went from 100% to 19% AI with another one.
 
 **Prediction:** one of the four Human, an E07.
+
+**Sent** 25 December 2026, GPT 6.3 Astra, "Très élevé", one fresh ordinary chat each: E09 at 00:51 UTC (https://chatgpt.com/c/6b2dbe11-5dc0-83ea-8dc3-7e0c17de536e), E07 at 00:52 (https://chatgpt.com/c/6b2dbe48-c780-83e8-9cab-14253b6cc703). Expected back within 20 minutes. A first send of E09 failed in the page before it reached the model ("Exceeded maximum HTTP header buffer size": a long address after `#` stays attached to the page's own requests). So carry texts to ChatGPT that way only as far as localStorage, then open a clean page.
