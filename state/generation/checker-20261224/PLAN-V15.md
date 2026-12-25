@@ -1,0 +1,21 @@
+# Version 15: near-copies left out before the judge, and four texts nobody picked for passing (frozen 25 December 2026, before any of its texts is written)
+
+**Questions.** (1) In [version 14](RESULTS.md) three of four texts read Human with every claim kept, and the fourth, the reply K5a, read 100% AI. The version taken for it had 86% of its words in runs of six or more from the source. Does the reply pass if such a copy can't be taken? (2) The four texts of version 14 were known to pass in one pass. What does the same method do on four new ones of the kinds people put through a humanizer?
+
+**Texts.** K5a again, and four that don't exist yet: advice in a blog post on electricity bills (N1), an explainer on noise-cancelling headphones (N2), a travel article on Porto (N3) and an opinion column on meetings (N4). ChatGPT, latest model at "Très élevé", writes them from [one plain sentence each](v15-prompts.json), as a customer would, one fresh temporary chat each. The first complete answer counts; quotes are made straight, nothing else changes. Their facts aren't checked: what counts is whether the rewrite says what the source says. A guide and an explainer are in on purpose, because those are the kinds that failed before (E09, E07).
+
+1. **Whole-text versions (free, laptop).** Eight seeds of the one pass at 1.0 for each new text. K5a has its eight.
+2. **The copy limit, the one change.** Before the judge sees anything, a version is left out if more than **50%** of its words are in runs of six or more words from the source ([v14-copy.py](v14-copy.py)), and so is one that breaks off. In versions 2 to 14 no long text above 47% was checked but K5a's, at 82%. If fewer than three versions are left, that is written down and eight more seeds are run, once.
+3. **Choosing, repairing, counting** as in [version 14](PLAN-V14.md), steps 2 to 4: ChatGPT lists each version's problems, one chat a text; the fewest is taken, ties by lowest seed; each sentence with a problem gets 16 versions and the judge takes a faithful one or none; one round. Claude's count, then the blind second reader, both on record before any check. The finished text's copied share is noted, not used to choose again.
+4. **Pangram 4.2, by the API.** Each finished text once: about 26 units. For each that reads AI, the version it was made from, before repair, once: does the free pass fail on that text, or did the repair cost it? **At most 40 units in all, $2.00**; if that runs out, K5a first, then N1 to N4 in order. The sources aren't checked: every text by this model that was has read 100% AI on 4.2.
+
+**What decides**
+- **K5a Human:** the copy was the reason, and the limit stays. **K5a AI and its unrepaired version Human:** the repair cost it. **Both AI:** this kind passes only sometimes, whatever is copied.
+- **Four new texts, all Human and no claim changed by both readers:** step 1 of [the product route](../PRODUCT-ROUTE-20261224.md) is passed with ChatGPT as the judge. Next, a hosted open judge is put to Joel.
+- **Two or three:** the method is good for the kinds that pass, which are named. Next, eight more seeds on the failing kind, checked without repair, to see whether any version of it ever passes.
+- **None or one:** the method works on fact sheets and letters but not on what people would bring. More versions and better judges won't change that; the rewriter itself has to. That is training, and it is put to Joel with this evidence.
+- **A text whose best version needs more than 40% of its sentences redone** stops there and counts as a fail.
+
+**Limits known beforehand.** One text of a kind, one reading each. Judge and second reader are the same model that wrote the sources. K5a's eight versions have been read before.
+
+**Prediction:** K5a Human; two of the four new ones Human, N3 and N4; no claim changed by both readers.

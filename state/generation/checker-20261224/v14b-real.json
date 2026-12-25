@@ -1,0 +1,2019 @@
+{
+ "K2b-1": {
+  "src": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team, which is part of the Environment Business Unit at CSIRO, Australia's national science agency.",
+  "para": true,
+  "before": [],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team, in the Environment Business Unit of the Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia's national science agency.",
+    "why": "rules",
+    "rules": [
+     "name added: Organisation",
+     "name added: Commonwealth",
+     "name added: Industrial",
+     "name added: Scientific"
+    ],
+    "copy": 0.71
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team within the Environment Business Unit of CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team, a team within the Environment Business Unit of CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.85
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team of the Environment Business Unit at CSIRO, a national science agency in Australia.",
+    "why": "copy",
+    "copy": 0.88
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist with the Regional Projections Team, which is a component of the Environment Business Unit at CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.89
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist with the Regional Projections Team, part of the Environment Business Unit at CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.96
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team, part of the Environment Business Unit at CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 1.0
+   },
+   {
+    "T": 1.0,
+    "out": "Michael Grose is a Senior Research Scientist in the Regional Projections Team of the Environment Business Unit at CSIRO, the Commonwealth Scientific and Industrial Research Organisation, the national science agency of Australia.",
+    "why": "rules",
+    "rules": [
+     "name added: Organisation",
+     "name added: Commonwealth",
+     "name added: Industrial",
+     "name added: Scientific"
+    ],
+    "copy": 0.69
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team within the Environment Business Unit at the Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia's national science agency.",
+    "why": "rules",
+    "rules": [
+     "name added: Organisation",
+     "name added: Commonwealth",
+     "name added: Industrial",
+     "name added: Scientific"
+    ],
+    "copy": 0.74
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team (Environment Business Unit) in the Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia's national science agency.",
+    "why": "rules",
+    "rules": [
+     "name added: Organisation",
+     "name added: Commonwealth",
+     "name added: Industrial",
+     "name added: Scientific"
+    ],
+    "copy": 0.72
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team in the Environment Business Unit of CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist in the Regional Projections Team at CSIRO's Environment Business Unit, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.91
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist in CSIRO's Environment Business Unit, Regional Projections Team. CSIRO is Australia's national science agency.",
+    "why": "offered",
+    "copy": 0.73
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist within the Regional Projections Team which is part of the Environment Business Unit at CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.96
+   },
+   {
+    "T": 0.8,
+    "out": "Dr Michael Grose is a Senior Research Scientist at the Regional Projections Team in the Environment Business Unit at the Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia's national science agency.",
+    "why": "rules",
+    "rules": [
+     "name added: Organisation",
+     "name added: Commonwealth",
+     "name added: Industrial",
+     "name added: Scientific"
+    ],
+    "copy": 0.71
+   },
+   {
+    "T": 1.0,
+    "out": "Dr Michael Grose is a Senior Research Scientist at the Regional Projections Team within the Environment Business Unit of the CSIRO, Australia's national science agency.",
+    "why": "copy",
+    "copy": 0.84
+   }
+  ],
+  "so_far": "Dr Michael Grose is a Senior Research Scientist in CSIRO's Environment Business Unit, Regional Projections Team. CSIRO is Australia's national science agency."
+ },
+ "K2b-8": {
+  "src": "Having an idea of what the climate might be like in the years to come can help people prepare for the risks they face.",
+  "para": false,
+  "before": [
+   "But his work also involves projecting the future of the climate.",
+   "Michael's research includes trying to help the world avoid the worst effects of climate change and helping people adapt to the climate changes that do occur."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Knowing what the climate may look like in the future can help people anticipate the risks they may face.",
+    "why": "offered",
+    "copy": 0.63
+   },
+   {
+    "T": 1.0,
+    "out": "Being able to understand what the future climate may look like helps people prepare for the risks they face.",
+    "why": "offered",
+    "copy": 0.37
+   },
+   {
+    "T": 0.8,
+    "out": "Knowing the possible future of the climate can help people anticipate the risks they face.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 1.0,
+    "out": "Predicting what the future climate may be like gives people a chance to prepare for the risks they will face.",
+    "why": "offered",
+    "copy": 0.25
+   },
+   {
+    "T": 0.8,
+    "out": "Being able to predict what the climate will be like in the future can help people prepare for the risks they face.",
+    "why": "offered",
+    "copy": 0.73
+   },
+   {
+    "T": 1.0,
+    "out": "Having an idea about what the future climate might be like can help people prepare for the risks they may face.",
+    "why": "offered",
+    "copy": 0.71
+   },
+   {
+    "T": 0.8,
+    "out": "Having an idea of what the climate might be like in the future can help people better prepare for the risks they face.",
+    "why": "copy",
+    "copy": 0.91
+   },
+   {
+    "T": 1.0,
+    "out": "Having an idea of what the climate might be like in the years to come can help people prepare for the risks they may face.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 0.8,
+    "out": "Knowing what the climate may be like in the future will help people prepare for the risks they face.",
+    "why": "copy",
+    "copy": 0.79
+   },
+   {
+    "T": 1.0,
+    "out": "An understanding of what the climate might look like in the future can help people prepare for the risks they face.",
+    "why": "copy",
+    "copy": 0.81
+   },
+   {
+    "T": 0.8,
+    "out": "Knowing what the climate may be like in the future can help people plan for their risks.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 1.0,
+    "out": "Knowing what the climate might look like in the future will help people prepare for the risks they may face.",
+    "why": "offered",
+    "copy": 0.7
+   },
+   {
+    "T": 0.8,
+    "out": "Knowing what the climate might be like in the future can help people prepare for the risks they may face.",
+    "why": "copy",
+    "copy": 0.8
+   },
+   {
+    "T": 1.0,
+    "out": "Knowing what the future of the climate is like helps people understand the risks they may face.",
+    "why": "offered",
+    "copy": 0.18
+   },
+   {
+    "T": 0.8,
+    "out": "Knowing the likely climate conditions in the future can help people prepare for and reduce risks.",
+    "why": "offered",
+    "copy": 0.31
+   },
+   {
+    "T": 1.0,
+    "out": "Understanding what the climate could be like in the years ahead will help people prepare for the risks they face.",
+    "why": "copy",
+    "copy": 0.8
+   }
+  ],
+  "so_far": "Being able to predict what the climate will be like in the future can help people prepare for the risks they face."
+ },
+ "K2b-9": {
+  "src": "These include the prospect of more heat waves, floods and bushfires, as well as more events in which sea levels are particularly high.",
+  "para": false,
+  "before": [
+   "Michael's research includes trying to help the world avoid the worst effects of climate change and helping people adapt to the climate changes that do occur.",
+   "Being able to predict what the climate will be like in the future can help people prepare for the risks they face."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "These risks include the possibility of more extreme heat waves, floods and bushfires, and higher sea levels.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.29
+   },
+   {
+    "T": 1.0,
+    "out": "These risks include higher temperatures, more floods and bushfires, and greater sea-level extremes.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.21
+   },
+   {
+    "T": 0.8,
+    "out": "These risks could be in the form of more heat waves, floods and bushfires, or high tide events.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.39
+   },
+   {
+    "T": 1.0,
+    "out": "For example, this includes predicting more severe heat waves, floods, bushfires and high seas.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.21
+   },
+   {
+    "T": 0.8,
+    "out": "These risks include heatwaves, floods, bushfires and other events where sea levels are especially high.",
+    "why": "offered",
+    "copy": 0.2
+   },
+   {
+    "T": 1.0,
+    "out": "These risks may include more extreme heat waves, floods and bushfires, and higher sea levels.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.33
+   },
+   {
+    "T": 0.8,
+    "out": "These risks include more frequent extreme weather events such as heat waves, floods and bushfires. More frequent events include when the sea level is unusually high.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.19
+   },
+   {
+    "T": 1.0,
+    "out": "These include more heat waves, floods and bushfires and higher sea levels.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "These risks include more heat waves, floods, bushfires, and high sea level events.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.31
+   },
+   {
+    "T": 1.0,
+    "out": "Some of these risks include more heatwaves, floods and bushfires, and more extreme high sea levels.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.19
+   },
+   {
+    "T": 0.8,
+    "out": "These include hotter heatwaves, more floods, bushfires, and higher-than-average sea levels.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "This includes risks of having more extreme heat waves, floods and bushfires, as well as events where sea levels are particularly high.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 0.8,
+    "out": "The risks include increased heatwaves, flooding, bushfires and high tides.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "These risks include more frequent heat waves, floods, bushfires, and high tides.",
+    "why": "rules",
+    "rules": [
+     "small word lost: particularly"
+    ],
+    "copy": 0.25
+   },
+   {
+    "T": 0.8,
+    "out": "This includes extreme heat waves, floods, bushfires, and floods of particularly high sea level.",
+    "why": "offered",
+    "copy": 0.21
+   },
+   {
+    "T": 1.0,
+    "out": "This includes increases in the number of heat waves, floods, bushfires and other extreme events where sea levels are particularly high.",
+    "why": "offered",
+    "copy": 0.38
+   }
+  ],
+  "so_far": "This includes risks of having more extreme heat waves, floods and bushfires, as well as events where sea levels are particularly high."
+ },
+ "K2b-14": {
+  "src": "The Southern Ocean also features in the research Michael went on to do for his PhD, but this time he was in the north-west of Tasmania.",
+  "para": false,
+  "before": [
+   "To study sea ice, Michael went down south to Antarctica.",
+   "To reach where he wanted to study, he sailed on a voyage in the Southern Ocean."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean also features in the research that Michael did for his PhD but this time he was in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.88
+   },
+   {
+    "T": 1.0,
+    "out": "The Southern Ocean is where Michael's PhD research was based. This time he was in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.65
+   },
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean also plays a role in the research he did for his PhD, but this time he was studying in the north-west of Tasmania.",
+    "why": "rules",
+    "rules": [
+     "name lost: Michael"
+    ],
+    "copy": 0.78
+   },
+   {
+    "T": 1.0,
+    "out": "Michael also sailed in the Southern Ocean as part of his research for his PhD degree. This time he was studying in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 0.8,
+    "out": "Michael's research for his PhD also included the Southern Ocean, but this time in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.63
+   },
+   {
+    "T": 1.0,
+    "out": "Michael also studied the Southern Ocean when he did the research for his PhD, but this time he was in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.68
+   },
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean was also a part of the research Michael did for his PhD, but this time he was in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 1.0,
+    "out": "It is also part of the Southern Ocean where Michael did the research he carried out for his PhD. This time he was in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.55
+   },
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean also features in Michael's PhD research but this time he went to the north-west corner of Tasmania.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "The Southern Ocean also plays a part in the work Michael did for his PhD, but this time it was in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.65
+   },
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean also features in the research that Michael did for his PhD, but this time he was in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.88
+   },
+   {
+    "T": 1.0,
+    "out": "The Southern Ocean features again in the research Michael did for his PhD but this time, he was working in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.84
+   },
+   {
+    "T": 0.8,
+    "out": "This time Michael went to the north-west of Tasmania for his PhD research, because the Southern Ocean is also an area that he studied.",
+    "why": "offered",
+    "copy": 0.2
+   },
+   {
+    "T": 1.0,
+    "out": "The Southern Ocean is also the focus of the research Michael did for his PhD, but this time, he was in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 0.8,
+    "out": "The Southern Ocean also appears in the research that Michael did for his PhD, but this time he was in the north-west of Tasmania.",
+    "why": "copy",
+    "copy": 0.84
+   },
+   {
+    "T": 1.0,
+    "out": "The Southern Ocean is also where Michael conducted research for his PhD degree. But this time it was in the north-west of Tasmania.",
+    "why": "offered",
+    "copy": 0.67
+   }
+  ],
+  "so_far": "Michael also studied the Southern Ocean when he did the research for his PhD, but this time he was in the north-west of Tasmania."
+ },
+ "K2b-15": {
+  "src": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+  "para": false,
+  "before": [
+   "To reach where he wanted to study, he sailed on a voyage in the Southern Ocean.",
+   "Michael also studied the Southern Ocean when he did the research for his PhD, but this time he was in the north-west of Tasmania."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "copy",
+    "copy": 1.0
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He visited the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "copy",
+    "copy": 0.8
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the KennaookCape Grim Baseline Air Pollution Station.",
+    "why": "rules",
+    "rules": [
+     "name added: KennaookCape",
+     "term lost: Kennaook/Cape Grim Baseline Air Pollution Station"
+    ],
+    "copy": 0.9
+   },
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "He travelled to the KennaookCape Grim Baseline Air Pollution Station.",
+    "why": "rules",
+    "rules": [
+     "name added: KennaookCape",
+     "term lost: Kennaook/Cape Grim Baseline Air Pollution Station"
+    ],
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "He went to the Kennaook/Cape Grim Baseline Air Pollution Station.",
+    "why": "repeat"
+   }
+  ],
+  "so_far": "He visited the Kennaook/Cape Grim Baseline Air Pollution Station."
+ },
+ "K2b-24": {
+  "src": "With his colleagues spread around the world, Michael often found himself taking part in video calls late at night.",
+  "para": false,
+  "before": [
+   "This report is not only for the scientific community, as world leaders use it to make informed policy decisions.",
+   "It meant Michael worked with colleagues in various countries and continents."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "He was often working late into the night on video calls with his colleagues around the world.",
+    "why": "rules",
+    "rules": [
+     "name lost: Michael"
+    ],
+    "copy": 0.35
+   },
+   {
+    "T": 1.0,
+    "out": "Due to his colleagues all being in different places, Michael often joined video calls late at night.",
+    "why": "rules",
+    "rules": [
+     "small word added: all"
+    ],
+    "copy": 0.29
+   },
+   {
+    "T": 0.8,
+    "out": "Michael often found himself taking part in video calls late at night because of his colleagues who were in different locations.",
+    "why": "offered",
+    "copy": 0.57
+   },
+   {
+    "T": 1.0,
+    "out": "Due to the different time zones, many of his colleagues were based around the world. He often had to take part in late-night video calls with colleagues.",
+    "why": "rules",
+    "rules": [
+     "name lost: Michael"
+    ],
+    "copy": 0.11
+   },
+   {
+    "T": 0.8,
+    "out": "Working with colleagues across the world meant that Michael often took part in late-night video calls.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Michael had to take part in late-night video calls to work with colleagues from around the world.",
+    "why": "rules",
+    "rules": [
+     "small word lost: often"
+    ],
+    "copy": 0.17
+   },
+   {
+    "T": 0.8,
+    "out": "With colleagues scattered around the world, Michael often joined video calls late at night.",
+    "why": "offered",
+    "copy": 0.71
+   },
+   {
+    "T": 1.0,
+    "out": "With his colleagues on the other side of the world, Michael often joined video calls late at night.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 0.8,
+    "out": "Michael was sometimes working with people in the middle of the night because his colleagues were across the world via video calls.",
+    "why": "rules",
+    "rules": [
+     "small word lost: often"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Michael's colleagues were spread out around the world, so he often joined in video calls at 3 in the morning.",
+    "why": "rules",
+    "rules": [
+     "number added: 3"
+    ],
+    "copy": 0.3
+   },
+   {
+    "T": 0.8,
+    "out": "When Michael was with his colleagues, he often ended up taking part in video conference calls late at night.",
+    "why": "offered",
+    "copy": 0.58
+   },
+   {
+    "T": 1.0,
+    "out": "Due to Michael's colleagues being spread around the world, he was often required to do video calls late at night.",
+    "why": "offered",
+    "copy": 0.45
+   },
+   {
+    "T": 0.8,
+    "out": "He often found himself joining video calls late at night with colleagues around the world.",
+    "why": "rules",
+    "rules": [
+     "name lost: Michael"
+    ],
+    "copy": 0.53
+   },
+   {
+    "T": 1.0,
+    "out": "As he was working with colleagues in various parts of the world, Michael sometimes had to join video calls late into the night.",
+    "why": "rules",
+    "rules": [
+     "small word lost: often"
+    ],
+    "copy": 0.26
+   },
+   {
+    "T": 0.8,
+    "out": "Being scattered around the world, Michael was frequently on video calls late at night.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 1.0,
+    "out": "As his colleagues were in various locations around the world, Michael was often having to join video calls in the middle of the night.",
+    "why": "offered",
+    "copy": 0.17
+   }
+  ],
+  "so_far": "With colleagues scattered around the world, Michael often joined video calls late at night."
+ },
+ "K2b-29": {
+  "src": "And when the research ship RV Investigator is in port, staff have a view of that too.",
+  "para": false,
+  "before": [
+   "At the site, you can find scientists like Michael who research the climate, as well as those who research oceanography and fisheries.",
+   "On the Battery Point site, you can see the River Derwent and dolphins and seals when they come to visit."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Staff who work at the site can also see the research ship RV Investigator when it is in port.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "You can also see the research vessel RV Investigator when she is in port.",
+    "why": "offered",
+    "copy": 0.21
+   },
+   {
+    "T": 0.8,
+    "out": "And when the research vessel RV Investigator is in port, you can also see it.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 1.0,
+    "out": "If the research ship RV Investigator is in port, the staff can see the ship too.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "When the research ship RV Investigator is in port, you can see that too.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 1.0,
+    "out": "On the site, you can also see the research ship RV Investigator if it is in port.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 0.8,
+    "out": "When the research ship RV Investigator is in port, staff at the site can see that too.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 1.0,
+    "out": "When the research ship RV Investigator arrives in port, you can see that too.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "If the research ship RV Investigator is in port, you can see it too.",
+    "why": "offered",
+    "copy": 0.57
+   },
+   {
+    "T": 1.0,
+    "out": "When the research vessel RV Investigator is in port, you can see that too.",
+    "why": "offered",
+    "copy": 0.57
+   },
+   {
+    "T": 0.8,
+    "out": "You can also see the research ship RV Investigator when it is in port.",
+    "why": "offered",
+    "copy": 0.57
+   },
+   {
+    "T": 1.0,
+    "out": "Staff at the site also have a view of the research vessel RV Investigator when it is in port.",
+    "why": "offered",
+    "copy": 0.21
+   },
+   {
+    "T": 0.8,
+    "out": "When the research vessel, RV Investigator, is docked, staff can also see it.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "And, when the research vessel RV Investigator is in port, you can see that too.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 0.8,
+    "out": "When the research vessel RV Investigator is in port, you can also see it from the site.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 1.0,
+    "out": "You can also see the research vessel RV Investigator when it is in port.",
+    "why": "offered",
+    "copy": 0.21
+   }
+  ],
+  "so_far": "When the research ship RV Investigator is in port, you can see that too."
+ },
+ "K5a-1": {
+  "src": "We have agreed to write off the sum of €11,000 which remained outstanding on the social welfare overpayment that was the subject of your complaint.",
+  "para": true,
+  "before": [],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the amount of 11,000, which remained outstanding on the social welfare overpayment which was the subject of your complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.92
+   },
+   {
+    "T": 1.0,
+    "out": "We are happy to agree to write off the remaining €11,000 that was on the social welfare overpayment that you made a complaint about.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the outstanding amount of 11,000 which was the subject of your complaint relating to the social welfare overpayment.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.68
+   },
+   {
+    "T": 1.0,
+    "out": "We have agreed to write off the €11,000 outstanding balance on your social welfare overpayment complaint.",
+    "why": "offered",
+    "copy": 0.59
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the amount of 11,000 which was outstanding on the social welfare overpayment, subject to your complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.74
+   },
+   {
+    "T": 1.0,
+    "out": "We have agreed that the remaining balance of €11,000 in respect of the social welfare overpayment was written off as part of your complaint.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the sum of €11,000 that was outstanding on the social welfare overpayment that was the subject of your complaint.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 1.0,
+    "out": "With reference to your complaint about the social welfare overpayment you complained about, we have agreed to write-off an outstanding amount of euro11,000.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000"
+    ],
+    "copy": 0.24
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the sum of 11,000 which was left outstanding on the overpayment of social welfare money which was the subject of your complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "term lost: social welfare overpayment",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.72
+   },
+   {
+    "T": 1.0,
+    "out": "We have written off the amount of 11,000 which was outstanding on the social welfare overpayment in relation to your complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.45
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the amount of €11,000 which was outstanding on the overpayment in social welfare which was the subject of your complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: social welfare overpayment"
+    ],
+    "copy": 0.74
+   },
+   {
+    "T": 1.0,
+    "out": "We have agreed to write off the amount of €11,000 that was still outstanding on the social welfare overpayment that was the subject of your complaint.",
+    "why": "copy",
+    "copy": 0.85
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the amount of E11,000 that was outstanding on the social welfare overpayment that was the subject of your complaint.",
+    "why": "rules",
+    "rules": [
+     "name added: E11",
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.77
+   },
+   {
+    "T": 1.0,
+    "out": "We are writing to confirm that we have agreed to write off the amount of 11,000 which was in arrears in relation to the social welfare overpayment about which you raised a complaint.",
+    "why": "rules",
+    "rules": [
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.44
+   },
+   {
+    "T": 0.8,
+    "out": "We have agreed to write off the amount of EUR11,000 that remained outstanding on the social welfare overpayment which was the subject of your complaint.",
+    "why": "rules",
+    "rules": [
+     "name added: EUR11",
+     "term lost: €11,000",
+     "sign lost: €",
+     "sign lost: €"
+    ],
+    "copy": 0.77
+   },
+   {
+    "T": 1.0,
+    "out": "We have agreed to write off the amount of €11,000 on the social welfare overpayment in respect of your complaint.",
+    "why": "copy",
+    "copy": 0.86
+   }
+  ],
+  "so_far": "We have agreed to write off the €11,000 outstanding balance on your social welfare overpayment complaint."
+ },
+ "K5a-3": {
+  "src": "Our decision is to write off the outstanding debt rather than simply to stop collecting it by means of deductions from your State pension.",
+  "para": false,
+  "before": [
+   "We have agreed to write off the €11,000 outstanding balance on your social welfare overpayment complaint.",
+   "You will not therefore have to pay any more of the overpayment."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Our decision is to write off the outstanding debt rather than just not collect it by means of deductions from your State pension.",
+    "why": "copy",
+    "copy": 0.87
+   },
+   {
+    "T": 1.0,
+    "out": "We have decided to write off the outstanding debt, rather than simply to stop you being deducted from your State pension to recover the money.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 0.8,
+    "out": "The reason for our decision is that we are in a position to write off the outstanding debt, rather than just stop collecting the debt by making deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "The decision to write off the debt is not the same as deciding that we will not recover it by taking deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.35
+   },
+   {
+    "T": 0.8,
+    "out": "In deciding to write off the balance on your overpayment, we have made no decision to stop collecting from you by deducting from your State pension.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "In reaching this decision, we have decided to write off the outstanding debt rather than simply stop collecting the debt from you by means of deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.57
+   },
+   {
+    "T": 0.8,
+    "out": "We have decided to write off the outstanding balance on the overpayment rather than to just stop collecting it by way of deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 1.0,
+    "out": "It is our decision to write off this outstanding balance instead of just terminating our collection rights and simply deducting from your State pension.",
+    "why": "offered",
+    "copy": 0.29
+   },
+   {
+    "T": 0.8,
+    "out": "We have decided to write off the outstanding debt, rather than simply to stop collecting it from you by means of deductions from your State pension.",
+    "why": "copy",
+    "copy": 0.81
+   },
+   {
+    "T": 1.0,
+    "out": "Our decision was to write off the balance due rather than just to cease collecting it by making deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 0.8,
+    "out": "Our decision to write off the outstanding balance is not equivalent to merely stopping our deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "We are writing off the outstanding balance rather than simply suspending any further deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.61
+   },
+   {
+    "T": 0.8,
+    "out": "Our decision to write off the outstanding debt is different from our original decision to stop collecting the debt by way of deductions from your State pension.",
+    "why": "offered",
+    "copy": 0.56
+   },
+   {
+    "T": 1.0,
+    "out": "Our decision to write off the debt instead of simply stopping the deductions from your State pension was taken.",
+    "why": "offered",
+    "copy": 0.47
+   },
+   {
+    "T": 0.8,
+    "out": "Our decision is to write off the outstanding debt rather than simply stop collecting the debt by means of deductions from your State pension.",
+    "why": "copy",
+    "copy": 0.83
+   },
+   {
+    "T": 1.0,
+    "out": "We will write off the outstanding balance in this social welfare overpayment. It would be a different case if we just stopped collecting the debt.",
+    "why": "rules",
+    "rules": [
+     "name lost: State",
+     "term lost: State pension"
+    ],
+    "copy": 0.16
+   }
+  ],
+  "so_far": "We are writing off the outstanding balance rather than simply suspending any further deductions from your State pension."
+ },
+ "K5a-5": {
+  "src": "You said that, out of the money you were receiving each week by way of pension, you could not afford to repay the overpayment at that rate.",
+  "para": false,
+  "before": [
+   "We are writing off the outstanding balance rather than simply suspending any further deductions from your State pension.",
+   "When we were recovering the overpayment from you, the amount which we were deducting each week from your State pension was €29."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "You said that you could not afford to pay your overpayment at that rate of deduction out of the money that you received each week as a State pension.",
+    "why": "offered",
+    "copy": 0.41
+   },
+   {
+    "T": 1.0,
+    "out": "You said that you could not afford to pay the overpayment at that rate, given what you were receiving each week in the way of pension.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 0.8,
+    "out": "You stated that, from the money you were receiving each week from your State pension, you could not afford to pay the overpayment at that rate.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 1.0,
+    "out": "You advised us that, from the amount you received every week in your pension, you could not afford to repay the overpayment at that rate.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 0.8,
+    "out": "You told us that you could not afford to repay the overpayment if we were deducting €29 from your State pension each week.",
+    "why": "offered",
+    "copy": 0.35
+   },
+   {
+    "T": 1.0,
+    "out": "You said that you could not afford to pay the overpayment at that amount each week, out of the money which you were receiving each week as your State pension.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 0.8,
+    "out": "You told us that you could not afford to repay the overpayment at that rate.",
+    "why": "offered",
+    "copy": 0.73
+   },
+   {
+    "T": 1.0,
+    "out": "You told us that you could not afford to repay the overpayment if we deducted €29 each week from your pension.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 0.8,
+    "out": "You told us that you could not afford to repay the overpayment at that rate of deduction from your weekly pension.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 1.0,
+    "out": "You told us that you could not afford to repay the overpayment amount at the rate of €29 per week.",
+    "why": "offered",
+    "copy": 0.4
+   },
+   {
+    "T": 0.8,
+    "out": "You told us that out of the money you were receiving each week from your State pension you were not able to pay back the overpayment at that rate.",
+    "why": "offered",
+    "copy": 0.52
+   },
+   {
+    "T": 1.0,
+    "out": "You told us that you were struggling to find €29 each week out of the money you were receiving from your State pension to repay the overpayment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: could"
+    ],
+    "copy": 0.41
+   },
+   {
+    "T": 0.8,
+    "out": "You said that you were not able to afford to pay the overpayment in that way out of the money that you received each week.",
+    "why": "offered",
+    "copy": 0.28
+   },
+   {
+    "T": 1.0,
+    "out": "You told us that, from the amount of money you received each week by way of pension, you could not afford to repay the overpayment at that rate.",
+    "why": "offered",
+    "copy": 0.61
+   },
+   {
+    "T": 0.8,
+    "out": "You told us that you could not afford to pay the overpayment back at that rate from the money you received each week as a State pension.",
+    "why": "offered",
+    "copy": 0.3
+   },
+   {
+    "T": 1.0,
+    "out": "You told us that you could not afford to repay the overpayment at that rate of weekly deduction from your pension.",
+    "why": "offered",
+    "copy": 0.52
+   }
+  ],
+  "so_far": "You told us that you could not afford to repay the overpayment at that rate."
+ },
+ "K7b-5": {
+  "src": "The subject of the research was to be the loss of grain in Europe in the period before industrialisation.",
+  "para": false,
+  "before": [
+   "Food waste occurs at the end of the food chain and is the subject of much more academic and public debate than food loss.",
+   "The research was to focus on northern Italy and where comparison was possible this was to be compared to the rest of Europe."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "The subject of the research was the loss of grain in Europe prior to industrialisation.",
+    "why": "copy",
+    "copy": 0.8
+   },
+   {
+    "T": 1.0,
+    "out": "The subject of the research was the loss of grain in Europe before the industrial revolution.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 0.8,
+    "out": "The subject of the research was to be the loss of grain in Europe prior to industrialisation.",
+    "why": "copy",
+    "copy": 0.82
+   },
+   {
+    "T": 1.0,
+    "out": "The specific type of food loss to be researched was the loss of grain in Europe prior to the industrial revolution.",
+    "why": "offered",
+    "copy": 0.29
+   },
+   {
+    "T": 0.8,
+    "out": "The research was to focus on the loss of grain in Europe prior to industrialisation.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "The project was to investigate the loss of grain in Europe, before the onset of industrialisation.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 0.8,
+    "out": "The subject of the research was to be the loss of grain in Europe before industrialisation.",
+    "why": "copy",
+    "copy": 0.88
+   },
+   {
+    "T": 1.0,
+    "out": "The focus of the research was to investigate losses of grain in Europe before industrialisation.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 0.8,
+    "out": "The research was to focus on the loss of grain in Europe before industrialisation.",
+    "why": "offered",
+    "copy": 0.71
+   },
+   {
+    "T": 1.0,
+    "out": "The subject of the research was to be the loss of grain in Europe before industrialisation.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "The research would be on the loss of grain in Europe before industrialisation.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "The subject matter of the research was the loss of grain in Europe before industrialisation.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 0.8,
+    "out": "The topic of the research was to be the loss of grain in Europe before industrialisation.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 1.0,
+    "out": "The research was to investigate the loss of grain in Europe before industrialisation.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 0.8,
+    "out": "The focus was the loss of grain in Europe prior to industrialisation.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "The subject of the research was to be the loss of grain in Europe before industrialisation.",
+    "why": "repeat"
+   }
+  ],
+  "so_far": "The subject of the research was the loss of grain in Europe before the industrial revolution."
+ },
+ "K7b-9": {
+  "src": "While the wasting of food at the end of the food chain is commonly regarded as a matter of culture, the loss of food at the earlier stages tends to be regarded as a purely technical problem.",
+  "para": false,
+  "before": [
+   "In studying losses which occurred while grain was in storage or during processing, the researchers were to refer to both accounting records and the scientific literature of the period.",
+   "The issue of food loss versus food waste is important because these issues have been approached differently by scholars."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "While the loss of food at the end of the food chain is often viewed as a cultural issue, the loss of food at the earlier stages is generally viewed as a technical problem.",
+    "why": "offered",
+    "copy": 0.53
+   },
+   {
+    "T": 1.0,
+    "out": "While the wasting of food at the end of the food chain is seen as a cultural issue, the loss of food at earlier stages is seen as a technical problem.",
+    "why": "offered",
+    "copy": 0.58
+   },
+   {
+    "T": 0.8,
+    "out": "While the matter of food waste at the end of the food chain is often seen as a cultural problem, the loss of food before this point is often seen as a purely technical problem.",
+    "why": "offered",
+    "copy": 0.49
+   },
+   {
+    "T": 1.0,
+    "out": "The wastage of food at the end of the food chain is often viewed as a matter of culture. The loss of food at the earlier stages tends to be viewed as a technical problem.",
+    "why": "offered",
+    "copy": 0.74
+   },
+   {
+    "T": 0.8,
+    "out": "While the wasting of food at the end of the food chain is generally understood to be a matter of culture, the loss of food at the earlier stages is understood to be a technical issue.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 1.0,
+    "out": "Food waste at the end of the food chain is generally considered to be a cultural problem, while losses at earlier stages are often seen as being a technical issue.",
+    "why": "offered",
+    "copy": 0.27
+   },
+   {
+    "T": 0.8,
+    "out": "The wasting of food at the end of the food chain is seen by scholars as a matter of culture, while the loss of food at the earlier stages is considered to be simply a technical problem.",
+    "why": "offered",
+    "copy": 0.68
+   },
+   {
+    "T": 1.0,
+    "out": "Where food waste occurs in the final stages of the food chain, it is typically seen as a cultural issue, while food loss in earlier stages of the chain is seen as a strictly technical problem.",
+    "why": "offered",
+    "copy": 0.11
+   },
+   {
+    "T": 0.8,
+    "out": "The subject of food waste at the end of the food chain is often considered to be a matter of culture and the loss of food in earlier stages is considered to be a technical issue.",
+    "why": "offered",
+    "copy": 0.44
+   },
+   {
+    "T": 1.0,
+    "out": "It is commonly considered that the waste of food at the end of the food chain is a cultural issue, whereas the loss of food at earlier stages of production is a purely technical issue.",
+    "why": "offered",
+    "copy": 0.51
+   },
+   {
+    "T": 0.8,
+    "out": "While food waste at the end of the food chain is generally regarded as a cultural issue, food loss at earlier stages is regarded as a strictly technical issue.",
+    "why": "offered",
+    "copy": 0.48
+   },
+   {
+    "T": 1.0,
+    "out": "Whereas food waste at the end of the food chain is seen as a cultural issue, food loss at earlier stages is seen as a purely technical issue.",
+    "why": "offered",
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "The wasting of food at the end of the food chain is generally viewed as a matter of culture. The loss of food at the earlier stages is seen as a technical issue.",
+    "why": "copy",
+    "copy": 0.76
+   },
+   {
+    "T": 1.0,
+    "out": "The wasting of food at the end of the food chain is treated as a cultural matter, while the loss of food at the earlier stages is treated as purely technical.",
+    "why": "offered",
+    "copy": 0.65
+   },
+   {
+    "T": 0.8,
+    "out": "The wasting of food at the end of the food chain is generally seen as a cultural issue while the loss of food at earlier stages is generally thought of as a technical issue.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "The wasting of food at the end of the food chain is usually seen as a cultural issue, while the loss of food at the beginning is seen as a technical issue.",
+    "why": "offered",
+    "copy": 0.56
+   }
+  ],
+  "so_far": "The wastage of food at the end of the food chain is often viewed as a matter of culture. The loss of food at the earlier stages tends to be viewed as a technical problem."
+ },
+ "K7b-14": {
+  "src": "One particular contribution that FoodLoss was to make to the current debate on food wastage was to provide new data on the ways in which cereals were kept in the past without the use of chemicals.",
+  "para": false,
+  "before": [
+   "The reason given for the study of food loss in the past was that, even in parts of the world where facilities are good and where advanced technology is used, food losses are still a problem.",
+   "Knowledge of food losses in earlier times could therefore be of use in the planning of the future food supply chains."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "One specific contribution that FoodLoss was to make to the current debate on food wastage was to provide new data on the ways in which cereals were stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 1.0,
+    "out": "One particular aspect of the FoodLoss project was to contribute to the current debate about food wastage by providing new data about the ways in which cereals were stored in the past without the use of chemicals.",
+    "why": "offered",
+    "copy": 0.49
+   },
+   {
+    "T": 0.8,
+    "out": "One contribution that FoodLoss was to make to the current debate about food wastage was to provide new information on how cereals were stored in the past without using chemicals.",
+    "why": "offered",
+    "copy": 0.67
+   },
+   {
+    "T": 1.0,
+    "out": "One particular contribution that FoodLoss was to make to the current debate on food wastage was to provide new information on the ways in which grains had been stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.86
+   },
+   {
+    "T": 0.8,
+    "out": "One particular contribution that FoodLoss was to make to the current debate about food wastage would be to provide new information about the ways in which cereals were stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.78
+   },
+   {
+    "T": 1.0,
+    "out": "One aspect that FoodLoss would add to the current debate on food wastage was the provision of new information about how cereals were conserved in the past without the use of chemicals.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "One particular contribution that FoodLoss was to make to the current debate on food wastage was to provide new information about how cereals were preserved in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.82
+   },
+   {
+    "T": 1.0,
+    "out": "FoodLoss was to make a particular contribution to the present debate on food wastage in that it was going to produce new information on the methods used for storing cereals in the past without the use of chemicals.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 0.8,
+    "out": "Another contribution FoodLoss was to make to the current debate about food wastage was to provide new data on how cereals were stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.77
+   },
+   {
+    "T": 1.0,
+    "out": "A contribution of FoodLoss to the present debate on food wastage was to give fresh data on the ways in which cereals were stored in the past without chemical usage.",
+    "why": "offered",
+    "copy": 0.6
+   },
+   {
+    "T": 0.8,
+    "out": "One contribution that FoodLoss was to make to the current debate on food wastage was to provide new data on the way in which cereals were conserved in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.91
+   },
+   {
+    "T": 1.0,
+    "out": "One specific contribution that FoodLoss was to make to the current debate on food waste was to contribute new data on the ways in which cereals were stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.81
+   },
+   {
+    "T": 0.8,
+    "out": "One particular contribution that FoodLoss was to make to the current debate on food wastage was to provide new information on the methods of storing cereals in the past without chemicals.",
+    "why": "offered",
+    "copy": 0.74
+   },
+   {
+    "T": 1.0,
+    "out": "One particular contribution that the FoodLoss project was to make to the current debate on food wastage would be to provide new data on the ways in which cereals were stored in the past without the use of chemicals.",
+    "why": "copy",
+    "copy": 0.85
+   },
+   {
+    "T": 0.8,
+    "out": "One specific contribution that FoodLoss was to make to the current debate on food wastage was to provide new information on the methods used in the past to keep cereals without chemicals.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "One particular contribution that FoodLoss made to the debate on food wastage that is now underway was the production of new data concerning the methods used in the past to store cereals without the use of chemicals.",
+    "why": "offered",
+    "copy": 0.46
+   }
+  ],
+  "so_far": "One particular contribution that FoodLoss was to make to the current debate on food wastage was to provide new information on the methods of storing cereals in the past without chemicals."
+ },
+ "K10b-15": {
+  "src": "At Sembawang Park, where you can have a barbecue by the sea, there are 10 pits.",
+  "para": false,
+  "before": [
+   "Changi Beach Park has 20 barbecue pits.",
+   "The parks below also have fewer pits you can use for your barbecue."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "Sembawang Park, where you can have a barbecue by the sea, has 10 pits.",
+    "why": "copy",
+    "copy": 0.79
+   },
+   {
+    "T": 1.0,
+    "out": "Sembawang Park has 10 pits, where you can barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.58
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park has 10 pits, where you can have a barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.64
+   },
+   {
+    "T": 1.0,
+    "out": "At Sembawang Park, where you can have your barbecue by the sea, there are 10 pits.",
+    "why": "copy",
+    "copy": 0.94
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park, where you can barbecue on the beach, has 10 barbecue pits.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "Sembawang Park, where you can barbecue by the sea, has 10 pits.",
+    "why": "offered",
+    "copy": 0.75
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park, where you can have a barbecue by the sea, has 10 pits.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "With a beautiful view of the beach, there are 10 pits at Sembawang Park.",
+    "why": "offered",
+    "copy": 0.29
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park, which has a pool and beach you can use for your barbecue, has 10 pits.",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "You can barbecue on Sembawang Park (by the sea) where there are 10 pits.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park has 10 pits, where you can barbecue by the sea.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "Sembawang Park has 10 pits, and is a great place to have a barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.35
+   },
+   {
+    "T": 0.8,
+    "out": "Sembawang Park - 10 pits",
+    "why": "offered",
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Sembawang Park has 10 pits, perfect for a barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.42
+   },
+   {
+    "T": 0.8,
+    "out": "There are 10 pits at Sembawang Park, where you can have your barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.69
+   },
+   {
+    "T": 1.0,
+    "out": "Sembawang Park has 10 barbecue pits in the park, where you can barbecue by the sea.",
+    "why": "offered",
+    "copy": 0.5
+   }
+  ],
+  "so_far": "Sembawang Park, where you can barbecue by the sea, has 10 pits."
+ },
+ "K10b-25": {
+  "src": "LPG cylinders and refillable gas cylinders are not permitted at the barbecue.",
+  "para": false,
+  "before": [
+   "What can I use to cook my food at the barbecue?",
+   "If you want to use a fire, you must make sure that it is in the barbecue pit, as there are no open fires or naked flames allowed in the park outside the barbecue pit."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "You will not be allowed to use LPG cylinders or refillable gas cylinders for your barbecue.",
+    "why": "offered",
+    "copy": 0.19
+   },
+   {
+    "T": 1.0,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "copy",
+    "copy": 0.92
+   },
+   {
+    "T": 0.8,
+    "out": "LPG cylinders and refillable gas cylinders are not permitted at the barbecue.",
+    "why": "copy",
+    "copy": 1.0
+   },
+   {
+    "T": 1.0,
+    "out": "You cannot bring LPG cylinders or refillable gas cylinders to the barbecue pit.",
+    "why": "offered",
+    "copy": 0.23
+   },
+   {
+    "T": 0.8,
+    "out": "You won't be able to use LPG cylinders or refillable gas cylinders at the barbecue pit.",
+    "why": "offered",
+    "copy": 0.38
+   },
+   {
+    "T": 1.0,
+    "out": "You must not use LPG cylinders or refillable gas cylinders at the barbecue pit.",
+    "why": "rules",
+    "rules": [
+     "small word added: must"
+    ],
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "You are not allowed to use LPG cylinders or any refillable gas cylinders at your barbecue pit.",
+    "why": "offered",
+    "copy": 0.18
+   },
+   {
+    "T": 0.8,
+    "out": "You can't use LPG cylinders or refillable gas cylinders at the barbecue pit.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 1.0,
+    "out": "LPG and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "rules",
+    "rules": [
+     "term lost: LPG cylinders"
+    ],
+    "copy": 0.82
+   },
+   {
+    "T": 0.8,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed.",
+    "why": "copy",
+    "copy": 0.89
+   },
+   {
+    "T": 1.0,
+    "out": "You are not allowed to use LPG or refillable gas cylinders at the barbecue.",
+    "why": "rules",
+    "rules": [
+     "term lost: LPG cylinders"
+    ],
+    "copy": 0.43
+   },
+   {
+    "T": 0.8,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "repeat"
+   },
+   {
+    "T": 0.8,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "LPG cylinders and refillable gas cylinders are not allowed at the barbecue pit.",
+    "why": "copy",
+    "copy": 0.85
+   }
+  ],
+  "so_far": "You can't use LPG cylinders or refillable gas cylinders at the barbecue pit."
+ },
+ "K10b-31": {
+  "src": "When gathering with your family or friends around the barbecue pit, make sure that you do not obstruct any of the footpaths, walkways or access paths.",
+  "para": false,
+  "before": [
+   "You cannot put hot charcoal in any of the bins though.",
+   "What other restrictions are there for barbecue pits?"
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "When you are around the barbecue pit with your family or friends, you need to make sure that you do not block up any of the footpaths, walkways or access paths.",
+    "why": "offered",
+    "copy": 0.61
+   },
+   {
+    "T": 1.0,
+    "out": "Make sure that when you are having your barbecue with your family or friends that you don't block up the footpaths, walkways and access paths.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around"
+    ],
+    "copy": 0.32
+   },
+   {
+    "T": 0.8,
+    "out": "When you are enjoying your time with your family and friends around the barbecue pit, please don't block any of the footpaths, walkways or access paths.",
+    "why": "offered",
+    "copy": 0.62
+   },
+   {
+    "T": 1.0,
+    "out": "When you are barbecuing with your family and friends, make sure you do not block any footpaths, walkways or access paths in the park.",
+    "why": "offered",
+    "copy": 0.46
+   },
+   {
+    "T": 0.8,
+    "out": "If you want to enjoy a barbecue with your family and friends in the park, you should not block any of the park's footpaths, walkways and access paths.",
+    "why": "offered",
+    "copy": 0.21
+   },
+   {
+    "T": 1.0,
+    "out": "When you and your family and friends gather around the barbecue pit, you must not block any footpaths, walkways or access paths.",
+    "why": "rules",
+    "rules": [
+     "small word added: must"
+    ],
+    "copy": 0.41
+   },
+   {
+    "T": 0.8,
+    "out": "Make sure that you do not block any of the footpaths, walkways or access paths when you are barbecuing with your family and friends.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around"
+    ],
+    "copy": 0.58
+   },
+   {
+    "T": 1.0,
+    "out": "When you are at the barbecue with your family and friends, make sure you are not blocking any of the footpaths, walkways or access paths.",
+    "why": "offered",
+    "copy": 0.44
+   },
+   {
+    "T": 0.8,
+    "out": "When you are surrounding your family and friends by the barbecue pit, you must make sure that you are not blocking any of the park's footpaths, walkways or access paths.",
+    "why": "rules",
+    "rules": [
+     "small word added: must"
+    ],
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "There are no open fires or naked flames allowed in the park outside of the barbecue pit. You can't use LPG cylinders or refillable gas cylinders at the barbecue pit. You are not allowed to bring a portable stove to cook with at the pit. Generators are not allowed to be used either. When you clear up after your barbecue, dispose of your rubbish into the bins. You cannot put hot charcoal in any of the bins though. Do not obstruct any of the park's footpaths, walkways or access paths when you",
+    "why": "rules",
+    "rules": [
+     "name added: LPG",
+     "did not stop"
+    ],
+    "copy": 0.15
+   },
+   {
+    "T": 0.8,
+    "out": "When you are barbecuing with your family or friends, you must make sure that you do not block any of the footpaths, walkways or access paths.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around",
+     "small word added: must"
+    ],
+    "copy": 0.73
+   },
+   {
+    "T": 1.0,
+    "out": "When you bring your family or friends together for your barbecue, ensure that you do not block any of the park's footpaths, walkways, or access paths.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around"
+    ],
+    "copy": 0.62
+   },
+   {
+    "T": 0.8,
+    "out": "When you are all gathered around the barbecue pit with your family and friends, ensure that you do not block any footpaths, walkways or access paths.",
+    "why": "offered",
+    "copy": 0.5
+   },
+   {
+    "T": 1.0,
+    "out": "Be careful that you and your guests do not block any of the park's footpaths, walkways and access paths when we are eating at the barbecue pit.",
+    "why": "offered",
+    "copy": 0.11
+   },
+   {
+    "T": 0.8,
+    "out": "There are restrictions that you need to be aware of when you are barbecueing with your family or friends. You can't block up any of the footpaths, walkways or access paths.",
+    "why": "rules",
+    "rules": [
+     "small word lost: around"
+    ],
+    "copy": 0.42
+   },
+   {
+    "T": 1.0,
+    "out": "When you are having a barbecue in the park with your family or friends around the barbecue pit, be careful not to block up the footpaths, walkways or access paths.",
+    "why": "offered",
+    "copy": 0.5
+   }
+  ],
+  "so_far": "When you are enjoying your time with your family and friends around the barbecue pit, please don't block any of the footpaths, walkways or access paths."
+ },
+ "K10b-36": {
+  "src": "This includes banners that you might want to put up for the occasion, as well as exercise equipment.",
+  "para": false,
+  "before": [
+   "You can't sell anything either at the barbecue pit.",
+   "Do not attach any items such as banners to the plants or the structures in the park."
+  ],
+  "tries": [
+   {
+    "T": 0.8,
+    "out": "This also applies to exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "This includes any exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "You cannot fasten any items to the plants or structures in the park. This includes exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "This includes exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "This includes exercise equipment.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "You cannot do this either for exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "This goes for exercise equipment too.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Exercise equipment is also not allowed in the park.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "This also applies to exercise equipment.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "There is also no exercise equipment allowed.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "This includes any exercise equipment.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "You are not allowed to do this either for exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "This includes exercise equipment.",
+    "why": "repeat"
+   },
+   {
+    "T": 1.0,
+    "out": "For example, exercise equipment.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 0.8,
+    "out": "Do not leave any exercise equipment either.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   },
+   {
+    "T": 1.0,
+    "out": "Do not put up exercise equipment either.",
+    "why": "rules",
+    "rules": [
+     "small word lost: might"
+    ],
+    "copy": 0.0
+   }
+  ],
+  "so_far": "This includes banners that you might want to put up for the occasion, as well as exercise equipment."
+ }
+}

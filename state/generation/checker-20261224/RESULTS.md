@@ -2,7 +2,25 @@
 
 [Plan, amendments and predictions](PLAN.md), [readings](results.json), texts in the `batch-*.json` files. Joel, 01:18 UTC: "yes begin work as you stated". Everything ran on his laptop with two open models: the published 4B rewriter (HIP) and Qwen3.5-9B as the judge. No training, nothing for an article.
 
-**Where it stands on 25 December, 03:40 UTC: when the rewriter takes a whole text in one pass, it comes out 100% Human: nine of nine texts of seven kinds ([version 13](PLAN-V13.md)), after eight of eight long reviews.** The vaccination explainer passes sometimes and the bicycle guide never has; what sets them apart isn't known. The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew ([11](PLAN-V11.md), [12](PLAN-V12.md)). **But one pass changes and invents facts.** Chosen sentence by sentence with a strong judge, version 6 kept every claim and read 100% AI. Next: [version 14](PLAN-V14.md), which keeps the free pass and redoes only the sentences where a claim moved.
+**Where it stands on 25 December, 06:10 UTC: with the free pass kept and only its wrong sentences redone, three of four texts read 100% Human and no claim is changed by both readers ([version 14](PLAN-V14.md)).** The fourth, a reply to a complaint, reads 100% AI because the version the judge liked best was hardly rewritten: 82% of its words are in runs of six or more taken from the source, where no other long text that was checked has more than 47%. Before that: one pass over a whole text reads 100% Human in nine of nine texts of seven kinds ([version 13](PLAN-V13.md)) and in eight of eight long reviews, but changes and invents facts; chosen sentence by sentence, every claim stays and both long texts read 100% AI (version 6). The vaccination explainer passes sometimes and the bicycle guide never has, and copying isn't why. The writer makes no difference ([versions 8](PLAN-V8.md) and [9](PLAN-V9.md)), nor do Joel's article rules ([version 10](PLAN-V10.md)), nor writing the guide anew ([11](PLAN-V11.md), [12](PLAN-V12.md)). Next: [version 15](PLAN-V15.md), the same method with near-copies left out before the judge, on the reply again and on four texts it has never seen.
+
+## Version 14: the free pass kept, only the wrong sentences redone
+
+Eight whole-text versions of each text in one pass; a strong judge (ChatGPT, one chat a text) counts what each changed, and the one with the fewest is kept. Each sentence with a problem is then written 16 times by itself, and the judge takes a faithful one or none. [Plan and counts](PLAN-V14.md), [the judge's counts](v14-judge.md), [texts](batch-v14.json). Checked on 25 December, 05:56 UTC, through the API.
+
+| Text | Pangram 4.2 | Words by confidence | Source sentences redone | Claims changed, second reader: before → after | Claude's count, after | Words in copied runs of 6+ |
+|---|---|---|---|---|---|---|
+| K2b, profile, 417 words | [Human](https://www.pangram.com/history/5eb9c51d-29d3-4bcc-8008-acb8e4da3822) | H 405, M 21 | 7 of 29 | 9 → 1 | 0 | 42% |
+| K5a, reply to a complaint, 436 | [100% AI](https://www.pangram.com/history/b9af3144-da40-4f99-a6bb-da37f70803e5) | AI H 291, M 121, L 29 | 3 of 19 | 2 → 1 | 0 | **82%** |
+| K7b, grant summary, 450 | [Human](https://www.pangram.com/history/ddaeff39-8b24-401c-94e0-0f84a4216a94) | H 450, M 5 | 3 of 20 | 2 → 0 | 0 | 44% |
+| K10b, FAQ, 551 | [Human](https://www.pangram.com/history/8beafd0e-0fdd-4ef3-8c1e-bc8fd83c2ccd) | H 563 | 4 of 38 | 3 → 0 | 0 | 41% |
+
+- **No claim changed by both readers.** The second reader's two: "trying to help the world … and helping people adapt" for two aims (K2b), and "You told us" for "You said" (K5a). Both counts were on record before the checks.
+- **Nothing here says that redoing sentences costs the pass.** The text with the most redone (7 of 29) reads Human; the one that fails had 3 of 19, no more than the others.
+- **Why the reply fails:** "fewest changes" favours the version that changed least of anything. Seed 2 kept 86% of its words in runs of 6+ from the source; the other seven kept 34% to 57%, and seed 1 of them read Human in version 13. The sentence step has had a near-copy limit since version 2; the whole-text step had none.
+- **How far that goes:** [all 98 texts of versions 2 to 14 whose source is on file](v14-copy-all.txt), by copied wording. From 73% up, 4 of 7 read AI. Below that copying says little: the bicycle guide reads 100% AI at 5%.
+
+**Limits.** Four texts known to pass in one pass, one reading each, sources by an earlier ChatGPT model, judge and second reader the same model in different chats. The reason for K5a is a comparison, not yet a test; version 15 tests it. Predicted: three of four Human (right), claims moved in 20% to 30% of sentences (16%: better), one claim changed by both readers (none: better). 21 units, $1.05 at the listed price; about $6.20 of Joel's $10 left.
 
 ## Version 13: nine long texts of seven kinds, one pass each
 
