@@ -51,4 +51,4 @@ No step needs an SSD on Joel's laptop. It has no NVIDIA GPU, so nothing is train
 
 ## What is still needed
 
-A key for Joel's Vast.ai account (credit of $9.80 on 30 September) in a file on his laptop. The limit is $10 of that credit, asked at 15:46 UTC and taken from his "we can start now".
+**Credit on the Vast.ai account whose key is on Joel's laptop.** He saved a key at 17:05 UTC on 25 December. It works and may rent machines, but its account was only created at 17:03 that day and holds $0. September's account, with $9.80 at its last check, has another sign-in. Either a key from that one replaces this one, or this one gets the smallest top-up, $5. Everything else is ready: `scripts/gpu/rent.py` rents, trains, brings the results back and gives the machine back, with a limit of $4 a run inside the $10 he was asked about at 15:46 UTC.
