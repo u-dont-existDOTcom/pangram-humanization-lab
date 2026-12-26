@@ -43,3 +43,5 @@ Round 47, 32 tries at each text; the six that our seven detectors together like 
 ## Where it's stuck now: our detector, not the rewriter
 
 On the 58 whole texts Pangram had read, our first detector agrees with it at 0.83 when all versions are taken together. Among the newest versions alone single detectors reach only 0.55 to 0.74, all seven together 0.75 (`judge.py`). The rewriter has learned to get past our detector, a small one, and Pangram sees something ours doesn't. More rounds against the same detector won't change that. Being tried in the machine's last hour: a bigger detector (Qwen3-4B) on everything written so far (`job/big.py`), to see whether it comes closer to Pangram.
+
+**Answered the same day ([results](../bigger-rewriter-20261226/RESULTS.md)):** the bigger detector doesn't come closer to Pangram, and the detectors retrained every round are the weak part. The rounds themselves did help on Pangram: 14 of 61 passages before, 26 of 61 after, one try each.
