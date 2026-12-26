@@ -1,0 +1,116 @@
+# Is the direction right? The answers (26 December 2026)
+
+[Plan, written before the results](PLAN.md). Pangram 4.2, web app, one check each.
+
+## 1. The rounds work: 14 of 61 passages Human before them, 26 of 61 after
+
+The rewriter before any round (number 20) and after the last one (number 47) on the same 61 passages of 106 to 241 words, from 16 texts by six models. One try each, nothing chosen.
+
+| | Before the rounds | After the rounds |
+|---|---|---|
+| Fully Human | **14 of 61** | **26 of 61** |
+| Mean Human share | 25% | 49% |
+| Claims different a passage (strict check) | 6.9 | **3.9** |
+| Broken places a passage | 1.4 | 1.7 |
+
+19 passages pass only after the rounds, 7 only before (one-sided p 0.014). By the plan (at least 8 more), the rounds go on. **They bettered passing and facts together.** Passages that pass are no less faithful than those that don't (3.7 against 4.1 claims).
+
+By kind, after the rounds: ordinary questions to ChatGPT 9 of 15 (before: 9 of 15), case study 3 of 4, workplace report 2 of 4, technical explainer 2 of 4, how-to 6 of 13, science 1 of 3, opinion 3 of 12, argumentative essay 0 of 3, research explainer 0 of 3. By the model that wrote the source: GPT-6.1 Sol 7 of 12, DeepSeek 2 of 4, Grok 3 of 9, Gemini 4 of 16, Claude Sonnet 1 of 5.
+
+**Choosing the best of 32 tries adds nothing.** The fifteen ordinary passages: 8 of 15 at noon with the best of 32 by our detectors, 9 of 15 now with one try. So the 8 against 5 of noon was no proof of progress; this comparison is.
+
+## 2. The bigger detector can't lead: 0.52 to 0.61 at telling passes from fails
+
+0.50 is a coin toss. Trained on everything our rewriters wrote, it knows our rewriters' fingerprint and not what Pangram sees; it calls number 47 worse than number 20, and Pangram says the opposite. The same goes for our small detectors that were trained again after every round:
+
+| Detector | tells 20's passes from fails | 47's |
+|---|---|---|
+| the first one, never retrained | 0.63 | 0.52 |
+| the six retrained ones, one per round | 0.56 to 0.61 | 0.33 to 0.42 |
+| the bigger one | 0.57 | 0.49 |
+
+(Over half Human counts as a pass here.) So **retraining the detector on our own rewriter every round was the wrong part of the method**. What helped was the first detector, which had seen people's texts, ChatGPT's and one early rewriter's, and by now it gives nearly everything from number 47 a person's score. The third arm of the plan (best of 32 by the bigger detector) was stopped after 9 of 61 checks: with a coin toss for a judge it could show nothing.
+
+## 3. Is the 4B too small? Running
+
+Qwen3-14B-Base on the same 8,003 pairs, on a second rented machine.
+
+## What the commercial tools do with the facts
+
+The same strict check on twenty rewrites from HumanizerEval's December test, ten inputs, whose results on 4.2 are known ([wave 27](../emulate-wave27-20261223/RESULTS-AB.md)): **WriteHuman 23.9 claims different a text (all 10 Human), Emulate 23.0 (9 of 10 Human)**, of 465 to 568 words each; about 13 of them are left out. Ours at the same length: 8.6. The check is strict and counts too much for everybody (it called one point missing that was there), so what counts is the comparison. The texts carry no licence and stay on Joel's laptop.
+
+## New pairs: the AI side as ChatGPT writes it by itself
+
+Until now the AI side was a person's text reworded, sentence by sentence. `notes.py` makes bare notes of a person's text and lets ChatGPT write its own article from a request and those notes: 3% copied instead of 13%, its own order. On Pangram nine of them read AI, none of them Human: 6 AI Assisted, 3 AI Detected ([94% AI](https://www.pangram.com/history/fef0f0e2-21d6-4b27-aa58-c80db2d208d8) for general advice; accounts of somebody's own case read Assisted). So general subjects are what our pairs lack. New people's texts for that: the openly licensed part of Common Crawl ([Common Pile](https://huggingface.co/datasets/common-pile/cccc_filtered)), dated before 30 November 2022, 97,000 different ones gathered, sorted by kind by GPT-6 Luna (`gather.py`, `pool.py`, `kinds.py`).
+
+## Next
+
+1. A detector that isn't trained on our rewriter: many more people's texts of every kind, against ChatGPT's texts in many dresses (from nothing, from notes, "make it sound human", casual, simple English, `aiside.py`).
+2. Rounds against that one, never retrained on the rewriter it leads, from the better of the 4B and the 14B.
+3. The measure after every few rounds: the same 61 passages, one try each. Whole texts can only pass when nearly every passage does, since small traces add up ([why](../polished-pairs-20261226/WHY-WHOLE-TEXTS-FAIL.md)).
+
+## Every reading
+
+| Passage | Before the rounds | After the rounds |
+|---|---|---|
+| N1.0 | [Human](https://www.pangram.com/history/c0f2e923-36f8-4df5-8fa9-b603d17ffb98) | [Human](https://www.pangram.com/history/1b7f935c-9d88-4b7d-9629-588c43cc8dd2) |
+| N1.1 | [AI](https://www.pangram.com/history/be2547ec-7dbd-40be-a247-76a5eb954c55) | [AI](https://www.pangram.com/history/45595a3f-f74c-4b87-860c-c4e9137e1a8a) |
+| N1.2 | [Human](https://www.pangram.com/history/16a7c70c-d762-4733-a7a7-04342eb3f111) | [Human](https://www.pangram.com/history/fc3ecbc9-9591-4714-a9cc-915c65e8e808) |
+| N1.3 | [AI](https://www.pangram.com/history/aa082d25-592b-42c9-adfd-2f1873b21156) | [52% Human](https://www.pangram.com/history/280e12aa-4dfa-4cec-b35e-67c5f33ca9b5) |
+| N2.0 | [Human](https://www.pangram.com/history/1fcb9a47-8907-4819-89b1-8eb86fc7d340) | [Human](https://www.pangram.com/history/e359cd7f-ad6e-445e-93cb-3ffa509df86b) |
+| N2.1 | [Human](https://www.pangram.com/history/70268a2d-46a6-4477-bfa0-653a2c15acbe) | [Human](https://www.pangram.com/history/155e3e88-a32b-467c-9225-8b9325588db7) |
+| N2.2 | [Human](https://www.pangram.com/history/e6e5c4cc-6547-46ef-9c68-dde9228f2138) | [Human](https://www.pangram.com/history/beda6eb6-1dcc-47cb-b617-2142db5a5094) |
+| N2.3 | [Human](https://www.pangram.com/history/55ac30fb-a82c-4f33-bfd4-230a7c77d311) | [40% Human](https://www.pangram.com/history/badea3ab-d4db-41aa-8d1f-b0d73a8a9a96) |
+| N3.0 | [Human](https://www.pangram.com/history/f0a56f2f-00d8-4cc5-ba6b-01d0685990a3) | [AI](https://www.pangram.com/history/e74a99f2-b10a-4961-9585-9bf55cadd460) |
+| N3.1 | [AI](https://www.pangram.com/history/1198c973-e1bc-42b5-bacb-4f35548cd082) | [AI](https://www.pangram.com/history/f3fc29a2-a057-4243-a29c-f2a692434348) |
+| N3.2 | [AI](https://www.pangram.com/history/ee0d18e3-0ad0-4a33-b0e1-48e12e414cbd) | [AI](https://www.pangram.com/history/dec05c6a-c989-49b8-8a4c-087ef838e48f) |
+| N4.0 | [AI](https://www.pangram.com/history/39d73e1b-461d-4db4-83b1-4961dfb74c2b) | [Human](https://www.pangram.com/history/a803fcad-ebd2-4de5-b444-547ef42e3672) |
+| N4.1 | [Human](https://www.pangram.com/history/0e977780-80ce-4d11-8689-c640f3177f4a) | [Human](https://www.pangram.com/history/d5e74652-7e88-4390-8612-273b24119aef) |
+| N4.2 | [AI](https://www.pangram.com/history/23d3629f-55ba-47d2-89a1-552e40f7d9ac) | [Human](https://www.pangram.com/history/15eaff31-d92a-428a-a167-474b92e1dd65) |
+| N4.3 | [Human](https://www.pangram.com/history/4ddc2739-4e96-40cd-89df-b3ebc682965f) | [Human](https://www.pangram.com/history/e5d55479-2f74-43bc-9456-cf4d39e6c20f) |
+| B003.0 | [AI](https://www.pangram.com/history/4fa6fd77-f2b8-452c-93e9-c9c3d41c3449) | [AI](https://www.pangram.com/history/a14e8cc2-f064-49b1-9531-43b02b312420) |
+| B003.1 | [AI](https://www.pangram.com/history/8defeac1-3192-493a-a9a2-d1434a15b713) | [AI](https://www.pangram.com/history/fa9fbac4-0eba-4b41-b9b7-8a727c166e84) |
+| B003.2 | [AI](https://www.pangram.com/history/092c2696-abf2-4b53-a1dd-64efe1ea6cfc) | [AI](https://www.pangram.com/history/68743d20-a686-4544-b8d3-51084a137c0c) |
+| B007.0 | [AI](https://www.pangram.com/history/f45630a4-dbdc-40e2-b684-634bb3485e54) | [Human](https://www.pangram.com/history/de177db4-df0c-4ba4-ab53-a2f24c1e98dd) |
+| B007.1 | [AI](https://www.pangram.com/history/3be5bfe4-ccc7-4631-8f78-0b9b2c32a750) | [58% Human](https://www.pangram.com/history/6e9cedc5-1705-44e1-9a5b-be01d49f4dc0) |
+| B007.2 | [AI](https://www.pangram.com/history/7e3ceade-c24c-438a-9914-e87fdb18f146) | [19% Human](https://www.pangram.com/history/a9391844-ec21-43a5-9619-6fa571e0295b) |
+| B007.3 | [AI](https://www.pangram.com/history/f847abed-8ac4-4e1c-b377-1c998f507d44) | [Human](https://www.pangram.com/history/8ad48f52-8a70-4b74-b3de-252b264988b6) |
+| B014.0 | [AI](https://www.pangram.com/history/256a170b-65e0-4d40-975e-91d89dc9d7d0) | [Human](https://www.pangram.com/history/292b8e3e-5872-4642-a9c5-a9a9b2cada63) |
+| B014.1 | [AI](https://www.pangram.com/history/c974f3df-e74d-485a-a3f0-ab289fa6b91b) | [Human](https://www.pangram.com/history/b89e8c60-0952-44f5-9804-6e356c6d7cc9) |
+| B014.2 | [AI](https://www.pangram.com/history/9a3c2ef1-6ec3-4504-8fff-f81ace014fe8) | [Human](https://www.pangram.com/history/b7b064a1-c1a7-45a5-aefa-3a91b3c857e3) |
+| B014.3 | [Human](https://www.pangram.com/history/0be8926e-f6c4-419d-be9b-127bd28053ea) | [AI](https://www.pangram.com/history/d845bc64-add8-487e-87fd-486f89b23741) |
+| B018.0 | [AI](https://www.pangram.com/history/7276099c-de5c-4d03-ac1f-32032bb2774b) | [AI](https://www.pangram.com/history/0bc12e70-00ee-43f6-bc69-c565cc94ccfc) |
+| B018.1 | [AI](https://www.pangram.com/history/f3de9680-c043-4d52-a4b7-dde93f5aa2a3) | [AI](https://www.pangram.com/history/55d5c011-a6e9-44ee-99f8-169e9f022e81) |
+| B018.2 | [AI](https://www.pangram.com/history/699e1849-7b27-4bb9-827f-95f40603bb51) | [80% Human](https://www.pangram.com/history/d02050bd-379a-46a2-b1b7-5c4ab439ec07) |
+| B018.3 | [AI](https://www.pangram.com/history/0132f0f3-286a-441f-af12-00a25a25a76e) | [Human](https://www.pangram.com/history/7f8371fa-3415-4d79-9044-bbe4dcb00ff0) |
+| B019.0 | [AI](https://www.pangram.com/history/ee18c48e-8d45-4f04-b476-5dca7047e3d7) | [AI](https://www.pangram.com/history/db195195-ea7d-456b-bfba-bf768d831456) |
+| B019.1 | [AI](https://www.pangram.com/history/f9f5b4b0-5be5-4867-96c8-1d929a82abdf) | [AI](https://www.pangram.com/history/c6bf86a5-be49-4c9b-b99f-69f0030557bd) |
+| B019.2 | [Human](https://www.pangram.com/history/0d36c114-5231-448d-b2de-8c9f8d863758) | [25% Human](https://www.pangram.com/history/12d1d4cb-e49f-49f3-bf7d-3d229fece70c) |
+| B019.3 | [AI](https://www.pangram.com/history/04799a9e-23f0-4997-8e13-ea258526ece8) | [AI](https://www.pangram.com/history/09b68cec-5d37-4fb4-b1f6-4cae9ed03af5) |
+| B019.4 | [AI](https://www.pangram.com/history/ebdfe66a-7f41-4c59-ba41-067cadfc76df) | [Human](https://www.pangram.com/history/090c6c9d-f1c9-4f4e-918e-b6f8ba58d3ce) |
+| B020.0 | [AI](https://www.pangram.com/history/d2b59b8e-cea4-4dc7-b873-24acb32ce9d8) | [25% Human](https://www.pangram.com/history/9d401445-479c-454e-8fea-695a74429615) |
+| B020.1 | [AI](https://www.pangram.com/history/5d30bdad-f5f4-430d-9ec9-924dcd5f7f2d) | [Human](https://www.pangram.com/history/9c8f5deb-39c4-4c68-be19-0f4c5ab373cf) |
+| B020.2 | [AI](https://www.pangram.com/history/544a576d-3aaa-472d-a5e1-877f895317d8) | [AI](https://www.pangram.com/history/a11c4b56-9220-482e-83ec-a65dbc56a2ab) |
+| B027.0 | [AI](https://www.pangram.com/history/3f19966b-5b46-4a01-b497-574bbf1633c5) | [AI](https://www.pangram.com/history/74caf6ce-5e12-48a1-9127-7dfd3bf6bbed) |
+| B027.1 | [AI](https://www.pangram.com/history/f5539f26-f952-4620-826d-06242bfd8f2c) | [AI](https://www.pangram.com/history/a63a4e1c-84b0-400e-a134-885627efb6ee) |
+| B027.2 | [38% Human](https://www.pangram.com/history/6117c98c-c9f2-416d-b6b8-7602457aaff3) | [AI](https://www.pangram.com/history/66f0bf4e-2c65-4098-a42d-247c60c0f6d9) |
+| B031.0 | [AI](https://www.pangram.com/history/97e709b8-0b8b-[card number redacted]ee14621) | [AI](https://www.pangram.com/history/0ac61422-a110-457b-8c83-3434aefea804) |
+| B031.1 | [AI](https://www.pangram.com/history/a1d92cef-103b-4ed7-a362-722165596fa2) | [AI](https://www.pangram.com/history/e61d86c0-cd07-4d61-be00-e8178703de7f) |
+| B031.2 | [AI](https://www.pangram.com/history/c6d0c63b-a2ad-451f-a3d2-eb53a5c57bac) | [Human](https://www.pangram.com/history/b6c4588f-ef12-422f-8f35-304e44db1e82) |
+| B036.0 | [AI](https://www.pangram.com/history/b0568f53-87fa-4ffa-9aeb-e566288be902) | [AI](https://www.pangram.com/history/8a1e8045-d4df-4a60-bb6b-debedf749cfd) |
+| B036.1 | [65% Human](https://www.pangram.com/history/5deeba5a-0345-4d50-b793-1dc1fd7f503c) | [AI](https://www.pangram.com/history/156dd8db-6569-40a1-aa4d-405c5be83fc4) |
+| B036.2 | [AI](https://www.pangram.com/history/905e2ffc-37f5-4856-aecb-059cf7c92921) | [Human](https://www.pangram.com/history/b664d3d8-375e-4cf2-adf0-fb82ce22dfba) |
+| B036.3 | [AI](https://www.pangram.com/history/649db971-6b89-4bd6-9e48-3b3c70478e78) | [Human](https://www.pangram.com/history/fcd3b135-3a2a-4c88-8208-d41ddec6afa7) |
+| B041.0 | [AI](https://www.pangram.com/history/2ba06c79-2fd0-47c7-bc7a-0de1e6284fc7) | [Human](https://www.pangram.com/history/35107545-6523-49ca-b58d-54ec843bb0ab) |
+| B041.1 | [AI](https://www.pangram.com/history/5bef787a-e707-4cbe-9529-7bfa448ca5b0) | [AI](https://www.pangram.com/history/eab2dd01-72d8-47a3-9e30-97643813235f) |
+| B041.2 | [Human](https://www.pangram.com/history/5586993d-4ac2-46a8-af77-a7da3222a415) | [AI](https://www.pangram.com/history/142a24a0-73fb-4814-8b49-8bcce817b247) |
+| B041.3 | [AI](https://www.pangram.com/history/5ed1adf2-54e3-48ae-9050-0f9c3c90483c) | [Human](https://www.pangram.com/history/d1e06584-0a01-437f-8f20-586249322fe7) |
+| B042.0 | [Human](https://www.pangram.com/history/af76ff73-9545-4cb9-bb46-63456c188e41) | [54% Human](https://www.pangram.com/history/b1210072-c89e-433d-b446-d67ddfcffb4f) |
+| B042.1 | [AI](https://www.pangram.com/history/925fff59-8bf5-4f9d-8653-6e0fcaf11eff) | [Human](https://www.pangram.com/history/dc5f4a7f-cd08-47da-840d-c197d9485959) |
+| B042.2 | [AI](https://www.pangram.com/history/0de0fbd2-254d-4f2a-aa2f-b8689b44adb1) | [Human](https://www.pangram.com/history/13c05475-3f6e-4788-afc4-d6cf544d254f) |
+| B042.3 | [AI](https://www.pangram.com/history/ec210a91-8b8c-44fc-ae3d-5221e4bd94d7) | [Human](https://www.pangram.com/history/886f84ff-70db-47f6-b814-c6aa3b4b4286) |
+| B045.0 | [26% Human](https://www.pangram.com/history/ec8a04c5-8409-4dd0-8fea-bd8e3555c656) | [Human](https://www.pangram.com/history/92b4693e-666f-4853-8c93-670f47232fe1) |
+| B045.1 | [AI](https://www.pangram.com/history/f19a159c-5c94-4a94-9c06-7a50bfafa87a) | [AI](https://www.pangram.com/history/d9e5ed75-8623-4fc3-92ea-62fffd2f27a7) |
+| B045.2 | [AI](https://www.pangram.com/history/d1ec3f84-0bd3-4ce3-a7e8-002e6763d9c0) | [58% Human](https://www.pangram.com/history/eeeaeb79-6a32-4407-a917-6a58d26e1d12) |
+| B045.3 | [Human](https://www.pangram.com/history/f49be0bc-1a33-405f-9694-bb197cfd003a) | [AI](https://www.pangram.com/history/330bd718-67e7-41fa-b743-a27bbe0a5960) |
+| B045.4 | [AI](https://www.pangram.com/history/ff7ff0f0-b21a-49a5-b561-b867f62270ba) | [AI](https://www.pangram.com/history/b9b85f67-fde7-4688-819e-afc94704f7d6) |
