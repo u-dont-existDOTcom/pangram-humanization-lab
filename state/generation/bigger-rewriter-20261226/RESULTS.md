@@ -114,3 +114,7 @@ Until now the AI side was a person's text reworded, sentence by sentence. `notes
 | B045.2 | [AI](https://www.pangram.com/history/d1ec3f84-0bd3-4ce3-a7e8-002e6763d9c0) | [58% Human](https://www.pangram.com/history/eeeaeb79-6a32-4407-a917-6a58d26e1d12) |
 | B045.3 | [Human](https://www.pangram.com/history/f49be0bc-1a33-405f-9694-bb197cfd003a) | [AI](https://www.pangram.com/history/330bd718-67e7-41fa-b743-a27bbe0a5960) |
 | B045.4 | [AI](https://www.pangram.com/history/ff7ff0f0-b21a-49a5-b561-b867f62270ba) | [AI](https://www.pangram.com/history/b9b85f67-fde7-4688-819e-afc94704f7d6) |
+
+## Stopped at 14:05 UTC: both accounts are out of credit
+
+Vast stopped both machines at about 14:05 (credit 0, its automatic top-up isn't switched on), with the 14B at step 546 of 1,334 and the general detector just begun. OpenAI answers "You have no credits remaining" since about 14:03: 6,191 of 13,159 new pairs and 1,842 of about 10,900 varied AI texts are there. Nothing written is lost; the 14B starts its training again from zero (about 75 minutes) and saves its state every 200 steps from now on. `resume.py` runs on Joel's laptop, looks every two minutes and starts everything again once there is credit.
