@@ -17,15 +17,16 @@ elif w == 'detdata':   # the newest rewriter's texts, some of every earlier one'
     [add(t, 1, 'person', i) for i, t in same + g.sample(rest, max(0, n - len(same)))]
     open('edet-%d.jsonl' % k, 'w').write(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in R)); print('detector texts', len(R), 'people', sum(r['y'] for r in R), flush=True)
 elif w == 'cands':   # all of the eight that have the right length: the laptop checks each for claims and for broken sentences
-    # the newest detector gives nearly everything its lowest score, so ties are broken by chance; the first one, which knew only the first rewriter, still tells better from worse: half of each
-    import subprocess; subprocess.run([sys.executable, 'det.py', 'score', 'out/det0', '/tmp/f.json', '/tmp/m0-%d.json' % k], check=True); Z0 = J('/tmp/m0-%d.json' % k)
-    S = J('msrc-%d.json' % k); C = J('/tmp/mc%d.json' % k); Z = J('/tmp/ms%d.json' % k); Z = {q: [round((Z[q][i] + Z0[q][i]) / 2, 3) for i in (0, 1)] for q in Z}; out = {}; al = []; bad = 0
+    # one detector alone gives nearly everything its highest or lowest score by now. Three together still tell better from worse: the first one (nothing earned above 3.2), the one before the newest, and the newest
+    import subprocess; from pathlib import Path; S = J('msrc-%d.json' % k); C = J('/tmp/mc%d.json' % k); Zs = [J('/tmp/ms%d.json' % k)]
+    for nm in ['det0'] + (['e%d' % (k - 2)] if Path('out/e%d/heldout.json' % (k - 2)).exists() else []): subprocess.run([sys.executable, 'det.py', 'score', 'out/' + nm, '/tmp/f.json', '/tmp/m-%s-%d.json' % (nm, k)], check=True); y = J('/tmp/m-%s-%d.json' % (nm, k)); Zs.append({q: [min(v, 3.2) for v in y[q]] for q in y})
+    Z = {q: [round(sum(z[q][i] for z in Zs) / len(Zs), 3) for i in (0, 1)] for q in Zs[0]}; out = {}; al = []; bad = 0
     for q, L in C.items():
         n = len(S[q].split()); X = []
         for i, c in enumerate(L):
-            a, b = Z['%s#%d' % (q, i)]; r = len(c['t'].split()) / n; ok = bool(c['ended'] and .8 <= r <= 1.22); bad += not ok; al.append((a + b) / 2)
-            if ok: X.append(dict(t=c['t'], z=round((a + b) / 2, 3), whole=a, low=b, r=round(r, 2)))
+            a, b = Z['%s#%d' % (q, i)]; r = len(c['t'].split()) / n; ok = bool(c['ended'] and .82 <= r <= 1.2); bad += not ok; al.append((a + b) / 2)
+            X.append(dict(t=c['t'], z=round((a + b) / 2, 3), whole=a, low=b, r=round(r, 2), ok=ok))   # one of the wrong length stays in as a bad example
         X.sort(key=lambda x: -x['z'])
-        if len(X) >= 6: out[q] = dict(source=S[q], c=X)
+        if sum(x['ok'] for x in X) >= 2: out[q] = dict(source=S[q], c=X)
     m = sum(al) / len(al); sd = (sum((x - m) ** 2 for x in al) / len(al)) ** .5
     json.dump(dict(mean=m, sd=sd, items=out), open('out/mcands-%d.json' % k, 'w'), ensure_ascii=False); print('sources', len(S), 'usable', len(out), 'left out for length or no ending', bad, 'of', len(al), 'middle score %.2f' % sorted(al)[len(al) // 2], 'spread %.2f' % sd, flush=True)
