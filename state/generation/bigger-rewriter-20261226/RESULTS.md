@@ -196,3 +196,30 @@ Haiku costs a sixth of Gemini 3.8 Flash here ($0.15 against $0.92 for the 183). 
 **Why facts change.** The training pairs themselves differ by 1.1 claims (blogs), 2.0 (posts) and 1.1 (from notes) a text, 0.2 to 0.5 per 100 words. Before the rounds the 4B makes 1.3 per 100 words in whole texts, three to six times what it was shown. So the pairs are a small part. Nothing in the first training punishes a changed fact; it only teaches the manner. The rounds do punish it and bring it to 0.5 per 100 words, the level of the pairs. People's own texts have 1.7 to 2.3 broken places each by the same count, so the slips are learned from them.
 
 **Machines.** Two RTX PRO 6000 cost $3.01 an hour, 4.9 times one RTX 5090, for about 2.8 times its speed (Vast's own speed figure: 283 against 200 each). They were needed for the 14B and for the open models of up to 24B, which don't fit on 32 GB, and one of them was kept more than an hour too long. It went back at 18:41. A 5090 at $0.59 took over the 4B on the new pairs at 18:48; the second PRO 6000 goes back when the detectors are done, about 19:30. The rounds run on the 5090. From now on: the cheapest machine the job fits on.
+
+## 19:10 UTC: the rounds bought their passes with a forum voice, and no more paid API for checking
+
+**A new measure: would the author use it?** Claude Haiku read all 183 rewritten passages beside their sources (`voice.py`, answers in `voice.json`): is it still the same kind of text, and would the author use it with one or two small corrections?
+
+| 61 passages, one try each | Before the rounds (4B) | After the rounds (4B) | 14B, no rounds |
+|---|---|---|---|
+| Fully Human on Pangram | 14 | **26** | 13 |
+| Same kind of text / a bit looser / now something else, like a forum post | 16 / 39 / 6 | 0 / 38 / **23** | 17 / 41 / 3 |
+| Usable with small corrections | 8 | 4 | **30** |
+| Passes **and** usable | 1 | 2 | **4** |
+
+Casual marks ("First off", "folks", exclamation marks, quotes around words) went from about 0.2 to about 2 per 100 words in the rounds. So section 1's gain in passes is real, but the texts got worse to use, and the judge of the rounds never looked at that. One judge, not yet compared with a person's view; Haiku may be strict.
+
+**It comes from the pairs.** The person's side of our own training pairs, read the same way against its AI side: usable 23 of 50 (blogs), 25 of 49 (web opinion and advice), 19 of 50 (from notes), 7 of 50 (forum answers). Emulate 1 of 10 and WriteHuman 2 of 10 whole texts (whole texts, not passages, so not a like-for-like comparison).
+
+**What follows:** pairs whose human side is well written and the same kind of text as the source; the 14B as the base, because it writes better at equal passes; and any later round also has to keep the kind of text.
+
+**Money.** Joel's OpenAI key: $78.91 for 144,267 calls, nearly all of it claim checks and AI sides on 26 December (own count, `spent.json`). From now on the checks go through the `claude` command line on his laptop, signed in with his plan, without any API key (`ccheck.py`; `rjudge.py` is the listener that answers the rented machine):
+
+| Haiku 5.5, same 183 passages, Sonnet as the reference | agreement | same one of two | time |
+|---|---|---|---|
+| through the API, one pair a call | 0.78 | 87% | |
+| command line, one pair a call, 12 at once | 0.72 | 83% | 137 s |
+| command line, eight pairs a call, 8 at once | 0.73 | 83% | 118 s |
+
+A round of about 3,000 checks would take about 32 minutes that way. The command line reports what its use would have cost at API prices: $0.13 for the 183.
