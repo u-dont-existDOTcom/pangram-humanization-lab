@@ -17,10 +17,10 @@ elif w == 'detdata':
     else:   # what the newest rewriter writes, with as many people's texts, and some of the older ones so that nothing is forgotten
         F = J('/tmp/r%d.json' % k); F0 = J('out/first.json')
         for q, L in F.items(): add(L[0]['t'], 0, 'round %d on ' % k + ('reworded' if q.startswith('o:') else 'from nothing'), q[2:])
-        for q in g.sample(sorted(F0), 500): add(F0[q][0]['t'], 0, 'first rewriter', q[2:])
-        for r in g.sample([r for r in N if r['part'] == 'det'], 200): add(r['ai'], 0, 'ChatGPT from nothing', r['id'])
+        for q in g.sample(sorted(F0), min(500, len(F0))): add(F0[q][0]['t'], 0, 'first rewriter', q[2:])
+        for r in g.sample([r for r in N if r['part'] == 'det'], min(200, sum(r['part'] == 'det' for r in N))): add(r['ai'], 0, 'ChatGPT from nothing', r['id'])
         ids = {q[2:] for q in F}; P = [(r['id'], r['human']) for r in O] + [(r['id'], r['t']) for r in H]; same = [p for p in P if p[0] in ids]; rest = [p for p in P if p[0] not in ids]; n = sum(1 for r in R if not r['y'])
-        for i, t in same + g.sample(rest, max(0, n - len(same))): add(t, 1, 'person', i)
+        for i, t in same + g.sample(rest, min(len(rest), max(0, n - len(same)))): add(t, 1, 'person', i)
     open('det-%d.jsonl' % k, 'w').write(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in R)); print('detector texts', len(R), 'people', sum(r['y'] for r in R), flush=True)
 elif w == 'cands':   # the two best and the two worst of six, by our detector, for the claim check on the laptop
     k = int(sys.argv[2]); S = J('sources-%d.json' % k); C = J('/tmp/c%d.json' % k); Z = J('/tmp/s%d.json' % k); out = {}; al = []

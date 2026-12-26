@@ -15,4 +15,4 @@ cfg = LoraConfig(r=64, lora_alpha=64, lora_dropout=0.0, bias='none', task_type='
 a = DPOConfig(output_dir='/tmp/dpo', beta=0.1, num_train_epochs=1, max_steps=steps, per_device_train_batch_size=1, gradient_accumulation_steps=8, learning_rate=4e-5, lr_scheduler_type='cosine', warmup_ratio=.05, max_grad_norm=1.0, logging_steps=5, save_strategy='no', bf16=g, gradient_checkpointing=True, gradient_checkpointing_kwargs={'use_reentrant': False}, report_to=[], max_length=3000, seed=42)
 T = DPOTrainer(model=m, args=a, train_dataset=Dataset.from_list(D), processing_class=tok, peft_config=cfg)
 T.train(); T.save_model(ad); f = T.model.merge_and_unload(); f.config.use_cache = True; f.save_pretrained(out); tok.save_pretrained(out)
-H = [h for h in T.state.log_history if 'rewards/accuracies' in h]; print('ROUND TRAINED', {k: round(H[-1][k], 3) for k in ('loss', 'rewards/accuracies', 'rewards/margins')} if H else '', flush=True)
+H = [h for h in T.state.log_history if 'rewards/accuracies' in h]; print('ROUND TRAINED', {k: round(H[-1][k], 3) for k in ('loss', 'rewards/accuracies', 'rewards/margins') if k in H[-1]} if H else '', flush=True)
