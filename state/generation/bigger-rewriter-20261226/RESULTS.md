@@ -118,3 +118,19 @@ Until now the AI side was a person's text reworded, sentence by sentence. `notes
 ## Stopped at 14:05 UTC: both accounts are out of credit
 
 Vast stopped both machines at about 14:05 (credit 0, its automatic top-up isn't switched on), with the 14B at step 546 of 1,334 and the general detector just begun. OpenAI answers "You have no credits remaining" since about 14:03: 6,191 of 13,159 new pairs and 1,842 of about 10,900 varied AI texts are there. Nothing written is lost; the 14B starts its training again from zero (about 75 minutes) and saves its state every 200 steps from now on. `resume.py` runs on Joel's laptop, looks every two minutes and starts everything again once there is credit.
+
+## Claude judges from now on (15:25 UTC)
+
+Joel, 26 December, in the watcher's session: "Use gemini or Claude instead of gpt then for judging" and "Vast reloaded". `claudefacts.py` asks the same strict check, word for word, of Claude Sonnet 5.6 (low effort) on his own Claude plan; no paid key. So that later versions have something to be compared with, it read again all 183 passages GPT-6 Luna had checked (61 a row; claims different a passage):
+
+| Version | Luna | Claude | Agreement passage by passage (correlation) |
+|---|---|---|---|
+| 20, before the rounds | 6.9 | 6.7 | 0.70 |
+| 47, after the rounds | 3.9 | **3.4** | 0.52 |
+| 47, best of 32 by the bigger detector | 4.3 | 3.5 | 0.26 |
+
+Same conclusion: the rounds about halve the claims that differ. Single passages are judged rather differently, so compare averages, and never Luna's numbers with Claude's. The 14B is to be compared with Claude's 6.7 for number 20.
+
+Not changed yet: `run2/drive.py` (`select`, 56 calls at once during rounds), `run2/facts.py`, `kinds.py` still ask Luna. A round is thousands of checks, more than a Claude plan should be given without asking Joel. `notes.py` and `aiside.py` write ChatGPT's own texts, which isn't judging; they wait for OpenAI credit.
+
+**Vast, 15:21 UTC: credit $9.84, but no machine is running.** Asked to start the 14B's machine (68122060), Vast answers "Required resources are currently unavailable, state change queued": its card is in use by someone else. `resume.py` asks for that machine first, so the detector's machine (68038314) isn't asked for while it waits.
