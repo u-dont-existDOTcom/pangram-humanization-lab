@@ -3,6 +3,7 @@ cd /root/job; export HF_HUB_DISABLE_TELEMETRY=1 HF_HOME=/root/hf TOKENIZERS_PARA
 try(){   # a step that fails waits for a mended script (a file FIXED), so that nothing done so far is lost
   until bash -c "$*"; do echo "== $(date -u +%T) WAITS, failed: $*"; n=0; while [ ! -e FIXED ]; do sleep 5; n=$((n+1)); [ -e STOP -o $n -gt 480 ] && { echo "JOB FAILED at $*"; exit 1; }; done; rm -f FIXED; done; }
 say(){ echo "== $(date -u +%T) $*"; }
+(apt-get update -qq; apt-get install -y -qq gcc libc6-dev) >/dev/null 2>&1
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
 pip install -q uv "transformers>=4.57.6,<5" "peft>=0.19.1,<0.20" "trl>=1.4,<1.5" "datasets>=4.8.5,<5" "accelerate>=1.13,<1.14" safetensors hf_transfer || { echo "JOB FAILED at install"; exit 1; }
 (uv venv -q --clear /root/v --python 3.12 && VIRTUAL_ENV=/root/v uv pip install -q "vllm==0.11.2" "transformers>=4.57.1,<5") || { echo "JOB FAILED at vllm"; exit 1; }
