@@ -131,6 +131,12 @@ Joel, 26 December, in the watcher's session: "Use gemini or Claude instead of gp
 
 Same conclusion: the rounds about halve the claims that differ. Single passages are judged rather differently, so compare averages, and never Luna's numbers with Claude's. The 14B is to be compared with Claude's 6.7 for number 20.
 
-Not changed yet: `run2/drive.py` (`select`, 56 calls at once during rounds), `run2/facts.py`, `kinds.py` still ask Luna. A round is thousands of checks, more than a Claude plan should be given without asking Joel. `notes.py` and `aiside.py` write ChatGPT's own texts, which isn't judging; they wait for OpenAI credit.
+`claudefacts2.json` and `claudefacts3.json` hold Claude's readings; the check inside the rounds can be compared with them as well as with Luna's. The checks inside the rounds (thousands each) don't go to Claude: see the next section.
 
-**Vast, 15:21 UTC: credit $9.84, but no machine is running.** Asked to start the 14B's machine (68122060), Vast answers "Required resources are currently unavailable, state change queued": its card is in use by someone else. `resume.py` asks for that machine first, so the detector's machine (68038314) isn't asked for while it waits.
+## Going on since 15:50 UTC
+
+Vast has credit and tops itself up now. The two stopped machines had been let to others in the meantime, so both were given back (everything that counts from them is on Joel's laptop; the 14B's unfinished training is lost) and two new RTX PRO 6000 were rented. OpenAI still has no credit, so its part is done by open models on the rented machine:
+
+- **AI texts for the detector:** five makers' models (Qwen3-14B, gpt-oss-20b, phi-4, Mistral Small 24B, Gemma 3 12B) write 12,500 texts from nothing and say 12,000 again in the sixteen ways people ask for (`job/genlocal.py`). Better than before in one way: the texts customers bring come from many makers' models, and until now our AI side was ChatGPT's only.
+- **The claim check inside the rounds:** gpt-oss-20b with the same words (`job/claims.py`). It has to be compared with GPT-6 Luna's counts on the 122 passages before anything is chosen by it.
+- **The rounds** run on the machine from beginning to end (`job/rounds3.sh`), led by detectors that never see the rewriter they lead.
