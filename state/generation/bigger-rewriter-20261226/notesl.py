@@ -52,14 +52,14 @@ elif st == 'write':
 elif st == 'check':
     L = [x for i in range(5) for x in JL(O + 'w%d.jsonl' % i)]; X = run(J, [CHECK.format(a=x['human'], b=x['ai']) for x in L], 4000, 'medium'); save('c1.jsonl', [dict(x, check=c) for x, t in zip(L, X) for c in [js(t)] if isinstance(c, dict)])
 elif st == 'fix':
-    mi = int(sys.argv[2]); L = [x for x in JL(O + 'c1.jsonl') if x['writer'] == M[mi] and d(x['check'])]
+    mi = int(sys.argv[2]); f = O + 'c1-%d.jsonl' % mi; L = [x for x in JL(f if os.path.exists(f) else O + 'c1.jsonl') if x['writer'] == M[mi] and d(x['check'])]
     P = [FIX.format(l='\n'.join('- ' + z for z in ['Missing, put it in: ' + str(z) for z in x['check'].get('missing') or []] + ['Not in the facts, take it out: ' + str(z) for z in x['check'].get('added') or []] + ['Said differently (A is right): ' + str(z) for z in x['check'].get('changed') or []]), b=x['ai']) for x in L]
     X = run(M[mi], P, 3000, temp=.3); save('f%d.jsonl' % mi, [dict(id=x['id'], ai=a) for x, t in zip(L, X) for a in [tidy0(t)] if w(a) >= 60])
 elif st == 'check2':
     H = {x['id']: x for x in JL(O + 'c1.jsonl')}; L = [x for i in range(5) for x in JL(O + 'f%d.jsonl' % i)]; X = run(J, [CHECK.format(a=H[x['id']]['human'], b=x['ai']) for x in L], 4000, 'medium'); save('c2.jsonl', [dict(x, check=c) for x, t in zip(L, X) for c in [js(t)] if isinstance(c, dict)])
 elif st == 'pairs':
     F = {x['id']: x for x in JL(O + 'c2.jsonl')}; L = []; c = collections.Counter()
-    for x in JL(O + 'c1.jsonl'):
+    for x in ([y for i in range(5) for y in JL(O + 'c1-%d.jsonl' % i)] if os.path.exists(O + 'c1-0.jsonl') else JL(O + 'c1.jsonl')):
         f = F.get(x['id']); first = d(x['check'])
         if f and d(f['check']) < first: x.update(ai=f['ai'], check=f['check'])
         G = set(grams(x['human'])); q = grams(x['ai']); x.update(first=first, differ=d(x['check']), ratio=round(w(x['ai']) / w(x['human']), 2), copied=round(sum(z in G for z in q) / max(1, len(q)), 3)); c['differ %d' % min(6, x['differ'])] += 1; L.append(x)
