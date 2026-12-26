@@ -31,9 +31,18 @@ By kind, after the rounds: ordinary questions to ChatGPT 9 of 15 (before: 9 of 1
 
 (Over half Human counts as a pass here.) So **retraining the detector on our own rewriter every round was the wrong part of the method**. What helped was the first detector, which had seen people's texts, ChatGPT's and one early rewriter's, and by now it gives nearly everything from number 47 a person's score. The third arm of the plan (best of 32 by the bigger detector) was stopped after 9 of 61 checks: with a coin toss for a judge it could show nothing.
 
-## 3. Is the 4B too small? Running
+## 3. The 4B isn't too small: the 14B passes 13 of 61
 
-Qwen3-14B-Base on the same 8,003 pairs, on a second rented machine.
+Qwen3-14B-Base, the same recipe and the same 8,003 pairs, no rounds, one try each, read at 17:20 to 17:31 UTC:
+
+| | Number 20 (4B, no rounds) | 14B, no rounds | Number 47 (4B, after the rounds) |
+|---|---|---|---|
+| Fully Human | 14 of 61 | **13 of 61** | 26 of 61 |
+| Mean Human share | 25% | 26% | 49% |
+
+Against number 20: 8 passages only the 14B passes, 9 only number 20 (a tie). Against number 47: 3 and 16 (p 0.002). By the plan (at least 8 more, or a third fewer claims) size alone brings nothing; the only check there is for its claims is the open model's below, 1.7 against 1.9 for number 20, so no difference there either. **The rounds are what helps, and they go on from number 47.**
+
+The 14B's readings: N1: 0 [AI](https://www.pangram.com/history/264ac092-8389-48a5-8b80-017382c7eea8), 1 [AI](https://www.pangram.com/history/00da021c-7b7a-4c95-b0e6-a6ba5af0d96e), 2 [Human](https://www.pangram.com/history/e21882d8-82bf-407d-a9aa-d0e720bd431a), 3 [AI](https://www.pangram.com/history/be038571-7485-4ce7-af13-69aeca0a4703); N2: 0 [AI](https://www.pangram.com/history/dbf1313f-f15f-478f-9ab7-2d2dde60e67e), 1 [64%](https://www.pangram.com/history/0ec3b185-7f92-48da-af2d-84f9bdba41da), 2 [Human](https://www.pangram.com/history/39ff6904-0e2c-48c3-a516-1b3d93748c7a), 3 [AI](https://www.pangram.com/history/4e436182-fbde-4f4c-9d7e-0d184cb5fe86); N3: 0 [38%](https://www.pangram.com/history/4bf8aafb-3d8c-419b-9477-44cbe2f0abfa), 1 [AI](https://www.pangram.com/history/cd9e00b5-6894-49fb-8773-6eff204e7deb), 2 [AI](https://www.pangram.com/history/afcdd965-6e29-4c0c-ac9f-797492bffa0f); N4: 0 [AI](https://www.pangram.com/history/64e31ef4-a637-4a24-95e7-fc54ab3a8b33), 1 [71%](https://www.pangram.com/history/054ed607-d203-4401-8ba6-da84891d8887), 2 [AI](https://www.pangram.com/history/3d23dc2a-159b-45e5-b0de-68fe930fa68a), 3 [Human](https://www.pangram.com/history/8e3e1b70-54be-41c4-b7a3-e21e5b8d3abf); B003: 0 [AI](https://www.pangram.com/history/76d396e5-fedd-415e-867e-ad414644563b), 1 [AI](https://www.pangram.com/history/8f768c87-f402-4dc3-a0c3-a19862def5fe), 2 [AI](https://www.pangram.com/history/fa4d37d0-4a51-4aa9-9393-f42c9716cb0b); B007: 0 [AI](https://www.pangram.com/history/29f2d7d1-5fd8-4df6-a299-2f750f67b581), 1 [AI](https://www.pangram.com/history/b44e23c3-3d30-4a6b-8fe1-ad637936a5a0), 2 [AI](https://www.pangram.com/history/07f5a8bf-87af-439f-aa88-7dfb00778e41), 3 [Human](https://www.pangram.com/history/757842bc-361d-4815-80bf-f135f0128748); B014: 0 [Human](https://www.pangram.com/history/07ced682-8ee4-4668-bd1d-3cc3dde1d9ca), 1 [AI](https://www.pangram.com/history/5dfd6ca9-342b-45be-a3ba-e1102e6cb0a2), 2 [AI](https://www.pangram.com/history/1ccb2cda-6a6f-4b0e-8d6c-237d53182068), 3 [62%](https://www.pangram.com/history/b9b6cfdb-20ae-4349-bac1-0bf105adcf62); B018: 0 [AI](https://www.pangram.com/history/9532fc90-5d97-48b0-9ca7-4ba55137838b), 1 [AI](https://www.pangram.com/history/681462cb-ca4e-49cf-854f-91cfc9d71de5), 2 [AI](https://www.pangram.com/history/3c635f31-a4c4-40f9-9e06-905300b06b38), 3 [AI](https://www.pangram.com/history/c47e33e0-8676-4c77-b70c-47ca6bfb2fcf); B019: 0 [AI](https://www.pangram.com/history/81ef91a9-b41a-45a4-8fd9-5b8c3d77a8c3), 1 [AI](https://www.pangram.com/history/163fe7d3-c54e-4f5c-890d-d8bf569f320f), 2 [AI](https://www.pangram.com/history/81cd22aa-ef88-4180-99b2-6cdd3c325faa), 3 [AI](https://www.pangram.com/history/3401bcb4-df10-4626-9181-bcbd89621608), 4 [68%](https://www.pangram.com/history/11bf97c3-7daf-430e-a383-f7556098438e); B020: 0 [AI](https://www.pangram.com/history/4b32a24d-ad68-4083-867b-f79dca960c6e), 1 [AI](https://www.pangram.com/history/ddf3bc5f-1d20-4a78-8af6-6a71f4097091), 2 [AI](https://www.pangram.com/history/5db523e5-074d-4015-8e63-2df6b3f99b20); B027: 0 [AI](https://www.pangram.com/history/ab9eb665-35e6-4c8c-9f22-1575e602a625), 1 [Human](https://www.pangram.com/history/cff0a3c6-76da-4cca-9c89-d7e0d2452030), 2 [AI](https://www.pangram.com/history/aed281a6-677e-48ac-9579-0fd679368d2b); B031: 0 [AI](https://www.pangram.com/history/100e63d8-b812-4955-bdbe-8337aaecbe09), 1 [AI](https://www.pangram.com/history/cf1da136-68d3-4169-b8ac-c268864d851c), 2 [AI](https://www.pangram.com/history/37f2883b-5a89-4167-8b12-c85dd94d417b); B036: 0 [AI](https://www.pangram.com/history/dd9a12c6-7966-496c-8e23-add10741b900), 1 [AI](https://www.pangram.com/history/f0402b25-1a62-4477-8008-518ffae27405), 2 [Human](https://www.pangram.com/history/be75dc07-1282-41f5-8c86-80f8fc29670e), 3 [AI](https://www.pangram.com/history/23ea0210-fde2-4d5d-88d8-dae101a856ab); B041: 0 [Human](https://www.pangram.com/history/b8d82744-4aa2-40c8-aa23-a258c71a3c12), 1 [AI](https://www.pangram.com/history/6a9c9f64-4775-465c-a1b2-dbcab11d0e5c), 2 [AI](https://www.pangram.com/history/2a79aac9-7c14-48ad-b731-408d14549f45), 3 [AI](https://www.pangram.com/history/55f5e5e8-d21c-4e25-bbd7-fb21fcbcbb2c); B042: 0 [Human](https://www.pangram.com/history/6fd14bcf-2b5d-4e20-a49b-13cce26d7543), 1 [Human](https://www.pangram.com/history/d5ca7f42-94d9-4496-94a5-ab7b6c477b4f), 2 [Human](https://www.pangram.com/history/7b931fe5-22df-486a-92bf-835fab9bacbc), 3 [AI](https://www.pangram.com/history/a3eae87c-e6c2-4508-9880-75ed54cddff3); B045: 0 [Human](https://www.pangram.com/history/3459edab-89b8-4481-bc69-c10c0789918c), 1 [AI](https://www.pangram.com/history/db819bb4-3f1f-4808-bc8d-a4eb300921fb), 2 [AI](https://www.pangram.com/history/6d5058f7-7138-4266-96a4-6a48ce1cd957), 3 [Human](https://www.pangram.com/history/09fd055a-b4de-4305-b84a-6ef54ba7200d), 4 [AI](https://www.pangram.com/history/1d25fb2c-d60c-4af3-b92d-e76ef108cf63).
 
 ## What the commercial tools do with the facts
 
@@ -126,3 +135,20 @@ Vast has credit and tops itself up now. The two stopped machines had been let to
 - **AI texts for the detector:** five makers' models (Qwen3-14B, gpt-oss-20b, phi-4, Mistral Small 24B, Gemma 3 12B) write 12,500 texts from nothing and say 12,000 again in the sixteen ways people ask for (`job/genlocal.py`). Better than before in one way: the texts customers bring come from many makers' models, and until now our AI side was ChatGPT's only.
 - **The claim check inside the rounds:** gpt-oss-20b with the same words (`job/claims.py`). It has to be compared with GPT-6 Luna's counts on the 122 passages before anything is chosen by it.
 - **The rounds** run on the machine from beginning to end (`job/rounds3.sh`), led by detectors that never see the rewriter they lead.
+
+## Which open model can check the claims?
+
+On the 183 passages GPT-6 Luna has judged (its own counts are strict and not free of mistakes, so 1.00 isn't to be expected): rank agreement of the number of claims different, and how often the open model finds the same one of two versions of a passage more faithful when Luna sees two or more claims between them.
+
+| Model | Judged | Rank agreement | Same one of two |
+|---|---|---|---|
+| gpt-oss-20b, little thinking | 178 | 0.22 | 60% |
+| gpt-oss-20b, medium thinking | 160 | 0.44 | 71% |
+| Qwen3-14B | 64 | 0.12 | 53% |
+
+Being tried: Mistral Small 24B, Qwen3-32B, gpt-oss-120b. The rounds start only with one that is good enough, or with Luna again.
+
+## Also running
+
+- The 4B from the bare model on the old pairs and 4,084 of the new ones (ChatGPT's own prose on the AI side, at most two claims different), 12,087 in all: do they make a better start than number 20?
+- The general detectors, as soon as the fifth model has written.
