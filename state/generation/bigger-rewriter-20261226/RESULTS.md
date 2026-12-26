@@ -359,7 +359,7 @@ Joel (21:33): the AI shape can come out of the flow over several paragraphs thou
 
 **What follows for the data:** pairs in which the AI side has a model's flow and the person's side a person's flow, same claims. Our pairs hardly have that: their AI sides keep the person's order.
 
-## 22:42 UTC: every point said once: 3 of 16 whole texts a model made up now read Human (0 of 26 before)
+## 22:42 UTC: every point said once: 3 of 16 whole texts a model made up now read Human (0 of 26 before; 1 of 5 with the flow changed by hand, in a sloppy forum voice)
 
 Joel (21:59), on [N4 with mended joins](https://www.pangram.com/history/10b89bfd-83f6-4b6f-916d-8e048814e745): paragraphs 1, 2 and 4 say the same thing, "sees is equals is accountable" makes no sense, and **keeping facts must not mean keeping redundancy**. He is right on all of it. That text also ends on the opposite of its source ("just go meet" for "cancel a meeting"). We had drawn conclusions from a text nobody had read as a reader; a passage that Pangram calls Human isn't therefore a good passage.
 
@@ -386,7 +386,7 @@ The repetition was already in the model's draft, and our rule "every claim stays
 | B042 | 640 → 587 | 2 / 1 | [0%](https://www.pangram.com/history/fa34fb8f-472c-4773-aff4-a5e65ed0d28a) |
 | B045 | 787 → 678 | 4 / 0 | [0%](https://www.pangram.com/history/587ef11e-64d0-4f83-be97-f102f8e39222) |
 
-**What it says.** N1, N2 and N4 read 0% as whole texts in every earlier rewriting that kept the draft's repetitions; saying things once is the first change that makes whole texts with a model's content pass without a sloppy forum voice. It isn't the whole answer: 11 of 16 stay at 0%, most of them the longer drafts (B…, 540 to 795 words).
+**What it says.** As whole texts, N1 had read 0% in every version, N2 at best 88% (paragraphs shuffled), N4 0% except for the sloppy version of 21:46. Saying things once is the first change that makes several whole texts with a model's content pass without being hard to read. It isn't the whole answer: 11 of 16 stay at 0%, most of them the longer drafts (B…, 540 to 795 words).
 
 **Limits.** One reading a text. The earlier 0% were mostly single tries, these are the best of four by facts; Pangram had no say in the choice. The texts are also a little shorter, but all have more than 420 words, and N4's verdict used to turn at about 300. By sentence count, models' drafts don't repeat themselves more than people's texts do (10% against 14% of the sentences, Sonnet's count, `again.py`): what differs is whole paragraphs circling one point.
 
