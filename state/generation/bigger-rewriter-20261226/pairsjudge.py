@@ -34,8 +34,17 @@ def put(n):
         if w.copy(O + n, '@@:/root/job/out/pairs/.' + n, 600): w.ssh('cd /root/job/out/pairs && mv .%s %s' % (n, n)); r.log('sent', n); return
         time.sleep(15)
 def save(n, L): open(O + n, 'w').write(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in L))
-C = []
-for m in (1, 3, 0, 2, 4): X = fetch('w%d.jsonl' % m); D = judge({x['id']: (x['human'], x['ai']) for x in X}, O + 'cw%d.json' % m); C += [dict(x, check=D[x['id']]) for x in X if x['id'] in D]
-save('c1.jsonl', C); put('c1.jsonl'); H = {x['id']: x['human'] for x in C}; F = []
-for m in (1, 3, 0, 2, 4): X = [x for x in fetch('f%d.jsonl' % m) if x['id'] in H]; D = judge({x['id']: (H[x['id']], x['ai']) for x in X}, O + 'cf%d.json' % m); F += [dict(x, check=D[x['id']]) for x in X if x['id'] in D]
+# file by file: what an open model wrote is checked and sent back at once, so the mending can start
+import threading
+F = []; H = {}; left = [('w', m) for m in (1, 3, 0, 2, 4)] + [('f', m) for m in (3, 1, 0, 2, 4)]
+def there(n):
+    try: return w.ssh('[ -s /root/job/out/pairs/%s ] && echo yes' % n).stdout.decode().strip() == 'yes'
+    except Exception: return False
+while left:
+    go = [x for x in sorted(left, key=lambda x: x[0]) if there('%s%d.jsonl' % x)]   # mended ones first
+    if not go: time.sleep(10); continue
+    s, m = go[0]; X = fetch('%s%d.jsonl' % (s, m))
+    if s == 'w': D = judge({x['id']: (x['human'], x['ai']) for x in X}, O + 'cw%d.json' % m); save('c1-%d.jsonl' % m, [dict(x, check=D[x['id']]) for x in X if x['id'] in D]); put('c1-%d.jsonl' % m)
+    else: H = {x['id']: x['human'] for x in JL(O + 'c1-%d.jsonl' % m)}; D = judge({x['id']: (H[x['id']], x['ai']) for x in X}, O + 'cf%d.json' % m); F += [dict(x, check=D[x['id']]) for x in X if x['id'] in D]
+    left.remove((s, m))
 save('c2.jsonl', F); put('c2.jsonl'); r.log('PAIRSJUDGE ENDED')
