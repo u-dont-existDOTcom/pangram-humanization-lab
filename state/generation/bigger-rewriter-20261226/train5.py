@@ -6,10 +6,10 @@ base = [x for x in JL('job/train2.jsonl') if kind.get(x['id'], 'old') in ('old',
 tot = lambda j: sum(len(v) for v in j.values()); out = {}; n = {}
 def take(f, name, mx):
     if not os.path.exists(D + 'j-%s.json' % f): return
-    J = json.load(open(D + 'j-%s.json' % f)); k = 0
+    J = json.load(open(D + 'j-%s.json' % f)); k = 0; S = json.load(open(D + 'sense-%s.json' % f)) if os.path.exists(D + 'sense-%s.json' % f) else None
     for x in JL(D + f + '.jsonl'):
         j = J.get(x['id'])
-        if j is None or x['id'] in out or j['missing'] or tot(j) > mx or not .6 < w(x['ai']) / w(x['human']) < 1.9: continue
+        if j is None or x['id'] in out or j['missing'] or tot(j) > mx or (S is not None and S.get(x['id']) != 'yes') or not .6 < w(x['ai']) / w(x['human']) < 1.9: continue
         out[x['id']] = dict(id=x['id'], ai=x['ai'], human=x['human'], way=name); k += 1
     n[name] = k
 take('all-flow', 'flow', int(sys.argv[1]) if len(sys.argv) > 1 else 3); take('all-gemma', 'plain', 2); take('all-long', 'plain long', 2)
