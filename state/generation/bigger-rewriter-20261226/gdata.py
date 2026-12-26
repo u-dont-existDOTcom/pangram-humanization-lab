@@ -11,6 +11,8 @@ for r in JL(H + 'run3/people.jsonl'): add(r['human'], 1, 'person, posts', r['id'
 n1 = len(R)
 for r in JL(H + 'run3/notes-pairs.jsonl'): add(r['ai'], 0, 'from notes', r['id'])
 for r in JL(H + 'run3/aiside.jsonl'): add(r['t'], 0, 'from nothing' if r['way'] == 'n' else 'asked to sound human', r['id'])
+if os.path.exists(H + 'run3/aiside-local.jsonl'):
+    for r in JL(H + 'run3/aiside-local.jsonl'): add(r['t'], 0, ('from nothing, ' if r['way'] == 'n' else 'asked to sound human, ') + r['writer'].split('/')[-1][:8], r['id'])
 for r in JL(H + 'run2/job/nothing.jsonl'): add(r['ai'], 0, 'from nothing', r['id'])
 for r in g.sample(list(JL(H + 'run2/job/old.jsonl')), 2000): add(r['ai'], 0, 'reworded', r['id'])
 for r in g.sample(list(JL(H + 'run2/job/train2.jsonl')), 2500): add(r['ai'], 0, 'reworded', r['id'])

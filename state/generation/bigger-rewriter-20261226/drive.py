@@ -1,19 +1,19 @@
 # rents one big GPU, starts job.sh, brings texts and the trained adapters home, and keeps the machine for the next step until RESULT/STOP or MAX_HOURS.   VAST_KEY_FILE=... python3 drive.py JOBDIR RESULTDIR
 import os, sys, time, json, subprocess as sp
 os.environ.setdefault('MAX_USD', '60'); os.environ.setdefault('MAX_HOURS', '14'); sys.path.insert(0, '/home/joel/claude-work/hip-test/pairs/gpu'); import rent as r
-log = r.log; job, res = map(os.path.abspath, sys.argv[1:3]); os.makedirs(res + '/out/texts', exist_ok=True)
+log = r.log; job, res = map(os.path.abspath, sys.argv[1:3]); [os.makedirs(res + '/out/' + x, exist_ok=True) for x in ('texts', 'many')]
 if not os.path.exists(res + '/key'): sp.run(['ssh-keygen', '-q', '-t', 'ed25519', '-N', '', '-C', 'pairs-run', '-f', res + '/key'], check=True)
 pub = open(res + '/key.pub').read().strip(); iid = None; t0 = time.time(); rate = 0
 boot = 'touch ~/.no_auto_tmux; (sleep %d; curl -s -X DELETE https://console.vast.ai/api/v0/instances/$CONTAINER_ID/ -H "Authorization: Bearer $CONTAINER_API_KEY" -H "Content-Type: application/json" -d "{}") >/dev/null 2>&1 &' % int(r.MAXH * 3600)
-q = {"verified": {"eq": True}, "external": {"eq": False}, "rentable": {"eq": True}, "rented": {"eq": False}, "num_gpus": {"eq": 1}, "gpu_name": {"in": ["H100 SXM", "H100 PCIE", "H100 NVL", "H200", "H200 NVL", "RTX PRO 6000 WS", "RTX PRO 6000 S", "B200"]}, "reliability2": {"gte": .98}, "inet_down": {"gte": 1000}, "inet_up": {"gte": 100}, "cuda_max_good": {"gte": 12.8}, "direct_port_count": {"gte": 1}, "dph_total": {"lte": 5}, "order": [["dph_total", "asc"]], "type": "on-demand", "limit": 60, "allocated_storage": 180}
+q = {"verified": {"eq": True}, "external": {"eq": False}, "rentable": {"eq": True}, "rented": {"eq": False}, "num_gpus": {"eq": 1}, "gpu_name": {"in": ["H100 SXM", "H100 PCIE", "H100 NVL", "H200", "H200 NVL", "RTX PRO 6000 WS", "RTX PRO 6000 S", "B200"]}, "reliability2": {"gte": .98}, "inet_down": {"gte": 1000}, "inet_up": {"gte": 100}, "cuda_max_good": {"gte": 12.8}, "direct_port_count": {"gte": 1}, "dph_total": {"lte": 5}, "order": [["dph_total", "asc"]], "type": "on-demand", "limit": 60, "allocated_storage": int(os.environ.get('DISK', '180'))}
 O = [o for o in r.api('POST', 'bundles/', q)['offers'] if (o.get('inet_down_cost') or 0) < .02 and not str(o.get('geolocation')).endswith('CN') and (o.get('duration') or 0) > 2 * 86400]; O.sort(key=lambda o: o['dph_total'] / max(1, o.get('dlperf') or 1))
 if '--offers' in sys.argv:
     for o in O[:10]: print(o['id'], o['gpu_name'], round(o['dph_total'], 2), o['gpu_ram'], 'speed', round(o.get('dlperf') or 0), round(o['inet_down']), o.get('geolocation'), round(o['reliability2'], 3))
     raise SystemExit
-def home(w): return w.copy('@@:/root/job/out/texts/', res + '/out/texts/', 600) and w.copy('@@:/root/job/job.log', res + '/', 120)
+def home(w): w.copy('@@:/root/job/out/many/', res + '/out/many/', 600); return w.copy('@@:/root/job/out/texts/', res + '/out/texts/', 600) and w.copy('@@:/root/job/job.log', res + '/', 120)
 try:
     for o in O[:8]:
-        try: a = r.api('PUT', 'asks/%d/' % o['id'], dict(client_id='me', image=r.IMAGE, env={}, disk=180, label='pairs-run', onstart=boot, runtype='ssh_direc ssh_proxy'))
+        try: a = r.api('PUT', 'asks/%d/' % o['id'], dict(client_id='me', image=r.IMAGE, env={}, disk=int(os.environ.get('DISK', '180')), label='pairs-run', onstart=boot, runtype='ssh_direc ssh_proxy'))
         except RuntimeError as e: log('offer gone', str(e)[:160]); continue
         iid = a['new_contract']; t0 = time.time(); rate = o['dph_total']; log('rented', o['gpu_name'], '$%.2f/h' % rate, o.get('geolocation'), iid); r.api('POST', 'instances/%d/ssh/' % iid, dict(ssh_key=pub)); w = r.Way(iid, res); ok = False
         for _ in range(40):
