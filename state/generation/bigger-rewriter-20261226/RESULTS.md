@@ -152,3 +152,33 @@ Being tried: Mistral Small 24B, Qwen3-32B, gpt-oss-120b. The rounds start only w
 
 - The 4B from the bare model on the old pairs and 4,084 of the new ones (ChatGPT's own prose on the AI side, at most two claims different), 12,087 in all: do they make a better start than number 20?
 - The general detectors, as soon as the fifth model has written.
+
+## Joel's questions, 18:34 UTC: cost, facts, long texts, and why not Claude or Gemini
+
+**Claude Haiku 5.5 is the checker from now on.** Same words, same 183 passages, Claude Sonnet 5.6 as the reference:
+
+| Checker | Agreement with Sonnet | Same one of two versions |
+|---|---|---|
+| Claude Haiku 5.5 | 0.78 | 87% |
+| Gemini 3.8 Flash | 0.75 | 87% |
+| GPT-6 Luna (used until now) | 0.58 | 78% |
+| gpt-oss-20b, medium thinking | 0.56 | 76% |
+| Gemini 3.5 and 3.1 Flash-Lite | 0.40, 0.38 | 72%, 70% |
+
+Haiku costs a sixth of Gemini 3.8 Flash here ($0.15 against $0.92 for the 183). The open models on a rented machine were a detour of about $2.
+
+**The facts, everything counted by Haiku** (passages: 61, one try; whole texts: 16, three tries, 650 words on average):
+
+| | Claims different, passage | Claims different, whole text | Broken places, passage | Broken places, whole text |
+|---|---|---|---|---|
+| Number 20 (4B, no rounds) | 3.7 | 8.4 | 1.8 | 4.0 |
+| 14B, no rounds | 3.2 | 7.0 | **0.5** | **1.7** |
+| Number 47 (4B, after the rounds) | **1.3** | **3.2** | 1.4 | 3.9 |
+
+- The bigger model keeps a little more and writes clearly better English: less than half the broken places. That was not looked at when it was put aside for its passes alone.
+- Long texts on Pangram: the 14B 0 of 8, all 100% AI ([N1](https://www.pangram.com/history/3cd890d9-8702-4cda-ad76-a9baec1e30b4), [N2](https://www.pangram.com/history/1d9f16a5-3c8e-4cc2-9424-3b862b001594), [N3](https://www.pangram.com/history/a7a17f8b-f10b-47f3-be65-547d39973bc3), [N4](https://www.pangram.com/history/eb5244bb-ed85-41db-b030-d900d5b87147), [B003](https://www.pangram.com/history/2b074f38-1ef1-464c-a20e-b9993a554e7f), [B014](https://www.pangram.com/history/cc2f004a-bb47-45d4-b6c3-8dae18011d21), [B031](https://www.pangram.com/history/484eeea1-6485-4569-ab8d-f1ad1320c428), [B042](https://www.pangram.com/history/b5093372-c3dc-4e53-9b45-dad63094290b)). No better at length.
+- The rounds' gain in facts holds with three checkers that had no part in choosing the pairs: Sonnet 5.5 to 2.7 a passage, Gemini 3.8 Flash 4.0 to 1.9, Haiku 3.2 to 1.4 (over all it judged).
+
+**Why facts change.** The training pairs themselves differ by 1.1 claims (blogs), 2.0 (posts) and 1.1 (from notes) a text, 0.2 to 0.5 per 100 words. Before the rounds the 4B makes 1.3 per 100 words in whole texts, three to six times what it was shown. So the pairs are a small part. Nothing in the first training punishes a changed fact; it only teaches the manner. The rounds do punish it and bring it to 0.5 per 100 words, the level of the pairs. People's own texts have 1.7 to 2.3 broken places each by the same count, so the slips are learned from them.
+
+**Machines.** Two RTX PRO 6000 cost $3.01 an hour, 4.9 times one RTX 5090, for about 2.8 times its speed (Vast's own speed figure: 283 against 200 each). They were needed for the 14B and for the open models of up to 24B, which don't fit on 32 GB, and one of them was kept more than an hour too long. It went back at 18:41. A 5090 at $0.59 took over the 4B on the new pairs at 18:48; the second PRO 6000 goes back when the detectors are done, about 19:30. The rounds run on the 5090. From now on: the cheapest machine the job fits on.
