@@ -118,3 +118,11 @@ Until now the AI side was a person's text reworded, sentence by sentence. `notes
 ## Stopped at 14:05 UTC: both accounts are out of credit
 
 Vast stopped both machines at about 14:05 (credit 0, its automatic top-up isn't switched on), with the 14B at step 546 of 1,334 and the general detector just begun. OpenAI answers "You have no credits remaining" since about 14:03: 6,191 of 13,159 new pairs and 1,842 of about 10,900 varied AI texts are there. Nothing written is lost; the 14B starts its training again from zero (about 75 minutes) and saves its state every 200 steps from now on. `resume.py` runs on Joel's laptop, looks every two minutes and starts everything again once there is credit.
+
+## Going on since 15:50 UTC
+
+Vast has credit and tops itself up now. The two stopped machines had been let to others in the meantime, so both were given back (everything that counts from them is on Joel's laptop; the 14B's unfinished training is lost) and two new RTX PRO 6000 were rented. OpenAI still has no credit, so its part is done by open models on the rented machine:
+
+- **AI texts for the detector:** five makers' models (Qwen3-14B, gpt-oss-20b, phi-4, Mistral Small 24B, Gemma 3 12B) write 12,500 texts from nothing and say 12,000 again in the sixteen ways people ask for (`job/genlocal.py`). Better than before in one way: the texts customers bring come from many makers' models, and until now our AI side was ChatGPT's only.
+- **The claim check inside the rounds:** gpt-oss-20b with the same words (`job/claims.py`). It has to be compared with GPT-6 Luna's counts on the 122 passages before anything is chosen by it.
+- **The rounds** run on the machine from beginning to end (`job/rounds3.sh`), led by detectors that never see the rewriter they lead.
