@@ -9,7 +9,7 @@ say "rounds from $m, led by $L"; evalit $m $T$(($3-1))
 for k in $(seq $3 $4); do
   [ -e STOP ] && break; python rsteps.py sources $k
   try "$V gen.py $m rsrc-$k.json /tmp/rc$k.json 8 $((k*100+7)) > gen.log 2>&1"; python rsteps.py pairs $k
-  for d in $L; do try "DET_MODEL=$(dm $d) python det.py score out/$d /tmp/rp$k-t.json /tmp/rz$k-$d.json > det.log 2>&1 || { python -c \"import json; P=json.load(open('/tmp/rp$k.json')); json.dump({q:v[1] for q,v in P.items()}, open('/tmp/rp$k-t.json','w'))\"; DET_MODEL=$(dm $d) python det.py score out/$d /tmp/rp$k-t.json /tmp/rz$k-$d.json > det.log 2>&1; }"; done
+  for d in $L; do try "DET_MODEL=$(dm $d) python det.py score out/$d /tmp/rt$k.json /tmp/rz$k-$d.json > det.log 2>&1"; done
   try "$V claims.py /tmp/rp$k.json /tmp/re$k.json $J > cl.log 2>&1"; grep CHECKED cl.log; python rsteps.py choose $k
   try "python dpo2.py $m rsel-$k.jsonl /root/$T$k out/$T$k > dpo.log 2>&1"; grep 'ROUND TRAINED' dpo.log; python half.py out/$T$k; touch out/$T$k/done; say "$T$k trained"
   [ $k -gt $3 ] && rm -rf $m; m=/root/$T$k; evalit $m $T$k; say "$T$k READY"

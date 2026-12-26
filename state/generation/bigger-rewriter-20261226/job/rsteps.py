@@ -14,7 +14,11 @@ if a == 'sources':   # other texts every round: a third whole, two thirds passag
         P = passages(x['t']); S['r%s-%d' % (k, j)] = g.choice(P) if P and j % 3 else x['t']
     json.dump(S, open('rsrc-%s.json' % k, 'w'), ensure_ascii=False); print('sources', len(S), sum(map(w, S.values())) / len(S), flush=True)
 elif a == 'pairs':
-    S = J('rsrc-%s.json' % k); C = J('/tmp/rc%s.json' % k); json.dump({'%s#%d' % (q, i): [S[q], c['t']] for q, L in C.items() for i, c in enumerate(L) if c['ended'] and .8 <= w(c['t']) / w(S[q]) <= 1.25}, open('/tmp/rp%s.json' % k, 'w'), ensure_ascii=False)
+    S = J('rsrc-%s.json' % k); C = J('/tmp/rc%s.json' % k); P = {'%s#%d' % (q, i): [S[q], c['t']] for q, L in C.items() for i, c in enumerate(L) if c['ended'] and .8 <= w(c['t']) / w(S[q]) <= 1.25}; json.dump(P, open('/tmp/rp%s.json' % k, 'w'), ensure_ascii=False); json.dump({q: v[1] for q, v in P.items()}, open('/tmp/rt%s.json' % k, 'w'), ensure_ascii=False)
+elif a == 'pool':   # the sources of all rounds: texts from nothing by five open models and by ChatGPT, 180 to 850 words
+    T = []
+    for f in sys.argv[3:]: T += [dict(id=x['id'], t=x.get('t') or x.get('ai')) for x in JL(f)]
+    T = [x for x in T if 180 <= w(x['t']) <= 850]; open('rsources.jsonl', 'w').write(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in T)); print('texts for the rounds', len(T))
 elif a == 'choose':   # better = more like a person for detectors that never saw this rewriter, AND fewer claims different AND no more broken places
     S = J('rsrc-%s.json' % k); C = J('/tmp/rc%s.json' % k); E = J('/tmp/re%s.json' % k); Z = [J('/tmp/rz%s-%s.json' % (k, d)) for d in D]; out = []; st = []; al = []
     s = {q: score(q, Z) for q in E}; m = sum(s.values()) / len(s); sd = (sum((v - m) ** 2 for v in s.values()) / len(s)) ** .5
