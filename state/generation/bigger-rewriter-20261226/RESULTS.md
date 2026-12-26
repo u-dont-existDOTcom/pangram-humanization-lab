@@ -328,3 +328,14 @@ Two people's articles, untouched, as a control: [100%](https://www.pangram.com/h
 **What stays open.** (1) The persons' texts are from before November 2022 and public; Pangram may have learned from the same pages. The test for that: content written this year and never published. (2) Quality: of the 16 texts by number 47 none is usable as it is (3 broken places a text), the facts are nearly right (1.1 and 2.1 claims differ a text). The 14B wrote far better sentences. (3) For drafts whose content a model made up, no way is found yet that keeps every claim; the two commercial tools pass those, and change 23 claims a text.
 
 **What follows.** The words are good enough for Pangram as soon as the content is a person's; there the work is now facts and well-made sentences, so the 14B, on article pairs only. Tests from now on use both kinds of drafts, counted apart.
+
+## 21:28 UTC: Joel's two other explanations, tested
+
+Joel (21:25): a few weak parts can flip a text from 100% to 0%, and human paragraphs strung together can flip it too when they don't connect well. Both can happen; for our texts we checked whether they are the reason (`joins.py`, 36 credits):
+
+| Test | Result |
+|---|---|
+| N4 (four passages, each 100% Human alone, joined 0%) with its joins mended: the repeated "First off" and "Secondly" at the seams taken out | [0%](https://www.pangram.com/history/10b89bfd-83f6-4b6f-916d-8e048814e745); its first two passages alone, mended: [0%](https://www.pangram.com/history/3f7f4b6e-5608-46dc-8bad-e3e5b2e07ede) |
+| Four texts with a person's content that read 100% Human, their 7 to 11 paragraphs shuffled so that no two neighbours stay together | [100%](https://www.pangram.com/history/7f733aa9-3e16-4b02-9f39-e6f26690f571), [100%](https://www.pangram.com/history/daf60dbe-fab8-4ea1-98ff-212d3ef3f952), [100%](https://www.pangram.com/history/6d823411-ce53-4cbc-878d-0bf7845a6fca), [100%](https://www.pangram.com/history/1f9b8c8b-8811-4419-b200-9bd5b76c0c7d) |
+
+Together with the three texts joined from passages about four different subjects (100% each) and the whole rewrites made in one go, with their own transitions (0% each): bad connections don't flip a text whose content is a person's, and good ones don't save a text whose content a model made up. Weak parts don't explain N4 either, since none of its four passages is weak alone. Mended joins were tested on one text only.
