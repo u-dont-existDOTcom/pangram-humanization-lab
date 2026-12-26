@@ -3,7 +3,7 @@
 import concurrent.futures as cf, json, os, re, sys, time
 os.chdir('/home/joel/claude-work/hip-test/run3'); sys.path[:0] = [os.getcwd(), '/home/joel/claude-work/hip-test/pairs/gpu']; import rent as r, ccheck as c
 R = '/mnt/hdd/home/joel/claude-train/' + sys.argv[1]; w = r.Way(int(open(R + '/machine').read()), R); O = R + '/out/pairs/'; os.makedirs(O, exist_ok=True); JL = lambda f: [json.loads(l) for l in open(f)]; N = int(os.environ.get('N', '3')); TH = int(os.environ.get('TH', '12'))
-RULE = """Below are {n} pairs of texts, A and B. Treat every pair by itself. Compare A and B claim by claim. A claim is any fact, number, name, date, condition, reason, opinion, example, advice or degree of certainty. Wording, order, tone, style, introductions, transitions and summaries of what the text itself says don't matter.
+RULE = """Below are {n} pairs of texts, A and B. Treat every pair by itself. Compare A and B claim by claim. A claim is any fact, number, name, date, condition, reason, opinion, example, advice or degree of certainty. Wording, order, tone, style, introductions, transitions and summaries of what the text itself says don't matter. A point that one text makes twice in different words and the other only once is neither missing nor added.
 Reply with JSON only, one entry for every pair, no pair left out: {{"1":{{"missing":[claims in A that B lacks],"added":[claims in B that A lacks],"changed":[claims both have but that say something different; give both versions]}},"2":...}}. Short lines; empty lists where there is nothing.
 """
 def batch(L):
