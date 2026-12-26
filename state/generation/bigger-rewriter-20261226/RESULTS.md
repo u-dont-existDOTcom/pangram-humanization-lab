@@ -208,9 +208,9 @@ Haiku costs a sixth of Gemini 3.8 Flash here ($0.15 against $0.92 for the 183). 
 | Usable with small corrections | 8 | 4 | **30** |
 | Passes **and** usable | 1 | 2 | **4** |
 
-Casual marks ("First off", "folks", exclamation marks, quotes around words) went from 0.1 to about 2 per 100 words in the rounds. So section 1's gain in passes is real, but the texts got worse to use, and the judge of the rounds never looked at that. One judge, not yet compared with a person's view; Haiku may be strict.
+Casual marks ("First off", "folks", exclamation marks, quotes around words) went from about 0.2 to about 2 per 100 words in the rounds. So section 1's gain in passes is real, but the texts got worse to use, and the judge of the rounds never looked at that. One judge, not yet compared with a person's view; Haiku may be strict.
 
-**It comes from the pairs.** The person's side of our own training pairs, read the same way against its AI side: usable 23 of 50 (blogs), 25 of 49 (web opinion and advice), 19 of 50 (from notes), 7 of 50 (forum answers). Emulate 1 of 10 and WriteHuman 2 of 10 whole texts (all shorter or longer than our passages, so not a like-for-like comparison).
+**It comes from the pairs.** The person's side of our own training pairs, read the same way against its AI side: usable 23 of 50 (blogs), 25 of 49 (web opinion and advice), 19 of 50 (from notes), 7 of 50 (forum answers). Emulate 1 of 10 and WriteHuman 2 of 10 whole texts (whole texts, not passages, so not a like-for-like comparison).
 
 **What follows:** pairs whose human side is well written and the same kind of text as the source; the 14B as the base, because it writes better at equal passes; and any later round also has to keep the kind of text.
 
