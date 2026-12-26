@@ -393,3 +393,26 @@ The repetition was already in the model's draft, and our rule "every claim stays
 **Not a product yet:** still 0 to 4 broken places a text.
 
 **What changes.** (1) Fact checks no longer count a dropped repetition as a missing claim (`ccheck.py`, `pairsjudge.py`). (2) The training pairs: the AI side now gets a model's flow *and* a model's repetitions (announcing openings, closing sentences that say the point again, the same point from another angle further down, summing-up endings; nothing new in them), the person's side says it once (`aiflow.py`). So the rewriter should learn to cut them itself.
+
+## 22:51 UTC: why did 11 of the 16 stay at 0%? What we see, and one cause tested
+
+Joel asked for our assessment. All 16 rewrites were read side by side (by Claude, as a reader).
+
+**1. The invented example is one cause, but not the main one.** 11 of the 12 longer drafts (B…) carry a made-up case with a name (Oakhaven, BeanCraft, Miriam, Alder Falls, Horizon Solutions…); none of the four N drafts does. In B007 the verdict turns exactly there: 191 words Human with high confidence, then AI from "let's say you have a fictional … store called BeanCraft". So the example was deleted from six rewrites, no word changed or added (`noexample.py`, 33 credits):
+
+| Text | Words | Human share before | Without the example |
+|---|---|---|---|
+| B007 how a CDN works | 766 → 371 | 27% | [100%](https://www.pangram.com/history/a3387f3c-e0dd-424c-a43a-bded8f6b289b) |
+| B031 how wetlands slow a storm | 680 → 533 | 72% | [83%](https://www.pangram.com/history/936a2e9c-0df0-44ae-9474-c9908f0ab397) |
+| B003 four-day week | 619 → 485 | 0% | [0%](https://www.pangram.com/history/475b19a0-77ed-4c8c-9f6c-0032fae491c9) |
+| B018 services only online | 648 → 573 | 0% | [0%](https://www.pangram.com/history/7fcc7142-19be-4555-9d67-c3e23b3c1d0e) |
+| B019 library workshops | 723 → 566 | 0% | [0%](https://www.pangram.com/history/681592de-0a82-4626-a8db-6a78c5d1189b) |
+| B041 emergency fund | 504 → 470 | 0% | [0%](https://www.pangram.com/history/c75330e0-4539-439d-b2cb-8d3a18a215a4) |
+
+B007 also became much shorter, so its 100% is no proof by itself.
+
+**2. The kind of text.** Texts that explain how a thing works do well: headphones 100%, CDN 100% without its example, wetlands 72 to 83% (the explainer on confirmation bias, almost all invented examples, 0%). Texts that argue for something: 1 of 5 (meetings). Instructions and plans: 1 of 6 (saving electricity). The travel piece: 0 of 1.
+
+**3. Our reading of it (a guess, not tested):** in an explainer the facts themselves give the order, a person would write much the same. In an essay or a guide the model chose what to say, and it chose the complete, even set: a scene to open with, three or four reasons of equal weight, an invented case, the objection "it costs money" with its answer, a closing appeal. B003, B018, B019 and B020 all have exactly that skeleton. Our rewriter changes sentences and leaves the skeleton. Saying things once doesn't touch it either.
+
+Sixteen texts are few, and the groups were formed after seeing the results.
