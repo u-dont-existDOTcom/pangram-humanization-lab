@@ -1,4 +1,4 @@
-# rounds against detectors that are never trained on this rewriter: eight tries a source, the detectors, Claude Haiku's claim check (the laptop answers what lies in ask/ into answer/, rjudge.py), the choice, a small DPO step, the 61 passages.
+# rounds against detectors that are never trained on this rewriter: eight tries a source, the detectors, Claude Haiku's claim check (the laptop answers what lies in ask/ into answer/, rjudge.py, through his Claude plan and no API), the choice, a small DPO step, the 61 passages.
 #   LEADERS="g1 g2" NSRC=600 bash rounds3.sh STARTMODELDIR TAG FIRST LAST
 cd /root/job; export HF_HUB_DISABLE_TELEMETRY=1 HF_HOME=/root/hf TOKENIZERS_PARALLELISM=false PYTORCH_ALLOC_CONF=expandable_segments:True VLLM_NO_USAGE_STATS=1; V=/root/v/bin/python; export LEADERS="${LEADERS:-g1 g2}" NSRC="${NSRC:-600}"; m=$1; T=$2; mkdir -p ask answer
 try(){ until bash -c "$*"; do echo "== $(date -u +%T) WAITS, failed: $*"; n=0; while [ ! -e FIXED ]; do sleep 5; n=$((n+1)); [ -e STOP -o $n -gt 1440 ] && { echo "JOB FAILED at $*"; exit 1; }; done; rm -f FIXED; done; }
