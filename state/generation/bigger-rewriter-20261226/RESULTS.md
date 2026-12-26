@@ -339,3 +339,22 @@ Joel (21:25): a few weak parts can flip a text from 100% to 0%, and human paragr
 | Four texts with a person's content that read 100% Human, their 7 to 11 paragraphs shuffled so that no two neighbours stay together | [100%](https://www.pangram.com/history/7f733aa9-3e16-4b02-9f39-e6f26690f571), [100%](https://www.pangram.com/history/daf60dbe-fab8-4ea1-98ff-212d3ef3f952), [100%](https://www.pangram.com/history/6d823411-ce53-4cbc-878d-0bf7845a6fca), [100%](https://www.pangram.com/history/1f9b8c8b-8811-4419-b200-9bd5b76c0c7d) |
 
 Together with the three texts joined from passages about four different subjects (100% each) and the whole rewrites made in one go, with their own transitions (0% each): bad connections don't flip a text whose content is a person's, and good ones don't save a text whose content a model made up. Weak parts don't explain N4 either, since none of its four passages is weak alone. Mended joins were tested on one text only.
+
+## 21:46 UTC: Joel's point about the flow holds; "whose ideas" was too strong
+
+Joel (21:33): the AI shape can come out of the flow over several paragraphs though no single paragraph shows it.
+
+**A mistake of ours first.** At 21:25 we wrote that the texts with a person's content passed although ChatGPT had made "its own plan". It hadn't: read side by side, all eight ChatGPT drafts bring the points in the person's order (0 to 2% of all pairs of points turned round). So those texts had a person's ideas *and* a person's flow, and couldn't tell the two apart. Two new tests can (`flow.py`, `flow3.py`; the new versions by Claude Sonnet through the command line, for this test only, never for training; then number 47; one try, 84 credits):
+
+| Ideas | Flow | Human share of the whole text |
+|---|---|---|
+| a person's | **a model's own outline** (points shuffled, sorted by theme, thesis first, conclusion last; 15 to 70% of the pairs turned round) | [100%](https://www.pangram.com/history/c4dfb1a7-e6f5-45e3-b016-7d5be027ed78), [100%](https://www.pangram.com/history/966e66bc-690a-4503-b55e-a875d4fc92b4), [100%](https://www.pangram.com/history/70110370-5e94-4bda-a28e-63c3aee4f7df), [100%](https://www.pangram.com/history/cf8e6d26-a780-4088-afbf-d0fa353f419d), [100%](https://www.pangram.com/history/2f933bf0-445e-4c50-b6c5-a55d579fa553), [100%](https://www.pangram.com/history/12d45b8e-a7c6-41aa-84c0-973d1d855898), [100%](https://www.pangram.com/history/091e1da5-5fdb-4bff-a5c8-73b1842cf843), [100%](https://www.pangram.com/history/5a082e15-ace4-4d1d-85e7-0b59aa4ab2ae) |
+| a model's | **changed to move like a person's piece** (thoughts running over paragraph ends, points of unequal weight, no rounding off, no summing-up; no claim added) | N4 [100%](https://www.pangram.com/history/eb9277b2-4def-49d6-826d-9f1830af44ab), N2 [60%](https://www.pangram.com/history/06bd8cfb-2b13-4c16-88e8-ae36b2af1370), N1 [0%](https://www.pangram.com/history/ad912653-9f77-455d-82eb-8b98dbf91b34), B003 [0%](https://www.pangram.com/history/3bbf837a-d2e6-4cde-ab07-ec2134822949), B041 [0%](https://www.pangram.com/history/67639c14-4550-4d6f-82f6-47bf2d406ea0) |
+
+**What it says.** Both matter. A person's ideas pass even in a model's outline. For a model's ideas the flow is a real lever: N4 and N2 read 0% before, and N4 is the first whole text with a model's content that reads fully Human. That fits the earlier signs: N4's four passages pass alone and fail together, and the same words in another order gained up to 88%. Three of five stay at 0%, so either the flow wasn't changed enough or the ideas alone suffice there.
+
+**Not a product yet:** N4's text is one try, in a sloppy forum voice with typos (8 broken places, 4 claims different), nobody would use it. Part of its pass may come from that voice.
+
+**From elsewhere:** the IdeaLens paper (https://arxiv.org/pdf/2610.06778) reports that Pangram 4 flags only 8% of stories people wrote from AI-made plans, so AI ideas don't have to sink a text when a person writes it out. That is Pangram 4, not 4.2, and stories, not essays.
+
+**What follows for the data:** pairs in which the AI side has a model's flow and the person's side a person's flow, same claims. Our pairs hardly have that: their AI sides keep the person's order.
