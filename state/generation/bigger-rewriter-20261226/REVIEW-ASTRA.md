@@ -23,7 +23,18 @@ Reviewer: GPT-6.3 Astra, effort Pro, in [this ChatGPT chat](https://chatgpt.com/
 
 Its costs use $2.69 an hour; ours is $1.54. It reads the gain from 14 to 19 passes as unproven, and so do we (one-sided p 0.19).
 
-## Order from here
+## Its second answer (20:49 UTC) and what came of it
+
+It withdrew its explanation, asked where the verdict turns with length, and suspected mostly recurring habits of wording, then how one paragraph follows from the other, and least of all the outline. The tests it asked for and three of our own say something else: **what decides at length is whose content it is.** Our rewriter's whole texts read Human whenever the content is a person's, even with ChatGPT's plan and words in between, and AI when a model made the content up. See RESULTS.md, 21:25 UTC. Its advice to hold back the training until this was clear was good; now it is clear enough.
+
+## Order from here (21:30 UTC)
+
+1. The 14B on article pairs only: old blogs, web opinion and advice, and the good articles with Gemma's versions checked by Claude (nothing missing, at most two other differences), with articles of 900 to 2,000 words among them.
+2. Two tests, counted apart: drafts with a person's content and drafts a model made up. For each: reads Human as a whole, no changed fact, usable.
+3. The control that is still missing: content written this year and never published.
+4. Drafts a model made up: is there any way that keeps every claim? Until then we can't promise it for those.
+
+## The order before that
 
 1. What do whole texts that pass have that ours lack? (second answer of the reviewer, small tests, at most about 300 credits)
 2. AI versions of the 2,759 good articles, checked by Claude for facts, above all for what is missing; longer articles (1,000 to 2,000 words) gathered as well.
