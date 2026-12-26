@@ -231,3 +231,11 @@ A round of about 3,000 checks would take about 32 minutes that way. The command 
 **Then:** the 14B on the older blog pairs, the web pairs and these, without the forum answers. The measure: of the 61 passages, how many pass Pangram **and** are usable (14B now: 4; small model after the rounds: 2). Machine B stays for that instead of being given back at 20:02.
 
 **What a training costs.** The 14B's took 73 minutes on a $1.47 machine, $1.80. Vast's own count of everything spent since 25 December: $21.64.
+
+## 19:32 UTC: Joel's two questions, one loss found
+
+**Are trained models saved?** Every one is copied to Joel's laptop as soon as it is trained. Checked now: the 4B rewriter with all its rounds (c0, m41 to m47) and the detectors are whole. **The 14B is not: 469 of 2,055 MB came home before its machine was given back at 18:41.** The copy step took a broken-off transfer for a finished one. Its texts, Pangram readings and scores are all here, so no result is lost, but nobody can go on from that model. It would have been trained again from the start on the new pairs anyway ($1.80 for the lost one).
+
+Mended: `safehome.py` compares each file with the machine's own by checksum, makes a second copy on the laptop's other disk, and only then lets a machine go. The rounds' models have that second copy too.
+
+**Who keeps the facts right in the new pairs?** The person's text stays as it was published; the AI version beside it is what may be wrong. Until 19:28 an open model checked it (76% agreement with the reference, against 83% for Claude through the command line). Now Claude Haiku checks every pair through Joel's plan (`pairsjudge.py`), an open model mends the AI version from the list of differences, Claude checks again, and pairs that still differ are left out. Claude writes no training text itself.
