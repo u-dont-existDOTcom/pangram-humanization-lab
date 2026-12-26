@@ -223,3 +223,11 @@ Casual marks ("First off", "folks", exclamation marks, quotes around words) went
 | command line, eight pairs a call, 8 at once | 0.73 | 83% | 118 s |
 
 A round of about 3,000 checks would take about 32 minutes that way. The command line reports what its use would have cost at API prices: $0.13 for the 183.
+
+## 19:20 UTC: new pairs from well-written articles, for the bigger model
+
+**The pairs.** 2,759 openly licensed published texts from before November 2022 (969 essays and opinions, 456 workplace, 350 news, 301 science and health, 250 personal, 151 reviews, 128 how-to, 154 others), 489 words on average: prose rated 9 or 10 of 10 at noon, whole, few marks of slips or forum talk by rule (`wellwritten.py`), at most 60 from one site. Rules alone hardly tell usable from not (0.58), so the noon rating does most of the choosing. The AI side is made on the rented machine by five open models from bare notes, with a claim check and one repair (`notesl.py`, `pairs.sh`), no API. Running on machine B beside the second detector since 19:15.
+
+**Then:** the 14B on the older blog pairs, the web pairs and these, without the forum answers. The measure: of the 61 passages, how many pass Pangram **and** are usable (14B now: 4; small model after the rounds: 2). Machine B stays for that instead of being given back at 20:02.
+
+**What a training costs.** The 14B's took 73 minutes on a $1.47 machine, $1.80. Vast's own count of everything spent since 25 December: $21.64.
