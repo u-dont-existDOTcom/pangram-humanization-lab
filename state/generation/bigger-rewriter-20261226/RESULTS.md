@@ -358,3 +358,38 @@ Joel (21:33): the AI shape can come out of the flow over several paragraphs thou
 **From elsewhere:** the IdeaLens paper (https://arxiv.org/pdf/2610.06778) reports that Pangram 4 flags only 8% of stories people wrote from AI-made plans, so AI ideas don't have to sink a text when a person writes it out. That is Pangram 4, not 4.2, and stories, not essays.
 
 **What follows for the data:** pairs in which the AI side has a model's flow and the person's side a person's flow, same claims. Our pairs hardly have that: their AI sides keep the person's order.
+
+## 22:42 UTC: every point said once: 3 of 16 whole texts a model made up now read Human (0 of 26 before; 1 of 5 with the flow changed by hand, in a sloppy forum voice)
+
+Joel (21:59), on [N4 with mended joins](https://www.pangram.com/history/10b89bfd-83f6-4b6f-916d-8e048814e745): paragraphs 1, 2 and 4 say the same thing, "sees is equals is accountable" makes no sense, and **keeping facts must not mean keeping redundancy**. He is right on all of it. That text also ends on the opposite of its source ("just go meet" for "cancel a meeting"). We had drawn conclusions from a text nobody had read as a reader; a passage that Pangram calls Human isn't therefore a good passage.
+
+The repetition was already in the model's draft, and our rule "every claim stays" made the rewriter carry it along.
+
+**Test** (`once2.py`, `pickonce.py`): Claude Sonnet (command line, test inputs only, never training) wrote each of the 16 drafts a model had made up with every point made once: paragraphs that serve one point merged, announcing, summing-up and restating sentences gone, every number, example, condition and reason kept. That took out 4 to 29% of the words. Then number 47, four tries a text; Claude Haiku picked the try with the fewest claims different and places broken, against the shortened draft (never Pangram). One reading each, 110 credits.
+
+| Draft | Words, before and after | Claims different / broken places | Human share of the whole text |
+|---|---|---|---|
+| N1 | 527 → 372 | 0 / 3 | [100%](https://www.pangram.com/history/0e601249-ac72-40a8-a173-aba9b54e6c69) |
+| N2 | 525 → 452 | 1 / 1 | [100%](https://www.pangram.com/history/5598bf16-1138-4f0e-af1f-cea938ac4d37) |
+| N4 | 531 → 473 | 0 / 2 | [100%](https://www.pangram.com/history/c4d5ae14-d593-4c0a-8a05-1cdc053dfb16) |
+| B031 | 725 → 607 | 1 / 1 | [72%](https://www.pangram.com/history/20c37ea7-24df-4dae-94dc-746f99466db8) |
+| B007 | 792 → 670 | 1 / 1 | [27%](https://www.pangram.com/history/c8a3789c-cc14-4a65-a320-7452d6b09612) |
+| N3 | 508 → 451 | 0 / 2 | [0%](https://www.pangram.com/history/af413251-a610-4f45-b2ff-22e61c86e981) |
+| B003 | 661 → 541 | 2 / 2 | [0%](https://www.pangram.com/history/56b6d877-174f-4e52-9ee0-0dcd47792e87) |
+| B014 | 678 → 602 | 1 / 4 | [0%](https://www.pangram.com/history/bdf4056d-1e4c-4769-a1cb-e7c5202d3f8a) |
+| B018 | 691 → 547 | 0 / 3 | [0%](https://www.pangram.com/history/c44f7f62-3da9-471e-b6e6-3d753a08b33e) |
+| B019 | 758 → 627 | 2 / 3 | [0%](https://www.pangram.com/history/f4ddba92-7fa6-40be-bf9c-fc88388a6fda) |
+| B020 | 679 → 597 | 4 / 4 | [0%](https://www.pangram.com/history/bc6f5b51-d267-4504-8f57-651428c88c3a) |
+| B027 | 795 → 659 | 1 / 1 | [0%](https://www.pangram.com/history/ba47806c-30d7-4f26-8584-c7315abdc25b) |
+| B036 | 698 → 670 | 2 / 4 | [0%](https://www.pangram.com/history/96c9b84a-46d6-4fc5-9e2e-0896a3d2d9c5) |
+| B041 | 540 → 475 | 1 / 3 | [0%](https://www.pangram.com/history/dbece7e9-a747-4269-be65-ef99f9350317) |
+| B042 | 640 → 587 | 2 / 1 | [0%](https://www.pangram.com/history/fa34fb8f-472c-4773-aff4-a5e65ed0d28a) |
+| B045 | 787 → 678 | 4 / 0 | [0%](https://www.pangram.com/history/587ef11e-64d0-4f83-be97-f102f8e39222) |
+
+**What it says.** As whole texts, N1 had read 0% in every version, N2 at best 88% (paragraphs shuffled), N4 0% except for the sloppy version of 21:46. Saying things once is the first change that makes several whole texts with a model's content pass without being hard to read. It isn't the whole answer: 11 of 16 stay at 0%, most of them the longer drafts (B…, 540 to 795 words).
+
+**Limits.** One reading a text. The earlier 0% were mostly single tries, these are the best of four by facts; Pangram had no say in the choice. The texts are also a little shorter, but all have more than 420 words, and N4's verdict used to turn at about 300. By sentence count, models' drafts don't repeat themselves more than people's texts do (10% against 14% of the sentences, Sonnet's count, `again.py`): what differs is whole paragraphs circling one point.
+
+**Not a product yet:** still 0 to 4 broken places a text.
+
+**What changes.** (1) Fact checks no longer count a dropped repetition as a missing claim (`ccheck.py`, `pairsjudge.py`). (2) The training pairs: the AI side now gets a model's flow *and* a model's repetitions (announcing openings, closing sentences that say the point again, the same point from another angle further down, summing-up endings; nothing new in them), the person's side says it once (`aiflow.py`). So the rewriter should learn to cut them itself.

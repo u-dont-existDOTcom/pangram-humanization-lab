@@ -27,7 +27,13 @@ Its costs use $2.69 an hour; ours is $1.54. It reads the gain from 14 to 19 pass
 
 It withdrew its explanation, asked where the verdict turns with length, and suspected mostly recurring habits of wording, then how one paragraph follows from the other, and least of all the outline. The tests it asked for and three of our own say something else: **what decides at length is whose content it is.** Our rewriter's whole texts read Human whenever the content is a person's, even with ChatGPT's plan and words in between, and AI when a model made the content up. See RESULTS.md, 21:25 UTC. Its advice to hold back the training until this was clear was good; now it is clear enough.
 
-## Order from here (21:30 UTC)
+## Its third answer (21:27 UTC)
+
+Before the flow tests of 21:46 it had only our 21:25 finding. It suspects that our training examples simply cover drafts with a person's content and not drafts a model made up. It suggests a second set of examples: 100 to 200 drafts made by a model and edited by people under strict rules about facts; a test on six texts of each kind; and, as a control, fresh ideas of a person that were never published.
+
+What we do instead, first: the 21:46 tests show that flow is a lever we can teach without hiring anybody. So the good articles get AI versions in a *model's* flow (`aiflow.py`), and the model learns the way back to the person's. Drafts edited by people stay the next thing to try if that doesn't move the drafts a model made up. The control stays open.
+
+## Order from here (21:30 UTC; step 1 now includes the versions in a model's flow)
 
 1. The 14B on article pairs only: old blogs, web opinion and advice, and the good articles with Gemma's versions checked by Claude (nothing missing, at most two other differences), with articles of 900 to 2,000 words among them.
 2. Two tests, counted apart: drafts with a person's content and drafts a model made up. For each: reads Human as a whole, no changed fact, usable.
