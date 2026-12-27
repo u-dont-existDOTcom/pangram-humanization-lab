@@ -516,7 +516,7 @@ Joel (01:55) wants to rewrite what still reads like Claude's draft. `joel-rewrit
 
 ## 27 Dec, 02:55 UTC: edit first, then our wording. The first whole AI-made texts that read Human, keep the facts and read well
 
-**The way:** the model's draft is edited by Claude Opus after Joel's examples (`editor.py`, `editor2.py`; point first, connected, said once, useless parts gone: 6 to 47% shorter), then one of our models words it. Eight tries a text; Claude Haiku picks the one with the fewest claims different plus places broken against the edited draft (for the 14B none that copies a fifth or more of the six-word runs); one Pangram reading each. Pangram has no say in the choice.
+**The way:** the model's draft is edited by Claude Opus after Joel's examples (`editor.py`, `editor2.py`; point first, connected, said once, useless parts gone: 14 to 49% shorter), then one of our models words it. Eight tries a text; Claude Haiku picks the one with the fewest claims different plus places broken against the edited draft (for the 14B none that copies a fifth or more of the six-word runs); one Pangram reading each. Pangram has no say in the choice.
 
 - **47:** the 4B after its rounds. **14B:** Qwen3-14B trained tonight on 7,304 pairs of whole articles, 634 of them with a model's flow and repetitions; no rounds. **47+Joel:** number 47 after a short round on 114 pairs from 77 of Joel's own texts.
 
