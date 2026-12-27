@@ -473,3 +473,31 @@ Beemo (people's edits MIT; texts not copied here, only their numbers). One readi
 **What it says.** A person can keep every claim of an AI draft and the text reads Human: four did. But most didn't manage, though they are people and rewrote a good part of the words. Leaving claims out or adding some made no clear difference in groups this small. That corrects the impression from Joel's text (01:15) that details have to go: in his text they weighed, but it isn't a rule.
 
 **As training pairs:** 664 of the 2,187 may be used by licence (Llama 2 and what is built on it forbids training other models with its output), have 60 words or more and are edited by more than about a sixth; on average the people lost 2.8 claims, added 2.8 and changed 1.4. 191 add nothing. Too few and too often read as AI to carry the training; at most a small extra.
+
+## 27 Dec, 01:42 UTC: Joel's cuts were an editor's cuts; his 251 earlier edits collected
+
+**Joel (01:30):** he cut details because they were useless or contradictory, as any good editor would, not to pass Pangram ("a percent OR $10 or $20" contradicts itself and doesn't fit the sentence after it). Details that matter can go back in and it will still pass if done right.
+
+**Tested, and he is right:** two details that help the reader, put where they belong and joined to their sentence (what sinking funds are for; why even a small fund changes something), back in his v3: [100%, all High](https://www.pangram.com/history/b8a79754-9be0-43e0-9dae-4bf08c6baf1c) (`checks25.json`). At 01:15 we had put five back in brackets or as loose sentences, among them the contradictory one, and got 51% and 0%. So the conclusion "every detail the model chose weighs a little" was drawn from badly placed details.
+
+**His earlier edits** (`joelpairs.py`, `joel-pairs.json`): 251 pairs from the review pages in joel-articles (AI text, his version, his comment), 150 with a Pangram link; median 93 words, 41 of 200 or more; romance 59, inner-signal 58, neuro-de-armoring 47, bad-trips 42, others 45. Earlier readings of 112 of them: `articles/bad-trips/humanize/h46-20261112/his-fixes/HOW-HE-FIXES.md` in joel-articles. His series of tries in his other Pangram accounts aren't in there.
+They can't be training texts as they are: most of the AI sides were written by Claude, whose output doesn't go into training. They serve as examples for the editing step and as a yardstick.
+
+**An editor after his examples** (`editor.py`): Claude Opus got his own words about his edits and eight of them, and edited ten texts that read 0%: once number 47's rewriting, once the draft itself. By eye the edits are good: 17 to 47% shorter, point first, connected, invented examples gone; Sonnet finds 0 to 3 useful points missing and 0 to 5 shifted in meaning a text. Pangram: 0 of 20.
+
+| Text | 47's rewriting, edited | Draft, edited |
+|---|---|---|
+| N3 | [0%](https://www.pangram.com/history/77e95f89-890d-4a24-a4d6-e51549141bce) | [0%](https://www.pangram.com/history/35d0ab30-4bc1-4640-9ccc-7e3037a31f02) |
+| B003 | [0%](https://www.pangram.com/history/d9cd6bc9-611b-4a36-8c28-b030cbdb0111) | [0%](https://www.pangram.com/history/7c29e8ae-2827-43df-9ac8-3cddbd2c68ea) |
+| B014 | [0%](https://www.pangram.com/history/c752296a-fe9d-4230-8c38-80c15189882b) | [0%](https://www.pangram.com/history/ba74b0ce-757a-495e-b378-669f2c669755) |
+| B018 | [0%](https://www.pangram.com/history/e3922775-7519-47b4-a84c-7c9b2fb2e57f) | [0%](https://www.pangram.com/history/41d8f620-36a1-4420-83e0-059d976c5aab) |
+| B019 | [0%](https://www.pangram.com/history/c471689b-9606-4b76-8e0a-ab2c1b461a80) | [0%](https://www.pangram.com/history/eaf80ab3-1517-4061-83c4-c6555eb6985a) |
+| B020 | [0%](https://www.pangram.com/history/e6398f39-b0a3-4ba2-9f3e-fd680300d716) | [0%](https://www.pangram.com/history/31222dfd-2a94-4717-b2fd-6fd18ae215df) |
+| B027 | [0%](https://www.pangram.com/history/0e7d251e-33ff-4bfe-9db8-5d368c05a1cf) | [0%](https://www.pangram.com/history/bc1682bf-8161-4a56-8fbe-4f14575e540a) |
+| B036 | [0%](https://www.pangram.com/history/77e3f4a7-5529-468f-89d5-b69dad5a7b8b) | [0%](https://www.pangram.com/history/43c7343d-09fd-4158-ae45-55733396e5fd) |
+| B042 | [0%](https://www.pangram.com/history/52b152d5-e10b-41d0-b85c-8d2e85f3c48d) | [0%](https://www.pangram.com/history/ece252f3-019f-42c0-bd08-ada50df22db6) |
+| B045 | [0%](https://www.pangram.com/history/0bf9d391-03a4-4725-a245-d7a1708e0bf2) | [0%](https://www.pangram.com/history/02969c5d-d192-45ae-930d-7337979a7d7d) |
+
+So good cuts alone don't do it when Claude also words the sentences. The order to try: first the edit, then our rewriter for the wording. Edited drafts of all 16 (`t-ed.json`) wait for number 47 and the 14B on the rented machine.
+
+**The rented machine** ($1.54 an hour) is training until about 02:15, writes the test texts and is given back by itself (`guard.sh`) fifteen minutes after its last job unless new work is ready.
