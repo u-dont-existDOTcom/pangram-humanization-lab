@@ -706,7 +706,7 @@ Readings. After Joel's habits: N1 [0%](https://www.pangram.com/history/22235ca5-
 
 ## 27 Dec, 07:15 UTC: Joel rewrites a whole text of a model's points, step by step: 0% to 100% Human, all High
 
-The home office article (our 14B's version of a model's article, [0%](https://www.pangram.com/history/ebcc0a59-4b29-41df-916f-03b43dd87703), 546 words) became 733 words, [100%, all High](https://www.pangram.com/history/29766593-02b3-4585-9240-b214428e142a), in 40 checks over 54 minutes (`joel-homeoffice.json`: start, last version, the steps that matter).
+The home office article (our 14B's version of a model's article, [0%](https://www.pangram.com/history/ebcc0a59-4b29-41df-916f-03b43dd87703), 546 words) became 733 words, [100%, all High](https://www.pangram.com/history/29766593-02b3-4585-9240-b214428e142a), in 39 checks over 54 minutes (`joel-homeoffice.json`: start, last version, the steps that matter).
 
 | Time | Words | Human share | What he did |
 |---|---|---|---|
@@ -743,3 +743,38 @@ The home office article (our 14B's version of a model's article, [0%](https://ww
 **For the pairs.** The pairs now in training keep the reasons on both sides as far as Gemma managed. The next ones should leave reasons and unexpected references out of the AI side on purpose, count them, and say so in front of the source, so that how much is explained and how unexpected it may get become settings ([to-do list](../PRODUCT-TODO.md)). His own finished texts are the best person's side for that, run backwards the same way.
 
 **Running:** the 14B on 1,058 backwards pairs since 07:08 UTC (three of four portions were checked in time; 48% kept). Test texts about 07:35.
+
+## 27 Dec, 08:00 UTC: Joel's habits backwards as training pairs: no gain, and it makes things up. A mistake in our picking found and put right
+
+**1. The training** (`b14`: the 14B from d14, 1,058 pairs, 15 minutes). Of its versions of a model's texts, read alone where they weren't copies: **0 of 17 fully Human** (11 of the usual raw drafts, mean 9%; 6 of the twelve subjects, mean 8%). It is also worse with facts: 8.2 claims different on the raw drafts, among them inventions ("the city of former mayor Alfredo de Batista", an evening "we" spent on the finances). Learning to add what the other side lacks, it adds anything. Not kept.
+
+N1 [31%](https://www.pangram.com/history/8f750baf-92d5-4f53-872d-006d7ff0781b), N2 [0%](https://www.pangram.com/history/a265015b-a55c-4abf-bdc3-8b09662dda90), N3 [0%](https://www.pangram.com/history/0f9032fc-6d2a-4479-a1fb-425d96b4c160), B003 [7%](https://www.pangram.com/history/e15d3a56-e4cd-498d-afcd-1c1120b7cc11), B014 [0%](https://www.pangram.com/history/4a38459f-63f8-4adf-979b-69192dfbe4fb), B018 [0%](https://www.pangram.com/history/d1a12c39-2920-4070-a617-488744cb44d3), B027 [58%](https://www.pangram.com/history/0335539d-dc63-45a8-aeaa-d8e1e71cb37b), B036 [0%](https://www.pangram.com/history/7b415d6c-cc14-4443-b90e-8317513a3111), B041 [0%](https://www.pangram.com/history/8a36f632-90d8-4245-b04c-7bddc79a03de), B042 [0%](https://www.pangram.com/history/65616e1d-664d-4373-8367-079762ce8bc2), B045 [0%](https://www.pangram.com/history/2097f3d6-01a9-40d5-a97a-f0cadae7ce1a), source code [0%](https://www.pangram.com/history/720f3b65-d08b-4d40-9425-edd9142714e1), hackathon apps [0%](https://www.pangram.com/history/bfa622f1-01f5-45fe-bbed-5ad3bf77c71c), careers [0%](https://www.pangram.com/history/ad5ae610-cfb5-43e7-84fa-8da8166de2f7), shoes [0%](https://www.pangram.com/history/d9eec494-fe73-4028-8558-c85ce4bd7e87), cloud [0%](https://www.pangram.com/history/585ccbe5-2f67-4431-820a-687d15d38aa6), photo policies [50%](https://www.pangram.com/history/bafb7fe2-feca-48d6-a910-b6c4e222e32c).
+
+**2. A mistake of ours.** The picking since 04:20 (`pick4.py`) took the try with the fewest claims different and had lost the rule of 02:55 that copies are left out. A copy has no claims different, so copies were preferred: of the 24 picks with a model's points at 04:20, 14 had more than half of their words in six-word runs of Claude's text (of the 24 with a person's points 2). Read again without copies (`pick5.py`: at most 35%, `checks38.json`):
+
+| Subject | A model's points | the same, edited |
+|---|---|---|
+| choosing shoes, advice | [0%](https://www.pangram.com/history/e6fea39a-ed97-4c4f-8438-e363ee4c0a33) | [0%](https://www.pangram.com/history/41d625bf-c8b7-4fbb-a6af-6c405602c569) |
+| storefronts for walkers | [0%](https://www.pangram.com/history/50c964c3-97f4-44f6-bcab-a538a987ee27) | [0%](https://www.pangram.com/history/9cb0152d-7a80-4c6b-b9ae-1f05db7aa699) |
+| changing careers, advice | [28%](https://www.pangram.com/history/87d1f062-0280-4119-aa10-e734b1b47760) | [32%](https://www.pangram.com/history/28bd45d6-6edd-4c2c-9ba4-160c50280acc) |
+| presentation aids, how-to | [0%](https://www.pangram.com/history/556f463b-73f1-43a7-95f4-eb0346c1929e) | [100%](https://www.pangram.com/history/6dfacb30-d7ab-4868-8828-d5379894deae) |
+| a good home office, advice | [0%](https://www.pangram.com/history/36818b93-dce1-43c5-b1ee-b749349161e0) | [0%](https://www.pangram.com/history/52c3bf20-629e-419e-8c98-3d240f525efb) |
+| secrecy of source code, advice | [0%](https://www.pangram.com/history/4d78d12b-0a0a-4d11-9a07-1abd597e991b) | [100%](https://www.pangram.com/history/c9e9ff2c-fb07-48b0-9d3b-9e789a3f5f50) |
+| reusing hackathon apps | [29%](https://www.pangram.com/history/17a46db9-723c-4cca-b209-e27e50a03960) | [27%](https://www.pangram.com/history/9a7afa43-27c2-44d5-96e1-47c9154011f7) |
+| faith and the state | [0%](https://www.pangram.com/history/b517d112-bb6b-4700-b54d-c87f739f8241) | [0%](https://www.pangram.com/history/ea0ccd93-bc79-483a-b08f-ae4c169c2bea) |
+| government debt | [67%](https://www.pangram.com/history/5baf7113-b55e-45c8-8291-bc31e3bb3223) | [0%](https://www.pangram.com/history/3da75dd2-f6a9-4af3-b840-3ea4f5503df6) |
+| cost-benefit studies | [21%](https://www.pangram.com/history/1a03e211-7cc1-4622-8fd9-5da7bc6e94e7) | [0%](https://www.pangram.com/history/35fcb72d-c549-4022-9b46-dc38a62b7c5e) |
+| cloud computing for firms | [0%](https://www.pangram.com/history/aadceb80-840c-4133-aff9-1c1297265069) | [52%](https://www.pangram.com/history/67a4692b-7dc1-45ea-a1de-69ab7aeb74a5) |
+| photo policies at events | [100%](https://www.pangram.com/history/70d23a90-a1c3-4c66-ac91-feb4ad1565e9) | [40%](https://www.pangram.com/history/38dfd26e-e9a2-404d-86d2-00c27374a671) |
+| **Fully Human** | **1 of 12** | **2 of 12** |
+
+So 3 of 24 in place of 1 of 24; against 23 of 23 the conclusion stands. The same check on the habits test of 06:15: of its picks that weren't copies none is fully Human either.
+
+**3. A control that was missing:** Claude's own texts from the person's points, not yet worded by our model, read home office [0%](https://www.pangram.com/history/5c385c47-a93c-43cf-a7f0-5530f6f14879), careers [0%](https://www.pangram.com/history/d6f47c9f-9534-43e6-b0f3-dba9958aa275), presentation aids [13%](https://www.pangram.com/history/ef58095e-94fe-44a1-b658-a703bc4bd23b), debt [0%](https://www.pangram.com/history/65118d0b-0af2-4b20-9dad-72ac30f31d6c), source code [0%](https://www.pangram.com/history/8d7f0490-0007-4ab7-91e9-4b68f3fe09dd), shoes [0%](https://www.pangram.com/history/89f6ae88-66b9-42df-a220-5f66eb00ef38); with its own points: home office [0%](https://www.pangram.com/history/cce03e33-545a-45c4-b62e-b38cc0d54850), careers [0%](https://www.pangram.com/history/348cfcca-981f-4da3-bee6-360da1314f89). So the 14B does turn such texts Human, by itself.
+
+**4. What copying tells us.** In front of a model's fluent text the 14B often gives the text back nearly unchanged (after the new training over half of its words in 48 of 48 tries on some subjects). It has nothing to say that isn't there already. Joel's home office text shows the opposite: he took what the draft says and wrote it anew.
+
+**5. Next, running: a writer in place of a rewriter** (`job7/`). An open model (gpt-oss-20b) takes a draft apart into telegram-style notes, each marked as point, step, fact, reason, example or aside. The 14B learns, from 6,046 articles by people (46 of them Joel's), to write the article from its notes, with no sentence to stay close to; in almost half of the pairs the notes come in another order than the article, so that it learns to find its own. In some pairs reasons, or examples and asides, are left out of the notes, and a line in front says how many ("explain: none / some / many", "colour: none / some / many"). At writing time that line is the setting Joel asked for at 07:07. And the notes are the list against which every addition and every loss can be logged.
+The risk is again invention; the test counts it at every setting: 16 raw drafts, the twelve subjects with a model's points and with a person's, four settings each. About 10:00 UTC, $1.5 an hour, about $4.
+
+Run 6 in all: $1.84. About 20 minutes of it were idle, because the script copied the new model home over a slow line before the texts; run 7 brings the texts first.
