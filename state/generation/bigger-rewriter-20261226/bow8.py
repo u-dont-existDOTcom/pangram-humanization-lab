@@ -25,3 +25,7 @@ for name, a in (('words and counts', {}), ('words', dict(nums=False)), ('counts'
 
 v = TfidfVectorizer(ngram_range=(1, 2), min_df=8, sublinear_tf=True); X = v.fit_transform([bare(N[k]) for k in TR]); m = LogisticRegression(C=C0, max_iter=400).fit(X, [k[0] == 'p' for k in TR]); f = v.get_feature_names_out(); o = np.argsort(m.coef_[0])
 print('MODEL:', ', '.join(f[i] for i in o[:45])); print('PERSON:', ', '.join(f[i] for i in o[::-1][:45]))
+if 'thirds' in sys.argv:   # are the last points of an article more like a model's than its first ones?
+    G = json.load(open('job8/gen7ms.json')); s1 = lambda NN: m.decision_function(v.transform([re.sub(r"[^a-z0-9$%?\n]+", ' ', unicodedata.normalize('NFKD', t).replace('\u2019', "'").lower().replace("'", '')) for t in NN]))
+    for name, sets in (('persons, held out', [[s for _, s in N[k]['notes']] for k in TE if k[0] == 'p']), ('models, held out', [[s for _, s in N[k]['notes']] for k in TE if k[0] == 'm']), ('our test texts, a model', [re.search(r'<notes>\n(.*?)\n</notes>', p, re.S)[1].split('\n') for p in G.values()])):
+        o = [s1(['\n'.join(x[len(x) * i // 4:len(x) * (i + 1) // 4]) for x in sets if len(x) >= 8]) for i in range(4)]; print(name, 'quarters', ['%.2f' % np.mean(z) for z in o], flush=True)
