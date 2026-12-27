@@ -1006,7 +1006,7 @@ So on the writer they were made for, the detectors tell what Pangram will say, a
 
 **3. Next, running** (`job10/`, $1.51 an hour, about 1.5 hours): 256 tries of each of the 28 drafts by the first writer, half of them asked for the draft's own length, and the two detectors choose. 256 tries of a text cost about 3 cents. Also: round 2 at 40% of its strength, where the detectors may still see; and a stricter open judge that has to name what is wrong or made up, tested against Claude Haiku's counts on 56 texts.
 
-## 20:30 UTC, 27 Dec: choosing among many tries takes 12 of 28 drafts to fully Human. The line drawn at 18:25 doesn't hold
+## 20:25 UTC, 27 Dec: choosing among many tries takes 12 of 28 drafts to fully Human. The line drawn at 18:25 doesn't hold
 
 **What ran** (run 10, $2.80): the first writer (n14) made 256 tries of each of the 28 drafts, half of them asked for the draft's own length; round 2 at 40% of its strength ("half") made 64. The line of 18:25 (text above -0.5, notes above 1) left 60 tries of the first writer that are neither far too short nor twice too long, from 18 drafts. Claude Haiku counted what is missing, wrong and added; the two with the least of it for each draft went to Pangram (`checks50.json`), and one a draft of "half", chosen by the detectors alone (`checks51.json`).
 
@@ -1035,7 +1035,7 @@ So on the writer they were made for, the detectors tell what Pangram will say, a
 
 - **First writer: 13 of 29 fully Human, mean 62%.** Expected by the line: nine in ten. **Round 2 at 40%: 6 of 16, mean 62%.**
 - **12 of the 28 drafts now have a fully Human version:** 6 of our 16 usual test drafts (none of them had one from the writer from notes without choosing) and 6 of the 12 other subjects.
-- For 8 drafts neither writer has a try over the line: electricity (N1), noise cancelling (N2), the four-day week (B003), clothes rental (B014), B020, B031, home office, source code.
+- For 6 drafts neither writer has a try over the line: electricity (N1), noise cancelling (N2), the four-day week (B003), a coastal town before a cyclone (B031), home office, source code. For 2 more (B014, B020) only tries more than twice as long as the draft.
 
 **Why the line gave way.** A detector that is right on texts nobody chose by it is less right on the best of 256 by its own score: among so many there are always some that fool it. Within these 29 its scores hardly go with the readings any more (0.27 and 0.24). Choosing among 28 it was right 8 times out of 9.
 
