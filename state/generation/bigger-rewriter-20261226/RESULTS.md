@@ -552,6 +552,6 @@ Joel (01:55) wants to rewrite what still reads like Claude's draft. `joel-rewrit
 
 **The merge of the 14B first failed** (wrong base model in `merge.py`'s default), which cost ten minutes of machine time.
 
-**The rented machine** is being given back: every trained model is copied home and compared first (`safehome.py run3b giveback`).
+**The rented machine was given back at 02:58 UTC** (its last stretch cost about $17.18; nothing of this run is still rented). c50, d14, g1 and g2 were compared with the machine's copies first and are whole on the HDD. Number 47 plus Joel's texts (`j47`) was left behind on purpose: it gave no gain, it takes two minutes to train again from m47 and `trainj.jsonl`, and copying it was holding the machine. The release itself was held up by `drive.py`, which was still copying the 14B's checkpoint (optimizer state, 3.8 GB, of no use): **before the next rental, make `drive.py` skip `checkpoint-*`.**
 
 **Next:** the wording model was trained on Gemma's loose, repetitive versions, and now gets tightly edited drafts. New pairs should have an AI side edited the same way, by an open model, above all for texts that argue and advise.
