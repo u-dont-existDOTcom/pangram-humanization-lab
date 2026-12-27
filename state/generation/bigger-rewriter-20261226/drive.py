@@ -27,7 +27,9 @@ try:
     if not iid: raise SystemExit('no machine')
     open(res + '/machine', 'w').write(str(iid)); w.ssh('command -v rsync >/dev/null || (apt-get update -qq && apt-get install -y -qq rsync); mkdir -p /root/job', 600)
     if not w.copy(job.rstrip('/') + '/', '@@:/root/job/'): raise SystemExit('upload failed')
-    w.ssh('cd /root/job && ([ -e job.log ] || setsid nohup bash job.sh > job.log 2>&1 < /dev/null &)'); log('job started'); seen = set(); shown = 0; got = set()
+    w.ssh('cd /root/job && ([ -e job.log ] || setsid nohup bash job.sh > job.log 2>&1 < /dev/null &)'); log('job started')
+    if os.environ.get('LATE'): log('late files up:', w.copy(os.environ['LATE'].rstrip('/') + '/', '@@:/root/job/', 1800))   # big files go up while the machine already works
+    seen = set(); shown = 0; got = set()
     while True:
         time.sleep(30)
         try:
