@@ -483,7 +483,7 @@ Beemo (people's edits MIT; texts not copied here, only their numbers). One readi
 **His earlier edits** (`joelpairs.py`, `joel-pairs.json`): 251 pairs from the review pages in joel-articles (AI text, his version, his comment), 150 with a Pangram link; median 93 words, 41 of 200 or more; romance 59, inner-signal 58, neuro-de-armoring 47, bad-trips 42, others 45. Earlier readings of 112 of them: `articles/bad-trips/humanize/h46-20261112/his-fixes/HOW-HE-FIXES.md` in joel-articles. His series of tries in his other Pangram accounts aren't in there.
 They can't be training texts as they are: most of the AI sides were written by Claude, whose output doesn't go into training. They serve as examples for the editing step and as a yardstick.
 
-**An editor after his examples** (`editor.py`): Claude Opus got his own words about his edits and eight of them, and edited ten texts that read 0%: once number 47's rewriting, once the draft itself. By eye the edits are good: 17 to 47% shorter, point first, connected, invented examples gone; Sonnet finds 0 to 3 useful points missing and 0 to 5 shifted in meaning a text. Pangram: 0 of 20.
+**An editor after his examples** (`editor.py`): Claude Opus got his own words about his edits and eight of them, and edited ten texts that read 0%: once number 47's rewriting, once the draft itself. By eye the edits are good: 3 to 47% shorter, point first, connected, invented examples gone; Sonnet finds 0 to 3 useful points missing and 0 to 5 shifted in meaning a text. Pangram: 0 of 20.
 
 | Text | 47's rewriting, edited | Draft, edited |
 |---|---|---|
