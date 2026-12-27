@@ -1,0 +1,20 @@
+# To-do list for the product (for later)
+
+Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
+
+## 27 December 2026, 07:07 UTC, from Joel
+
+**1. A setting for how much the tool may explain.** AI texts say things that are no use to the reader because they aren't explained. A person says why a thing matters, and that is also the better writing. The tool then has to guess what the writer meant, which Joel finds justifiable if it is done smartly, but the user decides how far it goes.
+- Proposal for the steps: *off* (nothing added), *careful* (reasons anybody can check, such as why power strips aren't chained), *free* (also what the writer probably meant).
+- Never at any step: figures, sources, names or experiences the user didn't give.
+
+**2. A log of every change, with the reason.** The user sees everything that was added, removed or said differently, and why.
+- Each entry can be undone by itself with one click.
+- Each entry can be revised, when the tool guessed the explanation wrong.
+- To solve: a sentence next to an undone change must still connect; and one undone change can turn Pangram's verdict (home office text, 06:12 to 06:14 UTC: two small additions and one cut, 100% Human to 100% AI), so the tool should check again after an undo and say so.
+- A first example of such a log, for Joel's own home office text: `said_differently` in `bigger-rewriter-20261226/joel-homeoffice.json` (17 additions, 2 cuts, 14 changes).
+
+**3. A temperature for ideas and references.** How unpredictable may ideas and references get? The more average the ideas, the more has to be done to a text; now and then a rarer reference helps without changing what is said. Joel's examples in the home office text: "a separate room" to "a Feng shui master", "(the sun won't be jealous!)".
+- These also go into the log and can be undone one by one.
+
+**How 1 and 3 could be trained in, not only asked for:** when the pairs are made, measure in each how many explanations and how many unexpected references the person's side has that the AI side lacks, and put the two levels in front of the source text. The user's settings then set the same two levels.
