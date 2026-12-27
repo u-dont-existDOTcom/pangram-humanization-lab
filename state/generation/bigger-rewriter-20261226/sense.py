@@ -1,8 +1,10 @@
 # reads the AI versions that kept the facts the way a reader would: is this an article a language model could have handed in? (Claude Haiku by command line; it only says yes or no)
 import concurrent.futures as cf, json, os, re, sys, time
 import ccheck as c
-D = '/mnt/hdd/home/joel/claude-train/run3b/out/direct/'; MX = int(sys.argv[1]); F = D + 'sense-all-flow.json'; S = json.load(open(F)) if os.path.exists(F) else {}
-J = json.load(open(D + 'j-all-flow.json')); X = [x for x in map(json.loads, open(D + 'all-flow.jsonl')) if x['id'] in J and not J[x['id']]['missing'] and sum(len(v) for v in J[x['id']].values()) <= MX and x['id'] not in S]
+from pairok import *
+F = D + 'sense.json'; S = json.load(open(F)) if os.path.exists(F) else {}; X = []
+for f in ('all-flow', 'all-flowm'):
+    L, J = load(f); X += [dict(x, id=f + x['id']) for x in L if x['id'] in J and ok(J[x['id']], x['human']) and f + x['id'] not in S]
 P = """Below are {n} texts, each meant to be an ordinary article written by a language model. Repetition, blandness and general sentences are fine. Judge only whether each text hangs together: "no" if a story's events come in a scrambled order, if it says things as if they had been introduced but they come later, if the speaker changes (I, you, we) without sense, if steps come in an order that can't work, or if parts are garbled or cut off. Otherwise "yes". Reply with JSON only: {{"1":"yes","2":"no",...}}
 """
 def one(B):
