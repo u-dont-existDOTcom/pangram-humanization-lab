@@ -422,3 +422,41 @@ Sixteen texts are few, and the groups were formed after seeing the results.
 **Outline test** (`skel.py`): eight drafts that stay at 0% were written again by Claude Sonnet (test inputs only) with every point once *and* without the model's skeleton: no opening scene, no equal reasons, no invented example, no objection paragraph, no closing appeal. Number 47 rewrote them; four of them (B003, B018, B019, B041; `checks19.json`) were sent to Pangram at 23:30, but the site had signed the account out, so the results aren't read yet. To the eye number 47 made two of them worse ("blehness", "form wotsit"): the source was plain correct English.
 
 **AI versions** (`aiflow.py`): 3,055 of 3,659 articles got an outline (gpt-oss-20b, sentence numbers only; 41% of the sentence pairs turned round), paragraphs and repetitions by Gemma 12B. Claude Haiku's check: only 555 of 3,040 keep the facts (nothing missing, at most one claim changed, added only vague padding: `pairok.py`); on average 7 differences a text. So Gemma mends 2,378 of them from the list (`mend.py`; trial: 23 of 90 good afterwards, 98% of the words unchanged), Haiku checks again, and another reading drops texts that don't hang together (`sense.py`), above all stories told out of order. A first version repeated sentences of the prompt (5 to 10% said twice); mended before the full run (1%).
+
+## 27 Dec, 01:15 UTC: Joel's own rewriting of the emergency fund text, taken apart
+
+Joel took our 0% version of B041 and rewrote it himself (`joel-B041.json`; less redundancy, better connections, clearer). Three stages: v1 [0%](https://www.pangram.com/history/9778bc29-6399-4d04-abb6-b754b25ffd30?ucc=FwKYsQeEy64) (all of it "Low" to "High" AI, most of it Low), v2 after one small change [100%](https://www.pangram.com/history/fc5ae252-b041-4d99-a21b-bc1a3ac72725?ucc=FwKYsQeEy64), v3 [100%, all High](https://www.pangram.com/history/02f17115-3027-4257-8820-7598eb498433?ucc=FwKYsQeEy64). These links and all below are in his other Pangram account.
+
+**1. Which change turned it?** (`checks20.json`, one reading each)
+
+| Text | Human share |
+|---|---|
+| v1, only "Write that down." taken out | [52%](https://www.pangram.com/history/7c4217dd-608f-4c32-9c13-0ca88b6c8675) |
+| v1, only the definition ("An 'emergency' is going to be…") turned into the purpose ("The point of such a fund is…") | [100%](https://www.pangram.com/history/1dbd427a-4c3a-4f4c-8c5e-06c5cb6d3e88) |
+| our version, his 1st paragraph for our first three | [0%](https://www.pangram.com/history/e9044b61-9f9a-4a01-9624-a3ceac2c8b7f) |
+| our version, his 1st and 2nd paragraph | [0%](https://www.pangram.com/history/0d9d906a-64f8-4aab-af6a-6650a4739a3c) |
+| our version, his 1st to 3rd paragraph | [46%](https://www.pangram.com/history/d3fad916-0d19-484a-934b-0db81902680c) |
+| his v3, our first three paragraphs for his 1st | [0%](https://www.pangram.com/history/1ac534c2-31d9-4bce-ba24-97fb8fbd819f) |
+| our version without its 2nd paragraph | [0%](https://www.pangram.com/history/62032f31-3702-4ab2-bcef-4696134741a7) |
+
+No single change does it. The small change tipped v1 because everything he had done before had already brought it to the edge; the same paragraph put into our version changes nothing. The verdict adds up over the whole text.
+
+**2. What he left out.** Claude Sonnet's list: against the draft with every point once, v3 lacks about a dozen smaller points (examples of sinking funds, "$10 or $20", more on high payments and less on low ones, another bank, the label "Emergency Only", an urgent trip, what a small fund does for you, "write it down" …). Put back (`checks21.json`, `checks22.json`):
+
+| Text | Human share |
+|---|---|
+| v2 + the examples of sinking funds | [100%](https://www.pangram.com/history/c2b8cea3-6b29-408b-bc1a-81e45b084e27) |
+| v2 + the urgent trip | [77%](https://www.pangram.com/history/17552a38-eb3a-411f-8d96-fd270c4b801f) |
+| v2 + "$10 or $20" | [77%](https://www.pangram.com/history/0b7999f5-bf69-4a18-8a10-5da6c9c46908) |
+| v2 + what a small fund does | [0%](https://www.pangram.com/history/da4f6d5d-6dec-4991-a44e-db1ad4715757) |
+| v2 + all of these | [0%](https://www.pangram.com/history/f73e582d-0c95-4cd7-bf73-0d60c7742243) |
+| v3 + the examples | [100%](https://www.pangram.com/history/bece0f11-1b57-41ed-8255-ccaf59bfbe86) |
+| v3 + what a small fund does | [100%](https://www.pangram.com/history/f285cb34-2429-4248-8e73-497a0339d3c2) |
+| v3 + all of these | [51%](https://www.pangram.com/history/d094b7d6-f0cc-4a38-a5d7-bcc5a3492a8b) |
+| v3 + every dropped point, worded by Claude | [0%](https://www.pangram.com/history/540dbe52-ab86-4b26-b39c-8b1df2d6a8a7) |
+
+Every point the model chose weighs a little, and together they turn the verdict. v3 can carry one of them, not all. So for drafts a model made up, "keep every fact" and "read Human" pull against each other; a person who edits such a draft chooses. In the last row part of the effect may come from Claude's wording.
+
+**3. The outline test of 26 Dec: not confirmed.** The four drafts without the model's skeleton, rewritten by number 47: [0%](https://www.pangram.com/history/b8d495bb-1b26-4c97-b6fd-9cbe69472170), [0%](https://www.pangram.com/history/1ce1910e-0a37-4293-9598-d0ffd1e70a54), [0%](https://www.pangram.com/history/9f9574c2-fb1a-4d21-8452-ad946275bc10), [0%](https://www.pangram.com/history/9ca56345-d345-4ded-a0a2-1828913da05c) (B003, B018, B019, B041). They kept every point.
+
+**What follows.** The examples our model needs are AI drafts edited by people: that is what Joel did here. Existing collections: Beemo (https://huggingface.co/datasets/toloka/beemo; the people's edits are MIT, the prompts and human answers CC BY-NC and not to be used), LAMP (https://arxiv.org/abs/2409.14509; 1,057 paragraphs edited by 18 writers; about a third drafted by Claude, which we'd leave out). First look at Beemo: many edits are light. Next: do such edited texts read Human at all?
