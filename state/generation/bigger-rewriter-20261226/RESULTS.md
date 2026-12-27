@@ -822,3 +822,33 @@ Added facts include invented support ("Lots of studies have shown") and addition
 **Next, running** (`job8/`, $1.39 an hour): 
 - 16 tries each at "many reasons" with "some" and with "many" asides, for 28 drafts.
 - A detector that can only learn whose points a text makes: the same writer words the notes of up to 5,200 articles by people and of 5,200 articles by models on the same requests, so the wording is one and the same. No Pangram reading goes into it. It is tested on 770 texts that already have a reading. If it agrees with those readings, it can pick among the 16 tries and point at the paragraph that needs a reason. If it doesn't, it is dropped.
+
+## 10:45 UTC, 27 Dec: the same five subjects again: the gain from reasons and asides shrinks. And Pangram marks the new writer's texts as "humanized", no longer as plain AI
+
+**1. Other tries of the same subjects and settings** (drawn at random from the tries that weren't read yet, `checks41.json`):
+
+| Subject | nothing added | many reasons, some asides |
+|---|---|---|
+| government debt | [27%](https://www.pangram.com/history/ca9db58b-46f3-41b1-bdb8-d084e9ecb7cc) | [0%](https://www.pangram.com/history/3154eeec-dd0a-4d04-827b-9930512e7173) |
+| faith and the state | [25%](https://www.pangram.com/history/bc0813ce-2185-4964-b783-aaa331999e17) | [46%](https://www.pangram.com/history/189408e7-e73a-4630-ae47-70e185cf3435) |
+| cost-benefit studies | [51%](https://www.pangram.com/history/50862444-e91b-4d49-a4fc-a25438c3e7c8) | [100%](https://www.pangram.com/history/81fd7b8b-8bc0-4ff9-a9d3-0abc8a7125e6) |
+| secrecy of source code | [0%](https://www.pangram.com/history/cf1e5971-b114-46f3-9c84-a99955b60233) | [0%](https://www.pangram.com/history/130cc818-a9a2-433f-a784-fb1151851d2b) |
+| a good home office | [45%](https://www.pangram.com/history/09b2bb4a-8c64-4f95-8227-ab85d8bf3b0a) | [62%](https://www.pangram.com/history/61b31fe7-2679-484a-8248-9a5226e7a10a) |
+| **Mean** | **30%** | **42%** |
+
+At 09:45 the same five subjects read 5% and 63% on average. Four of them had been the ones that rose, so a smaller difference was to be expected; the fair estimate is this one, 12 points on five texts, which is no proof. What shows more clearly is how much two tries of the same content and setting differ: 0% and 51%, 0% and 45%, 65% and 0%. So choosing among tries could be worth much, if something can choose.
+
+**2. A mark we had overlooked.** The page's answer for every stretch it calls AI also says whether it takes it for *humanized* (AI text that was reworded) or for plain AI. 210 of today's readings, by the larger part of what is called AI (`flags.json`):
+
+| Text | plain AI | "humanized" | fully Human |
+|---|---|---|---|
+| Claude's own text, a person's points or a model's | 8 | 0 | 0 |
+| the rewriter (d14), a model's points, no copies | 13 | 3 | 2 |
+| the writer from notes (n14), a model's points, nothing added | 2 | 12 | 2 |
+| the same, many reasons and some asides | 1 | 13 | 2 |
+| the writer from notes, our usual AI test drafts, both settings | 8 | 7 | 0 |
+| the writer from notes, a person's points | 0 | 2 | 5 |
+
+In Joel's home office text of this morning every AI stretch of every step carries the "humanized" mark, up to the step where it turned Human. So the writer from notes brings a model's points to the place where he was while he worked, and the rewriter mostly doesn't get there. The averages alone hid that. It is one more reason to go on with the writer from notes, and to work on the last step: the stretch that is still marked.
+
+**3. Run 8 stopped after 45 minutes and had to start again ($1.01 lost).** A script asked for a file that wasn't on the machine, after the notes were made and before anything was saved. Since then: a trial of the whole job on the laptop with stand-ins for the models before any renting (`dry8.sh`), results saved after every step, and big files go up while the machine already works. The second start runs since 10:39, $1.42 an hour.
