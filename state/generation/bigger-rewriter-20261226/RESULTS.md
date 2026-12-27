@@ -1005,3 +1005,42 @@ All of this writer's texts with both scores, written in one go: **text above -0.
 So on the writer they were made for, the detectors tell what Pangram will say, as long as nobody trains against them. What is missing is a good try for every draft: 8 of 28 drafts have one among 28 tries.
 
 **3. Next, running** (`job10/`, $1.51 an hour, about 1.5 hours): 256 tries of each of the 28 drafts by the first writer, half of them asked for the draft's own length, and the two detectors choose. 256 tries of a text cost about 3 cents. Also: round 2 at 40% of its strength, where the detectors may still see; and a stricter open judge that has to name what is wrong or made up, tested against Claude Haiku's counts on 56 texts.
+
+## 20:30 UTC, 27 Dec: choosing among many tries takes 12 of 28 drafts to fully Human. The line drawn at 18:25 doesn't hold
+
+**What ran** (run 10, $2.80): the first writer (n14) made 256 tries of each of the 28 drafts, half of them asked for the draft's own length; round 2 at 40% of its strength ("half") made 64. The line of 18:25 (text above -0.5, notes above 1) left 60 tries of the first writer that are neither far too short nor twice too long, from 18 drafts. Claude Haiku counted what is missing, wrong and added; the two with the least of it for each draft went to Pangram (`checks50.json`), and one a draft of "half", chosen by the detectors alone (`checks51.json`).
+
+| Draft | first writer, best of 256 | round 2 at 40%, best of 64 |
+|---|---|---|
+| reusing hackathon apps | [100%](https://www.pangram.com/history/1f03b8ec-ab1f-4775-a97f-d863580d49a5), [41%](https://www.pangram.com/history/4d9aad64-4901-4ca8-8a27-cd5efb6fbca8) | [100%](https://www.pangram.com/history/bcbb18f4-cfc4-43c4-a74a-9da609b1bbd4) |
+| photo policies | [100%](https://www.pangram.com/history/9b48ea70-ea78-4c8b-8cea-dfd197281068), [100%](https://www.pangram.com/history/1da4f4ce-5a91-44b8-ae28-f3a2e6e10613) | [0%](https://www.pangram.com/history/4fae0b3f-88dc-432e-9016-6fdaf2eece2b) |
+| changing careers | [100%](https://www.pangram.com/history/7c9aaf0a-9616-4048-909f-b459b75f7ce3), [100%](https://www.pangram.com/history/72d767b5-129a-462b-817f-31751937ef27) | [100%](https://www.pangram.com/history/54e245fc-9c0a-4dfb-adac-07497ff8ac7b) |
+| cost-benefit studies | [100%](https://www.pangram.com/history/3884eea4-fd41-482c-a574-913ea4aa3730), [86%](https://www.pangram.com/history/a520493b-12ac-4620-a8b8-19431abacbf4) | [7%](https://www.pangram.com/history/0d3b6142-01e8-4c52-a2fe-0b2e8d8273e1) |
+| cloud computing | [100%](https://www.pangram.com/history/99dd29c2-a7cb-4d26-8c07-0b0f0762a1b5), [32%](https://www.pangram.com/history/50d8d941-fc12-4cb7-aec7-58327f45de6c) | [79%](https://www.pangram.com/history/77dd7e84-40d0-4d6a-a9ea-e15392e33e03) |
+| government debt | [54%](https://www.pangram.com/history/01fa333c-b79b-46b9-9224-038969d50eb8), [0%](https://www.pangram.com/history/37aca952-7b99-401a-8c45-de606f640ea7) | [100%](https://www.pangram.com/history/edc3112d-8c9d-4883-ac23-bfd4137cca0b) |
+| storefronts | [36%](https://www.pangram.com/history/3dd55bcc-b37a-4441-8c81-9c4c7a95a5ed), [0%](https://www.pangram.com/history/acb92f23-ca67-4c81-acab-4f575c8ade3e) | [62%](https://www.pangram.com/history/80d15e85-94a5-4d4f-a83b-b198583fe332) |
+| shoes | [0%](https://www.pangram.com/history/fcba1ba2-731d-4bde-9a8b-821b3991c675) |  |
+| presentation aids | [20%](https://www.pangram.com/history/e4f82fd2-3f42-4079-a0f1-8576ea6e4de6) |  |
+| faith and the state |  | [14%](https://www.pangram.com/history/55f92323-67aa-4fc3-966c-a9702c9eb615) |
+| how a web page loads (B007) | [100%](https://www.pangram.com/history/0f4b19c0-2023-480a-929d-a50e59ef0938) | [100%](https://www.pangram.com/history/50af9b78-2bad-4cf6-8991-a6259369a1b7) |
+| services only online (B018) | [100%](https://www.pangram.com/history/6000e27b-f6a2-4b38-809f-b1c9f3f87b9e), [56%](https://www.pangram.com/history/fe3f595b-0033-4462-9a7c-97958de11a25) | [88%](https://www.pangram.com/history/95bebea4-f63e-4bb9-87fd-78ab095978ce) |
+| libraries that teach repairs (B019) | [100%](https://www.pangram.com/history/53acc791-29f2-4b14-9ede-fe558deefa11), [75%](https://www.pangram.com/history/aff94dc8-15ec-42cd-9e70-c9106ab3666a) | [41%](https://www.pangram.com/history/8aff41e0-4309-4e62-90f8-a5acdfa5dd85) |
+| confirmation bias (B027) | [100%](https://www.pangram.com/history/f6747909-536f-4119-a00e-13386f2b2775), [100%](https://www.pangram.com/history/571e3367-8c4a-4425-a1e7-8b4ecb5c9db1) | [100%](https://www.pangram.com/history/00b0ef3e-26f6-4be3-bebc-d41cdd588c96) |
+| recurring tasks (B036) | [24%](https://www.pangram.com/history/8dc43483-47ee-4cfd-9264-05d301af0f6d), [16%](https://www.pangram.com/history/ef941dc2-117c-4156-ab68-ca9e6c31cd6e) | [38%](https://www.pangram.com/history/be8cf0b4-b8f3-4786-970c-c8108c4b9416) |
+| emergency fund (B041) | [12%](https://www.pangram.com/history/b2d12b06-8293-4765-9e14-630d25a8acbf) | [0%](https://www.pangram.com/history/e3689b33-5cd6-4969-ad79-46d4bee0c1c0) |
+| weekend by train (B042) | [100%](https://www.pangram.com/history/e437c6e3-7cb6-4321-99dd-68c1dc8a2f45) |  |
+| household papers (B045) | [10%](https://www.pangram.com/history/94b81935-1a24-43b7-83bb-784aafbce602) | [60%](https://www.pangram.com/history/bef50713-3d85-4bf1-9138-920447a7a8f4) |
+| two days in Porto (N3) | [30%](https://www.pangram.com/history/dd090f51-022f-4520-93a8-94277728379f) |  |
+| too many meetings (N4) |  | [100%](https://www.pangram.com/history/1637bc7a-3086-4925-87a7-ba00a38161f8) |
+
+- **First writer: 13 of 29 fully Human, mean 62%.** Expected by the line: nine in ten. **Round 2 at 40%: 6 of 16, mean 62%.**
+- **12 of the 28 drafts now have a fully Human version:** 6 of our 16 usual test drafts (none of them had one from the writer from notes without choosing) and 6 of the 12 other subjects.
+- For 8 drafts neither writer has a try over the line: electricity (N1), noise cancelling (N2), the four-day week (B003), clothes rental (B014), B020, B031, home office, source code.
+
+**Why the line gave way.** A detector that is right on texts nobody chose by it is less right on the best of 256 by its own score: among so many there are always some that fool it. Within these 29 its scores hardly go with the readings any more (0.27 and 0.24). Choosing among 28 it was right 8 times out of 9.
+
+**Facts:** the 13 that pass have on average 10 points missing, 3.5 wrong and 3 added, the others 7.6, 3.4 and 3.9. So passing isn't bought with errors, but with points left out. Length 1.36 times the draft.
+
+**The stricter open judge failed.** Asked to name each error first, gpt-oss-20b often copied the form of the answer or broke it off (38 of 56 readable), and its counts have nothing to do with Haiku's. The lenient one at least orders texts by wrong statements (0.68 on the 17 it answered readably). A judge has to come from a bigger open model.
+
+**Next, running** (`job11/`, $1.46 an hour, about 2 hours): **a council.** Four new detectors on four base models (Qwen3 4B and 14B, Mistral 7B, Llama 3.2 3B), taught as the first one, but a fifth of the models' side are tries that fooled the first one. What fools one shouldn't fool all. The 146 readings of this writer's texts are the exam; none goes into the teaching. Also: for the 18 drafts that hadn't passed with the first writer, notes in other shapes (without the general remarks at the end, in another order), 192 tries each.
