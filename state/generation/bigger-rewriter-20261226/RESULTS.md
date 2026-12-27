@@ -916,3 +916,40 @@ No worse and hardly better; the length stays at 1.2 to 1.3 times what was asked.
 And it learns harder: two passes, 8e-5 in place of 3e-5. About 480 pairs.
 
 **The open judge is lenient.** On 28 texts it finds next to no wrong statements where Claude Haiku counts 3.5 to 3.8. It is good enough to tell the bad tries from the others, not to vouch for a text.
+
+
+## 16:20 UTC, 27 Dec: round 2 moves the writer a long way by our own detectors, at no cost in facts. Pangram follows only in part, and the credits are used up
+
+**Round 2** (421 pairs from 242 drafts, two passes; run 9 in all $3.91). Share of tries that both detectors like, on the same 28 drafts:
+
+| | before (n14) | round 1 | round 2 |
+|---|---|---|---|
+| our usual test drafts, nothing added | 5% | 7% | **38%** |
+| the same, many reasons and some asides | 9% | 13% | **40%** |
+| the twelve subjects, a model's points, nothing added | 17% | 17% | **60%** |
+| the same, many reasons and some asides | 28% | 31% | **64%** |
+| drafts with at least one such try (many reasons, 16 + 12 drafts) | 7 + 9 | 9 + 8 | **14 + 11** |
+| drafts with a *good* try: liked, no senseless sentence, few flaws (`pick9.py`) | | 10 of 28 | **18 of 28** |
+| length against what was asked | 1.2 to 1.3 | 1.2 to 1.3 | 1.4 to 1.6 |
+
+**Facts** (Claude Haiku on the best try of each draft, averages a text):
+
+| | left out | wrong | facts added | reasons added | asides added |
+|---|---|---|---|---|---|
+| round 1, test drafts / twelve subjects | 6.9 / 6.0 | 3.8 / 3.5 | 3.5 / 2.3 | 4.6 / 3.9 | 4.8 / 2.6 |
+| round 2, test drafts / twelve subjects | 6.9 / 6.2 | 3.2 / 3.0 | 3.9 / 2.1 | 4.6 / 4.2 | 5.4 / 3.9 |
+
+So the best tries are no less faithful than before, but still far from good enough. By the open judge a typical try of round 2 has more senseless sentences than before (2.5 against 1.1 on test drafts with many reasons), and the writer says "I" three times as often, with experiences nobody had ("When I first started working from home"). That has to become a setting or go.
+
+**Pangram** (`checks46.json`, the last credits): the two of our drafts that had read 0% every time. Both picks have both detectors at about 2.
+
+| Draft | before | round 2 |
+|---|---|---|
+| noise-cancelling headphones (N2) | 0%, 0% | [57%](https://www.pangram.com/history/6f6015c2-62d7-4f51-9583-522b9cbcccde), Human up to the middle, then "AI" |
+| two days in Porto (N3) | 0%, 0%, 10% | [0%](https://www.pangram.com/history/458b1ccb-e6f4-4cac-bb21-8f91027fc8e4) |
+
+Before the round a text with such scores would have read 90% to 100%. Two texts prove little, but they warn: part of the gain is the writer learning what our detectors like, not what Pangram sees.
+
+**Ready to be read** as soon as there are credits (`checks47.json`): the best tries of 15 drafts and 6 random tries, 19,100 words, about 195 credits. They decide between two ways on:
+1. Pangram follows on most drafts: a third round the same way, with a stricter judge and no invented "I".
+2. It doesn't: the detectors are trained anew on the new writer's wording (persons' and models' notes both worded by it), so that the old tricks no longer count, and the round is repeated.
