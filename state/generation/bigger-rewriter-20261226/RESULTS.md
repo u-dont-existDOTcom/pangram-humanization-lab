@@ -953,3 +953,55 @@ Before the round a text with such scores would have read 90% to 100%. Two texts 
 **Ready to be read** as soon as there are credits (`checks47.json`): the best tries of 15 drafts and 6 random tries, 19,100 words, about 195 credits. They decide between two ways on:
 1. Pangram follows on most drafts: a third round the same way, with a stricter judge and no invented "I".
 2. It doesn't: the detectors are trained anew on the new writer's wording (persons' and models' notes both worded by it), so that the old tricks no longer count, and the round is repeated.
+
+## 18:25 UTC, 27 Dec: choosing works, training on the choice doesn't yet
+
+Joel opened an account with 3,000 credits. 35 readings:
+
+**1. Round 2 on Pangram** (`checks47.json`, many reasons and some asides). The best try of each draft by our detectors, and for six drafts one drawn at random:
+
+| Draft | best by our detectors | drawn at random |
+|---|---|---|
+| photo policies | [100%](https://www.pangram.com/history/b6129c9b-58ea-493b-9679-031380a1fe8f) | [100%](https://www.pangram.com/history/6fd78869-ceed-48da-8728-16566a93949b) |
+| source code | [100%](https://www.pangram.com/history/ad9ad7d4-2549-4758-903a-bbd607415ee5) | [61%](https://www.pangram.com/history/e60e0ee0-baae-488b-9d1d-ee190598218b) |
+| faith and the state | [100%](https://www.pangram.com/history/1f9b40da-0af7-4bef-879e-74447b82ec62) |  |
+| government debt | [66%](https://www.pangram.com/history/4eb4c2b1-5713-419e-a9aa-9a65d694fb35) | [30%](https://www.pangram.com/history/e15c5c92-8219-4b86-a1e4-f2bb7c37c6b2) |
+| changing careers | [35%](https://www.pangram.com/history/1ac6c6e3-76a3-402a-a334-cecb8d22880d) |  |
+| cloud computing | [34%](https://www.pangram.com/history/8265bd7a-3749-4537-a44f-d1e723013e22) | [52%](https://www.pangram.com/history/c843c53b-8562-4063-9748-86bf1f0ed9d8) |
+| home office | [17%](https://www.pangram.com/history/1668be23-dba8-49a4-9f3d-ac3ec4151cd2) |  |
+| shoes | [0%](https://www.pangram.com/history/6dddfd48-1b45-4938-b6f4-aa8bb63fd752) |  |
+| storefronts | [0%](https://www.pangram.com/history/10185da2-94d1-4c0d-bb79-fde597a83a26) |  |
+| internet pages (B007) | [56%](https://www.pangram.com/history/36e3aef4-b0a9-4e0d-9473-df407a8d97d3) |  |
+| four-day week (B003) | [25%](https://www.pangram.com/history/9be16bde-ff2c-4ad4-8bd4-a4eccfb4d60b) |  |
+| electricity (N1) | [23%](https://www.pangram.com/history/fa024d2f-4481-4d07-8d53-76f956d0c767) |  |
+| recurring tasks (B036) | [0%](https://www.pangram.com/history/7a3f758e-e88c-4294-9599-fd19e5d479f1) | [19%](https://www.pangram.com/history/07802da0-bdc3-4401-b625-cccbdfd02dc4) |
+| emergency fund (B041) | [0%](https://www.pangram.com/history/4df066a2-6400-458b-a4d6-541671639650) | [16%](https://www.pangram.com/history/4da5533a-4ce6-440c-abfa-c8380d1cc623) |
+| meetings (N4) | [0%](https://www.pangram.com/history/bc1554bb-d0b6-4a07-83e5-e0e85e4dddbc) |  |
+| **Mean** | **37%** | **46%** |
+
+With the two of 16:20 that makes 3 fully Human of 17 best tries, mean 36%. Before the round the same setting gave a mean of 44% on the twelve subjects (now 53%, 13 texts) and 5% on our test drafts (now 20%, 10 texts). So there is some real gain, much smaller than our detectors claim (9% to 40% liked). And on this writer's texts the detectors are blind: the order of their scores has nothing to do with the order of the readings (0.05 and 0.10, where 1 is the same order). The best tries do no better than random ones. The writer has learned what they like.
+
+**2. The first writer (n14), only chosen from** (`checks48.json`): for each draft that had a try both detectors like, the best of 28, read for the first time:
+
+| Draft | text detector | notes detector | Pangram, Human |
+|---|---|---|---|
+| photo policies at events | 2.4 | 3.6 | [100%](https://www.pangram.com/history/f5fdce93-0733-4031-a30c-8187fd4fb56c) |
+| reusing hackathon apps | 2.0 | 3.4 | [100%](https://www.pangram.com/history/fc82b7c9-1fd6-4114-b9dc-16a7c109e6d4) |
+| changing careers | 1.5 | 2.9 | [100%](https://www.pangram.com/history/a0bcad66-7550-468e-aaf4-d3b79969dfa3) |
+| cost-benefit studies | -0.3 | 3.3 | [100%](https://www.pangram.com/history/ffac587f-9ca9-4583-8c9d-9a57b54e8d19) |
+| choosing shoes | -0.9 | 0.3 | [0%](https://www.pangram.com/history/44c29c19-98eb-46a5-81cb-09aa70b7c790) |
+| faith and the state | -1.0 | 3.4 | [47%](https://www.pangram.com/history/b3369b7b-70fa-42c6-babc-0ddcbce2d4fd) |
+| clothes rental (B014) | -1.2 | 0.9 | [30%](https://www.pangram.com/history/49de68e7-4a30-4688-997c-0671285ae574) |
+| weekend by train (B042) | -1.5 | 2.8 | [0%](https://www.pangram.com/history/2adb8365-18bf-4254-bc20-e7852b2c2295) |
+| storefronts for walkers | -1.6 | 2.8 | [0%](https://www.pangram.com/history/6c492441-1cb9-4560-b274-1f55fc356e0a) |
+| recurring tasks (B036) | -1.9 | 2.9 | [7%](https://www.pangram.com/history/a63eb923-0831-45b4-bbe2-a4cd7729e6a0) |
+| government debt | -2.0 | 3.1 | [12%](https://www.pangram.com/history/a9755915-19aa-4a7f-b7c5-7e502ff02d85) |
+| emergency fund (B041) | -2.1 | 3.4 | [0%](https://www.pangram.com/history/d2a20857-e6d0-4893-8e21-e2bd03bc9aba) |
+| household papers (B045) | -2.7 | 3.0 | [0%](https://www.pangram.com/history/fc539da3-fad8-4931-9590-41cdec4f1e9d) |
+| meetings (N4) | -2.7 | 3.5 | [54%](https://www.pangram.com/history/ce34cc96-f114-4f86-a5e3-beb7eeecbd61) |
+
+All of this writer's texts with both scores, written in one go: **text above -0.5 and notes above 1: nine texts, seven fully Human, the others 90% and 79%.** Text between -3 and -0.5 with notes above 0: 14 texts, two fully Human, mean 31%. One text with a high text score and a low notes score read 0%. The line at -0.5 was drawn after these readings; it has to hold on the next ones.
+
+So on the writer they were made for, the detectors tell what Pangram will say, as long as nobody trains against them. What is missing is a good try for every draft: 8 of 28 drafts have one among 28 tries.
+
+**3. Next, running** (`job10/`, $1.51 an hour, about 1.5 hours): 256 tries of each of the 28 drafts by the first writer, half of them asked for the draft's own length, and the two detectors choose. 256 tries of a text cost about 3 cents. Also: round 2 at 40% of its strength, where the detectors may still see; and a stricter open judge that has to name what is wrong or made up, tested against Claude Haiku's counts on 56 texts.
