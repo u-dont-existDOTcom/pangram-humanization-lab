@@ -513,3 +513,45 @@ So good cuts alone don't do it when Claude also words the sentences. The order t
 Joel (01:55) wants to rewrite what still reads like Claude's draft. `joel-rewrites/claude-wording-to-rewrite.docx` holds the last version of 145 of his texts (21,648 words); runs of five or more words that stand in the draft and not in the article as it was before Claude's work are marked yellow (12,774 words). Part 1: 42 texts with little yellow (1,396 words of 7,218); part 2: 37 (1,403 of 3,149); part 3: 66 (9,975 of 11,281). `key.json` matches the numbers to the review pages; `build.py`, `mk.py` make the file.
 
 `joel-human.json` is now the 86 distinct texts of 40 words or more with next to none of the draft's wording left (11,314 words; instead of the 92 of 01:52, which had doubles and a looser measure). Whatever Joel rewrites joins them.
+
+## 27 Dec, 02:55 UTC: edit first, then our wording. The first whole AI-made texts that read Human, keep the facts and read well
+
+**The way:** the model's draft is edited by Claude Opus after Joel's examples (`editor.py`, `editor2.py`; point first, connected, said once, useless parts gone: 6 to 47% shorter), then one of our models words it. Eight tries a text; Claude Haiku picks the one with the fewest claims different plus places broken against the edited draft (for the 14B none that copies a fifth or more of the six-word runs); one Pangram reading each. Pangram has no say in the choice.
+
+- **47:** the 4B after its rounds. **14B:** Qwen3-14B trained tonight on 7,304 pairs of whole articles, 634 of them with a model's flow and repetitions; no rounds. **47+Joel:** number 47 after a short round on 114 pairs from 77 of Joel's own texts.
+
+| Text | 47 | 14B | 47+Joel |
+|---|---|---|---|
+| N2, explains (headphones) | [80%](https://www.pangram.com/history/1b165ea9-7564-4a64-93b3-1c783e47aa48) | [100%](https://www.pangram.com/history/df7195d6-7821-442c-8521-f5c24a6ce635) | [0%](https://www.pangram.com/history/5d9d4855-f2d1-4a65-911b-1ae2dba92dda) |
+| B007, explains (CDN) | [100%](https://www.pangram.com/history/afd9ff3e-a0b8-4f3d-a012-c53bd9e84393) | [100%](https://www.pangram.com/history/374766c8-6b9c-45eb-aaa1-d87e0c6e381c) | [84%](https://www.pangram.com/history/043f6100-d1a2-464b-a412-0155c7d6086e) |
+| B031, explains (wetlands) | [0%](https://www.pangram.com/history/1a48906d-fee2-4cfb-a5c3-9bda1d2e3a0b) | [100%](https://www.pangram.com/history/212114b2-fa57-4f95-a770-b7e6b4f8d5e9) | [100%](https://www.pangram.com/history/19824730-0755-49cc-82dc-b41b29c02410) |
+| B027, explains (confirmation bias) | [100%](https://www.pangram.com/history/80edbaf4-5d4a-4fdf-910c-034d25c44e05) | [69%](https://www.pangram.com/history/c2b92bcf-2b79-4f58-a317-433354ca14ec) | [76%](https://www.pangram.com/history/56f466bc-03a5-4875-a825-7ab8a5978ab8) |
+| N1, advice (electricity) | [100%](https://www.pangram.com/history/2a66d04f-933c-4c85-a918-19050eeb8e93) | [71%](https://www.pangram.com/history/045d7f9e-b84c-49df-9cdc-3f9b6202ee7b) | [100%](https://www.pangram.com/history/9c4c3b56-f3fe-4076-97d2-fffba938f52e) |
+| B041, advice (emergency fund) | [0%](https://www.pangram.com/history/328ecfec-5a05-4aee-81d9-b7c4aa7b6021) | [0%](https://www.pangram.com/history/a687ddc3-03c2-456b-9cea-bfc550741291) | [0%](https://www.pangram.com/history/8ac864e3-75b0-4adb-868b-a9b65dd313ef) |
+| B042, advice (rail weekend) | [34%](https://www.pangram.com/history/6660765f-ef0e-4195-9976-290424bb265c) | [0%](https://www.pangram.com/history/f003a22f-4208-4035-addf-d28d8f91e340) | [0%](https://www.pangram.com/history/c3784350-b556-499c-8ca3-f9e96b2e6f9c) |
+| B045, advice (household papers) | [0%](https://www.pangram.com/history/f2b9010b-8b63-4b3d-b198-6e53f345c75f) | [0%](https://www.pangram.com/history/6811de22-98f7-4896-9783-fc981e7e5838) | [0%](https://www.pangram.com/history/a66ab7f4-1e0d-4f22-b51a-b7a1a4c829cf) |
+| B036, report (documenting tasks) | [0%](https://www.pangram.com/history/cb3b0af6-aa8b-4442-a44b-9b7be6c39075) | [0%](https://www.pangram.com/history/da5c9db7-98bb-4301-8f28-b75ae56573f5) | [0%](https://www.pangram.com/history/65e19f1b-58dd-424e-84ae-dcd92d112b28) |
+| B014, report (rental programme) | [0%](https://www.pangram.com/history/07359045-10dd-42c4-bced-2a8f9590fcbc) | [0%](https://www.pangram.com/history/d320c231-e6d6-4084-92bd-35096b7b4861) | [0%](https://www.pangram.com/history/8a7cb806-d0b9-4aa1-a11b-fd49f703d30e) |
+| N4, argues (meetings) | [0%](https://www.pangram.com/history/d191f555-09be-4b25-a177-0a31681cf636) | [0%](https://www.pangram.com/history/8192e683-9c5f-4bf6-9cfa-25526d372ec2) | [0%](https://www.pangram.com/history/52a0118f-f3d8-4795-ac36-840ddc6c4c22) |
+| B003, argues (four-day week) | [0%](https://www.pangram.com/history/6ba23ad7-cb56-4b39-a308-52d0a868805c) | [0%](https://www.pangram.com/history/cb68ea78-e4ab-44f5-b291-1321932170f9) | [0%](https://www.pangram.com/history/4fc82a87-1339-40b3-bb6f-627ef66c3dd6) |
+| B018, argues (services offline) | [59%](https://www.pangram.com/history/bb4c33f3-eaad-4470-92cb-5977790045c2) | [0%](https://www.pangram.com/history/4b286649-d2da-4c41-9ac0-4aabfae821f9) | [0%](https://www.pangram.com/history/efbbf6f1-3c8e-4d32-9e42-7d8e0b1a8288) |
+| B019, argues (library) | [0%](https://www.pangram.com/history/b680d659-505e-4c3f-913c-81a9548be300) | [0%](https://www.pangram.com/history/b55bebcb-61fa-4ac9-8ff8-36f968e99393) | [0%](https://www.pangram.com/history/ab7a1078-adf9-4def-9b01-0cd2c2576278) |
+| B020, argues (repair) | [7%](https://www.pangram.com/history/91b3086e-bacd-45d5-b905-a3f0f76c44e2) | [0%](https://www.pangram.com/history/9227a8db-0a7a-4dae-8ee6-6e79b4781fac) | [90%](https://www.pangram.com/history/d2c18ef8-a436-4d15-b52f-17a58361e664) |
+| N3, travel (Porto) | [0%](https://www.pangram.com/history/3be4bf1c-3896-4f21-af44-70087e1d9baa) | [0%](https://www.pangram.com/history/00b674b4-a744-416a-a763-4c46bfaae62a) | [0%](https://www.pangram.com/history/c39730fd-64f5-4029-adcf-fdc440ab275a) |
+| **Fully Human** | **3 of 16** | **3 of 16** | **2 of 16** (B020 at 90% still says "AI Detected") |
+| Claims different / places broken in the picked try | 0.7 / 1.1 | 1.9 / 0.7 | 1.5 / 0.6 |
+| Would a magazine print it (Claude Sonnet, blind: ready / needs an editor / no) | 0 / 11 / 5 | 2 / 14 / 0 | 0 / 13 / 3 |
+
+**What is new.** The 14B's N2 and B007 read 100% Human as whole texts, have 0 and 1 claims different from the edited draft, 0 and 1 small slips, and read well; Sonnet would print B007 as it is. That hadn't happened with any text a model made up. The 14B gets there without a single round against a detector.
+
+**What it depends on is the kind of text:** all four explaining texts pass with at least one of the models; of the twelve others only N1. Texts that argue, advise or report stay at 0% almost everywhere, whichever model words them. (Joel's own rewriting of B041, advice, passes.)
+
+**The 14B on unedited drafts** (`checks28.json`, not run on Pangram): 7.8 claims different on average over all tries, and in 5 of 16 picks it mostly copied (74 to 100% of the six-word runs). The edit step helps the facts too: 3.9.
+
+**Joel's texts as a last round:** no gain on number 47 (2 against 3, a difference that means nothing at this size); its prose got longer-winded. On the 14B the round ran but the disk was full and the result was lost; not repeated, since the first gave nothing. 77 short texts are too few to judge.
+
+**The merge of the 14B first failed** (wrong base model in `merge.py`'s default), which cost ten minutes of machine time.
+
+**The rented machine** is being given back: every trained model is copied home and compared first (`safehome.py run3b giveback`).
+
+**Next:** the wording model was trained on Gemma's loose, repetitive versions, and now gets tightly edited drafts. New pairs should have an AI side edited the same way, by an open model, above all for texts that argue and advise.
