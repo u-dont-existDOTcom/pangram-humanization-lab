@@ -778,3 +778,47 @@ So 3 of 24 in place of 1 of 24; against 23 of 23 the conclusion stands. The same
 The risk is again invention; the test counts it at every setting: 16 raw drafts, the twelve subjects with a model's points and with a person's, four settings each. About 10:00 UTC, $1.32 an hour, about $3.
 
 Run 6 in all: $1.84. About 20 minutes of it were idle, because the script copied the new model home over a slow line before the texts; run 7 brings the texts first.
+
+## 09:45 UTC, 27 Dec: the writer from notes. A model's points still fail, in sentences that owe nothing to the draft
+
+**What ran** (run 7, $1.93): the 14B learned from 6,003 articles by people to write the article from its notes (rank 64, 2,950 s). It never sees a sentence of the draft, only the notes. Four settings: no reasons or asides added; some reasons; some reasons and some asides; many reasons and some asides. The texts are 23% to 51% longer than the draft, and only 5% to 8% of their words stand in six-word runs of it.
+
+| Subject | a person's points, nothing added | a model's points, nothing added | a model's points, many reasons and some asides |
+|---|---|---|---|
+| government debt | [100%](https://www.pangram.com/history/47bb0cce-d6b1-4d79-868f-e40e740aa9ff) | [0%](https://www.pangram.com/history/0385fe65-a5a2-4fd1-9eb7-03b955dab12e) | [55%](https://www.pangram.com/history/7ae3911e-6a85-4900-97df-22580480c7eb) |
+| faith and the state | [0%](https://www.pangram.com/history/cb32c4ce-e5c2-44ab-88e3-ec761e58e811) | [24%](https://www.pangram.com/history/cac94a5f-eaad-4f47-80b0-8a7487d56963) | [23%](https://www.pangram.com/history/c582aadd-c9c3-48f9-9040-7580cb930655) |
+| cost-benefit studies | [100%](https://www.pangram.com/history/f0c12d72-0d79-4bbd-8180-e96f168ac325) | [0%](https://www.pangram.com/history/3e4b14cc-2efe-49b1-88fc-733691c88dc0) | [85%](https://www.pangram.com/history/6f1a1f65-9aff-4092-85ef-9fc7a3ed9c49) |
+| reusing hackathon apps | [100%](https://www.pangram.com/history/984ba2d7-20b8-4d4d-bdc2-155e4242ae7a) | [100%](https://www.pangram.com/history/d9b0c4f3-74c0-4507-a9c2-cce3de49eb0c) | not read |
+| secrecy of source code | [100%](https://www.pangram.com/history/27c0cec1-75ce-4e83-b25c-fdd5e74dc968) | [0%](https://www.pangram.com/history/20f216fd-902b-4b70-bc03-1f6ac6e19235) | [65%](https://www.pangram.com/history/bcb319e6-99fa-4829-8ae6-f3b1e37abc70) |
+| a good home office | [88%](https://www.pangram.com/history/613f1f5b-a9b0-4e7a-befd-2133a08635e2) | [0%](https://www.pangram.com/history/ce8217d6-6360-42b4-8567-e98ef1e4f16f) | [87%](https://www.pangram.com/history/b592ec7f-ce2d-47d8-adc4-698e931fbd4d) |
+| presentation aids | [100%](https://www.pangram.com/history/e270ead3-a301-4d14-b545-e08e52ccb41c) | [0%](https://www.pangram.com/history/4724808b-bf86-4e87-b75f-937a1c8fef65) | [0%](https://www.pangram.com/history/f9962dc8-30fd-4c43-8542-ab6b85c7f319) |
+| changing careers | not read | [100%](https://www.pangram.com/history/d9988d95-d9a7-4692-b4ed-786ff068a3b6) | [100%](https://www.pangram.com/history/6d52e980-ca55-4a89-ad05-9bc4fa4f385d) |
+| storefronts for walkers | not read | no result came back; not repeated | [0%](https://www.pangram.com/history/e51d72c9-7320-40d7-a518-f2d5a5e5bd36) |
+| choosing shoes | not read | [0%](https://www.pangram.com/history/756c07e6-445c-483e-a6ee-ff5fe6bc88c0) | [0%](https://www.pangram.com/history/b94f970e-2456-4ab7-9175-7932258a2ad9) |
+| cloud computing for firms | not read | [0%](https://www.pangram.com/history/14fe4428-1a52-4e26-aa6b-0a80349c7245) | [0%](https://www.pangram.com/history/fc5628c3-d681-4ea3-afe6-72158660d9e9) |
+| photo policies at events | not read | [77%](https://www.pangram.com/history/aed74f05-e39e-4da7-988c-2233bdbc0f36) | [78%](https://www.pangram.com/history/e92f5a86-abf5-4b04-a975-ed3692dbaccc) |
+| **Fully Human** | **5 of 7** | **2 of 11** | **1 of 11** |
+| **Mean on the ten subjects read both ways** | | **20%** | **49%** |
+
+Finished drafts by models (our usual test texts): nothing added, N1 [0%](https://www.pangram.com/history/2a910814-c0a0-4645-af88-699ae33c16d9), N2 [0%](https://www.pangram.com/history/d959247a-e173-47b1-9578-fa800b72dc97), N3 [0%](https://www.pangram.com/history/3b15ba77-0e61-46f9-8c35-9f19fe7c3e07), N4 [0%](https://www.pangram.com/history/e02b5b1f-e7ad-4cad-8065-13639c370f1d), B003 [0%](https://www.pangram.com/history/92ced9bd-6f2d-458d-9e8b-710ed7f540fa), B007 [0%](https://www.pangram.com/history/b625199d-34b8-4e4e-8c48-0c897d25539a), B014 [0%](https://www.pangram.com/history/12a5705a-b17f-446b-bb4e-0e39f6f18054), B018 [0%](https://www.pangram.com/history/9991feb5-a68f-49f9-b9af-9fb87a4c8064), B020 [0%](https://www.pangram.com/history/713509db-3c00-47cd-ba75-16f114436c37), B027 [55%](https://www.pangram.com/history/93a10491-0b0d-4d91-b3f7-afea18010e52): none of 10 fully Human. Many reasons and some asides, N1 [0%](https://www.pangram.com/history/a60cce09-bed4-4809-9f61-a19dde78fb07), N2 [0%](https://www.pangram.com/history/7c1a11a8-4419-4474-94a6-217ee8c4ddc8), N3 [0%](https://www.pangram.com/history/9aeefaa6-daf6-4f76-9590-628320cabbae), N4 [22%](https://www.pangram.com/history/92387ff6-2b9b-44a5-8d7f-34aeb3657550), B003 [0%](https://www.pangram.com/history/b05d121c-4963-4c3c-a334-5f6e1be70bcb): none of 5.
+
+**What it says**
+1. New sentences alone don't help. A writer that has learned only from people and never sees the draft still gets a model's points marked as AI, and a person's points as Human. (One of the person's subjects, faith and the state, reads 0% here; the rewriter d14 passes it.)
+2. "Many reasons and some asides" may help, but this isn't shown. On ten subjects read both ways the mean goes from 20% to 49%; four subjects rise (debt, cost-benefit studies, source code, home office), the other six stay where they were, and each is one text. By the count below these texts hold no more added reasons or asides than the ones at "nothing added", so if the setting helps, the count doesn't show how. The 16 tries now running give enough texts to tell.
+3. The subject counts for more than the setting: careers reads 100% both ways, photo policies 77% and 78%, shoes, cloud and presentation aids 0% both ways.
+4. On the test drafts with the most average content (saving electricity, noise cancelling, two days in Porto) neither setting does anything. That fits Joel's remark: the more average the ideas, the more work.
+
+**What it costs in facts** (Claude Haiku compared each picked text with its draft; averages a text, `addmiss-nn.json`, `addmiss-ms.json`):
+
+| Setting | texts |  left out | wrong | facts added | reasons added | asides added |
+|---|---|---|---|---|---|---|
+| nothing added, test drafts | 16 | 8.2 | 3.1 | 2.4 | 3.9 | 3.4 |
+| nothing added, twelve subjects | 12 | 7.7 | 3.4 | 1.3 | 4.0 | 3.5 |
+| many reasons, some asides, test drafts | 14 | 9.1 | 3.9 | 2.7 | 5.6 | 5.1 |
+| many reasons, some asides, twelve subjects | 11 | 6.0 | 3.7 | 2.2 | 3.9 | 2.6 |
+
+Added facts include invented support ("Lots of studies have shown") and additions that happen to be true (chained power strips are a hazard). About three wrong claims and six to nine left out a text is too much for a product; the count is per text and by a model that errs on the strict side. "Nothing added" isn't kept either: the writer adds reasons and asides at that setting too, so the setting line is only partly learned. And the writer has a tic: 6 of the 25 texts at the last setting begin with "We often take" or "We often hear".
+
+**Next, running** (`job8/`, $1.39 an hour): 
+- 16 tries each at "many reasons" with "some" and with "many" asides, for 28 drafts.
+- A detector that can only learn whose points a text makes: the same writer words the notes of up to 5,200 articles by people and of 5,200 articles by models on the same requests, so the wording is one and the same. No Pangram reading goes into it. It is tested on 770 texts that already have a reading. If it agrees with those readings, it can pick among the 16 tries and point at the paragraph that needs a reason. If it doesn't, it is dropped.
