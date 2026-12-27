@@ -666,3 +666,17 @@ With the twelve of 04:20: **a person's points 37 of 39, a model's 3 of 32.** It 
 **3. The two kinds of points taken apart** (`anatomy.py`: Claude Sonnet counts in both versions, blind; 20 subjects; per 100 words). A model has more points (2.2 against 1.5; more in 18 of 20 subjects), twice the lists of three (16 of 20), more conditions (15), more made-up examples (16) and more answered objections (17); and in 20 of 20 a person leaves more out that a reader would expect. That is Joel's "overcompletion". But by the test above it is a mark of a model's text, not the cause of the verdict.
 
 **4. The next guess: it is what anybody could have guessed.** A person's text always has some points nobody would have guessed from the title; a model's is made of the likeliest ones, and choosing the "most needed" half keeps exactly those. It would also explain why the commercial tools pass while they change some 23 claims a text: every shifted claim makes the text less guessable. Running (`arms6.py`, `arms7.py`): a model's articles without what a reader could have guessed; with only that; and chosen as a person would choose. And `job6/pred.py` measures how guessable each text is.
+
+## 27 Dec, 05:40 UTC: Joel: the points don't set the limit. What he does to a text is what our model lacks
+
+**Joel (05:33):** that original thinking lies outside the average was clear to him already; and he can make anything pass, whatever the points and whoever made them.
+
+**What we have backs him.** The three texts of a model's points he took on here all ended at 100%: the emergency fund as a whole (v3, 01:15) and the paragraphs on meetings and Porto, also after he had taken his added facts out again (26 December). So 04:20 and 05:20 describe **our 14B**: with a model's points it fails, in his hands they pass. "It is what is said" was too strong as a statement about Pangram.
+
+**What we had learned wrongly from him.** After the emergency fund text we told the editing step above all to cut. His 251 recorded edits say something else: his version is **longer than the draft in 188 of 251** (in the middle 14% longer). In the 112 counted in joel-articles (`h46-20261112/his-fixes/HOW-HE-FIXES.md`) the commonest changes are a reference made exact (67) and something added that the reader needed, a step, a case, a reason (66); then a spoken register (55), cuts (48), a term explained (44), lists unpacked (20). A model squeezes, he unpacks.
+
+**Why our model can't have learned it.** In our pairs both sides say the same at the same density: the AI side was made from the person's finished text by rewording it, so what he does between the two was never in a pair. That also explains why the short round on 77 of his texts gave nothing (02:55).
+
+**Next pairs: his habits run backwards.** An open model takes good articles by people and undoes them: squeezes explanations into lists and noun phrases, builds every item the same way, blurs who does what, moves the payoff to the end, splits joined sentences, puts in contrasts and a closing line that sounds wise. The person's article is the other side. Figures, names, limits and warnings stay on both sides, so that the rewriter doesn't learn to make things up.
+
+**Running** (`arms8.py`): the twelve subjects and the 16 usual drafts with all their points, gone over by Claude Opus after his counted habits (not after "cut"), then worded by the 14B.
