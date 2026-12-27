@@ -1,0 +1,1 @@
+def head(req, notes, ex, co, words): return '<request>\n%s\n</request>\n<settings>explain: %s; colour: %s; words: about %d</settings>\n<notes>\n%s\n</notes>\n\n<target_text>\n' % (req, ex, co, max(100, round(words / 50) * 50), '\n'.join('- ' + n for n in notes))

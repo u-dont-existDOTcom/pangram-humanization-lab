@@ -852,3 +852,42 @@ At 09:45 the same five subjects read 5% and 63% on average. Four of them had bee
 In Joel's home office text of this morning every AI stretch of every step carries the "humanized" mark, up to the step where it turned Human. So the writer from notes brings a model's points to the place where he was while he worked, and the rewriter mostly doesn't get there. The averages alone hid that. It is one more reason to go on with the writer from notes, and to work on the last step: the stretch that is still marked.
 
 **3. Run 8 stopped after 45 minutes and had to start again ($1.01 lost).** A script asked for a file that wasn't on the machine, after the notes were made and before anything was saved. Since then: a trial of the whole job on the laptop with stand-ins for the models before any renting (`dry8.sh`), results saved after every step, and big files go up while the machine already works. The second start runs since 10:39, $1.42 an hour.
+
+## 12:20 UTC, 27 Dec: the first detector of our own that goes with Pangram, and what it looks at is whose points they are
+
+**1. How it was made** (`job8/`, run 8, second start). 4,095 subjects, each with an article by a person and one by an open model on the same request. Both were taken apart into notes, and the same writer (n14) worded both, so the wording is one and the same and only the points differ. Two detectors (Qwen3-4B) learned to tell them apart: one reads the worded text, one the bare notes. No Pangram reading went in. On subjects they hadn't seen they are right almost always (0.99 and 1.0, where 0.5 is a coin toss). Even plain word counts of the notes manage 0.98. What gives a person's notes away: *to, no, not, many, only, two, year, years, uk, author, bad, good, joke about*. A model's: *crucial, essential, ensures, clear, practical, balance, safety, consult, community, resilience*. So a person says what is so, how many, since when and what isn't; a model lists what would be good.
+
+**2. Does it go with Pangram?** On 589 texts that already had a reading:
+
+| | the text detector | the notes detector | our best before |
+|---|---|---|---|
+| fully Human against the rest, all texts | 0.70 | 0.60 | 0.52 to 0.63 (on passages) |
+| the same, within one subject (508 pairs) | **0.78** | 0.69 | |
+| Human against "humanized" | 0.81 | 0.78 | |
+| the writer's texts, order of the scores against order of the readings (1 = same order, 0 = none) | 0.41 | **0.63** | |
+
+It isn't sure within one subject and one setting: there were only 9 to 36 such pairs, and it got fewer than half right.
+
+**3. The real test: tries it likes, read afterwards.** Written in one go (`checks43.json`, `checks45.json`):
+
+| Draft | text detector | notes detector | Pangram, Human | the same draft before |
+|---|---|---|---|---|
+| libraries that teach repairs (B019) | 3.2 | 4.4 | [100%](https://www.pangram.com/history/fadb1eac-ad5e-4a54-a50a-5def6f3d8ee6) | not read with this writer |
+| confirmation bias (B027) | 1.1 | 2.2 | [100%](https://www.pangram.com/history/2a2c4ad1-642a-4893-805e-94dfdb35d558) | 55% |
+| access to online services (B018) | 0.5 | 3.0 | [100%](https://www.pangram.com/history/8735576e-380b-420c-8ab0-d9addfef66ea) | 0% |
+| cloud computing for firms | 1.8 | 1.4 | [90%](https://www.pangram.com/history/3289c18b-8b87-4d96-8899-8b41be001f68) | 0%, 0% |
+| emergency fund (B041) | 0.6 | -0.7 | [0%](https://www.pangram.com/history/1f74859b-200c-4e7b-913f-40443fbf9a69) | |
+| two days in Porto (N3) | -1.5 | -0.8 | [10%](https://www.pangram.com/history/47d26c9d-c4b5-4aaf-a88a-b4b16786a4fb) | 0%, 0% |
+| recurring tasks (B036) | -2.0 | 0.6 | [0%](https://www.pangram.com/history/d6020368-3df2-454e-b56f-b0085090236a) | |
+
+Where both detectors are above zero, four of four read 90% to 100% Human. Before this, none of the 15 readings of the writer's versions of our test drafts was fully Human. The first five texts were chosen by the text detector alone; the rule "both" was made after them, so only the last two choices (B018, cloud) are a true prediction.
+
+**4. Where it fails.** Three texts that were written section by section, each section from its own notes, also had both scores above zero and read [37%](https://www.pangram.com/history/caf310ff-ef22-443c-94b2-5ed0fc644e8f) (B045), [0%](https://www.pangram.com/history/ef8c3929-9437-495b-9c2a-8758c4a58576) (B041) and [0%](https://www.pangram.com/history/fe499090-acff-4f1c-b045-0a6184f6db2c) (B036). So either writing by section breaks something the detectors don't see, which fits Joel's remark that the AI shape can lie in the flow over several paragraphs, or these subjects are harder.
+
+**5. The price.** Of 28 tries a draft, 9 of our 16 test drafts have one that both detectors like (text above -3, notes above 0), but only 3 of 16 have one that isn't more than half longer than the draft. And the liked texts stray: 9 to 12 points of the draft missing, 1 to 6 wrong, 3 to 6 facts added (`addmiss-p8.json`). The one on confirmation bias passes and is a poor text. Electricity (N1), noise cancelling (N2), Porto (N3), the four-day week (B003) and three others have none at all.
+
+**6. Half-passing texts fail towards the end.** In 42 of 57 texts that are part Human, part AI, the beginning reads Human and the end AI; the other way round in 5. Three such ends sent alone read [0%](https://www.pangram.com/history/ade31d37-bb4f-4dd9-8baa-1672052a8b88), [0%](https://www.pangram.com/history/d4afed25-eaae-4fc8-8209-d3849489f16b) and [0%](https://www.pangram.com/history/65c43bd4-1100-4edf-91ab-f8ee32563ef6). The notes say the same: in articles by models the last quarter is the most model-like (-0.3, -0.6, -0.9, -1.3 from the first quarter to the last), in articles by people all quarters are alike. A model runs out of things to say and ends in general advice.
+
+**7. Asides:** "many asides" scores no better than "some" with the text detector, and on our test drafts it adds 4.0 facts a text in place of 2.7.
+
+**Next** (`job9/`): a training round led by both detectors. The writer makes six tries of each of 1,124 new drafts; for every draft the try that both detectors like and that keeps the notes (an open model counts what is left out, wrong, made up or senseless) is set against one that reads like a model's or strays (`sel9.py`). The tries are being made now, on the machine that is still rented. The whole job was tried out on the laptop first (`dry8.sh`).
