@@ -7,6 +7,7 @@ for k,v in N.items():
 P={}
 for r in sorted(C):
     C[r].sort(reverse=True)
-    for z in C[r][:1]: P['shape|'+z[1]]=dict(text=z[6],sha256=hashlib.sha256(z[6].encode()).hexdigest())
+    skip=('B036','N1','N4','cb2d','d2d8','1893')
+    for z in ([] if any(q in r for q in skip) else C[r][1:2]) if len(sys.argv)>2 else C[r][:1]: P['shape|'+z[1]]=dict(text=z[6],sha256=hashlib.sha256(z[6].encode()).hexdigest())
     print('%-26s'%r,' | '.join('%s w8 %.1f da %.1f notes %.1f x%.2f'%(z[1].split('|')[0]+'#'+z[1].split('#')[1],z[2],z[3],z[4],z[5]) for z in C[r][:3]))
 print(len(P),sum(w(v['text']) for v in P.values())); json.dump(P,open(sys.argv[1],'w'),ensure_ascii=False,indent=0)
