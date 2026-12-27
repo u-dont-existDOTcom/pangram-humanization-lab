@@ -891,3 +891,28 @@ Where both detectors are above zero, four of four read 90% to 100% Human. Before
 **7. Asides:** "many asides" scores no better than "some" with the text detector, and on our test drafts it adds 4.0 facts a text in place of 2.7.
 
 **Next** (`job9/`): a training round led by both detectors. The writer makes six tries of each of 1,124 new drafts; for every draft the try that both detectors like and that keeps the notes (an open model counts what is left out, wrong, made up or senseless) is set against one that reads like a model's or strays (`sel9.py`). The tries are being made now, on the machine that is still rented. The whole job was tried out on the laptop first (`dry8.sh`).
+
+
+## 14:30 UTC, 27 Dec: round 1 was too gentle to change anything; what the detectors like is also what strays; the choice for round 2 is stricter
+
+**Round 1** (`job9/`, run 9, $1.40 an hour): of 1,124 drafts with six tries each, 258 gave a pair. One pass over them moved the writer hardly at all (loss 0.68 against 0.69 at the start). On the 28 test drafts, share of tries that both detectors like:
+
+| | before (n14) | after round 1 (p1) |
+|---|---|---|
+| our usual test drafts, nothing added | 5% | 7% |
+| the same, many reasons and some asides | 9% | 13% |
+| the twelve subjects, a model's points, nothing added | 17% | 17% |
+| the same, many reasons and some asides | 28% | 31% |
+
+No worse and hardly better; the length stays at 1.2 to 1.3 times what was asked.
+
+**A trap.** Of 6,682 judged tries the 431 that both detectors like stray more than the rest (by an open model's count): 37% of the notes left out against 20%, 1.8 made-up facts against 0.9, 1.1 senseless sentences against 0.3. The detectors learned from people's articles, and people's articles on the web are often loose. A round that only follows the detectors would teach the writer to be sloppy. Only 180 of the 431 have few flaws.
+
+**So round 2 chooses otherwise** (`sel9.py`), from the tries of both rounds:
+1. *Like a person:* a try that both detectors like, without a senseless sentence and with few flaws, against one that reads like a model's.
+2. *Keeps the notes:* where both read like a person's, the one that keeps the notes against the one that strays.
+3. A smaller number of pairs from drafts without a liked try: the faithful one against the one that strays.
+
+And it learns harder: two passes, 8e-5 in place of 3e-5. About 480 pairs.
+
+**The open judge is lenient.** On 28 texts it finds next to no wrong statements where Claude Haiku counts 3.5 to 3.8. It is good enough to tell the bad tries from the others, not to vouch for a text.

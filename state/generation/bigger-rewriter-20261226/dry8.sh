@@ -14,7 +14,7 @@ E
 cat > $D/det.py <<'E'
 import sys, json, os
 A = sys.argv
-if A[1] == 'score': D = json.load(open(A[3])); assert all(isinstance(v, str) for v in D.values()); json.dump({k: [0, 0] for k in D}, open(A[4], 'w')); print('SCORED', len(D))
+if A[1] == 'score': D = json.load(open(A[3])); assert all(isinstance(v, str) for v in D.values()); import random; json.dump({k: [random.uniform(-6, 4)] * 2 for k in D}, open(A[4], 'w')); print('SCORED', len(D))
 else:
     R = [json.loads(l) for l in open(A[2])]; assert all(set(r) >= {'t', 'y', 'g', 'id'} for r in R); os.makedirs(A[3]); open(A[3] + '/adapter_model.safetensors', 'w').write('x'); open(A[3] + '/heldout.json', 'w').write('{}'); print('train', len(R), sum(r['y'] for r in R)); print('HELD OUT ok')
 E
