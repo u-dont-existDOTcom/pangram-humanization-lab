@@ -17,10 +17,11 @@ def batch(L):
             if len(out) == len(L): break
         except Exception as e: r.log('again:', str(e)[:120]); time.sleep(8)
     return out
+STEP = int(os.environ.get('STEP', '40'))
 def judge(P, f):   # {id: (a, b)} -> {id: lists}, saved as it goes
     done = json.load(open(f)) if os.path.exists(f) else {}; T = [k for k in P if k not in done]; t = time.time(); B = [[(k, *P[k]) for k in T[i:i + N]] for i in range(0, len(T), N)]
-    for i in range(0, len(B), 40):
-        with cf.ThreadPoolExecutor(TH) as ex: [done.update(x) for x in ex.map(batch, B[i:i + 40])]
+    for i in range(0, len(B), STEP):
+        with cf.ThreadPoolExecutor(TH) as ex: [done.update(x) for x in ex.map(batch, B[i:i + STEP])]
         json.dump(done, open(f + '.tmp', 'w'), ensure_ascii=False); os.replace(f + '.tmp', f)
     n = [sum(len(v) for v in done[k].values()) for k in P if k in done]; r.log(os.path.basename(f), 'judged %d of %d in %.0f s, none differ %d, at most one %d, mean %.1f, plan use worth $%.2f in all' % (len(n), len(P), time.time() - t, sum(x == 0 for x in n), sum(x <= 1 for x in n), sum(n) / max(1, len(n)), sum(u[2] for u in c.USE))); return done
 def fetch(n):
