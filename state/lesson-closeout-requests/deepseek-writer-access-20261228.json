@@ -1,11 +1,16 @@
 {
-  "schema_version": 1,
+  "disposition": "no-new-lesson",
+  "finding": "Exact DeepSeek Flash three-way writer pilot prepared; first API request rejected HTTP 401, no model comparison. Existing authorized web route requires sign-in. No editorial or model quality conclusion.",
+  "ledger_entry_ids": [
+    "L-a717cc5fef-01"
+  ],
+  "processed_at_utc": "2026-12-28T13:04:59.095872+00:00",
+  "promoted_to": [],
+  "reason": "Documented execution-access blocker; no trial output, no transferable model-quality finding. Resume same frozen trial after authorized access restored.",
   "request_id": "deepseek-writer-access-20261228",
+  "schema_version": 1,
   "source_path": "state/generation/deepseek-writer-pilot-20261228/STATUS.md",
   "source_ref": "gpt/deepseek-writer-pilot-20261228",
   "source_sha256": "a717cc5fefbbaae026027179e2872b8a1b3408f2e53544ec70c82e3144a2b517",
-  "disposition": "no-new-lesson",
-  "finding": "Exact DeepSeek Flash three-way writer pilot prepared; first API request rejected HTTP 401, no model comparison. Existing authorized web route requires sign-in. No editorial or model quality conclusion.",
-  "reason": "Documented execution-access blocker; no trial output, no transferable model-quality finding. Resume same frozen trial after authorized access restored.",
-  "promoted_to": []
+  "status": "processed"
 }
