@@ -1206,7 +1206,7 @@ Pangram credits: 350 left. Run 12: $2.42, machine given back 01:26.
 
 **Where the muddle and the inventions come from (`pairlook.py`).** 32 of the persons' articles the writer learned from and 32 of its own texts, mixed and read alone: persons 7.2 of 10 with 0.4 senseless sentences, the writer 6.5 with 2.1. So it didn't learn the muddle from them; it can't yet say longer things without losing the thread. The inventions it did learn: the notes it was trained on leave out 3.5 facts, 1.1 own experiences and 2.9 other points of each article. It was shown thousands of times that a good text contains names, figures and memories that aren't in the notes.
 
-**What is done about it, running now (`job13/`, $1.37 an hour, about 3 hours):**
+**What is done about it, running now (`job13/`, $1.47 an hour, about 3 hours):**
 1. An open model puts what is missing into the notes of all 6,045 articles, throws out bylines, author's biographies, links and captions, and says how clear each article is; only those with 7 or more stay.
 2. Names, figures and own experiences are never left out of the notes any more. A new setting says how much the writer's own voice appears (none, light, own), so that an invented "I" can be switched off.
 3. Two writers are trained on these pairs: the same 14B as before, and a bigger one, Mistral Small 24B (Apache licence, the version before any chat training), because a bigger model should keep the thread better.
