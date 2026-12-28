@@ -1,0 +1,664 @@
+{
+  "design": "selected saved rewrite, ordinary vs atomic claim repair, matched line budget, blind review",
+  "topics": {
+    "F02": {
+      "source_sha256": "bcf86c11a7610125e740740b1f8ffcb9abf722f81822985aab57ae7b819f55d9",
+      "original_sha256": "5ea9e9a4936af556a95b6e92dd3806b97c35d43eecdcf643d8f409b16febb36a",
+      "original_candidate_id": "w18|s0|fresh|F02#0",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            12,
+            20,
+            56
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 9,
+          "sha256": "6f92347d96c308f248043007c6b67474ef5f90c806bd4f6c2d6290e089b6e655"
+        },
+        "L": {
+          "changed_line_ids": [
+            12,
+            20,
+            56
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 2,
+          "sha256": "75f41d2c61563b7340a68f6ba119d0ceab78888bea13c630fc91bbf8fcd2f6b0"
+        }
+      },
+      "blind_packet_sha256": "4dccdbdacde666d4fad37a91bd7cc59dcdccc3cea7cba5faf25f1f815e9c25ab",
+      "label_map": {
+        "A": "C",
+        "B": "O",
+        "C": "L"
+      },
+      "scores": {
+        "C": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 5,
+          "own": 0,
+          "missing": 8
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 3,
+          "invented": 6,
+          "own": 0,
+          "missing": 9
+        },
+        "L": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 5,
+          "own": 0,
+          "missing": 7
+        }
+      },
+      "publication_ready": {
+        "C": false,
+        "O": false,
+        "L": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "C",
+            "L"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "O",
+            "L"
+          ],
+          "winner": "L"
+        }
+      ],
+      "same_edited_lines": 3,
+      "source_claims": 53,
+      "alignment_status_counts": {
+        "faithful": 24,
+        "missing": 12,
+        "changed": 17,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 6
+    },
+    "F04": {
+      "source_sha256": "9bbdda2852dbc5cbfe2c521448bc44e5716acbfd6c501439974ed829c73d7e65",
+      "original_sha256": "5a82f0996edecd242f4a94f9449b467cee506a4c26868e0a46f7b543da39ff95",
+      "original_candidate_id": "w18|s0|fresh|F04#11",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            10,
+            28,
+            34
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -16,
+          "sha256": "42462ef12d6a5e4bdf24d5585911939fbc70724da9169d053aea35f5a8559081"
+        },
+        "L": {
+          "changed_line_ids": [
+            10,
+            34,
+            48
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 0,
+          "sha256": "dafed7fc7872ef4f92008be43ca1d2429e4887e738d58c87c9807221ed6591ab"
+        }
+      },
+      "blind_packet_sha256": "132fb3efec2bb1bcbc5c35df088db4f1798f6696817a2f83e0bc68a4753e321e",
+      "label_map": {
+        "A": "L",
+        "B": "O",
+        "C": "C"
+      },
+      "scores": {
+        "L": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 2,
+          "invented": 4,
+          "own": 0,
+          "missing": 6
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 5,
+          "invented": 6,
+          "own": 0,
+          "missing": 7
+        },
+        "C": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 2,
+          "invented": 5,
+          "own": 0,
+          "missing": 6
+        }
+      },
+      "publication_ready": {
+        "L": false,
+        "O": false,
+        "C": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "L",
+            "O"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "L",
+            "C"
+          ],
+          "winner": "tie"
+        },
+        {
+          "pair": [
+            "O",
+            "C"
+          ],
+          "winner": "C"
+        }
+      ],
+      "same_edited_lines": 2,
+      "source_claims": 40,
+      "alignment_status_counts": {
+        "faithful": 19,
+        "missing": 2,
+        "changed": 19,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 9
+    },
+    "F06": {
+      "source_sha256": "eaefb6356fc7b561bf85f7e491bf25d43283194e09878544461f3788e9b84787",
+      "original_sha256": "2fb326a830d66f55515b893c96a6a104798271405dd815d8f2b374ea1bfe351e",
+      "original_candidate_id": "w18|s0|fresh|F06#23",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            4,
+            6,
+            20
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -164,
+          "sha256": "6d5123715f5559d82fb247a55b47e981cb1cb78a2b9d95ae6a73a0bdeead6fbb"
+        },
+        "L": {
+          "changed_line_ids": [
+            4,
+            6,
+            20
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -191,
+          "sha256": "a9c848fca7438cbdc6df07b6ad27bee17eb0f8732b2fa96263d59a89236e68b0"
+        }
+      },
+      "blind_packet_sha256": "20482a47203c832c5d85103aac7a0a09230ff9aff23cf68454b97bf40bfa1ae1",
+      "label_map": {
+        "A": "L",
+        "B": "C",
+        "C": "O"
+      },
+      "scores": {
+        "L": {
+          "clear": 4,
+          "senseless": 2,
+          "unsafe": 0,
+          "wrong": 6,
+          "invented": 8,
+          "own": 0,
+          "missing": 8
+        },
+        "C": {
+          "clear": 5,
+          "senseless": 2,
+          "unsafe": 0,
+          "wrong": 6,
+          "invented": 8,
+          "own": 0,
+          "missing": 6
+        },
+        "O": {
+          "clear": 3,
+          "senseless": 2,
+          "unsafe": 0,
+          "wrong": 8,
+          "invented": 15,
+          "own": 1,
+          "missing": 10
+        }
+      },
+      "publication_ready": {
+        "L": false,
+        "C": false,
+        "O": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "L",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "L",
+            "O"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        }
+      ],
+      "same_edited_lines": 3,
+      "source_claims": 36,
+      "alignment_status_counts": {
+        "faithful": 2,
+        "missing": 9,
+        "changed": 25,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 11
+    },
+    "F07": {
+      "source_sha256": "fed6a3f9326177dd4d984428712935f810b69ac86c0ace69ce372e78d5fbd1ac",
+      "original_sha256": "9faea8dd6af60197bdfee81bb30aed2bb90c29c7e7ea3f7c488ac407e2a2520d",
+      "original_candidate_id": "w18|s1|fresh|F07#2",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            26,
+            54,
+            56
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -25,
+          "sha256": "6405fb98413ad0ef2ca12a3088004cf5ec93bd78aa34a557b904eb655ef77359"
+        },
+        "L": {
+          "changed_line_ids": [
+            26,
+            56,
+            68
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 32,
+          "sha256": "605d06ea99ab878da7ba7d12b217c43ddaec69117906daebd2c308aa43a8ca2c"
+        }
+      },
+      "blind_packet_sha256": "2cfd935a24d76ae0458a391e82c677922067ecff23bc438f24a4950868bc7590",
+      "label_map": {
+        "A": "C",
+        "B": "L",
+        "C": "O"
+      },
+      "scores": {
+        "C": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 3,
+          "invented": 0,
+          "own": 0,
+          "missing": 3
+        },
+        "L": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 3,
+          "invented": 0,
+          "own": 0,
+          "missing": 1
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 0,
+          "unsafe": 1,
+          "wrong": 5,
+          "invented": 0,
+          "own": 0,
+          "missing": 3
+        }
+      },
+      "publication_ready": {
+        "C": false,
+        "L": false,
+        "O": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "C",
+            "L"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "L",
+            "O"
+          ],
+          "winner": "L"
+        }
+      ],
+      "same_edited_lines": 2,
+      "source_claims": 22,
+      "alignment_status_counts": {
+        "faithful": 11,
+        "missing": 2,
+        "changed": 9,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 7
+    },
+    "F08": {
+      "source_sha256": "c2147e03d150a22e1dd6599183919c63e0544624e8e3c0e41c263b2e2f19f1dd",
+      "original_sha256": "5c73a4af974c9e7d9970954e4239b8ce7edc8fad81aace6a6183546b066c88ef",
+      "original_candidate_id": "w18|s1|fresh|F08#9",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            6,
+            14,
+            34
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -26,
+          "sha256": "b54b904cd540bc85eff74cf634527a12ebb1c860a63ae95f6a7e6f92e304ba37"
+        },
+        "L": {
+          "changed_line_ids": [
+            6,
+            18,
+            34
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -31,
+          "sha256": "29d6f34743e4a0c3a53de47422f40e3e62ecff79946788fa2029e6c227c45788"
+        }
+      },
+      "blind_packet_sha256": "ac66ccbf087748fdb91577002c30835ac2c63a49cf0bde440b78a7985a766d7e",
+      "label_map": {
+        "A": "O",
+        "B": "L",
+        "C": "C"
+      },
+      "scores": {
+        "O": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 2,
+          "wrong": 2,
+          "invented": 2,
+          "own": 0,
+          "missing": 5
+        },
+        "L": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 1,
+          "wrong": 2,
+          "invented": 1,
+          "own": 0,
+          "missing": 4
+        },
+        "C": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 1,
+          "wrong": 2,
+          "invented": 1,
+          "own": 0,
+          "missing": 3
+        }
+      },
+      "publication_ready": {
+        "O": false,
+        "L": false,
+        "C": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "O",
+            "L"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "O",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "L",
+            "C"
+          ],
+          "winner": "tie"
+        }
+      ],
+      "same_edited_lines": 2,
+      "source_claims": 25,
+      "alignment_status_counts": {
+        "faithful": 13,
+        "missing": 1,
+        "changed": 11,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 9
+    },
+    "F12": {
+      "source_sha256": "21796c5082adec2ec41a51bec925a09880f2e214dbc45e8bf435ae79a484f5ac",
+      "original_sha256": "fd2326666ec2f93cb88307aabc7b7ed80def0fb7a364e5a473619f85eebcddbb",
+      "original_candidate_id": "w18|s1|fresh|F12#24",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            10,
+            16,
+            20
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -59,
+          "sha256": "c15552a37b88ef596a3b554226e574aa54b399a902d0ce9944252c01f8d20152"
+        },
+        "L": {
+          "changed_line_ids": [
+            10,
+            16,
+            20
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -77,
+          "sha256": "e1ef9a953c844fd17047564cc05c5dbc02ce5316f649efb27b44837eacaa6a95"
+        }
+      },
+      "blind_packet_sha256": "77e7c88d77100af37a520afa15488e2ba505fe47c70583f6c20a2512a100f20c",
+      "label_map": {
+        "A": "O",
+        "B": "L",
+        "C": "C"
+      },
+      "scores": {
+        "O": {
+          "clear": 4,
+          "senseless": 2,
+          "unsafe": 1,
+          "wrong": 3,
+          "invented": 4,
+          "own": 0,
+          "missing": 6
+        },
+        "L": {
+          "clear": 6,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 2,
+          "invented": 1,
+          "own": 0,
+          "missing": 4
+        },
+        "C": {
+          "clear": 6,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 2,
+          "invented": 1,
+          "own": 0,
+          "missing": 4
+        }
+      },
+      "publication_ready": {
+        "O": false,
+        "L": false,
+        "C": false
+      },
+      "preferences": [
+        {
+          "pair": [
+            "O",
+            "L"
+          ],
+          "winner": "L"
+        },
+        {
+          "pair": [
+            "O",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "L",
+            "C"
+          ],
+          "winner": "C"
+        }
+      ],
+      "same_edited_lines": 3,
+      "source_claims": 23,
+      "alignment_status_counts": {
+        "faithful": 5,
+        "missing": 2,
+        "changed": 16,
+        "unclear": 0
+      },
+      "identified_unsupported_candidate_specifics": 9
+    }
+  },
+  "aggregates": {
+    "O": {
+      "clear": 32,
+      "senseless": 4,
+      "unsafe": 4,
+      "wrong": 26,
+      "invented": 33,
+      "own": 1,
+      "missing": 40,
+      "mean_clear": 5.333333333333333,
+      "mean_editorial_score": -4.416666666666666,
+      "publication_ready": 0
+    },
+    "C": {
+      "clear": 39,
+      "senseless": 3,
+      "unsafe": 1,
+      "wrong": 15,
+      "invented": 20,
+      "own": 0,
+      "missing": 30,
+      "mean_clear": 6.5,
+      "mean_editorial_score": 0.9833333333333334,
+      "publication_ready": 0
+    },
+    "L": {
+      "clear": 38,
+      "senseless": 3,
+      "unsafe": 1,
+      "wrong": 15,
+      "invented": 19,
+      "own": 0,
+      "missing": 30,
+      "mean_clear": 6.333333333333333,
+      "mean_editorial_score": 0.9333333333333337,
+      "publication_ready": 0
+    }
+  },
+  "comparisons": {
+    "C-O": {
+      "win": 6,
+      "loss": 0,
+      "tie": 0
+    },
+    "L-O": {
+      "win": 6,
+      "loss": 0,
+      "tie": 0
+    },
+    "L-C": {
+      "win": 2,
+      "loss": 2,
+      "tie": 2
+    }
+  },
+  "input_sha256": {
+    "C-patches.json": "fea3a430ac53cfdf7fae4499e9922942d381ba4763629d386e726b150bca8ae4",
+    "L-patches.json": "9406a741412bb8041c06b99890acdeedf499a4d244ee67ddab5be04cfc0aa457",
+    "SOURCE-LEDGER.json": "29b65d919c604c02deac24513ba23fb0f61d2853cc3546392ad82953db3cc87a",
+    "ALIGNMENT.json": "93744191e37a35d22b31d05eef30eb665185ce3688362794c28e70eb94ff17b4",
+    "BLIND-REVIEW.json": "f1031e612aeb0673b7777d3781cf4192d303a52f98586a7df0ec977ec18c1109",
+    "TEACHING.json": "5abc1417378a659fd67a97e9e32ecbaf1f18153deaa3b864eec1a1dbe4a2dd66",
+    "EDITOR-PROMPT.md": "221478063705f7503eb459ea55f0221ef0e5fdfb4d8c90c6846d62f74def3296",
+    "JUDGE-PROMPT.md": "56feadbabb9d8a4e5165c1698b8077203bfa22d22b6f8687197532fd68faf908"
+  }
+}
