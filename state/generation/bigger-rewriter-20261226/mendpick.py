@@ -1,6 +1,6 @@
 # of the repaired versions of texts that read Human: one a (wrong and invented things) and one b (missing points too) per text, two texts a draft.   python3 mendpick.py OUT.json
 import json, re, sys, collections, hashlib, statistics as st, difflib
-H = '/mnt/hdd/home/joel/claude-train/run11/out/texts/'; J = lambda f: json.load(open(f)); M = J(H + 'mend12.json'); W = J(H + 'w8-mend12.json'); I = J('mend-in.json'); w = lambda t: len(t.split()); G = collections.defaultdict(list)
+H = '/mnt/hdd/home/joel/claude-train/run12/out/texts/'; J = lambda f: json.load(open(f)); M = J(H + 'mend12.json'); W = J(H + 'w8-mend12.json'); I = J('mend-in.json'); w = lambda t: len(t.split()); G = collections.defaultdict(list)
 for k, x in M.items():
     v, r = k.split('|', 1); r, i = r.rsplit('~', 1); ok = sum(e['applied'] for e in x['log']); G[(r, v[-1])].append((ok, len(x['log']) - ok, W[k][0], x, k))
 def pick(r, v):
