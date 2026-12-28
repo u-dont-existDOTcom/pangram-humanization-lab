@@ -40,7 +40,7 @@ And one text each, at random, for twelve of the old drafts that have always been
 - Chosen by clarity alone: 3 of 12, mean %.0f%%. At random on hard drafts: 0 of 12. So most of the passing still comes from choosing, not from writing.
 - What stays: the texts are clearly better (half the senseless sentences, fewer wrong statements) and pass no less often for it.
 
-**A second correction, of 06:00.** We wrote that our old detector doesn't know the new writer's texts. With 40 readings it does: a text that passes has the better mark in 77%% of the comparisons with one that doesn't (order 0.59; marks above -1: 5 of 8 fully Human, below -3: 3 of 24). The one text it was badly wrong about was the one we had looked at.
+**A second correction, of 06:00.** We wrote that our old detector doesn't know the new writer's texts. With 40 readings it does: a text that passes has the better mark in 77%% of the comparisons with one that doesn't (order 0.59; marks above -1: 5 of 8 fully Human, below -3: 3 of 24). It was wrong about three of the 24 it marked lowest, and one of these three was the text we had judged it by.
 
 **Rows of bare items again.** Of all the simple counts, "a, b and c" goes most clearly with failing: order -0.55 over all 40, -0.59 within the fresh ones. Clearer texts by Claude Haiku's rating read Human a little less often (-0.31).
 
