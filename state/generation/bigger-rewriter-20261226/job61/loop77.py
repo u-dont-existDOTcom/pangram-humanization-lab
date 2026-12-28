@@ -59,9 +59,10 @@ if __name__ == '__main__':
             for s in A.get(k, []):
                 for e in {int(e['p']): e for e in js(s, r'\[', r'\]') or [] if isinstance(e, dict) and str(e.get('p', '')).isdigit()}.values(): by[int(e['p'])].append(e)
             for n, L in sorted(by.items()):
-                if len(L) < 2 or not 0 < n <= len(X): continue
+                if len(L) < int(__import__('os').environ.get('NEED', 2)) or not 0 < n <= len(X): continue
                 full = [e for e in L if e.get('notes')]
-                if len(full) * 2 < len(L): S['%s#%d' % (k, n)] = dict(cut=True, wrong=L[0]['wrong'], old=X[n - 1]); cuts += 1; continue
+                if len(full) * 2 < len(L) and len(L) > 1: S['%s#%d' % (k, n)] = dict(cut=True, wrong=L[0]['wrong'], old=X[n - 1]); cuts += 1; continue
+                if not full: continue
                 e = max(full, key=lambda e: len(' '.join(map(str, e['notes'])))); N = [str(z) for z in e['notes']]; pre = '\n\n'.join(X[:n - 1]); q = p.head(zone(k)['request'], N, 'some', 'some', 'none', max(60, min(260, round(1.1 * w(X[n - 1]))))); G['%s#%d' % (k, n)] = q + (pre + '\n\n' if pre else ''); S['%s#%d' % (k, n)] = dict(wrong=e['wrong'], notes=N, old=X[n - 1], before=pre)
         json.dump(S, open(W, 'w'), ensure_ascii=False, indent=1); json.dump(dict(G, _n=10), open(sys.argv[4], 'w'), ensure_ascii=False); print(len(R), 'sections', sum(len(par(v[0].get('loop', v[0]['raw']))) for v in R.values()), 'paragraphs', len(G), 'to write anew', cuts, 'to cut')
     elif what == 'check':
