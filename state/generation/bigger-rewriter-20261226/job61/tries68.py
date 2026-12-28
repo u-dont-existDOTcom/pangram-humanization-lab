@@ -23,7 +23,7 @@ def agree(t, S68, need):
     return apply(t, pick)
 notes = lambda k: '\n'.join('- ' + M[k.rsplit('|', 1)[0]]['notes'][q - 1] for q in M[k.rsplit('|', 1)[0]]['sections'][int(k.rsplit('|', 1)[1]) - 1]['notes'])
 if what == 'prompts':
-    n, run, out = int(sys.argv[3]), sys.argv[4], sys.argv[5]; O = {}; [O.update({k: v for k, v in json.load(open(T % run + x + '.json')).items() if k.startswith(arm + '|')}) for x in ('gen63', 'gen67')]; g = random.Random(68); R = {}; F = {}
+    n, run, out = int(sys.argv[3]), sys.argv[4], sys.argv[5]; O = {}; [O.update({k: v for k, v in json.load(open(T % run + x + '.json')).items() if k.startswith(arm + '|')}) for x in ('gen63', 'gen67', 'gen70')]; g = random.Random(68); R = {}; F = {}
     for k, v in O.items():
         L = [i for i, x in enumerate(v) if x['ended'] and not twice(x['t']) and w(x['t']) > 60] or [i for i, x in enumerate(v) if x['ended']]; g.shuffle(L); R[k] = []
         for i in L[:n]:
