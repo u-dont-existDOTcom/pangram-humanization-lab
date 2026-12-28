@@ -1273,7 +1273,7 @@ It is one reading per draft and nine drafts, so the difference (5 against 3) isn
 **3. Working the points over first (`job17/`) didn't work with this model.** gpt-oss-120b was to change the notes the way an editor would, in five ways. It mostly squeezed them together ("shoe-mood match claim"), and left out the reasons it was asked for; only 570 of 960 plans were usable at all. Our notes detector took 1% of them for a person's, and the texts written from them were liked no more often. This says nothing about the idea, only about this model and these instructions. It is put aside while the bigger writer moves things forward.
 
 **Next, running (`job18/`, $1.42 an hour, about 2.5 hours):**
-1. A detector taught with the *new* writer's texts: it words persons' and assistants' points on 2,200 subjects, 4,400 texts. The first detector of this kind brought the old writer from 5% to 53% on average.
+1. A detector taught with the *new* writer's texts: it words persons' and assistants' points on 2,200 subjects, 4,400 texts. With the first detector of this kind, choosing among many tries took the old writer to 13 fully Human texts of 29 (20:25).
 2. 64 tries for each of 40 drafts, chosen by it.
 3. The ten best per draft are judged by a big open model, the two best repaired by it, change by change, so that the whole chain runs without Claude.
 4. Then Pangram. For that the account needs new credits: 56 are left, a reading of the twelve fresh drafts takes about 130.
