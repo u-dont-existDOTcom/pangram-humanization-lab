@@ -3,7 +3,8 @@ import json, re, sys, os, random, collections, hashlib, statistics as st, concur
 import pick21 as p
 D = json.load(open('job18/drafts18.json')); dk = lambda d: next(D[k] for k in (d, d.split('|')[-1], 'fresh|' + d) if k in D); text = lambda x: x if isinstance(x, str) else x.get('text') or x.get('t')
 src = open('clear.py').read(); P = re.search(r'P = """(.*?)"""', src, re.S)[1]; f = ('clear', 'senseless', 'unsafe', 'wrong', 'invented', 'own', 'missing'); sha = lambda t: hashlib.sha256(t.encode()).hexdigest(); base = lambda k: k[6:].rsplit('~', 1)[0] if k.startswith('fixed|') else k
-score = lambda z: z['clear'] - z['senseless'] * .7 - 2 * z['unsafe'] - .7 * z['wrong'] - .7 * z['invented'] - .4 * z['own'] - .15 * z['missing']
+score = lambda z: z['clear'] - z['senseless'] * .7 - 2 * z['unsafe'] - .7 * z['wrong'] - .7 * z['invented'] - .7 * z['own'] - .15 * z['missing']
+def twice(t): L = [x.strip().lower() for x in re.split(r'(?<=[.!?])\s+', t) if len(x.split()) > 7]; return len(L) - len(set(L)) > 0   # the same sentence twice
 def cand(flt, n):
     C = collections.defaultdict(list)
     for k in p.X:
@@ -32,7 +33,7 @@ if __name__ == '__main__':
     if sys.argv[1] == 'pick':
         N = {}; new = []
         for d, c in sorted(cand(sys.argv[3], 40).items()):
-            c = [(s, k) for s, k in c if k in A]
+            c = [(s, k) for s, k in c if k in A and not twice(p.X[k])]
             if not c: continue
             s, k = max(c, key=lambda x: .8 * score(A[x[1]]) + 1.2 * min(x[0], 5)); z = A[k]; new.append(z); N['w18|' + k] = dict(text=p.X[k], sha256=sha(p.X[k])); print(d[-8:], 'of', len(c), k, 'own %.1f' % s, 'words', p.w(p.X[k]), ' '.join('%s %s' % (a, z[a]) for a in f), '|', z['worst'][:90])
         print('chosen', ' '.join('%s %.1f' % (a, st.mean(z[a] for z in new)) for a in f)); json.dump(N, open(sys.argv[2], 'w'), ensure_ascii=False, indent=0); print(len(N), 'texts', sum(p.w(x['text']) for x in N.values()), 'words')
