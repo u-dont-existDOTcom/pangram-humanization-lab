@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "fixed-pangram-completed-20261228",
+  "source_path": "state/generation/best64-source-checker-pilot-20261228/PANGRAM-COMPLETE-RESULTS.md",
+  "source_ref": "gpt/deepseek-writer-pilot-20261228",
+  "source_sha256": "6780b3760ffd4c33ad831db73a585b146574cb089869f0b6c7c038ef6c8d3ef2",
+  "status": "pending",
+  "disposition": "provisional",
+  "finding": "All 24 frozen AI-generated texts scored; 21/24 were 100% AI-classified. Full-source checkers improved source completeness in the six-case pilot without changing detector classification on the DeepSeek arms.",
+  "reason": "Small two-batch matched study, separate accounts and times, not human-authorship evidence; keep detector classification separate from source fidelity, no deployment recommendation."
+}
