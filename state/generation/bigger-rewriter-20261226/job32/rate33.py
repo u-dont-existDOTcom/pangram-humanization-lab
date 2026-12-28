@@ -3,6 +3,7 @@ import json, re, sys, os, random, hashlib, collections, statistics as st, concur
 RUN = os.environ.get('RUN', 'run32'); O = {k: v for k, v in json.load(open('/mnt/hdd/home/joel/claude-train/%s/out/texts/%s.json' % (RUN, sys.argv[2]))).items()}; D = json.load(open('job18/drafts18.json')); M = json.load(open('mix33.json')); W = json.load(open('web33.json')); X24 = json.load(open('mix24.json')); w = lambda t: len(t.split()); sha = lambda t: hashlib.sha256(t.encode()).hexdigest()
 src = open('clear.py').read(); P = re.search(r'P = """(.*?)"""', src, re.S)[1].replace('\nDRAFT\n{d}\n', '\nALSO ALLOWED is a list of further points that the writers were given; they count neither as wrong nor as invented.\n\nDRAFT\n{d}\n\nALSO ALLOWED\n{e}\n'); f = ('clear', 'senseless', 'unsafe', 'wrong', 'invented', 'own', 'missing')
 extra = lambda i: W[i.split('|')[-1]]['points'] if i.split('|')[-1] in W else [t for t, _ in X24[i]['use']]
+if sys.argv[2] == 'gen36': M36 = json.load(open('mix36.json')); extra = lambda i: [n for n, s in zip(M36[i]['notes'], M36[i]['src']) if s[0] == 'E']
 score = lambda z: z['clear'] - .7 * z['senseless'] - 2 * z['unsafe'] - .7 * z['wrong'] - .7 * z['invented'] - .7 * z['own'] - .1 * z['missing']
 def twice(t): L = [x.strip().lower() for x in re.split(r'(?<=[.!?])\s+', t) if len(x.split()) > 7]; return len(L) != len(set(L))
 def one(j):
