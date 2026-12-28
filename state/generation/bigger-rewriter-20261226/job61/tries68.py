@@ -52,6 +52,6 @@ else:
         for s, z in enumerate(M[q]['sections'], 1):
             k = '%s|%d' % (q, s); j = S.get(k, 0)
             if j >= len(R[k]): print('no try left', k); j = len(R[k]) - 1
-            P.append((z['heading'] + '\n\n' if s > 1 else '') + R[k][j]['final']); I.append(str(j))
+            P.append((z['heading'] + '\n\n' if s > 1 else '') + R[k][j].get('screened', R[k][j]['final'])); I.append(str(j))
         t = '\n\n'.join(P); N['%s#%s' % (q, ''.join(I))] = dict(text=t, sha256=h(t))
     json.dump(S, open(U + '.state', 'w')); json.dump(N, open(sys.argv[3], 'w'), ensure_ascii=False, indent=0); print(len(N), 'texts', sum(w(x['text']) for x in N.values()), 'words', {k.split('|', 2)[2]: w(x['text']) for k, x in N.items()})
