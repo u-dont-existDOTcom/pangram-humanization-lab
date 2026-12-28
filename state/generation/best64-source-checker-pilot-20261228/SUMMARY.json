@@ -1,0 +1,717 @@
+{
+  "cases": {
+    "F01": {
+      "arms": {
+        "D": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 1,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 707,
+          "sha256": "5066d8f1d088f7554b6209ec9c6b3de686f4100fa614e2517e73bbc515000551",
+          "ready": false
+        },
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 1187,
+          "sha256": "c92252d69a2d84a32ad6dc0ddfea9a7f91ec15b96fc5d4d5c3a98ddde65ec3e2",
+          "ready": true
+        },
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 977,
+          "sha256": "89f46461bcb4973c28fd97b161a074ec8e4783ac9c91d5813784eca7ab30b6c7",
+          "ready": true
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 2,
+            "unsafe": 1,
+            "wrong": 2,
+            "invented": 2,
+            "own": 0,
+            "missing": 6
+          },
+          "words": 1269,
+          "sha256": "08e9e36564ea350b922f9928514e174a97fc2e1786ac3730a640e4cd70c08ef5",
+          "ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "D",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "D",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "C",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "C",
+            "M"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "G",
+            "M"
+          ],
+          "winner": "G"
+        }
+      ]
+    },
+    "F03": {
+      "arms": {
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 7,
+            "invented": 3,
+            "own": 0,
+            "missing": 8
+          },
+          "words": 1531,
+          "sha256": "061f1462a5685e7e37275dac57a08cb34b17ac953050fc1163e8f46bbc162c86",
+          "ready": false
+        },
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 4,
+            "invented": 0,
+            "own": 0,
+            "missing": 8
+          },
+          "words": 862,
+          "sha256": "f6e9afda185c8d63c9a7bcad3c971eade0223d13933d6fe83dfa4ef9658de507",
+          "ready": false
+        },
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 1559,
+          "sha256": "63849cca5884cfe330e90d2b0e77c13fc6f7ee4d2d98c19a9f40cba057b797da",
+          "ready": true
+        },
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 1199,
+          "sha256": "b52d23869e3995b3925a711ca7197605e15db892496120479299f81bd1ed02c9",
+          "ready": true
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "M",
+            "D"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "M",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "M",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "D",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "D",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "C",
+            "G"
+          ],
+          "winner": "G"
+        }
+      ]
+    },
+    "F05": {
+      "arms": {
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 1130,
+          "sha256": "1aaaa696f567eead405cae2eb083fc7d7669b4d9a42a08650e2fe516041e6dbe",
+          "ready": true
+        },
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 1261,
+          "sha256": "2924f36f1cf1d4be45beba5891d385630423ed354a2afac050cbf731cb21dafb",
+          "ready": true
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 1,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 1,
+            "own": 0,
+            "missing": 6
+          },
+          "words": 1591,
+          "sha256": "61c4781debdca1d34f1c126ccba207a89b4ffe8644dc624347f4e2aaef28e6e0",
+          "ready": false
+        },
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 7
+          },
+          "words": 632,
+          "sha256": "8ae0a751518f694aafe7889c508e0873e6b714651f91bae4dd5bf6615773746f",
+          "ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "G",
+            "C"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "G",
+            "M"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "G",
+            "D"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "C",
+            "M"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "C",
+            "D"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "M",
+            "D"
+          ],
+          "winner": "D"
+        }
+      ]
+    },
+    "F09": {
+      "arms": {
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 680,
+          "sha256": "e1ed8ce52bd61ef66d678de581b4a36e6e70d62695d86944b88097f67875278a",
+          "ready": true
+        },
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 0,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 557,
+          "sha256": "aa0e9ece4dd833dbaad8a02983f49b35dd222304203f9df9796362b069c8aa86",
+          "ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 2,
+            "own": 1,
+            "missing": 4
+          },
+          "words": 912,
+          "sha256": "719cfe4f1449fb4a2333a9e994dd8cf7690a376520574381a371f129837133e3",
+          "ready": false
+        },
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 616,
+          "sha256": "251c2884d00907880c6f8e877e92bdc842506eba248be0ec3aaf9d27efdbc9ff",
+          "ready": true
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "C",
+            "D"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "C",
+            "M"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "C",
+            "G"
+          ],
+          "winner": "tie"
+        },
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "M",
+            "G"
+          ],
+          "winner": "G"
+        }
+      ]
+    },
+    "F10": {
+      "arms": {
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 687,
+          "sha256": "2842d15278bb826a62a1ffb4c769a5d54e69bd1d1c4e5fb550c97d8f15bdc55f",
+          "ready": true
+        },
+        "D": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 2,
+            "invented": 0,
+            "own": 0,
+            "missing": 1
+          },
+          "words": 513,
+          "sha256": "169d0f6e0acb7829e949b601bd8968b4f8c360a64ef37847956080beb52de697",
+          "ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 2,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 8,
+            "own": 0,
+            "missing": 6
+          },
+          "words": 1225,
+          "sha256": "69d8b2b6967a4e8cb75b6ca66a4be8e184e7646d2cb5e7fe74ee0f450b9ab53a",
+          "ready": false
+        },
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 742,
+          "sha256": "35ff6778de60374bde28166cbfa68f473061a867e80e476d664f71738f8f8f3b",
+          "ready": true
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "G",
+            "D"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "G",
+            "M"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "G",
+            "C"
+          ],
+          "winner": "tie"
+        },
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "M",
+            "C"
+          ],
+          "winner": "C"
+        }
+      ]
+    },
+    "F11": {
+      "arms": {
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 1,
+            "wrong": 3,
+            "invented": 0,
+            "own": 0,
+            "missing": 4
+          },
+          "words": 571,
+          "sha256": "6b532a516bc3099c624bdee75f4d7586c79912fc3a34aeb8397c678334a60128",
+          "ready": false
+        },
+        "G": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 686,
+          "sha256": "e92c5d70662b34fceffe5b519ebe960e5352ec79563954bc97059a58b97110fb",
+          "ready": true
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 1,
+            "unsafe": 1,
+            "wrong": 4,
+            "invented": 1,
+            "own": 0,
+            "missing": 5
+          },
+          "words": 940,
+          "sha256": "3a9662973d6fee69ab96c356355c6e4c6d1bc3ca1cd9333386cbfb21328c987d",
+          "ready": false
+        },
+        "C": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 0
+          },
+          "words": 760,
+          "sha256": "62ead2ac4b04d1b2333aceddbadee4169bbe2d2b80e94f638087ac3d1e79f67f",
+          "ready": true
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "D",
+            "G"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "G",
+            "M"
+          ],
+          "winner": "G"
+        },
+        {
+          "pair": [
+            "G",
+            "C"
+          ],
+          "winner": "tie"
+        },
+        {
+          "pair": [
+            "M",
+            "C"
+          ],
+          "winner": "C"
+        }
+      ]
+    }
+  },
+  "aggregate": {
+    "M": {
+      "clarity": 6.166666666666667,
+      "senseless": 6,
+      "unsafe": 2,
+      "wrong": 22,
+      "invented": 17,
+      "own": 1,
+      "missing": 35,
+      "words": 1244.6666666666667,
+      "ready": 0
+    },
+    "D": {
+      "clarity": 7.666666666666667,
+      "senseless": 0,
+      "unsafe": 1,
+      "wrong": 15,
+      "invented": 1,
+      "own": 0,
+      "missing": 26,
+      "words": 640.3333333333334,
+      "ready": 0
+    },
+    "C": {
+      "clarity": 9,
+      "senseless": 0,
+      "unsafe": 0,
+      "wrong": 0,
+      "invented": 0,
+      "own": 0,
+      "missing": 0,
+      "words": 1031.5,
+      "ready": 6
+    },
+    "G": {
+      "clarity": 9,
+      "senseless": 0,
+      "unsafe": 0,
+      "wrong": 0,
+      "invented": 0,
+      "own": 0,
+      "missing": 0,
+      "words": 882.5,
+      "ready": 6
+    }
+  },
+  "comparisons": {
+    "M-D": {
+      "M": 0,
+      "D": 6,
+      "tie": 0
+    },
+    "M-C": {
+      "M": 0,
+      "C": 6,
+      "tie": 0
+    },
+    "M-G": {
+      "M": 0,
+      "G": 6,
+      "tie": 0
+    },
+    "D-C": {
+      "D": 0,
+      "C": 6,
+      "tie": 0
+    },
+    "D-G": {
+      "D": 0,
+      "G": 6,
+      "tie": 0
+    },
+    "C-G": {
+      "C": 0,
+      "G": 3,
+      "tie": 3
+    }
+  },
+  "claude_and_gpt_telemetry": {
+    "checker_model": [
+      "claude-opus-5-6"
+    ],
+    "cli_calls": 6,
+    "claude_findings": 119,
+    "claude_equivalent_usd": 0.9041759999999999,
+    "gpt_findings": 62
+  },
+  "frozen_detector_manifest_sha256": "1b7421c38b41d8119761ef8c2476afbaf6a544c8d2f4849605231cd58a730b67",
+  "blind_grade_sha256": "888169dc3149030340b042250ffebec50e994cc05ae4ce0a13b8009864b85072"
+}

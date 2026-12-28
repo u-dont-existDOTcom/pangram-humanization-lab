@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "best64-source-checker-20261228",
+  "source_path": "state/generation/best64-source-checker-pilot-20261228/RESULTS.md",
+  "source_ref": "gpt/deepseek-writer-pilot-20261228",
+  "source_sha256": "27fb06d6464af856e615dea79ce892e0fe4413f0607dd2a25b376be853f25fb8",
+  "status": "pending",
+  "disposition": "provisional",
+  "finding": "Both independent blinded graders preferred either one-pass full-source checker repair to actual selected best-of-64 and direct DeepSeek on all six synthetic topics, with six source-relative ready articles per repaired arm. GPT preferred three and tied three against Claude by both graders.",
+  "reason": "Operational pilot confounds full-source access, settings, target length and compute, uses six cases and model judges, no new Pangram measurements. Needs more cases and matched settings before general promotion."
+}
