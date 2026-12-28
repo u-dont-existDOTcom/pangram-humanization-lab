@@ -1,7 +1,7 @@
 # repairs that at least two of the open model's readings agree on (or all of one reading), and the careful reader's verdict before and after.   python3 union38.py ANSWERS.json SOURCE_CHECKS.json OUT_CHECKS.json LOG.json RATINGS.json [NEED]
 import json, re, sys, random, hashlib, collections, statistics as st, concurrent.futures as cf
-AN, SRC, OUT, LOG, RAT = sys.argv[1:6]; need = int(sys.argv[6]) if len(sys.argv) > 6 else 2
-A = json.load(open(AN)); C = json.load(open(SRC)); sys.argv = ['x', 'rate', 'gen36', RAT]
+AN, SRC, OUT, LOG, RAT = sys.argv[1:6]; need = int(sys.argv[6]) if len(sys.argv) > 6 else 2; GN = sys.argv[7] if len(sys.argv) > 7 else 'gen36'
+A = json.load(open(AN)); C = json.load(open(SRC)); sys.argv = ['x', 'rate', GN, RAT]
 import rate33 as r
 sys.path.insert(0, 'job32'); from mend13 import split, apply
 N = {}; L = {}; V = collections.defaultdict(list); f = r.f

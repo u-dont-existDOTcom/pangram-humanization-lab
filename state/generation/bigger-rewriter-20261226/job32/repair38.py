@@ -15,6 +15,9 @@ Repair each with as few words as you can:
 - If one word or half a sentence is wrong, change only that and leave the rest of the sentence exactly as it is.
 - If the notes say what was meant, say that, in plain words like those of the sentences around it, not in the wording of the notes.
 - If nothing of value is lost, cut the sentence. Never cut a condition, a warning, a step, a figure or a name that the notes have.
+- A quotation or a name of a person that the notes don't have goes out whole, with everything that hangs on it; what was said in it may stay as a plain sentence without quotation marks if it is true.
+- Headings stay unless they are wrong.
+- Read every repaired sentence once more: it must make sense by itself and fit its neighbours.
 - Reasons, examples and remarks of the writer that are true and sensible stay. So does everything that is merely plain, abrupt or informal. Don't smooth, don't join sentences, don't add linking words, don't summarize.
 Most sentences are fine. Don't list those.
 
@@ -27,12 +30,12 @@ ARTICLE
 %s"""
 num = lambda t: '\n'.join('[%d] %s' % (i, s[0]) for i, s in enumerate(split(t), 1))
 if __name__ == '__main__':
-    G = json.load(open('job32/gen36.json')); C = json.load(open('checks89.json')); M = json.load(open('mix36.json'))
+    CH, MI, GE, ARM = (sys.argv[3:7] if sys.argv[1] == 'ask' and len(sys.argv) > 6 else ('checks89.json', 'mix36.json', 'job32/gen36.json', 'b2')); G = json.load(open(GE)); C = json.load(open(CH)); M = json.load(open(MI))
     if sys.argv[1] == 'ask':
         O = {}
         for k, x in C.items():
-            if ':b2|' not in k: continue
-            i = k.split('|', 1)[1].split('#')[0]; req = re.search(r'<request>\n(.*?)\n</request>', G['b2|' + i], re.S)[1]; O[k] = P % (req, '\n'.join('- ' + n for n in M[i]['notes']), num(x['text']))
+            if ':%s|' % ARM not in k: continue
+            i = k.split('|', 1)[1].split('#')[0]; req = re.search(r'<request>\n(.*?)\n</request>', G[ARM + '|' + i], re.S)[1]; O[k] = P % (req, '\n'.join('- ' + n for n in M[i]['notes']), num(x['text']))
         json.dump(O, open(sys.argv[2], 'w'), ensure_ascii=False); print(len(O), max(len(x) for x in O.values()))
     else:
         A = json.load(open(sys.argv[2])); N = {}; L = {}; g = random.Random(38)
