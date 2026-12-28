@@ -1,11 +1,15 @@
 {
-  "schema_version": 1,
+  "disposition": "provisional",
+  "finding": "The current account history shows twenty benchmark and three unrelated text checks recorded in the same minute. The current account still displays 3 remaining credits; 216 is the sum of completed benchmark receipts. The attribution of the remaining 129 debit remains unresolved.",
+  "ledger_entry_ids": [
+    "L-15d9b85c71-01"
+  ],
+  "processed_at_utc": "2026-12-28T19:57:28.740325+00:00",
+  "reason": "Overlapping activity is established but its charge is not; route/account counters and failed attempts cannot be inferred from the balance delta. No duplicate calls; the four exact frozen inputs were delivered privately for owner manual checks; keep route/version evidence separate.",
   "request_id": "fixed-pangram-credit-reconciliation-20261228",
+  "schema_version": 1,
   "source_path": "state/generation/best64-source-checker-pilot-20261228/PANGRAM-CREDIT-RECONCILIATION.md",
   "source_ref": "gpt/deepseek-writer-pilot-20261228",
   "source_sha256": "15d9b85c71f1421cd88bf819b2592594be9b39c54aebc035ae575b631cd3efaf",
-  "status": "pending",
-  "disposition": "provisional",
-  "finding": "The current account history shows twenty benchmark and three unrelated text checks recorded in the same minute. The current account still displays 3 remaining credits; 216 is the sum of completed benchmark receipts. The attribution of the remaining 129 debit remains unresolved.",
-  "reason": "Overlapping activity is established but its charge is not; route/account counters and failed attempts cannot be inferred from the balance delta. No duplicate calls; the four exact frozen inputs were delivered privately for owner manual checks; keep route/version evidence separate."
+  "status": "processed"
 }
