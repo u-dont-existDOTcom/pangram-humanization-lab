@@ -1381,3 +1381,49 @@ The detectors' liking is only a hint, since the writer was taught to please them
 
 **Machine:** given back at 11:34, $7.96 for all of run 18 (detector, 2,560 tries, repairs, second look at the notes, learning round). The adapters `n21`, `n21-half` and `w16` are home and proved whole. No machine is rented now.
 
+## 13:00 UTC, 28 Dec: Pangram's answer on 64 texts. Our own detectors don't lead to passes, neither when choosing among 64 tries nor when the writer learns from them. What decides is the draft
+
+Joel signed in again at 12:09. 64 texts, 640 credits.
+
+| fresh draft | best of 64 tries, before the learning round | the taught writer alone, at random |
+|---|---|---|
+| balcony vegetable garden | [0%](https://www.pangram.com/history/5e90ae3b-050f-4491-ad9c-eb72528f5efa) | [0%](https://www.pangram.com/history/6510eb30-787d-423c-b843-ccb5039d87e7) |
+| sleep for students | [12%](https://www.pangram.com/history/b6983bcc-f189-4621-b6b5-64bea83173e8) | [13%](https://www.pangram.com/history/d8ea381f-74d5-497e-af98-c7e200fbb871) |
+| onboarding remote employees | [0%](https://www.pangram.com/history/4b13a172-269a-44c0-a631-bc48265095b9) | [36%](https://www.pangram.com/history/6f43d0b6-cb5b-42f8-9cd2-a01e71c4fe8d) |
+| electric car for a family | [12%](https://www.pangram.com/history/cfc80347-ae58-4e1d-8a52-132a30717c31) | [0%](https://www.pangram.com/history/8e769ac5-63c0-49f1-93ed-7092f1e2bdfc) |
+| job interview | [96%](https://www.pangram.com/history/3ecbaa4a-9b1b-47b0-8b9d-d2fd3df1a5e1) | [0%](https://www.pangram.com/history/a5eb239d-c305-4d6c-b883-1ad9f7084390) |
+| how tea became British | [100%](https://www.pangram.com/history/e6d3f6db-3976-47d2-a559-94c320d2668c) | [100%](https://www.pangram.com/history/23c64bf4-a47b-4f6c-b4f0-e0b19e610c01) |
+| compound interest | [100%](https://www.pangram.com/history/343e21e3-88ca-4748-a31f-732b8589e96d) | [100%](https://www.pangram.com/history/ab642824-599f-46f3-9b48-a3ed2d9e4a0b) |
+| puppy biting | [74%](https://www.pangram.com/history/9d620770-dab4-4e50-845b-42f6b805d101) | [18%](https://www.pangram.com/history/270e95a0-113a-4198-b978-59d70e879e68) |
+| second language as an adult | [54%](https://www.pangram.com/history/42a3c62e-d817-4769-b07c-f45188b21df2) | [100%](https://www.pangram.com/history/ab6c50dd-3c33-4935-933d-3415c763a99f) |
+| three days in Istanbul | [16%](https://www.pangram.com/history/7939c0c9-ffa7-4bd4-b00e-01c75438867d) | [0%](https://www.pangram.com/history/afef7204-b245-45df-b4e8-ed4ea34cbda2) |
+| food waste in small restaurants | [0%](https://www.pangram.com/history/6dda8b02-849f-4ab4-a8fc-007f41dda8f3) | [37%](https://www.pangram.com/history/aa765dd8-c09f-44e8-82c1-25df858f5e54) |
+| AI tools and teachers | [68%](https://www.pangram.com/history/5d1d6f34-fc3d-4528-ab9d-e65b6c783d93) | [0%](https://www.pangram.com/history/53cf1a03-4863-49b2-bcaa-6bafcffb8e18) |
+| **together** | mean 44%, fully Human 2 of 12 | mean 34%, fully Human 3 of 12 |
+
+| old draft that has always been hard | best of 64 | the taught writer alone |
+|---|---|---|
+| presentation aids | [0%](https://www.pangram.com/history/2875d783-2a8c-4d5a-b12c-5771043425f8) | [0%](https://www.pangram.com/history/32d467bd-772d-4dec-ba43-fd8ea880f6d8) |
+| home office | [100%](https://www.pangram.com/history/71a99b06-259a-4c1b-b75c-8cfc600e1b6e) | [47%](https://www.pangram.com/history/455fa735-2d49-466d-a8e6-38cf0cacd7e7) |
+| choosing shoes | [0%](https://www.pangram.com/history/2232c91d-6220-4386-be31-688886ee2d75) | [0%](https://www.pangram.com/history/58fb1156-7b73-4393-aa50-85ba1af7b4ac) |
+| storefronts for walkers | [53%](https://www.pangram.com/history/7fbb074b-e5a0-4ece-b745-b83ed0b0781d) | [0%](https://www.pangram.com/history/edeaeb90-6ec5-4c6a-b591-840f2941a0c9) |
+| four-day week | [0%](https://www.pangram.com/history/d940808f-64c2-4b0f-ac5b-39298763f6d2) | [0%](https://www.pangram.com/history/262fa5ea-ae75-4e0d-87b7-7e2d8c3d2ba9) |
+| clothes rental | [0%](https://www.pangram.com/history/64a42705-7b46-4a81-9d67-3331220d9f86) | [0%](https://www.pangram.com/history/d3815979-a10a-4458-9496-cefbf33d10b9) |
+| recurring tasks | [47%](https://www.pangram.com/history/8543d0c0-a8b3-4fad-b9fb-550f5148e03b) | [0%](https://www.pangram.com/history/fce974dd-12c9-44de-b0ca-b2acb603c7ae) |
+| emergency fund | [44%](https://www.pangram.com/history/ae5abbf8-fa00-43a3-8dd6-f4d7bf371369) | [18%](https://www.pangram.com/history/8ff5b9ac-59c9-40c5-8c67-10cd0d2854de) |
+| saving electricity | [0%](https://www.pangram.com/history/98cf8235-105c-4a65-b1b8-2a5eb22e195e) | [45%](https://www.pangram.com/history/244f5894-4725-4a03-a7df-7c2a0f1476a5) |
+| headphones | [63%](https://www.pangram.com/history/f2ee3e2a-32ba-44fe-9466-ea22aae03483) | [0%](https://www.pangram.com/history/6dea6c30-803e-4517-b38c-59b2988e4f2f) |
+| Porto | [49%](https://www.pangram.com/history/38f4e7dc-3e09-4f0f-9c38-7bbd4590525b) | [0%](https://www.pangram.com/history/aeffdee1-a485-4340-a004-f7260b31e317) |
+| meetings | [0%](https://www.pangram.com/history/96bea541-710e-4e85-868a-70f81b4b7629) | [0%](https://www.pangram.com/history/670fecba-50de-4816-8a7e-5da845de7cbb) |
+| **together** | mean 30%, fully Human 1 of 12 | mean 9%, fully Human 0 of 12 |
+
+The other old drafts, best of 64: reusing hackathon apps [100%](https://www.pangram.com/history/5189daaa-2652-43e3-a377-8da6ea132dff); photo policies at events [100%](https://www.pangram.com/history/d0653104-cc2d-4958-a465-9dc3df84825b); faith and the state [0%](https://www.pangram.com/history/dd17dd2b-9b73-4bf4-9bb6-9351918ed371); cloud computing for firms [15%](https://www.pangram.com/history/81a1f7ef-a6bf-4965-89bf-71fdb09e429a); cost-benefit studies [100%](https://www.pangram.com/history/3b21d740-bbe6-4e0b-b1f0-9ece1fb661c0); changing careers [35%](https://www.pangram.com/history/abfd181e-45e9-42c5-aa4a-075ebd78f044); secrecy of source code [0%](https://www.pangram.com/history/57fd64c8-d3f1-450b-8598-fe9d5c5bfbb5); government debt [70%](https://www.pangram.com/history/5e9a8c95-9b17-4873-bc47-5eaaf7c01768); CDN [100%](https://www.pangram.com/history/7a3744e4-54df-42e1-85c0-2ed16ce447ec); B018 [57%](https://www.pangram.com/history/bbf4ae8c-ff1e-430e-b4f1-8873e5d64895); B019 [100%](https://www.pangram.com/history/7f1e6cca-96df-416e-afe2-2eb302764ae1); B020 [0%](https://www.pangram.com/history/5d099171-a33f-458a-b8e8-0eee78a3ab2c); B027 [72%](https://www.pangram.com/history/15ccd7fb-a3e2-4ccc-8fb9-6cef2ea89bb3); B031 [45%](https://www.pangram.com/history/0204d209-8243-4485-a645-87626f37b3c0); B042 [52%](https://www.pangram.com/history/08c8cc09-21f6-4875-a67a-884f225d7845); B045 [0%](https://www.pangram.com/history/dc11a7bb-8db1-40b2-afec-def28c9fa48b). All 28 old ones: mean 43%, fully Human 6 of 28.
+
+**What it says**
+- **Choosing among 64 tries by our own detectors and the count of rows: no gain on the fresh drafts** (2 of 12, mean 44%; at random or by clarity 3 of 12, 38%; the first texts 5 of 12, 64%). On the old drafts it helps a little (the twelve hard ones 1 of 12, mean 30%, against 0 of 12, 14% at random). The home office draft has its first fully Human version without Joel's hand.
+- **The learning round doesn't make the writer pass more often**: 3 of 12 and 0 of 12, mean 34% and 9%. It learned to please our detectors, not Pangram. Second round (`pairs22.py`) called off.
+- **Why** (`read79.py`, all 104 readings of the bigger writer): between drafts our detectors do go with Pangram a little (0.32 and 0.26). **Within one draft they know nothing** (0.09 and 0.13; rows 0.04, length 0.00, figures 0.12). The 0.77 and 0.82 of this morning came from telling drafts apart, not tries. More than half of all differences (56%) lie between the drafts: compound interest 5 of 5 fully Human, tea 4 of 5; sleep, Istanbul, food waste, presentation aids, the four-day week and Porto never.
+- So more tries, a better detector of this kind or more rounds are not the way. This agrees with 27 Dec, 04:20 and 05:20: a person's points passed in 37 of 39 texts, a model's in 3 of 32, with the same writer.
+
+**What is being tried now** (`job24/`, `prep24.py`). A model's draft gets some points out of a person's article on the same subject, put in where they belong; everything in the draft stays. On the twelve subjects of 27 Dec, where both exist: (1) the draft's points alone, (2) with a quarter more from the person, (3) with all of the person's points that fit (about 45% more), (4) the same, and as many commonplaces of the draft cut, (5) with as many striking points a model thinks up, (6) the person's points alone. If (3) or (4) passes and (5) doesn't, the product can look up what people have written on a subject and work it in, each addition with its source in the change log. That would be Joel's "rarer references" with a setting for how many.
+
