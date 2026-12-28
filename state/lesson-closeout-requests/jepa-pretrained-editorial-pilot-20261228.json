@@ -1,11 +1,16 @@
 {
-  "schema_version": 1,
+  "disposition": "provisional",
+  "finding": "Frozen pretrained semantic coverage changed two of twelve baseline selections and a blind reviewer preferred both, but one was a fidelity tradeoff. The learned predictive head changed one, rejected the other, and underperformed context-copy prediction on all 48 shortlisted candidates.",
+  "ledger_entry_ids": [
+    "L-f23bc0dfc2-01"
+  ],
+  "processed_at_utc": "2026-12-28T07:27:16.129331+00:00",
+  "promoted_to": [],
+  "reason": "Small archived candidate-selection pilot, only two changed choices, one blind model reviewer, not a full JEPA or production generation test.",
   "request_id": "jepa-pretrained-editorial-pilot-20261228",
+  "schema_version": 1,
   "source_path": "state/generation/jepa-pretrained-editorial-pilot-20261228/RESULTS.md",
   "source_ref": "gpt/jepa-pretrained-editorial-pilot-20261228",
   "source_sha256": "f23bc0dfc2d3eabb07c9c63cb8a22091cb29881b412a138394b59ec8b4798594",
-  "finding": "Frozen pretrained semantic coverage changed two of twelve baseline selections and a blind reviewer preferred both, but one was a fidelity tradeoff. The learned predictive head changed one, rejected the other, and underperformed context-copy prediction on all 48 shortlisted candidates.",
-  "disposition": "provisional",
-  "reason": "Small archived candidate-selection pilot, only two changed choices, one blind model reviewer, not a full JEPA or production generation test.",
-  "promoted_to": []
+  "status": "processed"
 }
