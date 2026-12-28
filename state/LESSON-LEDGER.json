@@ -2598,6 +2598,17 @@
       "source_path": "state/generation/deepseek-writer-pilot-20261228/STATUS.md",
       "source_ref": "gpt/deepseek-writer-pilot-20261228",
       "source_sha256": "a717cc5fefbbaae026027179e2872b8a1b3408f2e53544ec70c82e3144a2b517"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Direct DeepSeek Flash web draft preferred 6/6 over raw historical Mistral and 5/6 versus Mistral plus DeepSeek edit (one tie); clarity and source fidelity improved, still shorter than target. No detector claim.",
+      "id": "L-3135e4caef-01",
+      "promoted_to": [],
+      "reason": "Six synthetic cases, single blinded reviewer, different transport/sampling, first raw historical archived baseline not selected production. Exclude F03 truncation and result direction persists. Needs fresh matched full-pipeline benchmark and independent replication.",
+      "recorded_at_utc": "2026-12-28T13:46:20.135998+00:00",
+      "source_path": "state/generation/deepseek-writer-pilot-20261228/RESULTS.md",
+      "source_ref": "gpt/deepseek-writer-pilot-20261228",
+      "source_sha256": "3135e4caef1c87ad3b7c71838b15e7bdf9b3e59c5b6fdb80c221cb9f699785e1"
     }
   ],
   "schema_version": 1
