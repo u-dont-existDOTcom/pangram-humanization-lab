@@ -1530,3 +1530,11 @@ That looked like the missing piece at 14:03. **On AI drafts it changes nothing**
 
 Machine: $2.52, given back at 14:24. No machine is rented.
 
+
+## 15:48 UTC, 28 Dec: the person's points placed properly in the twelve drafts. Ready for the writer, not written or read yet
+
+By the RSI watcher, which spends nothing ([plan](job25/PLAN.md), [log](job25/LOG.md)). Three fresh ChatGPT chats grouped the notes, chose the points that serve a particular draft point, and gave each a short link. The result is [`placed27.json`](job25/placed27.json).
+
+- **Nothing is cut:** all 385 draft points are there exactly once (checked by `prep27.py join`). In two drafts (presentation aids, hackathon apps) some were moved.
+- **Few points were found worth having:** 60 of the 194 usable ones, 15% more points than the drafts alone. In the last round a quarter more brought nothing (49% Human against 47%) and all that fit brought 66%. So this may well come out clearer and pass no more often. The cost-benefit draft got only one point and hardly tests anything.
+- **Still to do:** the writer writes from these notes, one try at random for each draft, one Pangram check each. That needs a rented machine and about 120 to 200 credits (47 are left). `placed27.json` has to be turned into the writer's prompts first; how the links and groups go in must be fixed before writing.

@@ -6,3 +6,6 @@
 | about 15:44 | M1, second send | temporary, 6b3283a7 | the same |
 | about 15:44 | M2 | temporary, 6b3283b3 | the same |
 | about 15:44 | M3 | temporary, 6b3283bf | the same |
+| about 15:49 | one correction to M2 (B7 stood in another group than the point it serves) | the same chat | the same |
+
+The answers were read off the page and checked by hash (`answers/`). The browser's copies are removed and the tabs closed.

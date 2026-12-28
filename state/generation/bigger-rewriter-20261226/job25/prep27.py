@@ -23,6 +23,7 @@ def messages():
 def join():
     R, bad = {}, []
     for k in (1, 2, 3): R.update(json.load(open(H + '/answers/M%d.json' % k)))
+    if os.path.exists(H + '/answers/M2-fix.json'): R.update(json.load(open(H + '/answers/M2-fix.json')))   # the one correction, from the same chat
     out = {}
     for i in S:
         A, B = X[i]['A'], [u[0] for u in X[i]['use']]; seen, used, G = [], [], []
