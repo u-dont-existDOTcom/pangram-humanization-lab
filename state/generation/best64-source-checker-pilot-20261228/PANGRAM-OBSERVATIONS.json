@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "1b7421c38b41d8119761ef8c2476afbaf6a544c8d2f4849605231cd58a730b67",
+  "detector": "Pangram 4.2",
+  "route": "One fixed GUI batch, exact frozen TXT files, no similarity",
+  "completed": 20,
+  "failed": 4,
+  "matched": [
+    "F01",
+    "F03",
+    "F05",
+    "F09"
+  ],
+  "rows": [
+    {
+      "file": "F01-C.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1239,
+      "credits": 13,
+      "label": "AI"
+    },
+    {
+      "file": "F01-D.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 747,
+      "credits": 8,
+      "label": "AI"
+    },
+    {
+      "file": "F01-G.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 966,
+      "credits": 10,
+      "label": "AI"
+    },
+    {
+      "file": "F01-M.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1318,
+      "credits": 14,
+      "label": "AI"
+    },
+    {
+      "file": "F03-C.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1624,
+      "credits": 17,
+      "label": "AI"
+    },
+    {
+      "file": "F03-D.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 917,
+      "credits": 10,
+      "label": "AI"
+    },
+    {
+      "file": "F03-G.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1142,
+      "credits": 12,
+      "label": "AI"
+    },
+    {
+      "file": "F03-M.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1603,
+      "credits": 17,
+      "label": "AI"
+    },
+    {
+      "file": "F05-C.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1290,
+      "credits": 13,
+      "label": "AI"
+    },
+    {
+      "file": "F05-D.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 661,
+      "credits": 7,
+      "label": "AI"
+    },
+    {
+      "file": "F05-G.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 1136,
+      "credits": 12,
+      "label": "AI"
+    },
+    {
+      "file": "F05-M.txt",
+      "human": 95,
+      "detector": "4.2",
+      "words": 1658,
+      "credits": 17,
+      "label": "Human"
+    },
+    {
+      "file": "F09-C.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 684,
+      "credits": 7,
+      "label": "AI"
+    },
+    {
+      "file": "F09-D.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 570,
+      "credits": 6,
+      "label": "AI"
+    },
+    {
+      "file": "F09-G.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 619,
+      "credits": 7,
+      "label": "AI"
+    },
+    {
+      "file": "F09-M.txt",
+      "human": 54,
+      "detector": "4.2",
+      "words": 938,
+      "credits": 10,
+      "label": "Mixed"
+    },
+    {
+      "file": "F10-C.txt",
+      "failed": "failed_insufficient_credit_no_retry"
+    },
+    {
+      "file": "F10-D.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 527,
+      "credits": 6,
+      "label": "AI"
+    },
+    {
+      "file": "F10-G.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 696,
+      "credits": 7,
+      "label": "AI"
+    },
+    {
+      "file": "F10-M.txt",
+      "human": 16,
+      "detector": "4.2",
+      "words": 1255,
+      "credits": 13,
+      "label": "AI"
+    },
+    {
+      "file": "F11-C.txt",
+      "failed": "failed_insufficient_credit_no_retry"
+    },
+    {
+      "file": "F11-D.txt",
+      "failed": "failed_insufficient_credit_no_retry"
+    },
+    {
+      "file": "F11-G.txt",
+      "failed": "failed_insufficient_credit_no_retry"
+    },
+    {
+      "file": "F11-M.txt",
+      "human": 0,
+      "detector": "4.2",
+      "words": 968,
+      "credits": 10,
+      "label": "AI"
+    }
+  ],
+  "means_matched": {
+    "M": {
+      "n": 4,
+      "mean": 37.25
+    },
+    "D": {
+      "n": 4,
+      "mean": 0
+    },
+    "C": {
+      "n": 4,
+      "mean": 0
+    },
+    "G": {
+      "n": 4,
+      "mean": 0
+    }
+  },
+  "means_observed": {
+    "M": {
+      "n": 6,
+      "mean": 27.5
+    },
+    "D": {
+      "n": 5,
+      "mean": 0
+    },
+    "C": {
+      "n": 4,
+      "mean": 0
+    },
+    "G": {
+      "n": 5,
+      "mean": 0
+    }
+  },
+  "credit_observations": {
+    "balance_before": 348,
+    "gui_estimate": 238,
+    "balance_after": 3,
+    "displayed_balance_delta": 345,
+    "completed_report_credits": 216,
+    "unreconciled_delta": 129,
+    "reason": null
+  },
+  "notes": [
+    "All inputs AI-generated; reported human percent is classifier output, not verified authorship.",
+    "Provider-side exact text hash not independently verified; unique exact uploaded files, report document names/word counts bound each result.",
+    "Four insufficient-credit failures were not retried; no purchase. Missingness may not be random. No adaptation or new generation."
+  ]
+}

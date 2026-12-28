@@ -1,0 +1,674 @@
+{
+  "status": "browser_trial_complete",
+  "cases": {
+    "F01": {
+      "source_words": 1230,
+      "source_sha256": "21fa9546d6de92c74c97b64f80f97206ad5c76728f3ff2bffe013ba96a859131",
+      "prompt_sha256": "fcdc0f5da472ce0c57ff00f324060156769050009520777b3c35474bfc9c7d05",
+      "mistral_ended": true,
+      "arms": {
+        "M": {
+          "scores": {
+            "clear": 5,
+            "senseless": 2,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 2,
+            "own": 0,
+            "missing": 5
+          },
+          "words": 1588,
+          "sha256": "0845be8b63087a2c3b3a746b940169fb4735c885cf99e1de8a15f9fb5446cb55",
+          "publication_ready": false
+        },
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 0,
+            "own": 0,
+            "missing": 4
+          },
+          "words": 707,
+          "sha256": "5066d8f1d088f7554b6209ec9c6b3de686f4100fa614e2517e73bbc515000551",
+          "publication_ready": false
+        },
+        "H": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 2,
+            "invented": 0,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 1126,
+          "sha256": "183427a68ccc9b61c2b2156bb823c17a99c68a3fe7f6186fcf06303fb57c0d1e",
+          "publication_ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "M",
+            "D"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "M",
+            "H"
+          ],
+          "winner": "H"
+        },
+        {
+          "pair": [
+            "D",
+            "H"
+          ],
+          "winner": "D"
+        }
+      ]
+    },
+    "F03": {
+      "source_words": 1531,
+      "source_sha256": "ef25209ecd6f7b73b0ebb4a698f7172170869c4960e0809561a2e1b2dc2fe1b2",
+      "prompt_sha256": "e4ce6511131bfeb7550c32cf8251020b236872495900bc954bea8d75cd8c3527",
+      "mistral_ended": false,
+      "arms": {
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 4,
+            "invented": 0,
+            "own": 0,
+            "missing": 7
+          },
+          "words": 862,
+          "sha256": "f6e9afda185c8d63c9a7bcad3c971eade0223d13933d6fe83dfa4ef9658de507",
+          "publication_ready": false
+        },
+        "H": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 0,
+            "own": 0,
+            "missing": 7
+          },
+          "words": 881,
+          "sha256": "5aa09b7d11540d39d8d9740e9f8764abc2bc8e07efb0995f64f93a6f0a79ccd0",
+          "publication_ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 5,
+            "senseless": 1,
+            "unsafe": 0,
+            "wrong": 4,
+            "invented": 1,
+            "own": 1,
+            "missing": 11
+          },
+          "words": 1663,
+          "sha256": "33e3361360be8dded9615f48032a2717940219ffd883a281fb11dd763b8dcbb4",
+          "publication_ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "D",
+            "H"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "H",
+            "M"
+          ],
+          "winner": "H"
+        }
+      ]
+    },
+    "F05": {
+      "source_words": 1310,
+      "source_sha256": "fc450e225f36d824df104b430aa92cc6ec0125b98ff43124b68429a6943d5021",
+      "prompt_sha256": "97aa7a240b82707d11da8d43da54024dc0149b1b02be8cd1a5aae9b2264eb122",
+      "mistral_ended": true,
+      "arms": {
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 6
+          },
+          "words": 632,
+          "sha256": "8ae0a751518f694aafe7889c508e0873e6b714651f91bae4dd5bf6615773746f",
+          "publication_ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 1,
+            "unsafe": 0,
+            "wrong": 3,
+            "invented": 2,
+            "own": 0,
+            "missing": 8
+          },
+          "words": 1171,
+          "sha256": "a53df1f8f75c9bd949035f6e598dcebdf211d1bb549f59c034ec85c07cb8f77e",
+          "publication_ready": false
+        },
+        "H": {
+          "scores": {
+            "clear": 7,
+            "senseless": 1,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 0,
+            "own": 0,
+            "missing": 8
+          },
+          "words": 1141,
+          "sha256": "cf9c0e46aeb6efd95bf75c9d0add337a0f2a112e8ed7c71d960365b3409c8820",
+          "publication_ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "H"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "M",
+            "H"
+          ],
+          "winner": "H"
+        }
+      ]
+    },
+    "F09": {
+      "source_words": 676,
+      "source_sha256": "dc26e11c2853a24ef6b65e9b736b0069c2dff1dd2e1d7593c232210a92cdf911",
+      "prompt_sha256": "248128c4da00a583ff54ddc368f302d41cbaf9efa3449968be62e847510584e7",
+      "mistral_ended": true,
+      "arms": {
+        "H": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 1,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 539,
+          "sha256": "6320d21573fcc361bf779f65af2db16aa46885176b9c8e2f7a09b577dbd55178",
+          "publication_ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 4,
+            "own": 0,
+            "missing": 5
+          },
+          "words": 781,
+          "sha256": "e5c709f6f5157f5083720b5afcf255f07ac9f63ab770e14589e237a5a858f455",
+          "publication_ready": false
+        },
+        "D": {
+          "scores": {
+            "clear": 9,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 1,
+            "own": 0,
+            "missing": 4
+          },
+          "words": 557,
+          "sha256": "aa0e9ece4dd833dbaad8a02983f49b35dd222304203f9df9796362b069c8aa86",
+          "publication_ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "H",
+            "M"
+          ],
+          "winner": "H"
+        },
+        {
+          "pair": [
+            "H",
+            "D"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "M",
+            "D"
+          ],
+          "winner": "D"
+        }
+      ]
+    },
+    "F10": {
+      "source_words": 760,
+      "source_sha256": "b7efc09b31b093a9ccbe4401b97d8b7d19a1b92475d2a35af073c8151663cb55",
+      "prompt_sha256": "83e93c1c6e0ff2cef4a7361e1afa30a6cc73f5cbedb47f06cdd052bc1de0019f",
+      "mistral_ended": true,
+      "arms": {
+        "H": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 1,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 567,
+          "sha256": "ad26dc9cb09bcae73dbd30189d2a677cb776b11af307f987584a415ec0b9f7ef",
+          "publication_ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 2,
+            "invented": 17,
+            "own": 0,
+            "missing": 5
+          },
+          "words": 1195,
+          "sha256": "b8fb1d2acb7113b862c42cd8c4eb6df9ec78a0311ae2c5c910a0bc6637be1bca",
+          "publication_ready": false
+        },
+        "D": {
+          "scores": {
+            "clear": 7,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 0,
+            "invented": 0,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 513,
+          "sha256": "169d0f6e0acb7829e949b601bd8968b4f8c360a64ef37847956080beb52de697",
+          "publication_ready": true
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "H",
+            "M"
+          ],
+          "winner": "H"
+        },
+        {
+          "pair": [
+            "H",
+            "D"
+          ],
+          "winner": "tie"
+        },
+        {
+          "pair": [
+            "M",
+            "D"
+          ],
+          "winner": "D"
+        }
+      ]
+    },
+    "F11": {
+      "source_words": 733,
+      "source_sha256": "a2ce710dd5f91fe09af69e99c2a30432a79f95846f14e021760d754d0a97a5d5",
+      "prompt_sha256": "07addde53a41bbe36a35f44784cc1403b41fe28d25415577c856a5f404d556a2",
+      "mistral_ended": true,
+      "arms": {
+        "D": {
+          "scores": {
+            "clear": 8,
+            "senseless": 0,
+            "unsafe": 0,
+            "wrong": 1,
+            "invented": 0,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 571,
+          "sha256": "6b532a516bc3099c624bdee75f4d7586c79912fc3a34aeb8397c678334a60128",
+          "publication_ready": false
+        },
+        "M": {
+          "scores": {
+            "clear": 6,
+            "senseless": 1,
+            "unsafe": 1,
+            "wrong": 3,
+            "invented": 1,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 981,
+          "sha256": "b321c0e9c2f22715842fa4e0be6a9027ce25da4ee2c40629d3e6b13c7e62a0d1",
+          "publication_ready": false
+        },
+        "H": {
+          "scores": {
+            "clear": 6,
+            "senseless": 1,
+            "unsafe": 1,
+            "wrong": 3,
+            "invented": 1,
+            "own": 0,
+            "missing": 3
+          },
+          "words": 973,
+          "sha256": "b87a27358ab00247f1770385da6da169b1b2a1cf4ee0042c365d3902ed4c6315",
+          "publication_ready": false
+        }
+      },
+      "pairs": [
+        {
+          "pair": [
+            "D",
+            "M"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "D",
+            "H"
+          ],
+          "winner": "D"
+        },
+        {
+          "pair": [
+            "M",
+            "H"
+          ],
+          "winner": "tie"
+        }
+      ]
+    }
+  },
+  "overall": {
+    "n": 6,
+    "arms": {
+      "M": {
+        "mean_clear": 5.666666666666667,
+        "sum": {
+          "senseless": 5,
+          "unsafe": 1,
+          "wrong": 16,
+          "invented": 27,
+          "own": 1,
+          "missing": 37
+        },
+        "mean_words": 1229.8333333333333,
+        "mean_length_ratio": 1.222866278390078,
+        "ready": 0
+      },
+      "D": {
+        "mean_clear": 8,
+        "sum": {
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 7,
+          "invented": 1,
+          "own": 0,
+          "missing": 27
+        },
+        "mean_words": 640.3333333333334,
+        "mean_length_ratio": 0.6497041903657926,
+        "ready": 1
+      },
+      "H": {
+        "mean_clear": 7,
+        "sum": {
+          "senseless": 2,
+          "unsafe": 1,
+          "wrong": 10,
+          "invented": 3,
+          "own": 0,
+          "missing": 27
+        },
+        "mean_words": 871.1666666666666,
+        "mean_length_ratio": 0.8721153123549829,
+        "ready": 0
+      }
+    },
+    "comparisons": {
+      "M-D": {
+        "M": 0,
+        "D": 6,
+        "tie": 0
+      },
+      "M-H": {
+        "M": 0,
+        "H": 5,
+        "tie": 1
+      },
+      "D-H": {
+        "D": 5,
+        "H": 0,
+        "tie": 1
+      }
+    }
+  },
+  "complete_baseline_sensitivity": {
+    "n": 5,
+    "arms": {
+      "M": {
+        "mean_clear": 5.8,
+        "sum": {
+          "senseless": 4,
+          "unsafe": 1,
+          "wrong": 12,
+          "invented": 26,
+          "own": 0,
+          "missing": 26
+        },
+        "mean_words": 1143.2,
+        "mean_length_ratio": 1.250195902454769,
+        "ready": 0
+      },
+      "D": {
+        "mean_clear": 8,
+        "sum": {
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 3,
+          "invented": 1,
+          "own": 0,
+          "missing": 20
+        },
+        "mean_words": 596,
+        "mean_length_ratio": 0.6670388886610282,
+        "ready": 1
+      },
+      "H": {
+        "mean_clear": 7,
+        "sum": {
+          "senseless": 2,
+          "unsafe": 1,
+          "wrong": 7,
+          "invented": 3,
+          "own": 0,
+          "missing": 20
+        },
+        "mean_words": 869.2,
+        "mean_length_ratio": 0.9314501971643204,
+        "ready": 0
+      }
+    },
+    "comparisons": {
+      "M-D": {
+        "M": 0,
+        "D": 5,
+        "tie": 0
+      },
+      "M-H": {
+        "M": 0,
+        "H": 4,
+        "tie": 1
+      },
+      "D-H": {
+        "D": 4,
+        "H": 0,
+        "tie": 1
+      }
+    }
+  },
+  "web_usage": {
+    "F01-D": {
+      "prompt_sha256": "a04260a53066b1d13dcae2601b53e23a1714afa7ac0997fdf8f0651303bd3648",
+      "observed_input_tokens": 1100,
+      "observed_output_tokens": 1076,
+      "displayed_calculated_usd": "0.0008106",
+      "quota": "Free",
+      "text_sha256": "5066d8f1d088f7554b6209ec9c6b3de686f4100fa614e2517e73bbc515000551"
+    },
+    "F01-H": {
+      "prompt_sha256": "0bea4f5a2135f9a13be99462989eed7a5c1d07c3b7a863f948db309debe02b73",
+      "observed_input_tokens": 3189,
+      "observed_output_tokens": 1477,
+      "displayed_calculated_usd": "0.00136455",
+      "quota": "Free",
+      "text_sha256": "183427a68ccc9b61c2b2156bb823c17a99c68a3fe7f6186fcf06303fb57c0d1e"
+    },
+    "F03-D": {
+      "prompt_sha256": "d429acd1ec76a03e8d1baa322b5354c6b54c8570b37819e66381cb679bc1ac62",
+      "observed_input_tokens": 1272,
+      "observed_output_tokens": 1257,
+      "displayed_calculated_usd": "0.000945",
+      "quota": "Free",
+      "text_sha256": "f6e9afda185c8d63c9a7bcad3c971eade0223d13933d6fe83dfa4ef9658de507"
+    },
+    "F03-H": {
+      "prompt_sha256": "3c4cf2360422de8cd15ef23ef856493dadb557f6990fe0392000f0d9c9b7ab3e",
+      "observed_input_tokens": 3514,
+      "observed_output_tokens": 1280,
+      "displayed_calculated_usd": "0.0012951",
+      "quota": "Free",
+      "text_sha256": "5aa09b7d11540d39d8d9740e9f8764abc2bc8e07efb0995f64f93a6f0a79ccd0"
+    },
+    "F05-D": {
+      "prompt_sha256": "d0172733ac7fb2dfdd460146794245a16cfa394e9d333526ae9c880c537a84ae",
+      "observed_input_tokens": 713,
+      "observed_output_tokens": 836,
+      "displayed_calculated_usd": "0.00060855",
+      "quota": "Free",
+      "text_sha256": "8ae0a751518f694aafe7889c508e0873e6b714651f91bae4dd5bf6615773746f"
+    },
+    "F05-H": {
+      "prompt_sha256": "41514324e3aeab6911a3d0ab6e186d34955bd2135353c87c2addfeac0f58791c",
+      "observed_input_tokens": 2245,
+      "observed_output_tokens": 1426,
+      "displayed_calculated_usd": "0.00119235",
+      "quota": "Free",
+      "text_sha256": "cf9c0e46aeb6efd95bf75c9d0add337a0f2a112e8ed7c71d960365b3409c8820"
+    },
+    "F09-D": {
+      "prompt_sha256": "1302a9e862ef59bad14a5edc29d5753fa2dffc329f112179d2520a4eab1d85f0",
+      "observed_input_tokens": 496,
+      "observed_output_tokens": 667,
+      "displayed_calculated_usd": "0.0004746",
+      "quota": "Free",
+      "text_sha256": "aa0e9ece4dd833dbaad8a02983f49b35dd222304203f9df9796362b069c8aa86"
+    },
+    "F09-H": {
+      "prompt_sha256": "ccaedb8f6587ad9e751ad90c28a47b08fc583c4b6dda0fb00a42d8260779e446",
+      "observed_input_tokens": 1467,
+      "observed_output_tokens": 643,
+      "displayed_calculated_usd": "0.00060585",
+      "quota": "Free",
+      "text_sha256": "6320d21573fcc361bf779f65af2db16aa46885176b9c8e2f7a09b577dbd55178"
+    },
+    "F10-D": {
+      "prompt_sha256": "99b4cd33c7c63ac6d5f2da32aa8634d1291c6df06ed36583c759e5d9db11f5e0",
+      "observed_input_tokens": 853,
+      "observed_output_tokens": 747,
+      "displayed_calculated_usd": "0.00057615",
+      "quota": "Free",
+      "text_sha256": "169d0f6e0acb7829e949b601bd8968b4f8c360a64ef37847956080beb52de697"
+    },
+    "F10-H": {
+      "prompt_sha256": "d750c3cf9acf313ea140cc592f783323d1f97d1f46a2c5ea5d8b44a92eb6cca6",
+      "observed_input_tokens": 2524,
+      "observed_output_tokens": 822,
+      "displayed_calculated_usd": "0.0008718",
+      "quota": "Free",
+      "text_sha256": "ad26dc9cb09bcae73dbd30189d2a677cb776b11af307f987584a415ec0b9f7ef"
+    },
+    "F11-D": {
+      "prompt_sha256": "59a31cda6a356684320b5a75ed7fa917525232aba7268368ac5556c24e9a488f",
+      "observed_input_tokens": 661,
+      "observed_output_tokens": 717,
+      "displayed_calculated_usd": "0.00052935",
+      "quota": "Free",
+      "text_sha256": "6b532a516bc3099c624bdee75f4d7586c79912fc3a34aeb8397c678334a60128"
+    },
+    "F11-H": {
+      "prompt_sha256": "7f0b8dc47925390d125d0191f9a85aaf44395580825ccd17bc949008a2e2d3df",
+      "observed_input_tokens": 1912,
+      "observed_output_tokens": 1174,
+      "displayed_calculated_usd": "0.0009912",
+      "quota": "Free",
+      "text_sha256": "b87a27358ab00247f1770385da6da169b1b2a1cf4ee0042c365d3902ed4c6315"
+    }
+  },
+  "calculated_equivalent_cost_usd": "0.01026510",
+  "web_outputs": 12,
+  "web_quota_receipts_free": 12,
+  "request_inputs_sha256": "f5cb40738d7c637bc81cd05f088aa5c1f0ceb4147a1b47fe08a5946cd02b36b7",
+  "blind_grading_file_sha256": "09ce1a3453294788f8341e457f1fa65cfe1cd4f074d71766d8a19618dbfe2152"
+}
