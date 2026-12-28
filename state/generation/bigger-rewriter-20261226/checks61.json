@@ -1,0 +1,1560 @@
+{
+"mendc|n14|ms|model|cc-2048fe1b5d58a8#13": {
+"text": "I'm not a digital government person. I tend to talk a lot about code, APIs and data. I'm sure, however, that I'll occasionally attend a civic hackathon and I imagine the ideal outcome is an event that produces a long list of useful services, applications and data sets that are all still being used years down the road. Despite what I imagine I'll sometimes encounter a different reality and will see teams come up with ideas, code and designs in one weekend only to see that repository be abandoned or fall silent over the summer. It is not just in hackathons though. There are plenty of ideas, features and applications that sound awesome on demos and go nowhere.\n\nSo, we need a series of strategies that encourage people to make their hackathon projects reusable and real. Here are a few thoughts about how to make that happen.\n\n1. Start with a real problem\n\nWhere the code has the potential to become a new and useful tool or service, make sure there is a real user for it. When there's no one to test and use the software, it is unlikely to survive. Seek out support and a named contact in your agencies or community groups. A user should be onboard with the idea, excited to try it, and willing to get involved later.\n\nExample: A team develops a website for a food bank that connects volunteers with routes that need to be covered based on donations received. They need the food bank coordinator to demonstrate how she matches people to routes.\n\n2. Look for existing solutions\n\nBefore you create an application or tool, make sure no one else has already done it and avoided that problem. Spend a hour or two doing a bit of searching to see if some other city has already solved your problem. There is almost nothing you will create that will be unique and if there is then you'll be building something remarkable and reusable.\n\n3. Reward reuse and documentation\n\nDon't award prizes only for something that seems new. Also award the prize for the team that used or built on existing open code to create a useful tool or that did the best documentation.\n\n4. Handle licensing early\n\nDecide on a license early. Not every team will create code that is useful for others to use. They may create code that is not open source or that is under a license that others do not want to use. Ask every team to choose a recognized open source license. It's nice to code something that will be used by others but if the code is not licensed, it is owned by the team under default copyright. You'll want a license before you leave as the default is copyright owned by you, the team.\n\nAlso think about licenses for the data set and images. Determine how these are licensed and check that the license terms work with the terms that the sponsor or event is using. You don't want to create something open source only to have a license make it hard for you to use it.\n\n5. Make the project understandable\n\nPut in a short readme.txt or whatever your project uses for a README file to talk about the problem, target audience, what is actually working versus what is mock ups or stubs and any other information that will help someone understand the system and decide if they want to use it. A separated config file for city names and boundaries and data addresses will greatly reduce the confusion a would-be user will have in the future.\n\n6. Publish reusable libraries separately\n\nIf you make a useful library, consider publishing it separately and letting others reuse it in their own projects and apps. Is there a way to clean, transform or augment some data set that would be useful? This may be a long term job but this job can also be built in the hackathon so that someone who needs to perform that task can easily find your work.\n\nData reuse has a number of special issues. Be sure to record the source of the dataset, how often it changes and whether or not that changes are factored into your code, be sure to include a sample of the dataset that is relatively safe to use. Be sure to not include any personal information nor leave an API key to a specific data set in your source.\n\nIf you use a widely used standard such as GTFS, you may be able to build a tool that serves other places with a minimal amount of rework.\n\n7. Treat your closing demo like a handover\n\nAs you stand to close your demo make sure that you state whether or not you intend to continue the project, pass it on to someone who will, or finish it and then close the door. In addition, organizers should try to collect all the projects in a searchable catalogue with the state of the project, contacts and a next step.\n\n8. Follow up\n\nAfter a month or so, make sure to follow up with a few of the teams that were working on a tool or application. After six months contact the organizers of that hackathon about what has happened. Make sure that people are getting paid or give the hackathon team some money to hold a modest evening to get people together to make sure that what you have is actually being used.\n\nIf you give a student a job, you'll see their world open up. If you give a clerk a new form, she may stick with it. And when next year's team comes into the hackathon they may see a tool they can build upon because someone left the door open.\n\nIn the end, hackathons are a great way to learn, to meet your neighbors and to see if an idea is viable. But if there is any lasting public good to be had from a hackathon, it is that something useful happens after the hackathon.",
+"sha256": "faf834d6aecd0b166c9c35cf6b272f9b33703239c726e3bf81722494201cb7d7",
+"log": [
+{
+"kind": "changed",
+"s": 3,
+"old": "I'm sure, however, that I'll occasionally attend a civic hackathon - maybe in Ottawa - and I imagine the ideal outcome is an event that produces a long list of useful services, applications and data sets that are all still being used years down the road.",
+"new": "I'm sure, however, that I'll occasionally attend a civic hackathon and I imagine the ideal outcome is an event that produces a long list of useful services, applications and data sets that are all still being used years down the road.",
+"why": "Removed invented Ottawa location"
+},
+{
+"kind": "changed",
+"s": 33,
+"old": "It's nice to code something that will be used by others but if the code is not licensed, it does not belong to anyone.",
+"new": "It's nice to code something that will be used by others but if the code is not licensed, it is owned by the team under default copyright.",
+"why": "Corrected wrong statement about unlicensed code ownership"
+}
+]
+},
+"mendc|n14many|m1|model|cc-2048fe1b5d58a8#79": {
+"text": "They don't receive applause at the demo and then evaporate into the wind, and often the project itself fades after the demo. So what is it that makes a hackathon project reusable? Here are some ways to plan for that from the beginning.\n\nStart with a real problem\n\nThis one is old and well-known but I keep re-learning it every time. Simply put: don't build something that someone isn't using. Talk to the agencies or community groups that you're trying to help. Find out what they need and who is the named contact you should be talking to. For example, if you want to build a web application to match volunteers to routes, you might find out that the person you should talk to is the coordinator at a food bank who does this all the time. Make sure there's a real user of the project at its beginning, and they'll be a real user as its end. If you don't have a real user, you probably shouldn't build something.\n\nSearch to see if someone else has already done it\n\nBefore you start coding, spend an hour looking to see if the same (or a similar) problem has already been solved by someone, in this city or a neighboring one.\n\nReuse prior work\n\nFor example, maybe it turns out that a couple years ago someone did build an application to show when the next bus would arrive. You could \"start from scratch\" or you could find that application, set up a repository for it and then start there. Or you could decide you have a different idea. But either way, the team is starting from a solution, which saves them from reinventing the wheel. That team is more likely to build something they can document in a way that will help someone else later. If that application is open source, it's also more likely to grow by people who are reusing that project or improving it.\n\nReward reuse and documentation\n\nIf you only reward novelty, teams that reuse someone else's work will feel like second-class citizens. Plus they will have an easy way to win a prize by building their own version of \"the transit map that shows that.\" Give prizes for reuse, or for improving someone else's work, or for good documentation. Give different prizes for documentation on someone else's work and for writing docs for your own.\n\nHandle licensing early\n\nFiguring out what license your code will be under should happen before you start coding. What license do you want? Find a recognized open source license that you like and that fits your use-case. The code that the team is writing does not automatically come under a copyright license (or any license) and as long as they don't do anything, the default will apply: this code is still my code, not your code. That means that someone else can't do what you had in mind with it, or share it with other groups. Someone might actually copy your code into their own work. Decide in advance what licensing you want to use (and are able to use), and communicate that to the teams from the start. Ask the data or technical partners that you are working with what the terms are for the data. Are you allowed to create a new license for an image you are making?\n\nTreat closing the demo as a handover\n\nOn closing, each team should say what they intend to do now. The project is theirs and they can say they're not going to do anything with it, they'll hand it over to someone else, or they'll finish it. This needs to be organized so that the organizers can see clearly what each project will become. Maybe a project is collected into a searchable catalogue with status, contact info, and next step. At least one month later, and then again six months later, it's worth a modest follow up. The amount of hosting money matters little compared to the value of the partner agency coming in to work on a pilot. A certain amount of follow up is worthwhile. And it does not need to be much work at all.\n\nI didn't say this project had to be a lasting service. Success can be more modest: maybe a student finds one of your data cleaning scripts and uses it, or a clerk finds a form you designed and takes it to use, or a new team at the following year's hackathon picks up the project. Leaving the door open means that this really can be a project that is reused and continued.\n\n----\nIf you are organising a hackathon, the preceding piece is meant as inspiration. If you are in a hackathon, what hackathon is it? Let's try to meet someone at one.",
+"sha256": "52178a56d9d0ff3e124714cbb754f912e5b7b0175ed2151610dd64266276040f",
+"log": [
+{
+"kind": "changed",
+"s": 1,
+"old": "They don't receive applause at the demo and then evaporate into the wind, and often the project itself lives on well beyond the event.",
+"new": "They don't receive applause at the demo and then evaporate into the wind, and often the project itself fades after the demo.",
+"why": "Corrects claim that projects live on beyond event"
+},
+{
+"kind": "changed",
+"s": 16,
+"old": "Before you start coding, spend an hour or two looking to see if the same (or a similar) problem has already been solved by someone, in this city or a neighboring one.",
+"new": "Before you start coding, spend an hour looking to see if the same (or a similar) problem has already been solved by someone, in this city or a neighboring one.",
+"why": "Fixes 'hour or two' to 'hour'"
+},
+{
+"kind": "cut",
+"s": 13,
+"old": "A few months ago I read something from Karla Schvartzman about hunting for prior art.",
+"new": "",
+"why": "Invented reference to Karla Schvartzman"
+},
+{
+"kind": "cut",
+"s": 14,
+"old": "She talked about hunting for prior art to improve apps that police use in their work.",
+"new": "",
+"why": "Invented detail about police apps"
+},
+{
+"kind": "cut",
+"s": 15,
+"old": "For hackathon, the story is a little different.",
+"new": "",
+"why": "Invented context for hackathon story"
+},
+{
+"kind": "cut",
+"s": 45,
+"old": "I've been part of this for years, it's often an evening where someone asks if they would host a hackathon at the offices.",
+"new": "",
+"why": "Invented claim of years of experience with follow‑up evenings"
+}
+]
+},
+"mendc|n14many|ms|model|cc-b757dfb00d3ec2#13": {
+"text": "I'm not a career counsellor, but over the years I've seen a few people who are a bit stuck, and because they are my friends, I give them my opinion. I was wondering if there's anything I can say that could be of use to anyone else who's in the same position.\n\nI think the starting point is often thinking about what you're doing now. I always worry that asking people what they do for a living is often partly how they think of themselves (e.g. 'I'm a television journalist'). So my approach is to think about your experiences in the workplace, and not so much what you think you are. Think back over the past few years, pick out particular days (perhaps a few good ones, a few bad ones), and get a picture of what you do (something like \"I lose energy when the afternoon is chopped up with meetings\"). That is probably more actionable than where the job title doesn't fit.\n\nAnd also think about what you do outside your paid work -- what absorbs your time there? What do you do for your friends? There might be something here that might equally apply in other jobs.\n\nJust remember: the outward-facing parts of your work are probably nothing to do with the stuff that you're doing when nobody is watching (running the printer, organising travel, teaching your team to use a new tool, repairing the database, persuading customers to buy your product, investigating why the website fell over). These are almost always things that apply equally in any industry.\n\nA lot of our strengths are things that other people see which we don't because we have very long-time habits that we think everyone is doing the same as us. So whatever you do is useful.\n\nI think it's also worth thinking about the conditions you need to be able to do a job you're satisfied by. We all have different levels of independence we can deal with (how many decisions do you make, how many of your own?) Pacing is the same. Do you prefer to work alone, with others? What sort of managers do you like? Money, hours, travel. Very few jobs offer everything, so knowing what's non-compromisable, and what you can let slide, is important.\n\nOnce you have a rough idea, you need to get a sense of what you've got, and what you're missing. Find people who are doing the sort of thing you want to do. Try to get hold of a few in work, and ask them to talk through a recent day (tell them you're thinking of making a change), what frustrates them, why they've not gone elsewhere. You're probably better off talking to real people than the small blurb in an advertisement.\n\nA similar approach is to try to get something small, in the first place (e.g. as a volunteer, short course, freelance, shadowing). You're doing more of the experiment if you don't have to retrain. I think this is particularly good when the real version is much more stressful than playing with a toy version.\n\nSimilarly, I think when you're going through the interviews, you're also assessing your potential employers. For example: what do they mean when they say they want you to be successful? What is their decision-making process like? Who was the last person in this role? (and why did they leave?). I think some businesses make assumptions about what this sort of information will do, but I think there's more to it than that. Too much detail (e.g. 'my manager spends too much time on social media') or too little ( 'we work hard and have fun'). Can you disagree with their ideas? Freedom of speech is important.\n\nI think questionnaires and personality tests can be useful, but as a prompt to think about yourself, and not a verdict.\n\nThe good thing about careers is that your interests and circumstances change, so don't get too prescriptive. My advice to my friends is that when they make a change they should aim for the next step to be noticeably better than their old one -- with room to learn about what they're doing before they rush off to something else. I think it's good to write down what your expectations are and check back to them after a few months or six months. That'll make it easier to follow your next choice.",
+"sha256": "48d63f5496d0b7196b92dc8a8f82dd7c25a49ac9e9baa6b1582943a2ebf3a0b8",
+"log": [
+{
+"kind": "changed",
+"s": 21,
+"old": "Some jobs will offer everything, but few do, so knowing what's non-compromisable, and what you can let slide, is important.",
+"new": "Very few jobs offer everything, so knowing what's non-compromisable, and what you can let slide, is important.",
+"why": "Matches note that few jobs offer everything"
+},
+{
+"kind": "changed",
+"s": 22,
+"old": "Once you have a rough idea, you need to get a sense of what you've got, and what you've got away.",
+"new": "Once you have a rough idea, you need to get a sense of what you've got, and what you're missing.",
+"why": "Fixes nonsensical phrase"
+},
+{
+"kind": "changed",
+"s": 27,
+"old": "You're doing less of the experiment if you don't have to retrain.",
+"new": "You're doing more of the experiment if you don't have to retrain.",
+"why": "Corrects opposite meaning"
+}
+]
+},
+"mendc|n14|ms|model|cc-b757dfb00d3ec2#1": {
+"text": "The starting point is usually to go down a list of job titles, but you will get better results from looking back over the last few years and picking days that were particularly good or bad.\n\nSpecific complaints can be more helpful than general ones. It is one of the more specific complaints, for example: 'I lose energy when the afternoon is chopped up with meetings', it may be one that you hear off the cuff when asked, such as 'the targets put too much pressure on my personal life' or 'they don't think much of trainees, so a lot of your ideas never see the light of day' - which can be big risks when you have to do them week in, week out.\n\nYou should pay attention to things you feel absorbed in - this may be outside your paid work, but it can be done in just about any industry. It helps to look past the subject and just concentrate on the verb - the things you are organising, teaching, repairing, persuading, investigating. Activities and skills like this can be done in many, many different kinds of industries, and your strengths are often more visible to others than to yourself.\n\nA career plan needs to include the conditions in which you can function best and find satisfaction. Do you need to be working independently? Do you need your own pace, to team-work well, or to have a manager you can have a dialogue with? Money and hours and travel and physical demands are important too, of course, but few jobs can offer you everything you want, so you need to understand which of these things you have to have, and which you would like, but don't have to have.\n\nYou should try testing your rough picture against reality. Find people who work in what you want to be doing and ask them about a recent day at work, what frustrated them most, what made them happy, what they find really irritating about the job and makes them stay. You should also ask what it is about that company and type of job that makes people leave. These answers will tell you more than all the adverts in the world.\n\nGive your ideas a run - try the small version of the job by volunteering for a few months, taking a short course or working freelance, or by shadowing someone doing the job in a real setting. Trying ideas out through a small experiment like this can be a great way to test your ambitions, and will cost a lot less than retraining yourself for a new job.\n\nWhile you are thinking about your plans, you are also choosing an employer. Your next interview is an assessment on both you and the company. You can assess an employer just like they are assessing you, by finding out how they measure success, if that is concrete or vague, how decisions are made, how things get done. Who was the last person in this job and who are you most likely to be working with in the next few years? Are these questions answered concretely or with vague hopes and promises? How free are you to disagree and push back? All of these can tell you things about what it is like to work in that company.\n\nIf you use questionnaires and personality tests to get ideas, then don't look at them as a verdict, just use them as a prompt. The world is a much larger place than many people give it credit for, and your interests and circumstances will change. What you are after should be a next step that is noticeably better than what you have now, while giving you room to learn and grow. Write down your expectations, and then come back to it in six months time, to see how it was, so that following choice can be easier than the last one.",
+"sha256": "e0636d3230a3a69661cc65789b6887827c06e556953c1c64c0446fdcd790b6c1",
+"log": [
+{
+"kind": "changed",
+"s": 2,
+"old": "Specific complaints can be as helpful as general ones.",
+"new": "Specific complaints can be more helpful than general ones.",
+"why": "Corrects WRONG: specific complaints are more helpful than general ones"
+},
+{
+"kind": "changed",
+"s": 3,
+"old": "It may be one over all of the other more broad generalisations, for example: 'I lose energy when the afternoon is chopped up with meetings', it may be one that you hear on an off when asked, such as 'the targets put too much pressure on my personal life' or 'they don't think much of trainees, so a lot of your ideas never see the light of day' - which aren't such big risks until you have to do them, week in, week out.",
+"new": "It is one of the more specific complaints, for example: 'I lose energy when the afternoon is chopped up with meetings', it may be one that you hear off the cuff when asked, such as 'the targets put too much pressure on my personal life' or 'they don't think much of trainees, so a lot of your ideas never see the light of day' - which can be big risks when you have to do them week in, week out.",
+"why": "Fixes confusing/opposite phrasing and aligns with notes on specific complaints"
+},
+{
+"kind": "changed",
+"s": 4,
+"old": "You should pay attention to things you feel absorbed in - this may not be outside your paid work, but it can be done in just about any industry.",
+"new": "You should pay attention to things you feel absorbed in - this may be outside your paid work, but it can be done in just about any industry.",
+"why": "Corrects WRONG: absorbing activities may be outside paid work"
+}
+]
+},
+"mendc|n14many|ms|model|cc-87151ca71690ce#1": {
+"text": "Federal safety rules assign the same value to a death prevented by a safety rule, whether or not the lives saved are high- or low-income. The agencies use a figure roughly equal to the population-wide average value of a statistical life, about $13 million in Department of Transportation parlance. But the egalitarian uniformity is worth defending. The theory underlying the value of statistical life has it based on one’s willingness to pay to reduce one’s risk of dying. And willingness to pay would plausibly depend on one’s ability to pay. The logic of cost-benefit analysis would call for valuing a safety improvement higher if it protects lives at risk in a trip by business travelers than for a low-income commuter on a rural bus route. Agencies decline to do income weighting; they use the average.\n\nAgencies also count the compliance costs of the rule dollar for dollar. They assume that a dollar hurts high-income people as much as it hurts poor people. Now what if, as with that vending machine, the distributional impact of the rule is skewed? If the rule raises rents and bus fares for the working poor and protects affluent home owners, an unweighted analysis may show net benefits, but the trade-off is “a bad for the payers, if not for the beneficiaries.” Or suppose a pollution standard protects poor people at the expense of shareholders; an unweighted total may understate the worth of the rule by not giving more weight to the higher value of benefits to the poor. These conclusions are, of course, impure cost-benefit analysis, but real cost-benefit analysis faces both sides of such issues.\n\nWeighting costs is not the same thing as weighting benefits, of course. Mixing a cost weighting with a uniform life value for people killed double-counts because the risk reductions have already been averaged across incomes. Using the value of statistical life as a standard for one side of the question, and counting dollars for the other, is not coherent.\n\nThe coherent approach is to estimate the willingness to pay to reduce one’s risk to die, how that compares with one’s income, and then weight both the values and the costs by one’s economic position. Under fairly common assumptions, the adjustments partly offset on the benefit side, leaving a result closer to the uniform value of life used in the current system. The objections are serious.\n\nFirst, which elasticity should one use? Clearly, the choice carries some ethical content, and small changes can flip the sign of the net benefit. Second, the data about who pays and who benefits are not good. Congress varies its mandates but generally does not invite its agencies to use their authority to do intentional redistribution. Economists say that asking for it with taxes and transfers is more efficient. And courts may be skeptical of agency readings of ambiguous legal language.\n\nThe concerns should provide discipline to the search for an improved rule but not be used to justify silence. As an approximation to a coherent way forward, agencies should report unweighted cost-benefit analysis as the baseline case and also indicate who is gaining and paying. If the incidence is lopsided, then agencies should also present weighted cost-benefit analysis showing the sensitivity over a range of elasticity values. Decision makers should say which result they relied on and why.\n\nEqual values for equal risks will remain the norm on the face of the public, but it’s time to give up on analysis that never asks who is paying the bill, analysis that is making a distributional judgment without showing it.",
+"sha256": "87ca62038691a32ddf70e183ea723f79d9d8561a7fa65fac99e2bb8aff6dd1a5",
+"log": [
+{
+"kind": "changed",
+"s": 6,
+"old": "The logic of cost-benefit analysis would call for valuing a safety improvement higher if it protects lives at risk in a trip by business travelers than for a day of shopping by low-income citizens.",
+"new": "The logic of cost-benefit analysis would call for valuing a safety improvement higher if it protects lives at risk in a trip by business travelers than for a low-income commuter on a rural bus route.",
+"why": "Corrects wrong comparison per notes"
+},
+{
+"kind": "changed",
+"s": 15,
+"old": "Mixing a cost weighting with a uniform life value for people killed is trying to have it both ways, while counting twice on behalf of equity.",
+"new": "Mixing a cost weighting with a uniform life value for people killed double-counts because the risk reductions have already been averaged across incomes.",
+"why": "Fixes double‑counting attribution per notes"
+},
+{
+"kind": "changed",
+"s": 18,
+"old": "Under fairly common assumptions, the adjustments roughly cancel one another, and the result is pretty close to the uniform value of life of the current system.",
+"new": "Under fairly common assumptions, the adjustments partly offset on the benefit side, leaving a result closer to the uniform value of life used in the current system.",
+"why": "Matches notes on partial offset"
+},
+{
+"kind": "changed",
+"s": 25,
+"old": "And courts will doubtless be skeptical of agency readings of ambiguous legal language.",
+"new": "And courts may be skeptical of agency readings of ambiguous legal language.",
+"why": "Adjusts certainty per notes"
+},
+{
+"kind": "cut",
+"s": 31,
+"old": "Samuel Hammond is a senior fellow at the Niskanen Center.",
+"new": "",
+"why": "Removes invented byline"
+}
+]
+},
+"mendc|n14|mm|model|cc-87151ca71690ce#14": {
+"text": "Most federal safety rules for private business assign the same value to a death they prevent, whether the person who died is rich or poor. Across federal agencies, the rule is to rely on a population-wide average value of a statistical life, now a figure of about $13 million for the department of transportation. This kind of egalitarian uniformity is worth defending.\n\nThe theory underlying the value of a statistical life starts with the willingness to pay people express when they take precautions against risks, whether to drive defensively or to buy safer products. The willingness to pay is straightforwardly linked to the ability to pay. Cost-benefit analysis would value the gains from an improved safety standard higher for a safety feature used by a business traveler, who usually pays higher fares, than for a safety feature used by a low-income commuter paying the cheapest possible fare.\n\nFederal agencies, despite engaging in cost-benefit analysis, almost uniformly decline to apply income weighting to the value of statistical lives. Instead, they apply a uniform value, counting the costs that business travelers pay for extra safety. Similarly, federal agencies almost uniformly count the costs of complying with safety rules and regulations dollar for dollar, assuming that a dollar hurts poor and rich people equally. A dollar lost means more for someone who has less. In the lingo of economics, the marginal utility of a dollar declines with income.\n\nThis much is familiar. Less familiar is that federal agencies have not consistently applied distributional weighting to the other side of cost-benefit analysis, the value that society derives from saving lives. In principle, the improved safety from a rule should be adjusted for the economic position of those who gain the protection, so that a rule that raises rents and bus fares for the low-income working class to protect the affluent traveler can be valued properly. The same applies to pollution standards that protect poor people at the expense of shareholders of larger firms.\n\nFailure to do this kind of adjustment effectively understates the worth of a proposed action, particularly when the costs and benefits of a given action fall on different people. If you value the costs and benefits both on the scale of the dollar, the correction needs to go in both directions. On the one hand, weighting costs with a uniform value for statistical lives mixes methods and risks double counting in both equity and efficiency. A more coherent approach is to estimate willingness to pay in relation to income, and weight the values and costs accordingly. Under the common assumptions, the two adjustments mostly offset each other, and the final result is not far from the estimate based on a uniform value of life.\n\nThe objections are serious. First, the choice of elasticity for adjustment of safety values (or of benefits and costs) is difficult and ethical. A small change in the elasticity of safety value (and, similarly, of willingness to pay for changes in income), can flip the sign of the net benefit of a proposed action. Second, the data on who bears the costs is often poor. Third, at least in part, it’s not clear that Congress when it mandates safety rules is interested in achieving greater economic equality.\n\nMany economists argue that taxes and transfers are a more efficient way to achieve redistribution. Moreover, agencies that do different things will have different readings of the values to be achieved. Federal courts, charged with keeping agencies honest, may not be much impressed by agency readings of social value if they lack direct legal guidance. These are reasons enough to continue to worry about whether cost-benefit analysis works right, and to encourage agencies to report weighted sensitivity analysis.\n\nDespite these concerns, we cannot justify silence when agency answers add distributional weighting to a uniform value of statistical life on both sides of the analysis. Agencies must report not only the net benefit based on a uniform value, but also the sensitivity of the analysis to economic weighting. Agencies should report who gains, and who pays.\n\nFor cases of particularly lopsided incidence, it’s appropriate to consider alternatives that weight up front, and give results on a range of alternative elasticities. Decision makers should report which result they rely on, and why. The values given to equal risks, for equal risks, should remain the public-facing norm. But analysis that never asks who is going to bear the bill is itself a kind of distributional judgment, one never shown to the public.",
+"sha256": "f0599e9fe732bcee8cd454750703d21808a9aa58345294a64d4c4d0c1875f602",
+"log": [
+{
+"kind": "changed",
+"s": 13,
+"old": "Less familiar, and largely unnoticed in the literature, is that federal agencies also decline to apply distributional weighting to the other side of cost-benefit analysis, the value that society derives from saving lives.",
+"new": "Less familiar is that federal agencies have not consistently applied distributional weighting to the other side of cost-benefit analysis, the value that society derives from saving lives.",
+"why": "remove invented phrase and correct claim about benefit‑side weighting"
+},
+{
+"kind": "cut",
+"s": 26,
+"old": "Indeed, much government regulation is of the sort that protects powerful actors against the poor, on the theory that the poor lack the political voice to defend their own interests.",
+"new": "",
+"why": "sentence invented (regulation protects powerful against poor)"
+},
+{
+"kind": "cut",
+"s": 28,
+"old": "(And, indeed, the social insurance system is broadly redistributive).",
+"new": "",
+"why": "sentence invented (social insurance system is broadly redistributive)"
+},
+{
+"kind": "changed",
+"s": 27,
+"old": "Economists agree that taxes and transfers are a more efficient way to achieve redistribution.",
+"new": "Many economists argue that taxes and transfers are a more efficient way to achieve redistribution.",
+"why": "correct statement about economists' view"
+},
+{
+"kind": "changed",
+"s": 31,
+"old": "These are reasons enough to continue to worry about whether cost-benefit analysis works right, and to encourage agencies to stick to what we know and agree on.",
+"new": "These are reasons enough to continue to worry about whether cost-benefit analysis works right, and to encourage agencies to report weighted sensitivity analysis.",
+"why": "replace recommendation to \"stick to what we know\" with correct advice"
+}
+]
+},
+"mendc|half|nb|B027#38": {
+"text": "As a complex species, we make thousands of decisions every single day and we like to think that in doing so we weigh up the evidence objectively. Nothing could be further from the truth. Our cognitive psychology tells us that a different reality operates instead, a reality that is dominated by psychological biases and flaws.\n\nBy far the most important of these is confirmation bias. We have a tendency to give more weight to information that confirms what we already believe. We behave as if we are defense attorneys, looking for whatever might favor what we already believe, and never considering the potentially disconfirming information.\n\nOur brain receives so much more information than we can consciously analyse that we are forced to use heuristics and strategies to cope. Confirmation bias is one such mechanism.\n\nWe would be forced to admit that in making a decision we have not taken all information into consideration. We feel ashamed when we realise that we have made a bad judgment or a bad decision, so we are prone to blame all external factors and to justify what we have done. Evaluating evidence that contradicts what we hold true, especially if our decision or judgment is difficult, is hard mental work. Acknowledging that we are in error is even harder.\n\nThis produces an uncomfortable tension. Therefore, we had better filter out those contradictory arguments. Our energy will be preserved, and our self-assurance protected.\n\nConfirmation bias is a composite psychological phenomenon with different components:\n\nSelective search for information (David). An electric SUV is a recent candidate to join the group of vehicles with ‘traditional’ drive (internal combustion engine). This is what it means ‘keeping up with the Joneses’: if your neighbor has one, maybe you need to have one too. Our brain asks questions like ‘is this vehicle reliable’, or ‘is it comfortable’. By doing this, we have already predetermined the answer to the question we are going to ask. We are looking for information that supports our choice, and not seeking evidence that might suggest that we are wrong. The search and perception are distorted. We have a tendency to view events as normal even when they are slightly aberrant.\n\nBiased interpretation of information (David). The car you are looking at has a very good safety rating, according to a comprehensive consumer report. It says that the vehicle has average battery performance, but not so much in electronics systems. A person showing a pronounced confirmation bias would value more the information that supports his choice, and discard the ‘unnecessary’ information. In a nutshell: I know how good this vehicle is, I have an urgent deadline tomorrow, so I better buy it now.\n\nSelective memory (David). A month after the purchase the screen goes frozen, so you have to wait until the vehicle is charged again. But your selective memory will be more focused on your smooth and fast drives than on the unpleasant episodes of the charging time or the frozen screen. This will give you more evidence to prove you made a good choice. Remember: the more time you spend on using a product, the more confirmation bias will come into play.\n\nWe constantly search for evidence that supports our beliefs.\n\nAn area where confirmation bias can be clearly spotted is when an individual’s view is questioned. When the new view is confronted with the old view, people generally react emotionally. Confirmation bias leads to continuing to hold onto the principle even when the situation in which it was created is no longer true.\n\nOur tendency to reinforce what we have already chosen is quite strong. You start to notice those mornings you were truly energetic and dynamic. But you don’t notice those afternoons you felt sluggish, unless it was the weather reason you felt like that.\n\nConfirmation bias is wired into our mind so deeply that it is hard to escape. Fortunately, we have a chance to compensate it. One countermeasure is to have intellectual humility. This does not mean that we are more willing to change our opinions, but we should recognize that our strongly held opinions can be wrong and we should be open to another view. We should cultivate the mindset of a scientist; instead of only looking for information that favors what you already believe, we should seek the strongest arguments against our preferred options. We should always ask ourselves the question: ‘how am I going to be wrong by making this choice?’ We should modify our search queries to look for drawbacks, cons, weaknesses, instead of advantages. It is highly recommended to involve a third person who might have a different view than ours and who would take care about our omissions.\n\nAt least we have to take a step back and give ourselves a pause to be able to make wiser, more balanced decisions.",
+"sha256": "3561d00f4f6fc14a7eb65c56ac1c7005a07f0b6d285ff30adbad35e6a5e340d1",
+"log": [
+{
+"kind": "changed",
+"s": 5,
+"old": "We have evolved a tendency to give more weight to information that confirms what we already believe.",
+"new": "We have a tendency to give more weight to information that confirms what we already believe.",
+"why": "removes invented claim of evolution"
+},
+{
+"kind": "changed",
+"s": 22,
+"old": "We are looking for information that supports our choice, and seeking evidence that might suggest that we are wrong.",
+"new": "We are looking for information that supports our choice, and not seeking evidence that might suggest that we are wrong.",
+"why": "fixes opposite meaning"
+},
+{
+"kind": "changed",
+"s": 26,
+"old": "The car you are looking at has a very good safety rating, according to the most recent consumer report.",
+"new": "The car you are looking at has a very good safety rating, according to a comprehensive consumer report.",
+"why": "removes invented 'most recent' report"
+},
+{
+"kind": "changed",
+"s": 32,
+"old": "A month after the purchase the hand of fate leads the new vehicle to get stuck in traffic, and then, on a normal drive, the screen goes frozen, so you have to wait until the vehicle is charged again.",
+"new": "A month after the purchase the screen goes frozen, so you have to wait until the vehicle is charged again.",
+"why": "removes traffic episode and merges error"
+},
+{
+"kind": "cut",
+"s": 36,
+"old": "Selective exposure (Elena).",
+"new": "",
+"why": "invented component 'selective exposure' not in notes"
+},
+{
+"kind": "cut",
+"s": 38,
+"old": "My analysis was late, because he was never here to help me.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 39,
+"old": "If your colleague who was supposed to help you was late, chances are high that you would have seen this as justifying your choice to give him a pass.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 40,
+"old": "You would remember your colleague being late when you asked for his help, or had some clash with him and you need to blame him.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 41,
+"old": "You will think that he is a lazy person, not thinking about any evidence that might falsify this statement.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 42,
+"old": "His being late to help was ‘normal’, just as you are noticing more those who help on time, thinking ‘but he has been always on time for me’.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 43,
+"old": "Thus, you would be more receptive to some information that supports the idea that this colleague is lazy and you would notice his being on time with an activity that needs your help and you would be inclined to attribute it to ‘the exception proves the rule’.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "cut",
+"s": 44,
+"old": "You would avoid those situations which tend to disconfirm your beliefs.",
+"new": "",
+"why": "invented colleague scenario, not in notes"
+},
+{
+"kind": "changed",
+"s": 51,
+"old": "Confirmation bias is wired into our mind so deeply that it cannot be removed.",
+"new": "Confirmation bias is wired into our mind so deeply that it is hard to escape.",
+"why": "corrects claim it cannot be removed"
+}
+]
+},
+"mendc|few|half10|h1|nb|B027#28": {
+"text": "The degree to which we tend to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses is called confirmation bias. Without this bias it would be very difficult to avoid the uncomfortable cognitive dissonance that comes from seeing conflicting information. The biased individual therefore filters out contradictory evidence while he or she vigorously seeks confirmation.\n\nIt might come as a surprise to hear that we only think we are weighing up all the evidence and then making an objective, rational choice.\n\nJust look at all the small (or not so small) decisions we make in our daily lives. When we chose a pen to write with, a shirt to wear, which TV series to watch or which restaurant to dine in, it is likely we didn't evaluate each of the numerous options before opting for one.\n\nWhat is actually going on in our brains is a complex process which affects each and every one of us and this process helps us to make split-second choices. Each day we receive far more information than our conscious minds can deal with so our brains have developed mechanisms to cope with this — heuristics — and confirmation bias is one of the most prevalent in daily life. This bias ensures we're efficient decision makers, but is it helping us, or is it hurting us? Let's examine three ways confirmation bias tends to operate and its effect on the choices we make.\n\nA person is thinking of buying a new car and has decided on the electric SUV. One of the vehicles is an electric SUV which he likes a lot. David thinks that this car might be too unreliable to be truly practical. He looks up information on the electric car, and he is surprised to find some customer reports praising its safety and comfort. However, he is even more surprised to find comments suggesting that the model is comfortable and safe to drive. His mind acts as a defense attorney, persuading David that his choice is the correct one.\n\nThe brain receives more information than it can possibly process in a conscious way, so how does it cope with this mountain of information? There is simply not enough time or space to analyze the information that enters our brains and make a careful decision. We are just not capable of carefully analyzing and distilling information down to what is probably the most meaningful choice and yet we manage to function quite well. Our brain copes with this avalanche of information by applying heuristics, a shortcut decision-making mechanism in the brain. One of the most powerful shortcuts is confirmation bias — the tendency to search for, interpret, favor, and recall information in a way that confirms one's preexisting beliefs or hypotheses. In other words, our brain is more interested in reaching a conclusion that we like than in coming to a decision that is right or correct. Confirmation bias works by helping us to develop the conclusions we believe in. Essentially, it is our inner coach that convinces us that we have made the right choice.\n\nSelective search — David only looks for positive words associated with the electric car (for example: reliability) and fails to note that negative words (\"not very\" followed by \"reliable\" also suggest unreliability.\n\nBiased interpretation — David notices that the electric SUV has an impressive safety rating and ignores the fact that the battery is average and its electronics are substandard.\n\nSelective memory — After he buys the electric SUV he remembers smooth drives and compliments. He doesn't remember the infotainment freezing or the long charging wait. The only thing he remembers is how smooth his drives were and how often he got compliments about the SUV.\n\nWe would all like to think of ourselves as rational creatures who base their decisions on logic, but we are not. There are fundamental biases that make us decide in one way or another and we cannot escape them.\n\nConfirmation bias is not only present in our purchasing decisions. Elena, a project manager, sees all the times her analyst was late with the reports as the proof that she is lazy and doesn't take work seriously. She disallows the exceptional times her analyst was able to get her the help she needed, but remembers all the times when she didn't. All the evidence and comments are unconsciously searched in a way to confirm the manager's prejudice — her interpretation of the evidence her analyst has gathered does not fit into the mental picture she has already built up. Consequently she passes over the analyst for a different person for an upcoming project.\n\nConfirmation bias appears to be deeply wired into our brains. How can we overcome it? How do we make decisions? These are the questions we should be asking ourselves in an age when no decision that affects our life can be made without confirming and double checking. We need to use a countermeasure — the intellectual humility needed by a true scientist. The choice we make when we know it might be wrong is a wiser choice, which does not necessarily have to be the right one. If we are making a choice based on our strong personal belief in something and we know someone else believes otherwise, then we need to put in some extra effort to check. The scientist asks himself, \"How could I prove that I might be wrong in this decision?\" This might seem like a difficult thing to do and you might want to avoid it, but you need to make that pause to make a wiser, more balanced decision. Perhaps we might not have time to assess all the evidence — we might not even have time to think — but the effort to overcome this bias will improve the chance of reaching a fairer conclusion.",
+"sha256": "a242f43ce945cb42e580b95aea117b2c0f2eb5a9f583b0e6f2419731ba5ede7a",
+"log": [
+{
+"kind": "cut",
+"s": 5,
+"old": "Some of the most elegant psychological experiments have shown that this is not the case.",
+"new": "",
+"why": "invented claim about unnamed elegant experiments"
+},
+{
+"kind": "changed",
+"s": 12,
+"old": "A person is thinking of buying a new car and has narrowed down his choices to two.",
+"new": "A person is thinking of buying a new car and has decided on the electric SUV.",
+"why": "wrong: article said narrowed to two choices, notes say decision made"
+},
+{
+"kind": "changed",
+"s": 15,
+"old": "He looks up information on the electric car, and he is surprised to find some customer reports saying it is not particularly reliable.",
+"new": "He looks up information on the electric car, and he is surprised to find some customer reports praising its safety and comfort.",
+"why": "wrong and invented: reports of unreliability replaced with praise per notes"
+},
+{
+"kind": "cut",
+"s": 17,
+"old": "David reads these reviews and decides to buy the electric SUV because these positive reports make it seem as if the car is more reliable.",
+"new": "",
+"why": "invented decision step not in notes"
+},
+{
+"kind": "changed",
+"s": 18,
+"old": "The car salesman is sitting there as a defense attorney, persuading David that his choice is the correct one.",
+"new": "His mind acts as a defense attorney, persuading David that his choice is the correct one.",
+"why": "wrong: car salesman, not mind, acts as defense attorney"
+},
+{
+"kind": "changed",
+"s": 29,
+"old": "Selective memory — After he buys the electric SUV he can't remember driving it.",
+"new": "Selective memory — After he buys the electric SUV he remembers smooth drives and compliments.",
+"why": "wrong: memory of driving not in notes; adjust to recall smooth drives"
+},
+{
+"kind": "changed",
+"s": 30,
+"old": "He doesn't remember the dead battery or how he had to leave it plugged into the charger for weeks.",
+"new": "He doesn't remember the infotainment freezing or the long charging wait.",
+"why": "wrong and invented: dead battery and weeks plugged replaced with noted issues"
+},
+{
+"kind": "changed",
+"s": 35,
+"old": "A project manager sees all the times his analyst was late with the reports as the proof that she is lazy and doesn't take work seriously.",
+"new": "Elena, a project manager, sees all the times her analyst was late with the reports as the proof that she is lazy and doesn't take work seriously.",
+"why": "wrong pronouns and scenario; align with Elena scenario"
+},
+{
+"kind": "cut",
+"s": 36,
+"old": "He doesn't acknowledge the number of times his own deadlines had been extended.",
+"new": "",
+"why": "invented claim about analyst's deadlines being extended"
+},
+{
+"kind": "changed",
+"s": 37,
+"old": "He disallows the exceptional times his analyst was able to get him the help he needed, but remembers all the times when she didn't.",
+"new": "She disallows the exceptional times her analyst was able to get her the help she needed, but remembers all the times when she didn't.",
+"why": "pronoun correction to match Elena scenario"
+},
+{
+"kind": "changed",
+"s": 38,
+"old": "All the evidence and comments are unconsciously searched in a way to confirm the manager's prejudice — his interpretation of the evidence his analyst has gathered does not fit into the mental picture he has already built up.",
+"new": "All the evidence and comments are unconsciously searched in a way to confirm the manager's prejudice — her interpretation of the evidence her analyst has gathered does not fit into the mental picture she has already built up.",
+"why": "pronoun correction"
+},
+{
+"kind": "changed",
+"s": 39,
+"old": "Consequently he passes over the analyst for a different person for an upcoming project.",
+"new": "Consequently she passes over the analyst for a different person for an upcoming project.",
+"why": "pronoun correction"
+}
+]
+},
+"mendc|n14|ms|nb|B019#9": {
+"text": "Bookless libraries: It won't happen, right? Wrong.\n\nLibraries serve those who don't use books in the same way we serve people who don't buy books. There are still people who bring books in to be fixed, of course, but the emphasis should be on offering help instead of requiring purchase. I anticipate these needs will grow in libraries as more people begin to use the library for more than books. Just about the only thing they don't seem to want is books.\n\nAnd it's not just physical stuff that people need help with. After that first step, though, who is going to help them?\n\nAt this point I think it's time to shift from the traditional \"practical workshops are great, but this isn't the time for it\" to \"practical workshops have to be the core of what we do, not a sideline.\" In other words, we really need to stop thinking of \"home repair for dummies,\" \"how to read your lease,\" \"how to set up your email\" as practical workshops, and look at those topics as just a single element of the real thing: \"practical.\"\n\n\"Practical\" should include things like:\n\nhow to reduce the cost of daily life and services\n\nhow to spot scams when you receive them\n\nhow to back up your photos in case of a burglary or a crashed hard drive\n\nhow to start seeds\n\nhow to mend clothes\n\nhow to file a tax return (other than the ones done on government forms)\n\nOne of the things that we need to keep in mind is that a person with \"home repair for dummies\" is really an adult who needs a little help in getting started. Perhaps she is capable of learning to use tools, but is afraid to use the ones she already has.\n\nOne objection, though, may be that libraries are for books and readers, and this approach to offering books and workshops could be stealing reading time from kids. I'm beginning to suspect, though, that this is a misunderstanding of the original idea of a library. If the goal of a library was to provide access to knowledge to people regardless of their ability to purchase it, then the fact that books used to be the best container and distributor of knowledge should have no bearing on what we mean now when we say \"the library.\" It should be the medium, not the message. There is an inarguable place in the library for reading books about any one of the things I've mentioned here, but the truth of the matter is that we don't really learn how to read a car manual in a class; we learn how to read a car manual by fixing a car.\n\nIt is true that procedural knowledge tends to get learned faster when it's done in a situation where you're watching someone. There is another factor, though. For people who feel like they ought to be able to do these things, because there's something about not being able to that feels shameful, then it's also something that will provide trust. They won't want to tell us that they don't know how to read a car manual.\n\nI think there's a pattern that's plausible here. If a library could offer practical teaching about how to do things, people might come to the library who haven't been there, including people who have computers at home but don't read often. Maybe we should stop thinking of practical instruction as something that might be a nice supplement, and start thinking of it as something we need to do now as the central core of a public library. Maybe when we teach how to repair things, file the right papers, plant things in the proper way, and protect your privacy online, we're really addressing what that \"updated mission\" is supposed to be, and turning it into something we can all read about.",
+"sha256": "04c3546338d9d7e3b002edf294fbe190e4801c403fdb43278d44a9a83da11e86",
+"log": [
+{
+"kind": "changed",
+"s": 6,
+"old": "I see these needs growing in libraries in one way after another as more and more people begin to use the library for more than books.",
+"new": "I anticipate these needs will grow in libraries as more people begin to use the library for more than books.",
+"why": "correct WRONG: shift is proposed, not already happening"
+},
+{
+"kind": "cut",
+"s": 7,
+"old": "For example, a public library I know is busy at the weekday afternoons it's open.",
+"new": "",
+"why": "invented library example"
+},
+{
+"kind": "cut",
+"s": 8,
+"old": "But those library users aren't taking out books; they're looking at issues of magazines, going on the internet and searching the catalog, turning in materials that are past due and printing things out.",
+"new": "",
+"why": "invented patron activities"
+},
+{
+"kind": "cut",
+"s": 11,
+"old": "Someone with limited internet access and poor writing skills is going to have a hard time asking for reading help in writing, and it's been pretty well understood by librarians for a while now that a \"tech help\" desk isn't going to provide individual tutoring.",
+"new": "",
+"why": "invented claim about tech‑help desk"
+},
+{
+"kind": "changed",
+"s": 19,
+"old": "how to reduce the cost of daily life and services (for example, installing programmable thermostats)",
+"new": "how to reduce the cost of daily life and services",
+"why": "remove invented thermostat example"
+},
+{
+"kind": "changed",
+"s": 26,
+"old": "Perhaps she is capable of learning to use her gun to defend herself, or to work a sewing machine, but is afraid to use the tools she already has.",
+"new": "Perhaps she is capable of learning to use tools, but is afraid to use the ones she already has.",
+"why": "remove invented gun and sewing‑machine examples"
+},
+{
+"kind": "cut",
+"s": 27,
+"old": "I remember my own mother saying that my grandfather never fixed his own car because he had been taught to drive it by the dealer, and didn't know where anything was, and wasn't willing to have a relationship with the dealership because it wouldn't be honest with him.",
+"new": "",
+"why": "invented family story"
+},
+{
+"kind": "cut",
+"s": 28,
+"old": "My mother was very competent at home repair, but my grandfather was not.",
+"new": "",
+"why": "invented family story"
+},
+{
+"kind": "cut",
+"s": 29,
+"old": "My father did his own fixing, but admitted to not knowing what a siphon looked like.",
+"new": "",
+"why": "invented family story"
+},
+{
+"kind": "cut",
+"s": 30,
+"old": "We'd laugh when we gave grandpa the book, but that doesn't mean we'd use the joke to dismiss his fear.",
+"new": "",
+"why": "invented family story"
+},
+{
+"kind": "cut",
+"s": 31,
+"old": "My grandfather had been taught to be afraid to shop around for quotes, and I'm still bitter that he couldn't take advantage of my father's skills and competencies.",
+"new": "",
+"why": "invented family story"
+},
+{
+"kind": "cut",
+"s": 43,
+"old": "It might help if the local mechanic comes in and talks about fixing cars.",
+"new": "",
+"why": "invented suggestion of local mechanic"
+},
+{
+"kind": "cut",
+"s": 44,
+"old": "It might help if our local volunteer center is the one that takes that class, and we talk about our partners and they offer each other support.",
+"new": "",
+"why": "invented suggestion of volunteer center"
+},
+{
+"kind": "cut",
+"s": 37,
+"old": "If you teach people to drive, most people will learn that it is perfectly okay to be a passenger in a car while listening to the driver, and people with directional skills will be eager to give directions.",
+"new": "",
+"why": "nonsensical sentence unrelated to workshop theme"
+},
+{
+"kind": "cut",
+"s": 38,
+"old": "We need the library to help fix cars, so that we can read the directions instead of dictating them, and be able to drive wherever we'd like to go.",
+"new": "",
+"why": "nonsensical sentence unrelated to workshop theme"
+}
+]
+},
+"mendc|few|half10|h1|nb|B019#33": {
+"text": "They’re serving people who don’t want to buy, or who don’t have to buy, but who need help.\n\nI’ve written before about a public library that’s open weekday afternoons, and I’d go back and forth about why, but more recently what’s occurred to me is: there’s probably a reason it’s like that. Something about this particular community means that they really believe they need to have access to their library’s resources during the time that people are home from work.\n\nI tend to think of all kinds of people, then, using a library for other things other than borrowing books or using the internet. “Other” means “do people really do that?” And I usually don’t think of it, except that sometimes it’s always one of the few places they’re able to get help. In fact it’s a place where they get help that they don’t have to pay for.\n\nBut this week I started to think about these “other” things more like “core services.” If the library is where they can get help with anything, perhaps because this isn’t one of those towns where people can call their landlord or call the bank or call their mechanic or take a class on how to get out of debt, then it has to be one of the few places where help is free.\n\nSo I was thinking if you assume the library exists to serve people who don’t purchase their resources, what other kinds of services could there be?\n\nI was imagining the library really making a shift in this. No longer supplemental and special, but core service. I was thinking “practical” services would be really important. Maybe workshops in this country could be things like: Fixing your home affordably. Learning to read a lease. How to set up your first email account. Spotting a scammer. Backing up your photos. Starting your own seeds. How to mend. Filling out your own tax forms.\n\nA lot of this would make our daily lives more affordable. And a lot of this would help us be less afraid. Maybe it could address certain kinds of fear of technology like buying a tablet and getting it online or something. Or knowledge about how to build something or how to protect ourselves online.\n\nThe thing is, there are people who will object to this. “Libraries are for books.” (And right there people have misunderstood what the library is for.) Or, and this seems more cutting to me, “It’s stealing time from reading,” which is a misunderstanding of the library’s mission. Imagine being that person who’d talk about this.\n\nIf people realized what the library had been doing historically, maybe they’d get it. The original notion was: this institution will ensure access to knowledge regardless of income. At a certain time in history, the best container for that knowledge was books. You still take all this stuff home from the library.\n\nIn the original sense of the library, there was nothing unique or hard to understand about this, and this whole idea of the library is something we need to let go of and remember what they really do. And then to expand it into other ways people get access to knowledge.\n\nAnd there are reasons why this is a good idea. People learn procedural knowledge faster by watching than reading. That doesn’t mean books aren’t going to work. It just means that there is an aspect of libraries that have been overlooked.\n\nAnd then there are the kinds of trust that go into this. People have to get over that they don’t know something that they’re going to feel embarrassed to tell another adult. And I’ve met a lot of people who really thought they had to be the smart ones because they’re talking to someone who’s “the professional.” And in every aspect of commercial help, there is the pitch. With our sort of library hosted session, people are used to the idea that it is free and there is no sales pitch and that makes it much better.\n\nThis is the kind of thing that is getting going all over. I went to Alder Falls public library that had “Fix It First” evenings for people. It started with a retired plumber and a volunteer electrician and cheap tools. It starts with small attendance, and in this case it really has taken off, and there’s a waiting list now for “Fix It First.” And they’ve noticed that people come in and check out some home maintenance books and start finding use for that collection. And that’s an example.\n\nAnd this is just the one example. I’m not saying this is something every library has to do. I’m saying it could happen anywhere. That seems pretty plausible to me. I’m not even saying it is the highest and best use. If a pattern can be identified here, then the pattern is people get into the library because somebody is doing some kind of teaching that is perceived as practical.\n\nIf the library can widen the door, so all kinds of services can happen cross-pollination might happen.\n\nI can see the critics in the audience already. They’re worried about how much money it will cost to implement.\n\nLibraries are so rarely flush with money. I’m seeing how clever this is that they use people from the neighborhood. A local tradesperson comes in. A person from the community college comes in and teaches a session and goes home. A group of retired people get together and come in and they don’t cost anything. They may have to drive, but then there’s a group of people who are actually skilled at doing these things in a way that makes it useful to participants.\n\nA whole group of people who can be brought in at very little cost.\n\nLibrarians have to stop being the know-it-all experts. They’re going to be the hosts and the connectors. But they also have to realize what they are not good at. So not all classes are going to be that good. But if you run it right, no one has wasted anybody’s time. (And if you’re giving advice that is legal advice or medical advice, you have to be really careful not to cross some kind of boundary between a good library and an Internet café. So I’m not advocating for that.)\n\nAnd there are ways that the libraries have to be really honest and say, “Okay, this isn’t something we’re going to mess with.” If somebody needs real medical advice, that’s not the library. This is a good piece of advice that you can go to real experts for.\n\nThe point is for the wellbeing of the community it is more important for people to know how to do it rather than just know how to read it. We have a lot of spaces where we’re trusted, and we already have the space. We already have the doors open. We can teach repair and filing and planting and online protection and these all seem like something the library should be doing in this world we live in.",
+"sha256": "8036cd7e77892c0fb3c54d61b3516334c55d4ed38c799b052bc546cbf01840e2",
+"log": [
+{
+"kind": "cut",
+"s": 1,
+"old": "As libraries face budgetary challenges, sometimes they’re asked to cut the most economically valuable programs like job searches and business plans.",
+"new": "",
+"why": "Sentence about cutting programs and revenue is invented; notes never mention it"
+},
+{
+"kind": "cut",
+"s": 2,
+"old": "But what if there were more ways to generate revenue from the library?",
+"new": "",
+"why": "Revenue generation question is invented; not in notes"
+},
+{
+"kind": "cut",
+"s": 3,
+"old": "This week I stumbled upon an example of a program that brings in value that may look fairly “disposable” from the outside but that looks really promising from the inside.",
+"new": "",
+"why": "“stumbled upon” example is invented"
+},
+{
+"kind": "cut",
+"s": 4,
+"old": "First of all, they’re not cutting the most important programs, because it’s the programs where the outcome isn’t purchasing behavior.",
+"new": "",
+"why": "Claims about cutting important programs are invented"
+},
+{
+"kind": "changed",
+"s": 6,
+"old": "I’ve written before about the unusual example of a public library that’s open every weekday afternoon rather than during the day and evening on the weekend, and I’d go back and forth about why, but more recently what’s occurred to me is: there’s probably a reason it’s like that.",
+"new": "I’ve written before about a public library that’s open weekday afternoons, and I’d go back and forth about why, but more recently what’s occurred to me is: there’s probably a reason it’s like that.",
+"why": "Corrects invented claim about library hours to match notes"
+},
+{
+"kind": "changed",
+"s": 14,
+"old": "So I was thinking if you assume the library exists to serve people who don’t purchase their resources, what other kinds of services could there be besides the “self” services like job searches and business planning?",
+"new": "So I was thinking if you assume the library exists to serve people who don’t purchase their resources, what other kinds of services could there be?",
+"why": "Removes invented mention of job searches and business planning"
+},
+{
+"kind": "changed",
+"s": 19,
+"old": "Fixing your home for $10 or less.",
+"new": "Fixing your home affordably.",
+"why": "Eliminates invented $10 price claim"
+},
+{
+"kind": "cut",
+"s": 26,
+"old": "(Actually that was just yesterday’s gofundme on my email.)",
+"new": "",
+"why": "Gofundme reference is invented"
+},
+{
+"kind": "changed",
+"s": 35,
+"old": "Or, and this seems more cutting to me, “It’s stealing time from reading.”",
+"new": "Or, and this seems more cutting to me, “It’s stealing time from reading,” which is a misunderstanding of the library’s mission.",
+"why": "Aligns with notes that practical teaching extends, not replaces, reading"
+},
+{
+"kind": "changed",
+"s": 53,
+"old": "I went to a public library that had “Fix It First” evenings for people.",
+"new": "I went to Alder Falls public library that had “Fix It First” evenings for people.",
+"why": "Adds real example from notes, fixes fictional claim"
+}
+]
+},
+"mendc|few|half10|h1|nb|B018#53": {
+"text": "We spend a lot of time talking about how convenient it is that we can run our lives around the digital services provided to us by government, other organisations and companies. In some ways, that convenience is why so many people are keen to try to move all services online. But it's worth remembering that what's convenient for some is often what it means to be excluded for others. That's why it's important that any organisation providing services that people can't be excluded from provides options to access them when they're not connected.\n\nAt first sight it might seem a trivial point: of course we can all get access to the internet. On reflection it's probably less trivial. Some are perfectly capable of completing routine online transactions, but will struggle when it becomes complex, they haven't had enough time to become competent with the software or they run into problems which they can't easily recover from.\n\nOr because they're too ill or too injured to leave their home and their place of work or study. Or because they're grieving for their spouse or daughter or friend and need a second period of bereavement in their new home. Or simply because they're having trouble paying their bills and their providers have told them there's not enough money left in their bank accounts to cover it.\n\nIf they use only digital services they won't be able to access them until they're able to register for a new connection, buy a new computer or smartphone, get a visit from a technician and so on. They're not being excluded because of technological illiteracy or a terminal disability; they're being excluded because of a condition that a lot of people could end up with for a while.\n\nLet's take one example. Miriam is updating her address on a housing application. The system she is using blocks the update because it requires a security code sent to an old phone number. The system has created a closed loop which turns what should be an uncontroversial routine amendment into a barrier. If there were a staffed phone line or a counter or somebody in an office who could be made aware of the problem then it would be sorted without her having to modify the central database for the whole of the scheme or someone having to research the impact of changing a small part of the record.\n\nAccessibility means being able to cope with multiple barriers. It doesn't just mean providing screen readers and clearly laid out forms. It means being able to cope with the possibility that your user may struggle to read your complex instructions, or might not be able to read them at all. It means making sure there's a private place you can go, or being able to depend on somebody else using their device. It means dealing with the possibility of language problems, for which the barrier in front of me is unforgiving.\n\nBut offline support has to be something people can use. It isn't sufficient to say that we have a nominal alternative such as a phone line which requires people to put in hours on hold before they reach an operator. Offline doesn't mean that when your digital systems go wrong you get a phone number. Offline means that when your networks are down, your accounts are compromised, you've got a software error, your system is taking too long to respond or your device is out of power you can still get the service.\n\nThat means we have to have offline capacity if only to provide resilience in the face of the failures of digital services. It means we can provide for people who have urgent needs when the main way of accessing the service is unavailable. It means we can give staff some way of dealing with exceptions.\n\nOne of the objections we often hear is that it's all about cost and that keeping people out of their offices and stuck behind counters and making sure people can contact you by phone and by post and fill in forms means keeping costs up and reducing efficiency. That can't be right when even in digital services the most efficient process can become an expensive mess when users can't attend their appointments, make mistakes, have things done twice because they don't realise it's done.\n\nIf good administrative services are measured by the efficiency of the process then we should stop talking about how well the website works, and start asking how well the service works. There's nothing wrong with digital channels when they work. They're so attractive because they do work and people don't have to use them. If we want to keep them we should preserve a route out to human assistance.\n\nWe should ask our users where the processes we've laid out break down, and we should give people working at the front of our organisations the authority to solve problems they encounter because they will know more about the people and the problems than we do. The purpose of a service is to serve. The technology is a means to an end, not the test of whether we should be members of the organisation.\n\nThe point of offering some people in a digital environment an opportunity to keep their door open when the rest have moved online isn't about some nostalgia for the good old days when we moved about our lives without computers or filling in forms at a desk behind a window. It's just about competent inclusive design. There is no excuse for not offering offline options any more than there is an excuse for not offering computerised or online ones. Because we're all human and life is varied and complex and no system can ever be perfect and our essential needs don't stop just because our password fails.",
+"sha256": "72220e6a7e3dd88c04be4f76c92d1e6b1255d9e3b509122abf64aebd0539560d",
+"log": [
+{
+"kind": "cut",
+"s": 7,
+"old": "I've heard lots of reports from people saying it was a struggle to get online or upload files or navigate through systems.",
+"new": "",
+"why": "invented report quote"
+},
+{
+"kind": "cut",
+"s": 9,
+"old": "Then there are the people who don't have access to the internet because they've had to move to a different house and forgotten to tell the electricity company (or whoever) that there is a second edition.",
+"new": "",
+"why": "invented moving house without telling electricity company"
+},
+{
+"kind": "changed",
+"s": 16,
+"old": "Miriam is updating the address for one of her parents on the computerised form she has for getting a housing benefit claim approved.",
+"new": "Miriam is updating her address on a housing application.",
+"why": "WRONG: correct subject and task per notes"
+},
+{
+"kind": "changed",
+"s": 17,
+"old": "The system she is using refuses to allow her to update the address of the family because she has already used it as a residence previously.",
+"new": "The system she is using blocks the update because it requires a security code sent to an old phone number.",
+"why": "WRONG: correct blocker per notes"
+}
+]
+},
+"mendc|n14|ms|nb|B018#4": {
+"text": "We've all come across that little extra touch that makes a service or experience more complete - whether it's comfy armchairs in a cafe or free 3D earbud-fitting in your headphones shopping. In the case of public services, we have a unique opportunity to distinguish our experiences and performance from those of the private sector. We have a duty to find ways to develop them so that they're inclusive and accessible to as many people as possible.\n\nBut without some very conscious design thinking, the benefits of these service improvements may not last.\n\nIf we're designing a digital service, say in a housing service, this may seem obvious. We'll create a process online to make it easier for people to apply for housing, instead of having to fill in a paper form. No problem.\n\nBut it's worth adding that if housing is the only option for someone's housing, the convenience of filling out an online form becomes a barrier to accessing housing when other options are missing.\n\nBy insisting on a digital service, we're making an assumption that many people will be online and will stay online. Maybe you have broadband at home. Or you can afford a smartphone.\n\nYou may check your emails and have social media accounts. But all these do not mean that you'll be able to digitally complete tasks like uploading photos, navigate menus or recover a password if you forget it.\n\nMost people's technology skills are patchy. And you have to be able to be at the right place and right time to make use of them.\n\nYou have to be able to do so without distraction. You have to have all the resources you need. (Like a private place to work in. Or your own device. Or the capacity to think in silence and not rush.)\n\nAnd you have to be able to understand complex instructions, in a language you know. All of which are less of a problem when you sit at a table with other people, not far from home or at work.\n\nWe've all heard of the problem of being digitally excluded, but we need to recognise that this is not something that can easily be left out of the lives of people. It is a condition that many of us can find ourselves in at some point.\n\nMiriam shows us how that experience can be made worse by a system designed to be closed loop:\n\nThis is a digital service aimed at making her experience easier. But the way it works means she gets a “you're not registered” message.\n\nOnline or not, front of house or out of hours, staffed line or counter, this problem could be resolved for her. But instead, it's turned into a barrier.\n\nAccess to a service is all very well when it means that for someone who uses a screen reader, we make sure the page is readable with the use of one. Or that we have clear layouts that are easy to follow, even for users with no experience of the web.\n\nBut we're expecting too much if we think that this means the service is accessible. Things like difficulty reading the page or understanding what's on it, not having a private place to access the internet and so being completely dependent on other people's device, and simply not speaking the language that's used on the site are not easy solutions.\n\nA clear website can be inaccessible to someone who doesn't speak the language or doesn't understand what's on the page, or who isn't at a library or public computer to access the service. Just as someone with visual impairments cannot make use of a site that isn't reader friendly.\n\nIn the previous example, we saw the advantages of having an offline option. We're assuming that offline support is to be useful. It shouldn't consist of something that's even more difficult than the online version, like a phone number that will take you hours to get through to.\n\nMaintaining some counters, phone, or postal access might seem like a waste of time and resources. A single technical failure becomes a service failure if no other channel exists.\n\nYou don't duplicate every feature of a digital service offline. Instead you match up the levels of support according to the importance of the service and the needs of the user.\n\nThere are also things to keep in mind that aren't necessarily easier to do offline:\n\nThat if everyone is online, there's no one to close the counter and put it online. That networks may go down and there might be backlogs on technical support lines. That people might be sick and have to press this button and follow that screen. Or not know where their card is, or how to reset their password.\n\nThat someone could be vulnerable or hard to reach and might not have a way to communicate without disturbing others around them or reaching out to a trusted adult.\n\nClosing the counter shifts the burden onto everyone else. From the users of the service, to the families and friends of people with social care and support needs, to the wider voluntary sector, to public libraries. And those who wouldn't ask for help. (Which could be anyone.)\n\nThis is where good administration comes in. That doesn't mean tracking the success of a website. But to measure the success of any process by where it works and where it falls down.\n\nDigital channels are so attractive, partly because they work well. But they shouldn't be compulsory. They are just another tool in our box.\n\nBut technology should be a means, not a membership test. We should not make assumptions about everyone being online and having the right technology or knowing the right codes and passwords. We should not leave them without a way to escape to human assistance.\n\nThat is why we should ask our users where it is that processes go wrong. That we should give our frontline staff the authority to solve problems in ways that suits the person in front of them.\n\nFor the purpose of a service is not to show how brilliant we are. It is to serve. And a technology is not a trophy of our skill, but a way to get through.\n\nSo even when it is convenient, let us remember the reason for keeping a counter. Because just in case something goes wrong with the online access. Just in case someone has no plan B because they can't think of anything else, there is always the plan C. Even when we're not there.\n\nBecause everything else is up in the air, except that we need to carry on because our lives aren't over. Online or offline, we should aim to give the right support to the right people.",
+"sha256": "4cf2ae0ea6aaff489651459e56992a5edc9ecb222b76bd78c4ee6ea3ceb41d67",
+"log": [
+{
+"kind": "changed",
+"s": 27,
+"old": "But the way it works means that she can't.",
+"new": "But the way it works means she gets a “you're not registered” message.",
+"why": "Correct barrier description per WRONG note"
+},
+{
+"kind": "changed",
+"s": 40,
+"old": "It's just the same as using a redundant part of a car in the eventuality that an unexpected problem happens that makes the engine stop.",
+"new": "A single technical failure becomes a service failure if no other channel exists.",
+"why": "Fix garbled resilience point per WRONG note"
+},
+{
+"kind": "cut",
+"s": 43,
+"old": "Putting a shopping promotion online for people to check for a special offer at the weekend is a different experience from putting a life-saving healthcare service online for a routine check up.",
+"new": "",
+"why": "Cut invented weekend shopping promotion example"
+},
+{
+"kind": "cut",
+"s": 44,
+"old": "And it's different from replacing a paper form of getting a housing benefit that needs assistance every step of the way.",
+"new": "",
+"why": "Cut invented housing benefit assistance example"
+},
+{
+"kind": "cut",
+"s": 55,
+"old": "An efficient process can quickly become expensive when a quarter of the people don't get to the interview on time, don't understand the form, or don't get the chance to challenge a decision.",
+"new": "",
+"why": "Cut invented quarter‑of‑people figure"
+}
+]
+},
+"mendc|n14many|m1|model|cc-5f435296af3a4e#127": {
+"text": "Many free-software communities think photography can help newcomers to feel included and to understand what’s going on, but they worry about exposing people who are concerned about their privacy.\n\nI suggest that before our next event, we hold a discussion to see if we can have everyone contributing to the community think about the feelings of the people who may be in our midst.\n\nSome events assume that you can take photos if you go. It may be possible to allow those who don’t want photos to be taken to opt-out by wearing a coloured lanyard or a badge sticker. However, it’s easy for the people who don’t want to be photographed to do this, which puts the burden on the people who are concerned.\n\nFurthermore, such an opt-out also fails when people who have opted-out of being photographed are included in crowd shots, when photos are taken in rooms that are too dim for everyone to be seen, when there are livestreams or videos.\n\nBy contrast, an opt-in seems a stronger means to protect people’s privacy, but it requires more effort. This might leave a thinner event record. Which failure is harder to repair?\n\nIf we decide to opt-in, we should think about who else may publish images of the event and where. We should think about whether names or other tags will be attached to the image, and we should establish a process for removal of images and the person who should handle such requests and how fast they’ll be dealt with.\n\nI also think that the recordings of speakers and questions as well as hallway conversations are relevant. And if we use free licences, we have to be particularly careful with this, because it’s difficult to recall what was shown, if the videos will be copied widely.\n\nTaking the copyright licence out of the equation doesn’t resolve privacy interests. Organizers know something about venues, who will be there as volunteers, and what legal obligations apply. The attendees have information about harassment, employment, and safety issues. So there is no need to expose your particular concerns. Just what you choose. For example, you might decide to attend all the sessions, but to keep your image from getting published.\n\nI think that it should be easy to produce a short draft policy in plain language, to name a person who can handle concerns, to explain the rules at registration, with signs, or at the opening remarks. If the session finishes before all this is well thought-out, that’s fine. We can try the approach, listen for any problems with it and revise.\n\nIt would be great to have that draft as openly as we can, so that others can adapt it for other events.",
+"sha256": "ef3bff499396c7801015271df1aa30bf971451d175e2e844db8791915af189e9",
+"log": [
+{
+"kind": "changed",
+"s": 5,
+"old": "However, it’s not easy for the people who don’t want to be photographed to do this, which puts the burden on the people who are concerned.",
+"new": "However, it’s easy for the people who don’t want to be photographed to do this, which puts the burden on the people who are concerned.",
+"why": "fix opposite of note"
+},
+{
+"kind": "changed",
+"s": 6,
+"old": "Such an opt-out also fails when people who have opted-out of being photographed are included in crowd shots, when photos are taken in rooms that are too dim for everyone to be seen, when there are livestreams or videos, and when people’s images are stolen by others.",
+"new": "Furthermore, such an opt-out also fails when people who have opted-out of being photographed are included in crowd shots, when photos are taken in rooms that are too dim for everyone to be seen, when there are livestreams or videos.",
+"why": "remove invented 'images are stolen' clause"
+},
+{
+"kind": "cut",
+"s": 7,
+"old": "Furthermore, as happened in Germany, photographs can be published even when people leave the event.",
+"new": "",
+"why": "remove invented Germany case"
+}
+]
+},
+"mendc|n14many|m1|model|cc-5f435296af3a4e#45": {
+"text": "But we hold a conversation about how to approach this before the next event.\n\nSome events assume that if you’re there, you want your photograph taken. Other events assume the reverse – that you’re there because you don’t want your photograph taken. The first is an opt-out, in which you have to do something to prevent yourself from appearing. The second is an opt-in, in which you have to do something to appear.\n\nMost opt-outs are easy to run, but the burden is on those who want more privacy. An opt-out doesn’t work very well when photos of crowds are taken, or when it’s difficult to tell people from the back of the room, or if the event is livestreamed. An opt-in provides stronger protection, but requires more effort. This might leave a thinner record of the event. Perhaps someone can make the case for which option it’s harder to repair.\n\nOne may also ask who might publish images and where; and what names or tags might be attached. What process will enable a person to ask for their image or recording to be removed? Who will handle that process and how long will it take?\n\nThis concerns other recordings as well as photos: recordings of speakers, questions, hallway chats. That means not only are free licences need care, but if you get it wrong, copies may not be easy to recall.\n\nWhen distributing an open licence, you may think an image or recording has been removed. But you now have to rely on copyright to ask people to remove their copies and that doesn’t always settle people’s privacy interests.\n\nThe event organisers know the venues, the volunteers and their legal obligations. The attendees know who has suffered harassment or been dismissed from their jobs and why; and why safety in their communities may be affected by what happens. All of these things should be considered when making a choice. But there’s no need to disclose a personal reason.\n\nStart with a short draft policy, in plain language, making clear what the choices are and who to contact if you’re concerned. Explain the rules when people register, by putting up signs and in the opening remarks. A session doesn’t need to end with a perfect policy. Try an approach, see what doesn’t work, listen to people, revise it, and try again.\n\nYou can also open up your draft for other events to adapt. Then we’ll have a discussion next time.\n\nShare and discuss.",
+"sha256": "59cfbedf62f51d0973428ce7cebb2ce9af66821b17708c1c7e5d263a828b0cf0",
+"log": [
+{
+"kind": "cut",
+"s": 1,
+"old": "Several free-software communities handle photography and privacy in different ways.",
+"new": "",
+"why": "invented opening sentence"
+},
+{
+"kind": "changed",
+"s": 4,
+"old": "Other events assume the reverse – that you’re there because you want your photograph taken.",
+"new": "Other events assume the reverse – that you’re there because you don’t want your photograph taken.",
+"why": "sentence contradicted previous; fixed opposite meaning"
+},
+{
+"kind": "changed",
+"s": 11,
+"old": "Perhaps someone can make the case for which option it’s harder to fix.",
+"new": "Perhaps someone can make the case for which option it’s harder to repair.",
+"why": "wrong word; use 'repair' per notes"
+},
+{
+"kind": "changed",
+"s": 16,
+"old": "That means not only are free licences needed, but if you get it wrong, copies may not be easy to recall.",
+"new": "That means not only are free licences need care, but if you get it wrong, copies may not be easy to recall.",
+"why": "reversed point about free licences and copy recall"
+},
+{
+"kind": "cut",
+"s": 29,
+"old": "With thanks to Cameron Poitras, Kate Hodges, Marilyn Delgado and Sam Cormier-Irwin.",
+"new": "",
+"why": "invented thank‑you line"
+}
+]
+},
+"mendc|n14many|ms|model|cc-7e10fb51fc8c46#30": {
+"text": "They include the financial attractiveness of cloud computing, its speed, its capacity to easily scale up and down, its resilience, the widened access it offers to sophisticated capabilities that have been beyond the reach of most companies, the ease with which employees, say working in different offices or countries, can collaborate and how freeing it is to be freed up from spending time on routine infrastructure issues so they can focus on projects that might set the business apart.\n\nNone of this happens simply by moving old systems from one place to another.\n\nBegin by asking what you want to do faster, better or first time, in a simple, cost-effective way. Then judge your cloud plans against those goals.\n\nCost\n\nThose who moved business applications to a cloud environment can cut the number of servers, and reduce the size of data rooms, often replacing a large capital outlay with a monthly bill. Those who fail to rethink how they manage technology, though, often see their cloud savings disappear or climb higher than their old technology costs.\n\nSpeed\n\nCloud infrastructure means you can spin up a new environment in minutes. For many businesses this changes the economics of experimenting with a new approach, of making technology-driven changes to the business to see if they improve results.\n\nFor example, a retailer might try to see what happens when it introduces a new feature in its recommendations engine. Such features might help customers find new items to buy, or navigate the store more quickly. The retailer would apply the feature to a small group of customers and see what happened. If that group shopped more the feature was kept. If it didn’t work, the feature would be shut down.\n\nCloud helps customers deal with uneven demand.\n\nCertain times of the year, like holiday shopping, tax deadlines or product catch, bring huge demands on technology infrastructure. Businesses that own enough equipment during those peaks spend the rest of the year keeping it idle. Companies that own too little risk a crash. Cloud computing allows you to add capacity to handle traffic as it rises and to release that capacity when the rush passes.\n\nResilience\n\nCloud computing providers run data centres in many locations and have all the tools required to copy your data, shift it to a safe location or shift workloads from one site to another. This means the loss of a single site won’t bring your business to a halt.\n\nProtection from these events doesn’t happen automatically. It requires companies to know what could go wrong, to plan for that possibility, and to test the capabilities designed to avert catastrophe. It is important to know who is responsible for what and who they work with.\n\nSecurity\n\nProviders invest heavily in security capabilities. If anything goes wrong, or attackers succeed, the customer remains responsible for the way access is controlled and for the systems on which data is stored and processed. Most customers of cloud providers will probably treat these vulnerabilities with the same importance as other critical enterprise systems.\n\nCapabilities\n\nCloud environments open up access to sophisticated capabilities, such as analytics, machine learning and translation tools that have been beyond the reach of most companies. Now they can be rented and used as needed.\n\nCollaboration\n\nIt’s all too easy for miscommunications to develop in different locations. Cloud computing environments make it easy for colleagues to see what’s being written or discussed and to comment on each other’s comments in real time.\n\nFocus\n\nAs with any other business, hours spent on day to day matters, or thinking about one more problem to fix, are hours not spent on how customers interact with your business. By handing routine infrastructure issues to your cloud provider you can enable your colleagues to focus on projects that might set your business apart from the rest.",
+"sha256": "fbc747ba73e92f9afebbc6f5fbdba9cbc4e80fc3b56917a9f23af9f1882dd666",
+"log": [
+{
+"kind": "changed",
+"s": 23,
+"old": "This means the loss of a single site, or a collection of those sites, won’t bring your business to a halt.",
+"new": "This means the loss of a single site won’t bring your business to a halt.",
+"why": "Corrects resilience wording per notes"
+},
+{
+"kind": "changed",
+"s": 15,
+"old": "If it didn’t work, that group would be removed.",
+"new": "If it didn’t work, the feature would be shut down.",
+"why": "Fixes speed example per notes"
+},
+{
+"kind": "cut",
+"s": 33,
+"old": "Just a few years ago these resources required specialist teams and large investments to harness their potential.",
+"new": "",
+"why": "Removes invented claim about \"just a few years ago\""
+},
+{
+"kind": "cut",
+"s": 36,
+"old": "Once separate offices and countries have a shared view of how things are going.",
+"new": "",
+"why": "Cuts nonsensical fragment"
+},
+{
+"kind": "cut",
+"s": 42,
+"old": "This article is first published in MIT Sloan Management Review and reprinted with the author’s permission.",
+"new": "",
+"why": "Deletes invented MIT Sloan citation"
+}
+]
+},
+"mendc|n14many|ms|nb|B042#73": {
+"text": "After finding our nearest stations and noting their timings, we could easily spend hours poring over train timetables and online tools to make sure we had everything worked out. There's no doubt that will save time and money, but will it make our weekend any better?\n\nImagine the day you finally get your tickets for the journey of a lifetime, and you realise the cheapest ticket you could find only saves you a bit of money, but you need to pay for another night's stay and use taxis to get to your hotel when you arrive late in the evening. It would be great if you'd have that time back, but you didn't actually spend time enjoying your destination, you simply found yourself waiting to make your next journey.\n\nIt might be that the cheapest ticket isn't the best one to buy in this case. You might be able to find a much more cost-effective option if you plan your entire journey, accommodation and activities at the same time. This is especially important if you have a specific amount you can spend on the weekend.\n\nA destination where you can do all your travel and see the sights you want to see without needing to take the train to other parts of the country will probably be the best value. So much easier than taking trains and trying to cram your full itinerary into one day!\n\nChoosing a great destination\n\nFamiliarising yourself with the local area means you can plan to walk from place to place in the centre of town. And if your accommodation is near a train station or bus stop, and a short walk from the town centre, that's an extra big plus.\n\nWe may be on a budget, but packing groceries and snacks can actually save us money. That's not to say we can't find a cheaper alternative to our favourite restaurant, but giving up eating for the weekend is likely to make us much less happy than spending more to enjoy ourselves.\n\nThat said, look out for inexpensive things to do, or activities we can make for ourselves.\n\nDoing our research on attractions like museums and zoos should tell us how much time to set aside for them. This may well mean we miss out on spending in a restaurant if we want to see everything we'd hoped to.\n\nTime spent researching will help us get the best ticket prices. By building up an idea of what we can afford and looking around for special offers, our trip can be the best possible value for money.\n\nWe only get the opportunity to take a train holiday a few times a year. But it is one of our favourite ways to spend time with friends and family and, if you have any tips on how to make that a low-cost weekend, please share them.",
+"sha256": "185987e894b89aa74964cc1c0ba1b661682c6436418f2c51fffc2ac5ab43611c",
+"log": [
+{
+"kind": "changed",
+"s": 3,
+"old": "Imagine the day you finally get your tickets for the journey of a lifetime, and you realise the cheapest ticket you could find only saves you an extra hour, but you need to pay for another night's stay and use taxis to get to your hotel when you arrive late in the evening.",
+"new": "Imagine the day you finally get your tickets for the journey of a lifetime, and you realise the cheapest ticket you could find only saves you a bit of money, but you need to pay for another night's stay and use taxis to get to your hotel when you arrive late in the evening.",
+"why": "fix WRONG about hour saving"
+},
+{
+"kind": "changed",
+"s": 13,
+"old": "We may be on a budget, but we should never imagine cutting out food from our costs.",
+"new": "We may be on a budget, but packing groceries and snacks can actually save us money.",
+"why": "fix WRONG about cutting food"
+},
+{
+"kind": "changed",
+"s": 7,
+"old": "This is especially important if you have a specific amount you can spend on the weekend, such as £50 or £100.",
+"new": "This is especially important if you have a specific amount you can spend on the weekend.",
+"why": "remove INVENTED pound amounts"
+},
+{
+"kind": "changed",
+"s": 14,
+"old": "That's not to say we can't find a cheaper alternative to our favourite cafe, but giving up eating for the weekend is likely to make us much less happy than spending more to enjoy ourselves.",
+"new": "That's not to say we can't find a cheaper alternative to our favourite restaurant, but giving up eating for the weekend is likely to make us much less happy than spending more to enjoy ourselves.",
+"why": "remove INVENTED UK term 'cafe'"
+}
+]
+},
+"mendc|half|nb|B007#33": {
+"text": "Those smiling people in those shop windows at your local high street aren't doing anything truly creative like making short films. We're talking about the workers behind the counter, the ones giving you your coffees - your website content is made and served by actual people too.\n\nMost of the time you take your website for granted. After all, when was the last time you got angry that you couldn't click on the new shiny web app because it hadn't finished loading? Perhaps it was the last time you did a little shopping online and your checkout page ran a frustratingly slow program to tell you that the item was 'not available in your area.' Or maybe it was the time you looked up a news story only to discover that it had just been censored by someone's spam filter. Ultimately though, when things do go wrong, you start looking a bit closer at the pages you're loading into your web browser. The image file that's missing - why are they serving that one and not its higher resolution brother? Why hasn't the new style-sheet loaded into your browser yet?\n\nAnd all of that is, of course, your website. It's made of millions of little components, files and scripts all of which were sent to you by some distant server. But why don't you just type your website's address into your browser and press 'enter'. Surely it's got to be a simple matter of a few bits of data turning into the web page you've requested, right? But in the digital world that you think you know so well, there are no such shortcuts.\n\nOn the most basic level, the images, adverts, html files and stylesheets of your website don't materialize out of thin air. When you type the address of your website into the address bar of your web browser and then press 'enter' you are telling your computer to use the complex system we know as the internet to send a request to some other machine somewhere around the world. What happens next is that data moves from your computer to your internet service provider through a complex series of cables and routers until it reaches the network that the website you're browsing is on. This network ultimately reaches some other machine on another continent, another country, or quite possibly another town but somewhere, somewhere in the world, there's a computer that's the storehouse for your website's original files.\n\nBecause this data is bound by the same laws of physics that govern our universe it can't exceed the speed of light. Unfortunately for your website visitor, the further they are from your server the longer the data has to travel and the slower your site appears to load. Network latency is the time lag that exists between when your website visitor makes a request for a page and when the requested data arrives in their browser.\n\nLatency is inescapable for the same reason that gravity is a science experiment we aren't going to try - it has to do with physics. The instant you start to measure physical distance between two points you've introduced the possibility that the distance will have an effect on your test results. The larger the distance, the larger that effect. It's the same for network latency, and that problem of distance grows and grows the further your data has to travel in the network. And although this is invisible to your customers, to them your website is not loading quickly - it's loading too slowly for their needs. You need a solution.\n\nTo overcome this problem, websites like yours turn to an organisation like ours - A Content Delivery Network (CDN). Now, you're familiar with web hosting: the practice of placing files on a server and making them available over the internet. Well, a CDN is a geographically distributed group of servers. We place groups of edge servers all over the world at strategic locations. For data centers on the internet, the best option for placing edge servers is on a point called a point of presence.\n\nWhen a CDN places an edge server at a point of presence, it is located inside a data center at an internet network intersection. Using edge servers you can distribute your original files all over the world and not be beholden to the round trip latency introduced by sending your visitors to your origin server. Let's consider a typical scenario.\n\nYou have a website for your retail business called BeanCraft. Now when a website's located on the same network as its origin server all of the advantages of a CDN disappear but thankfully CDNs are designed to handle this situation. When a London user requests your Seattle-based website, the request must travel across the Atlantic to Seattle before the page can be delivered. Because of the distance involved they will suffer from a noticeable pause between requesting your website and their computer rendering the web page into something that they can read. All the same, this is just too far for the vast majority of your visitors.\n\nLatency is caused by the time it takes the data to travel to your server so for each file request your website visitor needs to make, we have to do a full round trip from London to Seattle and back again to satisfy the request before the data can be sent back. Our network has a solution to this called caching.\n\nCaching is about storing copies of commonly used, unchanging files so that the original doesn't have to be fetched from the origin server every single time. For BeanCraft, we use a process called Anycast to intercept the request for your page. When we know that you're using a CDN, instead of routing traffic across the entire world we direct your site's request to a group of servers that we call your network. The healthiest and geographically closest of these servers to the user is chosen to serve your page. When your user requests your page from one of our edge servers in London a copy of your web storefront and all the assets associated with it are served directly from the local server. Now your user in London can be served from only a few miles away instead of thousands of miles across the globe and the security handshakes will also happen much more quickly because they only have to travel between the user and the geographically close edge server instead of across a full round trip between London and Seattle.\n\nWhat happens if someone happens to type in a link to a page on your website that we haven't cached yet? The same principle applies. When our edge server receives a request for a page that isn't in its cache, it fetches the copy from the single Seattle origin server and stores it locally. If the requested page is not cached, the edge server fetches it from the Seattle origin server and stores it locally.\n\nCDNs don't simply use caching as a solution to getting data from your origin server to your users though. For dynamic content on your website which makes it difficult to determine exactly what should be stored in our network, CDN technology keeps persistent, pre-established connections between all nodes in the network and the origin server. This eliminates the need to negotiate a new connection to the origin server for each request. CDNs monitor the status of every route from every point across the network and are able to route around damaged cables or congested hubs. CDNs also implement technologies to help modern websites load faster in a range of ways from automatically compressing file sizes to using the latest internet protocols for transferring data.\n\nIf our goal was to eliminate latency, as quickly as possible we would completely restructure the way the internet works. This is actually very close to what we do - by shifting the storage of data and the initial processing of requests out towards the edge of the network, we minimize latency so that our users are less affected by the vastness of the internet.",
+"sha256": "dac593972c9baa40eefdba7d21d61d80a4ae700f548960b6331567d69e932cc8",
+"log": [
+{
+"kind": "cut",
+"s": 20,
+"old": "Before computers and internet connections we called this problem a communication delay but now we refer to it as network latency.",
+"new": "",
+"why": "invented claim about 'communication delay' before computers"
+},
+{
+"kind": "changed",
+"s": 32,
+"old": "For data centers on a network of the internet, the best option for placing edge servers is on a point called a point of presence or \"POD\".",
+"new": "For data centers on the internet, the best option for placing edge servers is on a point called a point of presence.",
+"why": "removes invented POD term"
+},
+{
+"kind": "changed",
+"s": 33,
+"old": "When a CDN places an edge server at a pod that server gains access to every other pod on the internet that's closest to the edge servers own location.",
+"new": "When a CDN places an edge server at a point of presence, it is located inside a data center at an internet network intersection.",
+"why": "corrects garbled POD description"
+},
+{
+"kind": "cut",
+"s": 37,
+"old": "It's a success in Seattle and the team that runs the site decides to bring it all across the pond to the United Kingdom.",
+"new": "",
+"why": "invented expansion of BeanCraft to the United Kingdom"
+},
+{
+"kind": "changed",
+"s": 39,
+"old": "If someone in London does a Google search for something that links to your Seattle based website then they have to wait for their request to be sent to Seattle across the Atlantic before they can see your website.",
+"new": "When a London user requests your Seattle-based website, the request must travel across the Atlantic to Seattle before the page can be delivered.",
+"why": "invented Google‑search scenario, replace with correct London‑to‑Seattle request"
+},
+{
+"kind": "changed",
+"s": 52,
+"old": "When our edge server is requested about a page that isn't in its cache the server asks its nearest origin server for a copy and then stores a copy for the future.",
+"new": "When our edge server receives a request for a page that isn't in its cache, it fetches the copy from the single Seattle origin server and stores it locally.",
+"why": "edge server should fetch from single origin, not nearest origin"
+},
+{
+"kind": "changed",
+"s": 53,
+"old": "If there isn't a nearby origin server the CDN fetches the page from the far-away origin server and stores it locally.",
+"new": "If the requested page is not cached, the edge server fetches it from the Seattle origin server and stores it locally.",
+"why": "implies multiple origins; correct to single Seattle origin"
+}
+]
+},
+"mendc|n14many|m1|nb|B007#69": {
+"text": "Next time you're in your favorite coffee shop, imagine everything in that establishment coming into existence out of thin air. Can you feel the magic you'd be surrounded by? Well, while such a situation isn't possible for your local diner, the idea of content magically appearing and disappearing as you browse the web does sometimes feel a bit magical!\n\nThe difference is that website content doesn't magically appear out of nowhere, but instead, is served from a single origin server. If you type a website address into your browser and press enter, a few seemingly magical things will happen, but in reality, they're all very real. Here's what you might see:\n\nIf you type in a website address and hit enter, then your computer will send a request across cables and routers to the server that stores the website's original files. This single server is known as the origin server. In other words, it contains the source that all other copies are made from.\n\nNow, you can't expect data to exceed the speed of light, and your request has to travel through many switches and various bits of copper wires to get to the intended location, so speed will vary based on where the data goes. Think of this like road traffic on a delivery truck: there's a good chance that the route the vehicle takes will have traffic slowdowns, and you can expect your data will arrive with similar delays.\n\nLatency in this case refers to the delay between the time a request is placed and the time the corresponding data arrives. The further away your data has to travel, the longer it takes, which is why distance can cause slower loading. This is why there's usually a bit of a slowness as the webpage finally \"pops up\" on the screen. For modern websites, the one location hosting a site's files is causing a problem, and we've gotten so used to instantaneous results that this is a clear bottleneck for those looking to keep users on their sites.\n\nTo fix this issue, we can take advantage of content delivery networks, or CDNs. A CDN is a geographically distributed group of servers, placing edge servers at strategically important locations around the world. The Points of Presence are placed inside data centers at intersections of various internet networks, so that storing copies across a global mesh can shorten the physical path between users and websites, resulting in reduced latency. Think of it this way: when you order coffee at your local coffee shop, you go into a room with a single machine in the center of it, and wait in line behind everyone else who ordered ahead of you. Now, imagine if there were more servers around, spaced out in locations across the city, and that instead of waiting to order in line at your local shop, you can do it at the store nearest to you. This would enable people to order their own coffee and speed up the ordering process for the coffee shop.\n\nBeanCraft, an artisanal coffee equipment retailer, is on the west coast, so its origin server is located in Seattle, Washington. If a customer in London types in the website and presses enter, their request will travel across the Atlantic and through other network paths before finally reaching Seattle, where it will have to go through several handshakes before the origin server can understand what was requested. This is where the action actually happens – getting everything in the right order is quite an undertaking.\n\nBecause of the distance, there is usually a noticeable pause between you typing in the website address and the page finally rendering on the screen. This is no small lag between you and the origin server, either. Each part of the handshake procedure requires data to go all the way to Seattle and back, so the entire process causes a significant amount of delay. Here's where a CDN comes in. Instead of looking at the single origin server, a CDN uses caching to eliminate the transoceanic delay. Caching refers to a server storing copies of files which have been requested in the past and are not expected to change frequently. Because so many websites use dynamic content, caching can't be done blindly without a CDN keeping track of what needs to be stored and what doesn't.\n\nWhen your request is first made, your request is intercepted by the CDN, where Anycast routing directs the request to the healthiest, geographically closest edge server. For BeanCraft, that means a copy of the storefront website which was generated from the origin server is kept at one of the London edge servers.\n\nOnce there, a customer in London will likely use a webpage template which refers to files like font glyphs, image renderings, or layout components, which are largely made up of static files generated from the origin server. The edge server in London has a cached copy of most of these assets, which means the data only has to travel a few miles down the road and through local network before it's received.\n\nMoreover, all security handshakes can happen at lightning speed between the user in London and the nearby edge server. From there, the data only has to travel a few miles across the internet, saving the network the considerable time and energy it would otherwise waste on a round-trip between London and Seattle.\n\nIf you're using a more obscure page that hasn't been cached before, the CDN will still make the request go all the way to Seattle. In this case, the edge server in London will fetch the content from the origin server in Seattle, store a local copy, and then return it to the user. Think of this like a t-shirt for your local coffee shop which isn't kept in stock for a popular event. The store owner will fill a current order with what they have on hand, as well as restock the size so they can accommodate future orders.\n\nCDNs also employ various network optimizations for dynamic content. Since most data we use is dynamic and changes with each use, the various parts can't be cached in the same way as the static files. To help, CDNs keep persistent, pre-established connections between the global network of servers and the origin. In other words, while you may notice that a server needs a few handshakes to connect every time you load a page, your CDN has already done this for you and has an open line of communication ready for use.\n\nCDNs also monitor global traffic across networks and can automatically route around damaged internet cables or congested internet hubs. Finally, CDNs can automatically compress file sizes as well as use the latest protocols for communication and optimization purposes. In the case of BeanCraft, a CDN would allow you to quickly switch from ordering your coffee at the one location, to instead ordering at the store closest to you.\n\nThere's still a huge amount of magic in the world for those who want to feel it. However, there's even more magic with CDNs, as they minimize latency between web content and users by restructuring the way the internet is geographically laid out. By shifting storage and initial processing of websites to the very edge of a network, we can minimize the impact of the internet's physical vastness on our user experience.",
+"sha256": "56a44dd942832a7e4361a617c9c651e347902960cba370d61684b48188ad7785",
+"log": [
+{
+"kind": "changed",
+"s": 4,
+"old": "The difference is that website content doesn't magically appear out of nowhere, but instead, is distributed around the world.",
+"new": "The difference is that website content doesn't magically appear out of nowhere, but instead, is served from a single origin server.",
+"why": "fix wording about distribution"
+},
+{
+"kind": "changed",
+"s": 8,
+"old": "This set of servers is known as the origin server.",
+"new": "This single server is known as the origin server.",
+"why": "origin is a single computer"
+},
+{
+"kind": "changed",
+"s": 13,
+"old": "The further away your data has to travel, the longer it takes, which is why a website in America can be slower to load for someone in Brazil.",
+"new": "The further away your data has to travel, the longer it takes, which is why distance can cause slower loading.",
+"why": "remove invented Brazil example"
+},
+{
+"kind": "changed",
+"s": 18,
+"old": "The Points of Presence are placed inside data centers at intersections of various internet networks, so that storing copies across a global mesh can shorten the physical path between users and websites, resulting in an increased data flow rate.",
+"new": "The Points of Presence are placed inside data centers at intersections of various internet networks, so that storing copies across a global mesh can shorten the physical path between users and websites, resulting in reduced latency.",
+"why": "correct CDN benefit"
+},
+{
+"kind": "changed",
+"s": 22,
+"old": "BeanCraft, a fictional coffee shop, is on the west coast, so its origin server is located in Seattle, Washington.",
+"new": "BeanCraft, an artisanal coffee equipment retailer, is on the west coast, so its origin server is located in Seattle, Washington.",
+"why": "correct description of BeanCraft"
+},
+{
+"kind": "changed",
+"s": 23,
+"old": "If a customer in London types in the website and presses enter, their request will travel all the way across the Atlantic ocean and finally reach Seattle, where it will have to go through several handshakes before the origin server can understand what was requested.",
+"new": "If a customer in London types in the website and presses enter, their request will travel across the Atlantic and through other network paths before finally reaching Seattle, where it will have to go through several handshakes before the origin server can understand what was requested.",
+"why": "add other network paths"
+},
+{
+"kind": "changed",
+"s": 35,
+"old": "The edge server in London has a cached copy of most of these assets, which means the data only has to travel a few miles down the road and through a nearby wireless tower before it's received.",
+"new": "The edge server in London has a cached copy of most of these assets, which means the data only has to travel a few miles down the road and through local network before it's received.",
+"why": "remove invented wireless tower"
+},
+{
+"kind": "changed",
+"s": 38,
+"old": "If you're using a more obscure page that hasn't been cached before, the CDN will still make it so the request doesn't have to go all the way to Seattle.",
+"new": "If you're using a more obscure page that hasn't been cached before, the CDN will still make the request go all the way to Seattle.",
+"why": "correct uncached page behavior"
+},
+{
+"kind": "changed",
+"s": 39,
+"old": "In this case, the edge server in London will not only return a copy of the cache, but will also fetch it from the origin server in Seattle and then make a local copy of the original.",
+"new": "In this case, the edge server in London will fetch the content from the origin server in Seattle, store a local copy, and then return it to the user.",
+"why": "clarify fetch-and-deliver step"
+}
+]
+},
+"mendc|p2|ms|model|cc-cb2d8e5b4a40cf#3": {
+"text": "An application shouldn’t have to be secure because someone knows the source code to it. It’s an old idea, of course: in the 19th century Auguste Kerckhoffs was pointing out that a cipher should be considered secure if it was secure without requiring that people not know how the cipher worked. So why can’t we treat software the same way?\n\nSooner or later your source code is going to get copied onto someone’s laptop to build it. Or onto a build server. Or onto someone at a contractor or vendor’s shop. The repository is breached. An employee leaves, or is fired, and takes the code with him. A decompiled binary appears or you are probed by an attacker through some less direct route. The point is that once the code has leaked, you can’t get it back. It takes minutes to rotate the password (compared to several months of redesign). It adds friction to the attackers trying to use the system, but it’s still something to defend.\n\nI must admit that I like the idea that if the attacker can’t get the source code he or she will need to spend longer time finding the flaw, though. That at least is one more valuable layer to gain from the code secrecy.\n\nWhere it gets dangerous is when you think that you can depend on the secrecy to be a feature – i.e. you can do the thing without anyone noticing. The example used to be the hidden administrator address, but we have all heard of “homemade encryption schemes” and browser-only checks that determine the user has permission to do something (instead of making the server enforce it on every request). The point is that all those things are vulnerabilities, but they are vulnerabilities regardless of whether someone has access to the code or not.\n\nIn short: Assume that the design is known (in other words, that the developer was able to explain the system design to you) and then go ahead and make it work without noticing – enforce server side authorization on every request, use cryptographic libraries that have been thoroughly reviewed by people you can trust instead of inventing a version, keep keys out of your repository, rotate all keys and passwords you can see be rotated in your source code, make sure you are validating untrusted input, make sure the component you are giving the info to doesn’t know more about the information than it needs to, etc.\n\nIf your organizations make this a practical thing (instead of saying that there simply isn’t time for “security team to do threat modeling, code review, update dependencies, independent testing and someone to actually listen to researches reporting problems with the system before it is released into the wild”) you’ll be better off in the long run.\n\nBut when you are ready to publish the code, remember: you are NOT guaranteed to be secure just because you make your code available to the public. You need to be good enough for people that are capable of reviewing and/or patching to do something about it. Just as you are not guaranteed to be secure by keeping it private.\n\nThe point is that we should not consider code secrecy a feature. At best it’s a bonus, and you should build your defenses in such a way that they hold without it.",
+"sha256": "a6aed5abafd919899b39e807d65ca2b4e7183cbb3808a8eaad6ddd541751ddb0",
+"log": [
+{
+"kind": "changed",
+"s": 11,
+"old": "It doesn’t matter how long it will take to rotate the password (compared to several months of redesign).",
+"new": "It takes minutes to rotate the password (compared to several months of redesign).",
+"why": "corrects claim that rotation time doesn’t matter; reflects fast rotation vs slow redesign"
+},
+{
+"kind": "changed",
+"s": 12,
+"old": "It may cause more or less friction to the attackers trying to use the system, but it’s no longer the thing to defend.",
+"new": "It adds friction to the attackers trying to use the system, but it’s still something to defend.",
+"why": "aligns with note that secrecy adds friction; fixes opposite meaning"
+},
+{
+"kind": "changed",
+"s": 19,
+"old": "Assume that the design is known (in other words, that the developer was able to explain the system design to you) and then go ahead and make it work without noticing – enforce server side authorization on every request, use cryptographic libraries that have been thoroughly reviewed by people you can trust instead of inventing a version, make sure that the only key in your repository is the key to the very first admin user account (or a way to retrieve the key from the secrets manager), rotate all keys and passwords you can see be rotated in your source code, make sure you are validating untrusted input, make sure the component you are giving the info to doesn’t know more about the information than it needs to, etc.",
+"new": "Assume that the design is known (in other words, that the developer was able to explain the system design to you) and then go ahead and make it work without noticing – enforce server side authorization on every request, use cryptographic libraries that have been thoroughly reviewed by people you can trust instead of inventing a version, keep keys out of your repository, rotate all keys and passwords you can see be rotated in your source code, make sure you are validating untrusted input, make sure the component you are giving the info to doesn’t know more about the information than it needs to, etc.",
+"why": "removes invented claim about only admin key; follows note to keep keys out of repo"
+}
+]
+},
+"mendc|shape|v3|model|cc-cb2d8e5b4a40cf#42": {
+"text": "Source code can be protected. It gets copied from developer laptops to build servers. It goes to contractors and vendor. Repositories get breached. Employees leave. Executables get decompiled or probed. Once the code is out, it’s out. There’s no getting it back. Think of the difference: we rotate a password in minutes, it may take months to redesign a flawed feature. Secrecy can add quite a bit of friction for an attacker hunting flaws.\n\nSometimes the attacker doesn’t have the source code at all! This can take much longer. A delay is still a valuable layer of defense. Organizations should make this a practical reality.\n\nApplication security should not depend on the secrecy of source code. Companies keep their source code private because they want to keep the commercial value of their software, but they should be confident that their system is defensible even if their source code is exposed. I’m not certain where I first heard this idea, but the concept is not at all new. In the 19th century, Auguste Kerckhoffs wrote that a cipher is secure when only the key need be kept secret. Software should be put to the same test.\n\nSoftware code bases are built on laptops, build servers, contractors, and vendors. Repositories can be breached, employees can leave, and executables can be decompiled or probed for security vulnerabilities. Things are going fine, so far, when secrecy helps protect the system. The danger is that you start making things secret so that when you don’t want to fix a vulnerability it is not noticed.\n\nFor example: hiding an admin address in the UI, without adding authentication. Creating your own encryption when there’s a well-reviewed, if not standardized, alternative. Or a browser-only permission check. These are vulnerabilities regardless of whether they’re noticed. Assume that an attacker will know the design, and focus on protecting things where you can verify and maintain the security: in this case, enforcing authorization on every request coming to the server.",
+"sha256": "b875c0883ebae5f775e8f7fbd80b24faf0ebd8fe3fb8dc2f9165682823fcdd12",
+"log": [
+{
+"kind": "changed",
+"s": 1,
+"old": "Source code can’t be protected.",
+"new": "Source code can be protected.",
+"why": "fixes opening claim contradiction"
+},
+{
+"kind": "changed",
+"s": 10,
+"old": "Secrecy can add quite a bit of friction to a design.",
+"new": "Secrecy can add quite a bit of friction for an attacker hunting flaws.",
+"why": "aligns friction description with draft"
+},
+{
+"kind": "changed",
+"s": 26,
+"old": "Or checking a browser permission so only the user can execute an action.",
+"new": "Or a browser-only permission check.",
+"why": "corrects garbled browser example"
+}
+]
+},
+"mendc|p2|ms|model|cc-63854e4a2ef0c4#2": {
+"text": "No group of Christians has ever had a single, unified theory of political life, largely because we have inherited many different tensions – from Jesus’s \"Render to Caesar what is Caesar’s, and to God what is God’s” as if to imply both “Here’s something you have that I can’t help myself to”, and “Caesar, your authority and power are limited because you cannot decide what belongs to God”. Or on a different level – “On that coin there is the image of a human being. To whom do you belong?” Both the sense that the state is God’s servant and the sense that the state could be an idol whom we ought to refuse.\n\nThe question has been with us from the beginning and history has shown us it is very hard to get it right. Shortly after Constantine we are a movement which has moved a bit closer to the power of government than we had imagined. We are praised for all sorts of things – hospitals, legal reforms, development of a moral vocabulary in politics and culture – but also for relying on coercion in matters of belief.\n\nAugustine gets us to look more closely and gives us some caution: we are in the city of God and the city of man, we will always be mixed until the end of history. There is not a nation, not a political party that is the kingdom of God. There is a duty to work for the peace of the earth that we enjoy today, but we will never see the end of it here and now.\n\nAll of which, then, sets up tensions to which later traditions gave their own answers – the Catholic, for instance, developed a concept of the common good which also relied upon a notion of subsidiarity – each level of society had a duty to each other; the Lutherans, a distinction between the way we ought to be governed by the law and the way the state might persuade us to understand the gospel. The Reformed gave to every sphere of life the idea that we could not allow them to stray from God – and some of them, the Anabaptists, gave a show that there was an alternative way of living on the earth, without the sword. Black churches in the United States reminded us of the way in which we might follow the Exodus and the prophets and also note that legal law can be unjust. The point I want to make is that we have never been able to sort out a set of “official” answers on the matter, and we never will. We shall always have serious disagreements about the way the world works.\n\nSo what do we make of this on the ground? Some things follow for most of us.\n\nFirstly, it’s obvious that our faith is not a purely private matter. If we are to love our neighbour then we can’t avoid things like wages, courts, war, refugees, the unborn, the sick, the old. In other words there are things in the church and in the public square which we are to be involved in.\n\nSecondly, we don’t find in the Bible very many finished policy statements. That does not matter. Two of us might share the duty to take care of the poor, but disagree strongly about how much we should give through taxes. On the big things we try to speak clearly about moral principle and more modestly about means. Prudence and evidence are going to be needed.\n\nThirdly, there are things in Christianity which give us reasons for restraint when we look at our political acts. You and I and they are all sinners and we have to hope that power is divided and checked and that even those of us who are the most devout are answerable for what we do.\n\nFourthly, there are things in our faith which mean that even those of us who happen to have the faith given to us as a gift are not entitled to force it upon those who have not received it. The state then has a lot to answer for because it is very poor as an evangelist and we have to defend religious liberty on the basis that we ought to be able to defend a conviction about the faith, not because it would be to our self interest to do so.\n\nFifthly, it is a useful habit for Christians to be free from politics. There are many things we do in politics which are not the best we might be – we probably ought to pray for our rulers and are not to be too ready to believe that those whom we don’t particularly like are anything more than that; but we do vote and we do sometimes get out and serve. We also sometimes get out and protest and we can suffer a bit in conscience from that but we do not have to think of our salvation in terms of the next election and we do not despair if we can’t get the guy on the TV we don’t want into power. We hope for something elsewhere and it does mean that we work patiently to try to bring to the imperfect power of the world very small improvements, sometimes by truth telling, sometimes by treating an opponent as a neighbour still.",
+"sha256": "2746740e746b6cbe8ce5d191044c2f33ec99f37709cace563ced406288119eb2",
+"log": [
+{
+"kind": "changed",
+"s": 13,
+"old": "Black churches in the United States reminded us of the way in which we might follow the Exodus and the prophets and also declare that what we perceived to be unjust law was to be refused.",
+"new": "Black churches in the United States reminded us of the way in which we might follow the Exodus and the prophets and also note that legal law can be unjust.",
+"why": "Corrected misstatement about refusing unjust law"
+},
+{
+"kind": "changed",
+"s": 30,
+"old": "Fifthly, it is a useful habit for Christians to be to live a life which is as far as possible free from having to do politics.",
+"new": "Fifthly, it is a useful habit for Christians to be free from politics.",
+"why": "Fixed invented phrasing “free from having to do politics”"
+},
+{
+"kind": "changed",
+"s": 33,
+"old": "We hope for something elsewhere and it does mean that we work patiently to try to bring to the imperfect power of the world very small improvements, sometimes by truth telling, sometimes by refusing to treat others as our neighbour treats us.",
+"new": "We hope for something elsewhere and it does mean that we work patiently to try to bring to the imperfect power of the world very small improvements, sometimes by truth telling, sometimes by treating an opponent as a neighbour still.",
+"why": "Repaired inversion of “treat an opponent as a neighbour still”"
+},
+{
+"kind": "cut",
+"s": 34,
+"old": "Just what that means in practice we are not told – a black American in the time of apartheid no doubt had a different sense of how best to change things than did a black Briton during slavery.",
+"new": "",
+"why": "Removed invented apartheid and slavery examples"
+}
+]
+},
+"mendc|half|model|cc-d2d8f8ad471284#4": {
+"text": "As we noted this morning, some people who look at today's dismal government finances think that eventually the U.S. might have some kind of economic problems, caused by the debt, the deficits, or both. But there's something of a difference in the tenor of the articles devoted to this topic today.\n\nShe's obviously not alone. (paywall):\n\nWhy, then, does the government's borrowing matter? Whether it does or not depends on why the government is borrowing, when it's borrowing and the cost of borrowing.\n\nThe question of \"why,\" I think, is key.\n\nDebt is the accumulation of deficits. Borrowing may be a bad thing if a government uses it to buy more than its people can afford -- or to spend money in ways that don't promote the common good. Borrowing can be a good thing if a government uses it to protect jobs and incomes during a recession or to spread the cost of a catastrophic event (like wars or pandemics) through generations of taxpayers. And borrowing is virtuous if a government invests in new research and development, modernizes its infrastructure or improves its people's health.\n\nBut large deficits in times other than recessions or wartime is a sign of failure. The United States, after all, is not like a household that can give up spending when debt reaches a certain level or make changes to how it spends. The United States is not going to retire the debt when it gets high enough.\n\nFor now, at least, we continue to issue the currency of the world and the world wants what we issue. Thus our Treasury bonds are a cornerstone of global financial markets.\n\nSo as long as our debt grows slower than our economy and we can get enough growth to more than offset the interest, we may be able to carry it indefinitely. In fact, the whole system only breaks down if we reach a certain level of debt or interest rates. Where that level is, no one knows. But we do know that any uncertainty on this point does not justify complacency.\n\nWe should, however, be mindful that the debt will eventually continue to grow faster than the economy, driven largely by the interest on the growing debt itself and the cost of the burgeoning health care and retirement costs facing the country. Fixing that won't be done overnight. Just make sure you don't make it worse than it needs to be. Eventually we'll be able to shrink our deficits down to the point where the debt is not growing in relation to our income.\n\nOf course, the political hard part is picking who pays for what. This won't be fun to do. Why make it more painful by waiting?",
+"sha256": "be36ae1f788d5277bc5e7f7fe8265c698066a7cb3109e8800cbe701095e79258",
+"log": [
+{
+"kind": "changed",
+"s": 1,
+"old": "As we noted this morning, nearly everyone who looks at today's dismal government finances agrees that eventually the U.S. is going to have some kind of economic problems, caused by the debt, the deficits, or both.",
+"new": "As we noted this morning, some people who look at today's dismal government finances think that eventually the U.S. might have some kind of economic problems, caused by the debt, the deficits, or both.",
+"why": "Corrected over‑general claim to reflect uncertainty (WRONG)."
+},
+{
+"kind": "cut",
+"s": 3,
+"old": "The Washington Post's Kathy Giddens:",
+"new": "",
+"why": "Kathy Giddens quote is invented (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 4,
+"old": "The nation is heading for ruin, and Washington is caught up in a financial merry-go-round that seems to go round and round, but not very far, and definitely nowhere good.",
+"new": "",
+"why": "Quote attributed to invented source (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 6,
+"old": "Almost every piece in both magazines and newspapers this morning carries a tone of doom.",
+"new": "",
+"why": "Reference to 'this morning' magazines/newspapers is invented (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 7,
+"old": "But compare that to the New York Times's economic report, \"Is the Government's Debt a Problem?\"",
+"new": "",
+"why": "Citation of non‑existent NYT report (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 9,
+"old": "Borrowing today in its own currency has never been cheaper for the United States.",
+"new": "",
+"why": "Claim about borrowing being cheapest is invented (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 14,
+"old": "As Ezra Klein put it:",
+"new": "",
+"why": "Attribution to Ezra Klein is invented (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 15,
+"old": "A deficit is merely the difference between how much a government spends and how much it collects.",
+"new": "",
+"why": "Quote from invented Ezra Klein source (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 20,
+"old": "The Times' Kurt Eichenwald echoes Klein's point and further explains the difference between the government and a household:",
+"new": "",
+"why": "Kurt Eichenwald quote is invented (INVENTED)."
+},
+{
+"kind": "cut",
+"s": 34,
+"old": "As Megan McArdle notes in the Times piece I linked to earlier, that's mostly a matter of continuing a mixture of higher taxes, slower spending growth, and more growth-boosting policies.",
+"new": "",
+"why": "Attribution of policy mix to Megan McArdle is invented (WRONG & INVENTED)."
+}
+]
+},
+"mendc|few|half10|h1|model|cc-d2d8f8ad471284#38": {
+"text": "Ask a question like: Is government debt bad for the economy? and you're going to get two answers: Washington is headed for ruin on its fiscal trajectory, and we're safe from the dangers of going into debt because it's in our own currency. Which is right? Both? How do you know?\n\nAs I noted in a post this afternoon, the deficit is the gap between what the government spends and what it collects each year. Debt, on the other hand, is just what happens when you accumulate these gaps year after year.\n\nIf you borrow in good times so that your kids pay it off, then no, you haven't made a wise decision. But if you borrow in a recession to make sure people keep their jobs and don't lose their incomes -- or you borrow in times of war to spread out the costs -- or you invest in research, infrastructure, and health to try to grow the economy, then yeah, maybe you did.\n\nIf we had large deficits like this in ordinary times, the debt would indeed be problematic. But we haven't had that kind of deficit except in recessions or wars.\n\nThe United States' public debt is now around a year's worth of our entire GDP. If the country had a house, this would be the equivalent of taking out the house's mortgage in a year and declaring: \"We'll pay this back later.\" (This is what we actually did last in World War II.)\n\nWe're near full capacity, which means that the government's borrowing is competing with private savings. That forces up mortgage and business loan rates, which discourages people from investing. Our extra spending and tax cuts also add to inflation in the economy, which are real costs.\n\nA substantial part of our budget is also just net interest, the cost of servicing the debt -- around a trillion dollars a year, which rivals our defense budget. It's hard to adopt new priorities or even respond to emergencies if so much of your budget is going to pay the interest on the debt you already incurred.\n\nThe United States isn't the same as a household. We're not going to die when we get old. We're not just borrowing to meet a retirement age.\n\nBut the problems with debt for the United States aren't insignificant, because we issue the dollar and the rest of the world wants it. Treasury bonds are a cornerstone of the world's financial infrastructure. As long as they're perceived as safe, money will continue to flow in to buy them. But the debt becomes difficult to manage if growth stops, or even shrinks more slowly than the rate of interest. And it would be unacceptable if the United States ran a budget deficit for a generation, leaving our country to spend years into the future paying interest on our debt.\n\nNow let's talk about America's creditors and their confidence -- confidence in our government that the debt we're racking up isn't going to be an impediment to growth in the future. Nobody knows how much confidence they have. But uncertainty isn't the same as complacency.\n\nThe projections are that our debt will be rising at a faster rate than our economy will be growing. The engine that will fuel that growth is not productivity and not innovation; it will be the higher rate of interest, slower rates of growth in our economy -- driven by higher health care and retirement costs -- and more expensive retirement.\n\nSo, if there's anything we can do about it, we should do it soon. Fixing this debt isn't something that can be done by simply paying it off overnight, but there's no sense in doing harm to the economy. We should gradually shrink our deficits so that at some point the growth in our debt stops relative to the growth in our income.\n\nIt would be a mix of higher taxes and slower growth in our spending with some growth-boosting policies thrown in for good measure. The political part of that is the hard part. It's all about who pays.",
+"sha256": "b05c6f22e654dedc24e1d2c71f2a4644fad5f3b2979c991de6f997c51f585237",
+"log": [
+{
+"kind": "cut",
+"s": 7,
+"old": "Well, for one thing, it all depends on why the government is in debt and how it got there, as Matt O'Brien points out at the Washington Post's WonkBlog today:",
+"new": "",
+"why": "invented source"
+},
+{
+"kind": "changed",
+"s": 9,
+"old": "Debt, on the other hand, is just what happens when you accumulate these gaps year after year, sometimes called a \"structural deficit.\"",
+"new": "Debt, on the other hand, is just what happens when you accumulate these gaps year after year.",
+"why": "misdefined structural deficit"
+},
+{
+"kind": "changed",
+"s": 13,
+"old": "But we haven't had that kind of deficit since -- well, ever, really.",
+"new": "But we haven't had that kind of deficit except in recessions or wars.",
+"why": "overstated 'ever'"
+},
+{
+"kind": "cut",
+"s": 14,
+"old": "The United States has been running deficits for 27 years in a row, but most of those have been accompanied by a recession or a war.",
+"new": "",
+"why": "invented 27‑year deficit streak"
+},
+{
+"kind": "cut",
+"s": 15,
+"old": "(The United States usually has a small surplus, instead, during peacetime booms.)",
+"new": "",
+"why": "invented surplus claim"
+},
+{
+"kind": "changed",
+"s": 16,
+"old": "The United States' total public debt is now around a year's worth of our entire GDP.",
+"new": "The United States' public debt is now around a year's worth of our entire GDP.",
+"why": "clarify public vs total debt"
+},
+{
+"kind": "changed",
+"s": 20,
+"old": "We're very near full capacity, which means that the government's borrowing is competing with private savings.",
+"new": "We're near full capacity, which means that the government's borrowing is competing with private savings.",
+"why": "conditional capacity statement"
+},
+{
+"kind": "changed",
+"s": 22,
+"old": "Our extra spending and tax cuts also add inflation to the economy, which are real costs.",
+"new": "Our extra spending and tax cuts also add to inflation in the economy, which are real costs.",
+"why": "adjust to 'can add to inflation'"
+},
+{
+"kind": "changed",
+"s": 37,
+"old": "The engine that will fuel that growth is not productivity and not innovation; it will be the higher rate of interest, slower rates of growth in our economy -- driven by higher health care costs -- and more expensive retirement.",
+"new": "The engine that will fuel that growth is not productivity and not innovation; it will be the higher rate of interest, slower rates of growth in our economy -- driven by higher health care and retirement costs -- and more expensive retirement.",
+"why": "correct cause of slower growth"
+}
+]
+},
+"mendc|half|nb|N4#26": {
+"text": "One of the most ironic behaviours of small, self-directed teams is to throw themselves into meeting as much as possible. And they are all just, you know, so darn productive, and efficient, too, and we should all be doing that and....\n\nNo, no, no. Why don't we all STOP talking about our productivity and just focus on it?\n\nA lot of small business owners carry over their past experiences from managing in large-corp. situations. But those working habits are not going to always be so suitable to the times of smaller businesses. For example, they will add extra layers of coordination and bureaucracy in many situations because that is what they were used to in their larger organisations. It's almost as if they believe that because their business has a much smaller numbers of people than these bigger places, they need to become more effective in other ways (e.g., add coordination layers). As if a five-person team would need a five-hundred-person infrastructure.\n\nMeetings are a lot more costly than you think. If you have a one-hour meeting with six employees, you have six-hours of people collectively tied up in a meeting. And that's not to even mention the time required for people to prepare for the meeting, get interrupted, and re-orient their attention back onto their work.\n\nThat fragmented schedule hurts creativity and analysis and attention over any extended period. In trying to create that sense of a smooth work day, small teams are actually working against one of their key advantages; the ability to get new projects done, to have a lot of new ideas, and to learn and try new things.\n\nManagers and team members often make the mistake of thinking that just being seen around the office equates to being accountable for one's responsibilities. Attendance at meetings does not equate to achievement. And three hours spent problem solving is more than worth 3 hours of updates. If you need time to talk to the rest of the team, there are always better ways to manage the conversation than with a meeting.\n\nNow we have to make sure that people are not attempting to distribute or re-direct their responsibility. When someone cannot decide, what they do is to go with discussions, they invite a lot of people and start questioning them about their ability to get things done. So everyone in the team gets to express their opinion about the problem and all. In the end, there is no definitive answer and when it all returns to the first person again (or in this case the next meeting), all they do is to pass along the fact that there is not a single way to solve the problem.\n\nSmall teams would benefit a lot from using written communications as the default approach. These teams would be better off if they gave information that is basically going to remain the same from the meeting. Routine updates for example can be shared through messages and documents. Straightforward questions would be answered directly. Decisions can be recorded in writing.\n\nI think meetings should only take place if the topic is difficult to decide on, if you have a sensitive conversation to have, if you have a complex disagreement to deal with or if you have a collaborative creative work to do. There is definitely a purpose for meetings, but the problem seems to be that people use them indiscriminately.\n\nSo when the team plans a meeting, it should be with the understanding that the meeting has a clear purpose, limited to a number of participants and there needs to be some identifiable outcome from it.\n\nCheck all your recurring meetings and make sure they need to take place that often. If there are some that could be canceled, cancel it. Reducing the amount of meetings you are doing is not going to be easy but if you want to make it easier, you will need to start by building trust in your workplace. Your managers should trust that you can organise your own time to be able to have useful conversations with your team mates as well as write things down and communicate to the right people so that they can deliver results. When that happens, your employees will start to accept responsibility to make sure that the colleagues know what they are working on, and any problems that are going to stop you from finishing it should be raised as soon as possible.\n\nWhat you should measure is how many things you have done, not how many meetings have you had. For a small organisation, time is a very valuable resource. Sometimes, the most productive decision you can make is to cancel a meeting.",
+"sha256": "c8d4cb2e112d311b6fb901dd81a962faf1f741b6803cb2fb9e34ab3904d825ce",
+"log": [
+{
+"kind": "changed",
+"s": 8,
+"old": "It's almost as if they believe that because their business has a much smaller numbers of people than these bigger places, they need to become more effective in other ways (e.g., eliminate redundancies).",
+"new": "It's almost as if they believe that because their business has a much smaller numbers of people than these bigger places, they need to become more effective in other ways (e.g., add coordination layers).",
+"why": "fix WRONG: owners add layers, not eliminate redundancies"
+},
+{
+"kind": "changed",
+"s": 12,
+"old": "And that's not to even mention the time required for people to prepare for the meeting, get interrupted, and re-orient their attention back onto their hand.",
+"new": "And that's not to even mention the time required for people to prepare for the meeting, get interrupted, and re-orient their attention back onto their work.",
+"why": "correct nonsense word 'hand'"
+},
+{
+"kind": "cut",
+"s": 19,
+"old": "A telephone, for example.",
+"new": "",
+"why": "cut invented telephone suggestion"
+},
+{
+"kind": "cut",
+"s": 31,
+"old": "Everything can be discussed in a meeting.",
+"new": "",
+"why": "remove contradictory claim that everything can be discussed in a meeting"
+}
+]
+},
+"mendc|shape|v2|nb|N4#12": {
+"text": "In a small team, we should be more effective communicating by writing by default because things happen more quickly and everyone knows what’s up.\n\n• In a small team we can make decisions more quickly because everyone’s in more or less on the same page with a clear understanding of the situation.\n\nAnd yet we find ourselves sitting down for lots and lots of meetings. Ironically, one of the claimed benefits of smaller teams is the ability to get more work done – which it’s hard to do when we’re inundated with meetings!\n\nAnd I don’t just mean meetings with the boss. That’s the easy part. I’m talking about the time we spend talking to each other. It can happen in any context, but it happens most often in daily check-ins, weekly planning or progress meetings, brainstorming sessions etc. The truth is, if we’re not careful we will find ourselves with a full calendar – and the calendar will take away the time we need for our actual work. Talking about the work isn’t the same as doing the work.\n\nHaving said that, we can challenge recurring meetings and we shouldn’t automatically renew them. Some meetings can be replaced by other methods of communication.\n\nReducing meetings requires trust: from the managers trusting that employees can organise their own time; that they communicate when and if they need help; and that they deliver on their own promises without someone watching over their shoulder. It also requires a willingness from the employees to accept responsibility for informing their colleagues when they are making progress or have problems. In a small team, or any team for that matter, this should be much simpler. People should be able to make decisions more quickly and responsibilities should be clearer. A five person team does not have a five hundred person communication and decision making infrastructure. A lot of small businesses are copying something that they’ve seen in a big corporation and ending up adding unnecessary layers of coordination to their activities. Often the real cost of the meetings are underestimated – we just don’t bother counting.\n\nAnd then there’s the tendency to schedule meetings as though they are the decisions themselves. This is often encouraged when people are not clear about their responsibilities, or are not sure about who should be making any particular decision. More often this happens when a person has to make the decision and isn’t really willing to take the responsibility. So, everyone expresses an opinion and we’ve got a situation where no one can authoritatively answer the question, therefore we should have a meeting and revisit the issue at a later date – so, after a few meetings the discussion will continue over many meetings and we will end up never getting a final decision made on the issue.\n\nWe lose that hour of everyone’s time, and we have to prepare for the meeting, we get interrupted when someone else has an issue and then we need time to get back into the original context to re-focus. This might happen just once or many times, with each interruption eating even more hours of time. Worse still, if we take the fragmented time and try to analyse something or to come up with a new idea – we will lose the things that it takes time to build up, such as being able to focus for long enough and keep from getting distracted.\n\nIt is a mistake for managers to think that seeing everyone every day means they are accountable. If I know how many people came to the meeting I don’t necessarily know if any were actually doing their work. I might as well spend three hours to solve the problem than to spend three hours to give each person an update. That I have to meet and spend time for something that could have been done through other means is a clear example that someone hasn’t done their work.\n\nWe should measure effectiveness by accomplishments: time is one of the most precious resources available in a small organisation – sometimes the most productive thing you can do is to cancel the meeting.",
+"sha256": "2bc497cac58aebc2d5a7808fd28f40376c82ebbe3791bab8deff805e5c09231d",
+"log": [
+{
+"kind": "cut",
+"s": 1,
+"old": "A couple of comments I’ve heard recently:",
+"new": "",
+"why": "invented framing of comments"
+},
+{
+"kind": "changed",
+"s": 2,
+"old": "• In a small team, we should be more effective communicating by writing everything down because things happen more quickly and everyone knows what’s up.",
+"new": "In a small team, we should be more effective communicating by writing by default because things happen more quickly and everyone knows what’s up.",
+"why": "replace invented 'writing everything down' with note's written‑by‑default idea"
+},
+{
+"kind": "changed",
+"s": 9,
+"old": "It can happen in any context, but it happens most often in daily check-ins, weekly or monthly planning or progress meetings, brainstorming sessions etc.",
+"new": "It can happen in any context, but it happens most often in daily check-ins, weekly planning or progress meetings, brainstorming sessions etc.",
+"why": "remove invented 'monthly' planning"
+},
+{
+"kind": "changed",
+"s": 14,
+"old": "Reducing meetings can require some trust: from the managers trusting that employees can organise their own time; that they communicate when and if they need help; and that they deliver on their own promises without someone watching over their shoulder.",
+"new": "Reducing meetings requires trust: from the managers trusting that employees can organise their own time; that they communicate when and if they need help; and that they deliver on their own promises without someone watching over their shoulder.",
+"why": "align with note that trust is required, not optional"
+},
+{
+"kind": "changed",
+"s": 18,
+"old": "A five person team shouldn’t be considered too small to have a five hundred person communication and decision making infrastructure.",
+"new": "A five person team does not have a five hundred person communication and decision making infrastructure.",
+"why": "correct opposite statement about infrastructure"
+},
+{
+"kind": "changed",
+"s": 30,
+"old": "I might as well spend three hours to solve the problem as to spend three hours to give each person an update.",
+"new": "I might as well spend three hours to solve the problem than to spend three hours to give each person an update.",
+"why": "reflect note that problem solving > updates"
+},
+{
+"kind": "changed",
+"s": 32,
+"old": "I’d be interested to hear the results: time is one of the most precious resources available in a small organisation – sometimes the most productive thing you can do is to cancel the meeting.",
+"new": "We should measure effectiveness by accomplishments: time is one of the most precious resources available in a small organisation – sometimes the most productive thing you can do is to cancel the meeting.",
+"why": "replace invented request for results with principle about measuring accomplishments"
+}
+]
+},
+"mendc|shape|v3|nb|B036#10": {
+"text": "To every problem there is a solution that is simple, neat and wrong.\n\nWhich tasks?\n\nIn this category are all tasks that occur on some regular cycle in such a way that any trained employee who picks up the task should be able to complete it and produce some recognizable output. You have recurring tasks that people get right most of the time. This process is of modest scope and does not attempt to document every exception, every emergency, every time a critical computer system has a little hiccup.\n\nStep three in the process. Here is where you write the procedure in a consistent structure. Each document contains, in order:\n\n1. A short statement about why the task exists and what it is about.\n2. The frequency at which the task should be performed. This document will have to be maintained for a long time.\n3. The inputs required to perform the task.\n4. A step-by-step set of actions. These are presented as actions to be taken. They must be done in the correct order, and at the right level of detail such that a new employee could perform it with light supervision. Screens, forms, and other storage locations should be named to allow for easy replication. Each list begins with the pre-requisite conditions, and then moves through the list until the user reaches the end and comes to a predetermined expected output.\n\n5. A list of common problems and instructions on what to do about them.\n\nThe steps are written as actions to be taken; here is why.\n\nThere will never be a one-size-fits-all list of steps that describes every possible action that could be performed, and I don’t think that should be the objective. The reason is that there are usually conditions that can cause the task to be done slightly differently, and those variations should not cause one to believe that a failure to do the task one way means something has gone wrong. A good list of steps would end up being either too general or too specific. The step list should be expected to be modified to accommodate new possibilities as they appear. This should be emphasized to your team, so that they don’t shy away from modification, which makes the document unusable.\n\nThis is the “How to” document. The goal is to produce a set of instructions that you would feel comfortable saying “if you just follow these, you can do it.”\n\nStep four in the process. At this point you have a draft to review. The document must be reviewed and agreed upon by a few people. The person who performs the task most often should read it and determine that it describes how they do it. (This does not change the role named as the owner of the document, but it should also be read by the owner.) The owner should read it and be comfortable that this describes the task. The person who will read it when he or she is not the one doing the task should read it. An unfamiliar reader should be able to predict confusion later.\n\nWhen everyone agrees on the instructions, it is put into the place everyone knows where to go to get the instruction for any team task. This should be in a single place that the team uses for all of the team’s shared instructions. A duplicate copy in each person’s own personal folder is not a good use of space, and actually increases the chances that you can’t find it. This is what keeps the number of documents in this set modest, and, if everyone adheres to this guideline, means that a list of high-frequency tasks can be quickly produced, and the effort remains manageable.",
+"sha256": "60d3852379f0a8ab72d422f71160ca481f2f87d8d8a46e04af29082995ae73d9",
+"log": [
+{
+"kind": "cut",
+"s": 2,
+"old": "Bertrand Russell",
+"new": "",
+"why": "invented quote"
+},
+{
+"kind": "cut",
+"s": 3,
+"old": "For the fictional organization, Meridian Field Services, one of my imaginary management books, Documenting Succession for your Operations Unit, describes capturing the tacit knowledge your team members have gathered and using it to give you insight, repeatability, and the ability to teach your people.",
+"new": "",
+"why": "invented book reference"
+},
+{
+"kind": "cut",
+"s": 8,
+"old": "I think of this as the “Why? and What?” set of instructions.",
+"new": "",
+"why": "invented label"
+},
+{
+"kind": "changed",
+"s": 15,
+"old": "The person or team role(s) who are the owner(s) of the document and responsible for keeping the document current.",
+"new": "The frequency at which the task should be performed.",
+"why": "replace owners with frequency per notes"
+},
+{
+"kind": "cut",
+"s": 16,
+"old": "These roles are specified rather than individual people because there is usually a point to capture the work of your people, not the work of the person performing the task.",
+"new": "",
+"why": "invented explanation about roles"
+},
+{
+"kind": "cut",
+"s": 17,
+"old": "The specification of the owner(s) identifies that the ownership of this work belongs to a role, such as Foreman, Senior Officer, or Unit Manager, and stays with that role even when an individual in that role departs.",
+"new": "",
+"why": "invented example owner roles"
+},
+{
+"kind": "changed",
+"s": 20,
+"old": "The roles who actually perform this task in their normal course of duties.",
+"new": "The inputs required to perform the task.",
+"why": "replace performer roles with inputs per notes"
+},
+{
+"kind": "cut",
+"s": 21,
+"old": "These may not be the same people as those identified above.",
+"new": "",
+"why": "invented explanation about roles"
+},
+{
+"kind": "cut",
+"s": 22,
+"old": "Sometimes the team owner will do this task too.",
+"new": "",
+"why": "invented note about owner performing"
+},
+{
+"kind": "changed",
+"s": 44,
+"old": "The owner (a.k.a., unit manager or unit supervisor) should read it and be comfortable that this describes the task.",
+"new": "The owner should read it and be comfortable that this describes the task.",
+"why": "remove manager equivalence"
+},
+{
+"kind": "changed",
+"s": 46,
+"old": "An unfamiliar reader should be able to predict how the team member will struggle to use the document to complete the task.",
+"new": "An unfamiliar reader should be able to predict confusion later.",
+"why": "correct opposite meaning"
+}
+]
+},
+"mendc|shape|v1|nb|N1#27": {
+"text": "It's no secret that electricity bills often leave a bite in our budgets - particularly in these times with rising energy prices. But by simply switching a few habits around and having some simple preventative maintenance, your household can be lowered to more pocket-friendly levels. Here are some tips you can use to make those end-of-month thoughts less depressing.\n\nReview Your Bills\n\nFirst things first, what is your actual electricity usage? Go through your bills from previous months and draw up some graphs to give you an insight into when your household is using the most energy and when it is using the least. Are the seasons a factor in your electricity consumption - does your household consume more in summer months, or winter? Is your household using the most electricity in the late afternoon or evening? Identifying when the high and low periods occur in your household can help you in working out whether your heating, cooling, lighting or appliances are causing these spikes and dips.\n\nMonitor\n\nAlways monitor your electricity usage - doing so will enable you to see whether or not the effort put in is having any effect. With this being said, unless you live in a house that has a meter that can be read on a computer screen, you should check your bill to see where your energy consumption is at.\n\nSwitching off\n\nA habit we all have is the habit of switching off the lights or our appliances at the end of the day. A simple enough habit to pick up but one that too many households are guilty of abandoning. Some electronic devices have the habit of consuming electricity, even when they're turned off like TV's, game consoles and even remote-controlled devices. It is best to unplug your devices or to leave them on power strips with switches to make it easier.\n\nLighting\n\nReplacing your usual household bulbs with energy-efficient LEDs is one way to reduce your electricity consumption in the long run, while making your lights last longer than they already are.\n\nDaylight savings\n\nOpening up your curtains and making the most of the daylight can help to reduce your energy consumption - by opening the curtains you save yourself having to turn the lights on during the day.\n\nTemperature control\n\nHeating or cooling our homes are the two things that suck up energy. Keeping your house cool during the summer or warm during the winter is as easy as adjusting your thermostat, turning on the fan to circulate the air and making sure the doors and windows are closed to prevent the heat from escaping or the cold air from coming in. Another way to reduce your cooling or heating loads is by getting the gaps sealed to maintain a certain temperature in your home.\n\nSave on appliances\n\nHaving a few simple changes to the way you use your appliances can reduce the amount of energy you consume. By running your washing machines and other appliances when they're full, washing your clothes in cold water when appropriate, air-drying your clothes and making sure you keep your fridge doors closed as much as possible, you are helping your electricity bill in the long run. Maintenance of your appliances, as well as buying ones that are more energy-efficient, will also save you.\n\nHot water\n\nAn easy way to reduce electricity expenses is to think about how you use hot water. Having shorter showers, fixing any leaks and not using hot water unnecessarily are easy ways to reduce the amount of energy needed to heat your water, as well as reduce your water bill.\n\nOff-peak electricity rates\n\nIf your electricity provider offers off-peak electricity rates during certain times of the day or night, make sure you use these to help reduce your expenses. Using intensive electronic applications at the times you'll be charged less can be a great way of helping out your budget. This can also be a great way to get the family involved - seeing who can help save the household the most on electricity costs.",
+"sha256": "8443872923292140e2931aa25cac056acaccfccf3bdbc196b31e6d5ea69a824f",
+"log": [
+{
+"kind": "changed",
+"s": 1,
+"old": "It's no secret that electricity bills often leave a bite in our budgets - particularly in these times with ever-rising energy prices.",
+"new": "It's no secret that electricity bills often leave a bite in our budgets - particularly in these times with rising energy prices.",
+"why": "remove invented 'ever-rising'"
+},
+{
+"kind": "cut",
+"s": 20,
+"old": "Although LEDs may cost you a few dollars more up-front, the savings could come in handy over time.",
+"new": "",
+"why": "invented LED cost claim"
+},
+{
+"kind": "cut",
+"s": 23,
+"old": "The cost of running your electricity may be more worthwhile in the short run but in the long run - it will all balance out.",
+"new": "",
+"why": "wrong cost paragraph contradicts daylight point"
+},
+{
+"kind": "changed",
+"s": 30,
+"old": "By running your washing machines and other appliances when they're full, washing your clothes in cold water, air-drying your clothes and making sure you keep your fridge doors closed as much as possible, you are helping your electricity bill in the long run.",
+"new": "By running your washing machines and other appliances when they're full, washing your clothes in cold water when appropriate, air-drying your clothes and making sure you keep your fridge doors closed as much as possible, you are helping your electricity bill in the long run.",
+"why": "add missing qualifier for cold wash"
+},
+{
+"kind": "changed",
+"s": 36,
+"old": "If your electricity provider has offered you off-peak electricity rates during certain times of the day or night, make sure you use these to help reduce your expenses.",
+"new": "If your electricity provider offers off-peak electricity rates during certain times of the day or night, make sure you use these to help reduce your expenses.",
+"why": "change to suggest checking, not assuming offered"
+},
+{
+"kind": "cut",
+"s": 39,
+"old": "By Brendon Worsfold, resident of a small bay house on the Victorian/NSW border.",
+"new": "",
+"why": "invented author bio"
+},
+{
+"kind": "cut",
+"s": 40,
+"old": "Brendon is a full-time father to two teenagers, half-time blog writer, and full-time Software Engineer.",
+"new": "",
+"why": "invented author bio"
+},
+{
+"kind": "cut",
+"s": 41,
+"old": "He lives in a small bay-house on the NSW/Victoria border in the middle of nowhere and is constantly testing new gadgets, gizmos and hi-tech goods on his family and sharing his findings with the rest of the world.",
+"new": "",
+"why": "invented author bio"
+}
+]
+},
+"mendc|cut|shape|v3|nb|B014#27": {
+"text": "Alder & Thread is a mid-market clothing retailer focusing on office wear and occasion dresses. They have a modest network of stores and also sell online. They have an idea of a limited rental service which they think will be attractive to some of their customers who seek variety but want to avoid the price, storage and infrequent use problems associated with having large wardrobes.\n\nThis seemed like an interesting idea but of course there was a business question – would this generate enough new demand to be financially attractive without replacing sales to existing customers?\n\nThe suggestion was to test the idea in a limited way with a small group of stores where clothes could be picked up and returned with bookings and payment made using the website. They would leave out some types of garment – those made from delicate fabrics or highly seasonal designs – and more importantly they would leave out low-priced basics.\n\nIt seemed sensible to have a simple offer – a clear rental charge and an optional fee to cover any additional damage beyond the ordinary effects of routine cleaning and ordinary wear. Of course if you turned up late for an event at a customer’s home, and they had to pay a low fee it was not worth much, but at least they did not have to face unusual charges for a little soiling or mishandling.\n\nYou can specify a range of measures of operational reliability such as the time buffer between bookings, the attention paid to condition after returns, the process for replacement garments, and the training given to store employees to assess fit and answer questions from new customers and resolve disputes with returning ones.\n\nThat made me suggest that the company consider some other environmental considerations.\n\nThere were some additional financial and operational measures to collect. They thought they could estimate the additional cost per rental and so the contribution from a rental (certainly an important financial measure). They also knew the garment purchase cost and they knew when and how often they expected to be able to sell the garment on if at all, so at least they had the financial measure to match the cost recovery with the time taken.\n\nOf course the problem they faced was that the longer a garment could be rented for, the lower the charge per rental would be. In general terms, their overall financial measure was the contribution per rental – a measure whose numerator was likely to decline through the effect of cannibalization and whose denominator would go up, making the measure more and more attractive.\n\nSo in order to measure cannibalization, they could look at the substitution for purchases of the items that they offered for rental – although I suspect that this is going to be a difficult measurement issue (but one that they should certainly attempt).\n\nHowever, as we reached the end of the session, I was left thinking that we should avoid a subscription first and stick with pay-per-rental. There was uncertainty about what customers would eventually use the rental service for, what the real demand for the garments would be, and how they would be able to manage their stocks to satisfy all the various demands for sales and return deliveries of garments they had sold. It seemed important to do a pay per rental first, that way at least they had a clearer picture of demand for the garments and the customers’ willingness to pay.",
+"sha256": "980f1a7cf95bbe96ddd6eda305ddecf2ea64008c138f13563f6cd7b0ba49f672",
+"log": [
+{
+"kind": "cut",
+"s": 5,
+"old": "I spoke to some customers who valued the opportunity to have fresh new outfits for a variety of occasions but had reservations about whether they would actually find enough occasions, whether the price (whatever that might be) would be affordable, and how they would find the time and space to store clothes that would not be worn very often.",
+"new": "",
+"why": "invented experience"
+},
+{
+"kind": "changed",
+"s": 7,
+"old": "They would leave out some types of garment – those made from delicate fabrics or highly seasonal designs – and more importantly they would leave out the more low-priced items for everyday use that have become popular by offering an alternative way to acquire clothes without spending the money.",
+"new": "They would leave out some types of garment – those made from delicate fabrics or highly seasonal designs – and more importantly they would leave out low-priced basics.",
+"why": "align with notes"
+},
+{
+"kind": "cut",
+"s": 10,
+"old": "I had some comments about the risks of the offer appearing too complicated.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "cut",
+"s": 11,
+"old": "I would worry about the firmness of its commitment to refund in full for faults of manufacture.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "cut",
+"s": 12,
+"old": "However, most of the issues I had were around the difficulty of maintaining the reliability of the customer proposition and the consequences of its failure.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "cut",
+"s": 14,
+"old": "I found it difficult to come up with the additional measures of customer perceptions.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "cut",
+"s": 15,
+"old": "One issue though was surely the cash tied up in the garments, the attraction to customers of owning the clothes and the unexpected higher prices it may be necessary to put on as the clothes take on more characterful shapes and various customers have made small alterations to suit themselves.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "cut",
+"s": 17,
+"old": "I was not surprised to find that this question was more difficult than some of the others.",
+"new": "",
+"why": "invented commentary"
+},
+{
+"kind": "changed",
+"s": 24,
+"old": "However, as we reached the end of the session, I was left thinking that it would be easier to start a subscription service at this stage.",
+"new": "However, as we reached the end of the session, I was left thinking that we should avoid a subscription first and stick with pay-per-rental.",
+"why": "wrong statement corrected"
+}
+]
+},
+"mendc|cut|shape|v1|model|cc-b6845469d93f7e#8": {
+"text": "When you build a good Main Street -- bakeshop, cobbler's, bookshop -- you don't have to build anything else; the store's storefront, built for people on foot -- traveling along the street at about three miles an hour, arm's length -- will attract them to you.\n\nThe first quality of the storefront is transparency. The window should let the passerby see past the displays into a hint of the life going on inside, so that he'll see people, light, and movement. If the stores use tinted glass or full-height posters that cover the windows, or the backs of shelving that turn the windows into walls, passersby, lost in the pattern, will treat the walls as something to get past, and will never really see your building.\n\nThe second quality is low sill. For people to look in, the goods should be close enough to seem of human dimensions. Children --who often accompany walking adults -- will spend an inordinate amount of time looking at low shelves full of small, curious objects.\n\nRhythm in a commercial building matters. The older commercial blocks with small businesses and narrow fronts walk you down the street so fast -- delivering up a new store door, color, or smell every few seconds -- that you feel keyed up and alert to the constant changes; wide frontage make the pace slower. But even with the wide frontage, if the tenant can divide the face of the building into bays -- a window or door between each display -- and use more than one door at a time, this helps.\n\nThe third quality is an obvious and easy entrance. The entrance door needs to be obvious enough that a distracted person won't miss it; the recessed doorway is the best way to do this, both for the beauty it adds to the street and for the shelter it offers from the rain. The \"pause\" in front of the door that a recessed doorway provides -- important to keep the person walking from being run over, and a good place for the door to swing -- makes it obvious. A level entry with a gently ramped threshold or a \"curb cut\" would be useful for everybody, even the tallest of us. A wide enough entrance, so that you can carry your wheelchair or stroller past, is useful to everybody, and especially people who are older or disabled. And a light enough one, so that you can open it with one hand full, is a help to everybody.\n\nSignage is a part of the street. Signs must speak to both the walker and the driver. You can't really attract walkers unless you put the information over the sidewalk where a person can easily read it from half a block away; if it is lettering on the glass, it will reward the person who is already standing there. And even if the business has a letteringless window, if there is an awning or something that adds shade, it's more likely to invite someone to linger a minute in front of the store. Posted hours can save everyone the experience of rattling the handle of a dark building.\n\nEvening matters. I find -- I'm not the only one -- that if the windows are dark, even in a main street commercial corner, the place feels closed, no matter what the sidewalk table looks like in front of the open corner restaurant. It is something of a drag to walk the last few blocks to dinner. It is much more comfortable, I find, when the windows are lit just enough to keep the light on -- not too bright, but warm, and modest -- for a few hours after closing. Solid roll-down shutters do just the opposite. An open grille keeps the window visible when security is a concern.",
+"sha256": "4a7c59f81708b938a333cbbdaf7157556d866e13b339e87387a8f9c60b70783e",
+"log": [
+{
+"kind": "cut",
+"s": 1,
+"old": "Main Street storefronts are the best drawing power in the pedestrian environment.",
+"new": "",
+"why": "invented claim unsupported"
+},
+{
+"kind": "changed",
+"s": 2,
+"old": "When you build a good Main Street -- bakeshop, cobbler's, bookshop -- you don't have to build anything else; the store's storefront, built for people on foot -- traveling along the street at about three miles an hour, exchanging arm's length salutes as they pass -- will attract them to you.",
+"new": "When you build a good Main Street -- bakeshop, cobbler's, bookshop -- you don't have to build anything else; the store's storefront, built for people on foot -- traveling along the street at about three miles an hour, arm's length -- will attract them to you.",
+"why": "fix wrong arm's length salutes"
+},
+{
+"kind": "changed",
+"s": 10,
+"old": "The older commercial blocks with small businesses and narrow fronts walk you down the street so fast -- delivering up a new store door, color, or smell every few seconds -- that you feel keyed up and alert to the constant changes; wide frontage make the pace slower, and you tend to get tired of everything before you get to the end of the block.",
+"new": "The older commercial blocks with small businesses and narrow fronts walk you down the street so fast -- delivering up a new store door, color, or smell every few seconds -- that you feel keyed up and alert to the constant changes; wide frontage make the pace slower.",
+"why": "remove invented tiredness clause"
+},
+{
+"kind": "changed",
+"s": 11,
+"old": "But even with the wide frontage, if the tenant can divide the face of the building into bays -- a window or door between each display -- and use more than one door at a time, this problem doesn't exist.",
+"new": "But even with the wide frontage, if the tenant can divide the face of the building into bays -- a window or door between each display -- and use more than one door at a time, this helps.",
+"why": "correct wrong statement about problem"
+}
+]
+},
+"mendc|shape|v3|model|cc-63854e4a2ef0c4#4": {
+"text": "We continue to disagree about that. But for most things some things tend to follow from our faith. We have this endless and serious disagreement with each other about many things. But there are things we agree on. In the first place, faith is not a purely private thing. If I love my neighbour and they are struggling for a wage that feeds themselves and their families, then my faith involves caring for what their courts and their government leaders decide about wages and the courts and so on. It involves also their struggles in war and our struggles with refugees and of course about the unborn and the sick and the old. There is no way to have the faith of Jesus and not to have that sort of civic involvement.\n\nIn the second place, and this is very important. The Bible rarely ever gives me a finished policy. It gives me something much more important. It gives me an answer that limits the ruler. My ruler, my emperor – if we are talking about that sort of thing – can't decide what God says about the vast swathe of things that are God's business. He is not fit for the job of deciding it. He is not God.\n\nYou remember the words of Jesus, “Give to Caesar the things that are Caesar's; give to God the things that are God's.” That is the answer. What follows from that? Well, this follows – these things are God's. They are in God's image, the coin was the coin of Caesar, so it was his image, but this man I see outside, you see him, isn't in Caesar's image, or the image of any government. My neighbour is in God's image. Therefore no human government owns him. Therefore no human government owns me. It can't.\n\nThe New Testament holds both halves of that thought at the same time. And in the Letter of Paul, to the Romans he tells Christians to be subject to governing authorities. He does not mean Caesar, he means the people who rule over us – magistrates – as the servants of God. But two of the sharpest thought about that thought diverge between two schools of Christian thinking. Two schools that share the duty to look after the poor, the duty to do justice, the duty to love and so on, but they disagree about the way in which one can raise taxes. And churches ought to speak about that sort of issue clearly about moral principles, but with more modesty about what are the means that are the best ways of doing that. And you need prudence and you need to look at the evidence.\n\nBut Christianity gives you one reason why we ought to be restrained when we get power, it gives us one reason for that. We are sinners. Therefore we ought to divide it, we ought to check each other, we ought to make each other answerable – we all, yes, the most devout. And again, a second, let me call this my last point, about the way in which faith is never merely private. Faith is a gift from God, therefore faith can never be forced on me. Therefore there is no Christian who can think that they ought to be the state or that they ought to have a state that is a poor evangelist. A Christian must understand why we need to defend religious liberty, not merely by saying, well, if you give us more religious liberty then we might not think the doctrine in which you are engaged with us in coalition at the moment was the true doctrine but by holding to religious liberty because we have a stronger conviction that it ought to be.\n\nSo, it is there in our hospitals, it is there in our desire for legal reforms, it is there in our moral vocabulary. But it is also there in the fact that we do this, but that we do not have any great longing for the state to coerce people in their belief. We do that with less caution than a man like Augustine perhaps would have done. He was a bit afraid that one might take a city that is the city of God and make it into that and therefore confuse it with the other city. Augustine recognised that it will be mixed right until the end of history. There is no nation, there is no party in the world that has ever equaled the kingdom of God. A little point: you do that in an age of totalitarian regimes. They knew what it was to keep the promises of the local tyrant, it did not sound like empire to them, but totalitarian regimes – And therefore they are much more cautious to make this, and rightly so, a little bit of empire will turn into a monster that will turn you into a monster.\n\nSo, earthly peace is the good thing for us to work towards, we are Christians. But we don't ever think that we can have the final in this world. We have never had it. But we have this funny thing that Christians have never had a single political theory and doctrine handed down to us, from Jesus, but some of the tensions that are inherent in the first disciples we have inherited.",
+"sha256": "637f73fa86de1d27b4cd3811ee3897d290d33c6f0f8edea8d53c9c6c59e888e8",
+"log": [
+{
+"kind": "changed",
+"s": 26,
+"old": "And in the Letter of Paul, for example, to the Romans he tells the Christian not to be subject to authorities – the ones that really do matter – but the authorities.",
+"new": "And in the Letter of Paul, to the Romans he tells Christians to be subject to governing authorities.",
+"why": "Corrects wrong claim about Paul's teaching"
+},
+{
+"kind": "cut",
+"s": 31,
+"old": "What will work that as well?",
+"new": "",
+"why": "Nonsensical sentence removed"
+},
+{
+"kind": "changed",
+"s": 47,
+"old": "They knew what it was to keep the promises of the local tyrant, it did not sound like empire to them, but totalitarian regimes – you need to read Martin Niemoeller's Letter from a Concentration Camp to get to know what it was really like.",
+"new": "They knew what it was to keep the promises of the local tyrant, it did not sound like empire to them, but totalitarian regimes –",
+"why": "Removed invented reference to Martin Niemoeller and his letter"
+},
+{
+"kind": "changed",
+"s": 52,
+"old": "But we have this funny thing that Christians have never had a single political theory and doctrine handed down to us, with an apostolic succession, from Jesus, but some of the tensions that are inherent in the first disciples we have inherited.",
+"new": "But we have this funny thing that Christians have never had a single political theory and doctrine handed down to us, from Jesus, but some of the tensions that are inherent in the first disciples we have inherited.",
+"why": "Removed invented phrase \"with an apostolic succession\""
+}
+]
+},
+"mendc|shape|v3|nb|N2#44": {
+"text": "When you are travelling on a plane, working in a noisy office, or simply passing by loud traffic outside, you’ll often wear headphones as a way to keep listening to music while remaining above the noise. However, noise cancelling headphones have the technology called active noise cancellation (ANC). They employ an ingenious concept that lets you keep listening to music while reducing the outside noise. Today, we’ll take a look at how they work.\n\nNoise cancelling headphones work through the principle called destructive interference. This concept states that two opposite sound waves will cancel out each other. Sound is produced as a result of changes in pressure (which is what your ears actually detect and your brain interpret as sound). ANC headphones work by producing a sound wave that is opposite to the one coming from outside, effectively cancelling it.\n\nSince sound travels as a wave, it follows that the sound you hear from a speaker is a series of low and high pressure that propagates from the speaker to your ears. The sound coming from the headphones is identical but instead inverted.\n\nAs you can see, when two waves overlap the result is much less sound. This is because they are inverse of each other. So whenever a sound wave arrives to the headphones (in this case the one coming from the engine of the plane), the internal microphone will pick it up and send it to the processor. The processor analyzes the wave to create an anti noise that will be played by the speakers in the headphones. The two waves, the one from outside and the one produced by the speakers will be inverse (or at least will tend to become inverse) and they will begin to cancel each other in a way similar to what the picture above is showing. You can still hear music but the unwanted sound is reduced because it is playing with your music through the speakers.\n\nThis is a continuous process that happens in real time. And even though the external sounds have many peaks and valleys that might make it difficult for the processor to come up with a wave that perfectly match the inverse of the external wave, most of the undesired sounds are attenuated. ANC is less effective on sounds that are sudden and unpredictable like shouting, a dog barking, car horns, etc.\n\nMost noise cancelling headphones usually have the passive noise cancellation feature as well. This is commonly known as noise isolation or passive cancellation and uses physical materials to block out the undesired sound waves. For instance, the ear cushions are padded so that they can contain most of the sound.\n\nThe fact that most noise cancelling headphones employ both ANC and passive noise cancellation is one of the reasons why they are so effective. You don’t need to understand anything about how headphones work to be able to enjoy them for what they are: super comfortable and convenient way to listen to music. Now that you know how they work, it shouldn’t be hard to understand just how convenient these things can be.",
+"sha256": "9aa729a208484fb96b6a3967306386ed93f97912a137b503906d19eaeaa1c5ac",
+"log": [
+{
+"kind": "cut",
+"s": 2,
+"old": "The most common type of headphones will block out some of the noise on their own.",
+"new": "",
+"why": "invented claim about common headphones blocking noise"
+},
+{
+"kind": "changed",
+"s": 4,
+"old": "They employ an ingenious concept that allows you to keep listening to music clearly even when the outside noise is at the max level.",
+"new": "They employ an ingenious concept that lets you keep listening to music while reducing the outside noise.",
+"why": "wrong claim of clear music at max outside noise"
+},
+{
+"kind": "changed",
+"s": 12,
+"old": "As you can see, when two waves overlap the result is no sound at all.",
+"new": "As you can see, when two waves overlap the result is much less sound.",
+"why": "wrong claim that overlapping waves give no sound at all"
+},
+{
+"kind": "cut",
+"s": 24,
+"old": "The earbuds are also much tighter to the ear than normal headphones.",
+"new": "",
+"why": "invented claim earbuds are tighter than normal headphones"
+}
+]
+}
+}
