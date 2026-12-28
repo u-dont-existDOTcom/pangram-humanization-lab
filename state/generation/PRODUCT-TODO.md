@@ -12,6 +12,7 @@ Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewri
 - Each entry can be undone by itself with one click.
 - Each entry can be revised, when the tool guessed the explanation wrong.
 - To solve: a sentence next to an undone change must still connect; and one undone change can turn Pangram's verdict (home office text, 06:12 to 06:14 UTC: two small additions and one cut, 100% Human to 100% AI), so the tool should check again after an undo and say so.
+- **28 December, first working version** (`bigger-rewriter-20261226/job12/mend13.py`, `again13.py`; [example](bigger-rewriter-20261226/job12/example-change-log.md)): the log holds the old words, the new words and the reason, and every entry can be undone alone. When Pangram turns after the changes, only the marked ones are taken back: 28 of 31 texts kept their fully Human reading that way. Still to do: revising an entry, and checking that the sentences around an undone change still connect.
 - A first example of such a log, for Joel's own home office text: `said_differently` in `bigger-rewriter-20261226/joel-homeoffice.json` (17 additions, 2 cuts, 14 changes).
 
 **3. A temperature for ideas and references.** How unpredictable may ideas and references get? The more average the ideas, the more has to be done to a text; now and then a rarer reference helps without changing what is said. Joel's examples in the home office text: "a separate room" to "a Feng shui master", "(the sun won't be jealous!)".
