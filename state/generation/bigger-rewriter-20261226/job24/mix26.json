@@ -1,0 +1,2308 @@
+{
+ "cc-1893da80266268": {
+  "A": [
+   "presentation aid = anything audience can see, hear, or handle that supports message",
+   "ask what job aid will do before making it",
+   "slide, chart, photograph, physical object, short recording, demonstration are aid types",
+   "aid must help listeners understand or remember something words alone handle poorly",
+   "map shows flood spread; line graph reveals trend; cracked helmet makes safety argument concrete",
+   "slide that merely repeats sentences does none of these",
+   "choose form that fits information",
+   "line graph for change over time; bar chart to compare quantities; pie chart only when few parts make whole",
+   "diagram suits process or structure; photograph suits recognition",
+   "design for person in back row",
+   "give each slide one main idea",
+   "keep text brief, use phrases not paragraphs",
+   "set in large, plain typeface with strong contrast",
+   "label axes and units",
+   "remove decorative clutter",
+   "never rely on color alone, some listeners colorblind",
+   "credit sources of data and images on aid and aloud",
+   "rehearse with aids early as rehearsing words",
+   "practice advancing slides, lifting object, starting video until actions unremarkable",
+   "visit room beforehand to test projector, sound, sightlines",
+   "prepare for failure",
+   "bring backup copy, print essentials, know how to explain chart if screen dark",
+   "speaker who carries on calmly after technical problem gains credibility",
+   "during speech reveal aid when it illustrates point, put away or blank screen when moving on",
+   "audience will keep studying it if not removed",
+   "face listeners, not display",
+   "after showing graph give moment to look, then tell what to notice (e.g., \"Watch sharp rise after 2020\")",
+   "more useful than \"Here is a graph\"",
+   "avoid passing objects or handouts while speaking, pulls attention away",
+   "distribute handout with detail at end",
+   "treat aids ethically",
+   "do not stretch graph scale to exaggerate difference",
+   "do not crop photograph to change meaning",
+   "do not present generated image as real",
+   "think about viewers who cannot see screen well, describe aloud essential info",
+   "simple test for aid: if removed audience loses something?",
+   "if no, leave out; if yes, make clear, rehearse, let it do job"
+  ],
+  "use": [
+   [
+    "Let an image fill the whole slide for maximum effect.",
+    11
+   ],
+   [
+    "You yourself can be an aid, through clothing or physical demonstration.",
+    3
+   ],
+   [
+    "Aim for no more than one image or video per slide.",
+    11
+   ],
+   [
+    "Chief principle is simplicity: audiences should listen, not decipher visuals.",
+    10
+   ],
+   [
+    "A slide should be understood the instant it appears.",
+    11
+   ],
+   [
+    "Leave ample empty space, since crowding words and visuals causes confusion.",
+    15
+   ],
+   [
+    "Too many colors distract, especially clashing or overly bright ones.",
+    16
+   ],
+   [
+    "Outline what you want to convey first, then develop the aids.",
+    2
+   ],
+   [
+    "Use color to stress points and make information clearer.",
+    15
+   ],
+   [
+    "The same basic design principles cover anything visual.",
+    10
+   ],
+   [
+    "Aids can also be flip charts, handouts, models, illustrations, audio or video.",
+    3
+   ],
+   [
+    "Most presenters pick slideshows, using PowerPoint, Google Slides or Prezi.",
+    3
+   ],
+   [
+    "Simplicity depends on handling space, text, color and media.",
+    10
+   ]
+  ],
+  "cut": {
+   "1": "Definition readers already know",
+   "2": "Point 4 covers purpose",
+   "3": "List of familiar aid types",
+   "6": "Restates point 4 negatively",
+   "7": "Only announces points 8 and 9",
+   "10": "Point 13 delivers this concretely",
+   "15": "Common knowledge",
+   "18": "Point 19 says it concretely",
+   "21": "Only announces point 22",
+   "23": "Reassurance, nothing to act on",
+   "25": "Merely justifies point 24",
+   "28": "Obvious comparison after point 27",
+   "31": "Only announces points 32 to 34",
+   "36": "Closing restatement of point 4",
+   "37": "Summary closing remark"
+  }
+ },
+ "cc-2048fe1b5d58a8": {
+  "A": [
+   "hackathon projects often fade after demo",
+   "plan for reuse before coding starts",
+   "teams build bus arrival tool or permit tracker, demo applause, repository silent by spring",
+   "lack of reuse planning leads to abandonment",
+   "start with real problem",
+   "ask agencies/community groups for needs and named contact",
+   "food bank coordinator matches volunteers to routes",
+   "real user keeps project alive",
+   "search existing solutions first",
+   "spend hour looking for prior work",
+   "other city may have solved problem",
+   "reuse saves effort, encourages documentation",
+   "reward reuse and documentation",
+   "give prizes for reuse, improvement, documentation",
+   "novelty-only rewards lead to rebuilding same transit map",
+   "handle licensing early",
+   "choose recognized open source license",
+   "code without license not free to use",
+   "default copyright applies",
+   "document dataset and image terms",
+   "check sponsor/event terms allow chosen license",
+   "make project understandable",
+   "write short readme with problem, audience, working vs mocked features",
+   "separate config file for city names, boundaries, data addresses",
+   "reduces confusion for future users",
+   "publish reusable libraries separately",
+   "consider publishing data cleaning library",
+   "data reuse issues",
+   "record dataset source, change frequency, include safe sample, omit personal info and keys",
+   "use common standards like GTFS",
+   "enables tool to serve other places with less rework",
+   "treat closing demo as handover",
+   "state intention to continue, hand over, or finish",
+   "organizers collect projects in searchable catalogue with status, contact, next step",
+   "follow up after one month and six months",
+   "modest follow-up evening, hosting money, partner agency pilot often matters more than large prize",
+   "success not only lasting service",
+   "student finds data cleaning script, clerk adopts form, next year's team continues project",
+   "leaving door open enables reuse and continuation",
+   "hackathon is good for learning, meeting neighbors, testing idea viability."
+  ],
+  "use": [
+   [
+    "At Sunday demos, database abstractions or parsing libraries are hard to show without finished apps.",
+    27
+   ],
+   [
+    "Simplest reason reuse rarely happens: coders like coding.",
+    4
+   ],
+   [
+    "Those formats were lacking simply because nobody had needed the data that way.",
+    28
+   ],
+   [
+    "Many weekend projects produced datasets never before available in developer-friendly formats.",
+    28
+   ],
+   [
+    "Currently these events are noticeably exclusive, aimed at developers and designers.",
+    6
+   ],
+   [
+    "Incentives agree, since hackathons almost always reward finished applications.",
+    15
+   ],
+   [
+    "So reusable byproducts often get overlooked, even when the app itself goes nowhere.",
+    27
+   ],
+   [
+    "Most hackathon developers find starting from a blank slate appealing.",
+    4
+   ],
+   [
+    "We should promote that community and civic leaders, not just developers, can own apps.",
+    8
+   ],
+   [
+    "Organizations would then see hackathons as chances to partner with technologists on civic problems.",
+    8
+   ],
+   [
+    "Reusing civic hackathon work requires opening events to community leaders and organizations.",
+    6
+   ]
+  ],
+  "cut": {
+   "1": "Readers already know this",
+   "4": "Repeats points 1-3",
+   "5": "Common advice; 6 makes it concrete",
+   "8": "Repeats lesson of 6-7",
+   "9": "Announces point 10",
+   "11": "Obvious reason for searching",
+   "12": "Repeats value of reuse",
+   "13": "Announces point 14",
+   "16": "Announces licensing points",
+   "19": "Repeats point 18",
+   "22": "Announces point 23",
+   "25": "Self-evident benefit of 23-24",
+   "27": "Restates point 26",
+   "28": "Empty heading for 29",
+   "31": "Standards' benefit is well known",
+   "37": "Announces point 38",
+   "39": "Summary of earlier points",
+   "40": "Closing praise of hackathons"
+  }
+ },
+ "cc-5f435296af3a4e": {
+  "A": [
+   "photographs help newcomers feel included",
+   "photos can expose privacy‑concerned individuals",
+   "hold discussion on photography and privacy before next event",
+   "some events assume attendance = photo consent",
+   "opt‑out via coloured lanyards or badge stickers",
+   "opt‑out easy to run, burden on privacy seekers",
+   "opt‑out fails in crowd shots, dim rooms, livestreams",
+   "opt‑in offers stronger protection, more effort",
+   "opt‑in may leave thinner event record",
+   "ask which failure harder to repair",
+   "consider who may publish images and where",
+   "consider names or tags attached",
+   "establish removal request process, handler, speed",
+   "recordings of speakers, questions, hallway chats also relevant",
+   "free licences need care; copies hard to recall",
+   "open licence copies widely, removal ineffective",
+   "copyright licence doesn't settle privacy interests",
+   "organizers know venues, volunteers, legal obligations",
+   "attendees know harassment, employment, safety risks",
+   "no need to disclose personal reasons for choice",
+   "create short draft policy in plain language",
+   "name contact for concerns",
+   "explain rules at registration, signs, opening remarks",
+   "session need not end with perfect policy",
+   "try approach, listen to failures, revise",
+   "share draft openly for other events to adapt"
+  ],
+  "use": [
+   [
+    "Example ambiguity: when is someone a photo's subject versus merely background?",
+    7
+   ],
+   [
+    "It must mesh with event rules on real names and the press.",
+    12
+   ],
+   [
+    "Those left unsure include journalists and attendees shooting their own photos or video.",
+    21
+   ],
+   [
+    "Clarity matters: sloppy wording leaves people unsure what is permitted.",
+    21
+   ],
+   [
+    "Privacy and openness can collide, so the policy must balance them.",
+    14
+   ],
+   [
+    "Free-software events also prize openness, wanting talks and Q&A recorded.",
+    14
+   ],
+   [
+    "It must also match the event's consent rules for recording sessions.",
+    14
+   ],
+   [
+    "Local law matters, especially for events held in public spaces.",
+    18
+   ],
+   [
+    "Host organizations and the general public can be confused too.",
+    21
+   ],
+   [
+    "The policy must also fit with surrounding rules.",
+    17
+   ],
+   [
+    "A photo policy governs when and how people appear in event photos and video.",
+    2
+   ],
+   [
+    "Still, there is no clear common understanding of how to write a good one.",
+    1
+   ],
+   [
+    "Free-software events and community projects increasingly adopted photo policies in recent years.",
+    1
+   ]
+  ],
+  "cut": {
+   "1": "Readers already know this",
+   "2": "Readers already know this",
+   "4": "Familiar background, nothing to act on",
+   "16": "Repeats point 15",
+   "18": "Obvious what organizers know",
+   "19": "Obvious what attendees know",
+   "24": "Closing remark; point 25 covers",
+   "25": "Generic closing advice",
+   "26": "Closing extra, not needed here"
+  }
+ },
+ "cc-63854e4a2ef0c4": {
+  "A": [
+   "Christians never had single political theory; inherited tensions",
+   "Jesus' quote – “Render to Caesar…to God”",
+   "answer grants ruler something real",
+   "answer limits ruler – Caesar cannot decide God's matters",
+   "coin image, human image, no government ownership",
+   "New Testament holds both halves of that thought",
+   "Paul told Christians to be subject to authorities; magistrate as God's servant",
+   "Peter urged believers to honor emperor",
+   "Apostles obey God over men when preaching banned",
+   "Revelation depicts empire demanding worship as monster",
+   "state can be servant or idol; Christian must discern",
+   "History shows recognition hard",
+   "After Constantine, movement near power",
+   "Hospitals, legal reforms, moral vocabulary; also coercion in belief",
+   "Augustine caution – city of God vs earthly city, mixed until end of history",
+   "No nation/party equals kingdom of God",
+   "Earthly peace good to work for, never final",
+   "Later traditions diverge",
+   "Catholic common good, subsidiarity principle",
+   "Lutherans law vs gospel governance",
+   "Reformed every sphere answers to God; Anabaptists refuse sword, show alternative living",
+   "Black churches use Exodus, prophets to critique unjust law",
+   "Serious disagreements persist",
+   "Some things follow for most",
+   "Faith not purely private; love neighbor touches wages, courts, war, refugees, unborn, sick, old",
+   "Bible rarely gives finished policy",
+   "Two share duty to poor, disagree on taxes",
+   "Churches speak clearly on moral principles, modestly on means; prudence, evidence needed",
+   "Christianity gives reasons for restraint",
+   "All sinners → power divided, checked, answerable, including devout",
+   "Faith gift cannot be forced → state poor evangelist; defend religious liberty by conviction, not self-interest",
+   "Useful habit – freedom from politics",
+   "Christians pray for rulers, even disliked ones",
+   "Christians vote, serve, protest, suffer conscience",
+   "Not expect salvation from election, nor despair losing one",
+   "Hope elsewhere → work patiently for imperfect improvements, truth-telling, neighbor treatment"
+  ],
+  "use": [
+   [
+    "Claiming what it could never deliver was a lie that made Rome tyrannical.",
+    10
+   ],
+   [
+    "In politics, genuine morality is found in compromise rather than in rejecting it.",
+    28
+   ],
+   [
+    "The Roman state aspired to be the totality of all human possibility.",
+    10
+   ],
+   [
+    "That lie made the state demonic, and distorted and diminished its subjects.",
+    10
+   ],
+   [
+    "A self-built paradise can only drive people into fear.",
+    17
+   ],
+   [
+    "Grand demands sound moral, whereas sticking to the possible seems timid pragmatism.",
+    28
+   ],
+   [
+    "Yet it ends in enslavement, confining people to what they themselves can achieve.",
+    17
+   ],
+   [
+    "When faith in the greater hope fades, people again expect it from politics.",
+    17
+   ],
+   [
+    "Politicians are relieved of the burden of having to deliver everything.",
+    17
+   ],
+   [
+    "The limit also makes politics guided by reason possible.",
+    17
+   ],
+   [
+    "It may style itself progress, yet historically it regresses to pre-Christian times.",
+    17
+   ],
+   [
+    "One fear: its promises collapse, leaving an even deeper emptiness.",
+    17
+   ],
+   [
+    "This sober course is always hard, as reason is quieter than shouting unreason.",
+    28
+   ],
+   [
+    "In fact, big words squander humanity and its opportunities.",
+    28
+   ],
+   [
+    "The myth of the divine state then comes back.",
+    17
+   ],
+   [
+    "This freedom is not secure, since humans cannot stop hoping for everything.",
+    17
+   ],
+   [
+    "Christian faith removed the claim, liberating people, politicians and politics alike.",
+    10
+   ],
+   [
+    "Rome illustrates what happens when the limit is missing.",
+    10
+   ],
+   [
+    "Another fear: human power turning cruel.",
+    17
+   ],
+   [
+    "It may promise complete liberation and an end to all domination.",
+    17
+   ],
+   [
+    "So political reason needs faith's hope as its measuring standard.",
+    31
+   ],
+   [
+    "Abandoning the dream of a domination-free society is therefore not resignation.",
+    36
+   ],
+   [
+    "Rather, it is honesty that keeps people hopeful.",
+    36
+   ],
+   [
+    "Recognising this limit is no insult to politics.",
+    17
+   ],
+   [
+    "Human life and hope exceed every state, not merely those deserving the name Babylon.",
+    10
+   ],
+   [
+    "Political morality means resisting the seduction of such words.",
+    28
+   ],
+   [
+    "It means doing human work within human limits, not attempting God's work.",
+    36
+   ],
+   [
+    "Political myths of that kind are the real danger of our age.",
+    17
+   ]
+  ],
+  "cut": {
+   "1": "Announces the theme",
+   "6": "Only bridges to following examples",
+   "8": "Paul already makes this point",
+   "11": "Summarizes the preceding examples",
+   "12": "Announces the history that follows",
+   "17": "Restates points 15 and 16",
+   "18": "Announces the traditions",
+   "23": "Obvious after differing traditions",
+   "24": "Announces the next points",
+   "26": "Points 27 and 28 show this",
+   "29": "Announces points 30 and 31",
+   "32": "Announces the closing practices",
+   "34": "Readers already know this",
+   "36": "Closing summary"
+  }
+ },
+ "cc-69394d8774760a": {
+  "A": [
+   "good home office needs no spare room or large budget",
+   "requires thought about work style, housemates, comfort",
+   "well-planned spot calms and boosts productivity",
+   "choose location first",
+   "separate room with door ideal; corner bedroom, wide landing, dining section also work",
+   "consider traffic and noise during work hours",
+   "kitchen table peaceful at 10am, noisy after school",
+   "discuss office spot and quiet times with family",
+   "discomfort builds slowly, ignored until neck/back pain",
+   "chair – feet flat or on footrest, knees level hips, lower back supported",
+   "desk/table – forearms level, relaxed shoulders",
+   "screen – top at or below eye level, arm's length away",
+   "laptop – raise on stand or books, add external keyboard/mouse",
+   "lighting matters more than expected",
+   "natural light pleasant; window behind screen causes strain, behind you causes glare",
+   "desk at right angle to window",
+   "add desk lamp evenings/gray days; soft front light for video calls",
+   "check internet at office spot",
+   "if calls freeze/files crawl, move router centrally, add mesh, run cable to desk",
+   "keep power cords tidy, out of walkways, especially with kids/pets",
+   "use surge protector, avoid chaining strips, never run cords under rugs",
+   "sound and privacy deserve attention",
+   "rugs, curtains, bookshelves soften echoes; headset mic blocks household noise",
+   "closed door or lamp signal tells children you’re busy",
+   "lock computer when away, store sensitive docs in closed drawer/cabinet",
+   "make space where you don’t mind being",
+   "keep only frequently used items within reach, give others a home",
+   "plant, family photo, favorite mug add warmth, no clutter",
+   "end of day clear desk, shut down",
+   "habit frees mind from work, fresh start tomorrow",
+   "expect adjustments first few weeks; best office evolves with work and household"
+  ],
+  "use": [
+   [
+    "Begin with the chair, since discomfort may make you unknowingly avoid the office.",
+    9
+   ],
+   [
+    "Office chairs vary widely, and neither price nor appearance reveals your fit.",
+    10
+   ],
+   [
+    "Match color temperatures across all lights to keep illumination balanced.",
+    17
+   ],
+   [
+    "Adequate size saves constantly moving papers and printers to clear room.",
+    11
+   ],
+   [
+    "Shelving can eat space needed for desks, particularly corner and floor-to-ceiling units.",
+    27
+   ],
+   [
+    "Consider mounting shelves over 4 feet high, freeing room below for seats.",
+    27
+   ],
+   [
+    "Try sitting in as many chairs as possible until one suits you.",
+    10
+   ],
+   [
+    "Adjustable desks can improve posture and relieve back pain.",
+    11
+   ],
+   [
+    "Recessed ceiling fixtures are typically the best choice for ambient light.",
+    14
+   ],
+   [
+    "T-shaped desks provide extra seats in the middle of the room.",
+    11
+   ],
+   [
+    "Most people like it bright, though some prefer working somewhere darker.",
+    14
+   ],
+   [
+    "Corner desks use the room's space efficiently.",
+    11
+   ],
+   [
+    "Heavy computer users should consider a height-adjustable desk.",
+    11
+   ],
+   [
+    "You'll likely want two kinds of lighting: ambient and task.",
+    14
+   ],
+   [
+    "With kids sharing the office, each person needs a personal workspace.",
+    8
+   ],
+   [
+    "The desk should hold supplies and electronics while leaving space to work.",
+    11
+   ],
+   [
+    "Ambient light determines the room's overall brightness level.",
+    14
+   ],
+   [
+    "A desk and lamp alone won't guarantee organization or your best work.",
+    28
+   ]
+  ],
+  "cut": {
+   "1": "Opening reassurance, nothing to act on",
+   "2": "Generic, only announces later points",
+   "3": "Praise of the subject",
+   "4": "Announces the location points",
+   "9": "Familiar preamble to ergonomic setup",
+   "14": "Only announces lighting advice",
+   "18": "Point 19 already implies checking",
+   "22": "Only announces the next points",
+   "26": "Generic sentiment",
+   "27": "Common knowledge about tidiness",
+   "28": "Decorating advice readers already know",
+   "30": "Restates benefit of point 29",
+   "31": "Closing remark"
+  }
+ },
+ "cc-7e10fb51fc8c46": {
+  "A": [
+   "cloud savings not guaranteed, spending can climb",
+   "fewer servers, smaller data rooms, monthly bill vs capital outlay",
+   "savings not guaranteed due to poor management",
+   "speed advantage",
+   "cloud environment minutes",
+   "changes economics of experimentation",
+   "retailer tests recommendation feature on small group, keep if works, shut if not",
+   "uneven demand handling",
+   "peaks from holiday shopping, tax deadlines, product catch",
+   "owning enough equipment idle rest of year; too little risks crash",
+   "cloud add capacity as traffic rises, release when rush passes",
+   "resilience",
+   "providers run data centres many locations, tools for copying data, shifting workloads",
+   "single site failure not halt operations",
+   "protection not automatic",
+   "companies must design for failure, test backups, know who does what",
+   "security: providers invest heavily, customers responsible for access controls, configuration",
+   "widened access to sophisticated capabilities",
+   "analytics, machine learning, translation tools rentable",
+   "mid-sized firm resources once required specialist teams and investment",
+   "collaboration easier",
+   "staff in different offices/countries shared current view",
+   "focus",
+   "hours spent on infrastructure not spent on customer experience",
+   "hand routine infrastructure to provider frees them for projects that set business apart",
+   "none of this happens simply by moving old systems",
+   "leaders should begin by asking what they want to do faster, better or first time",
+   "judge cloud plans against those goals",
+   "cost still matters but only one line in larger calculation"
+  ],
+  "use": [
+   [
+    "As early as the 1950s, several basic terminals shared one large mainframe.",
+    3
+   ],
+   [
+    "\"Cloud\" was at times a name for the internet itself.",
+    3
+   ],
+   [
+    "The aim was to use the mainframe's CPU as efficiently as possible.",
+    3
+   ],
+   [
+    "Sharing infrastructure this way is an older idea than the term \"cloud\".",
+    3
+   ],
+   [
+    "Only in the mid-2000s was internet technology adequate for running cloud applications.",
+    3
+   ],
+   [
+    "Cloud savings can be substantial, and reports say they initially drove most adoption.",
+    3
+   ],
+   [
+    "In a globalised economy, a new rival may emerge anywhere in the world.",
+    7
+   ],
+   [
+    "In the 1990s, VPNs made dedicated networks affordable for many businesses.",
+    3
+   ],
+   [
+    "Meeting regulations is also a goal, especially in retail, healthcare and finance.",
+    17
+   ],
+   [
+    "So far, cloud use has mainly covered web hosting, storage and email.",
+    20
+   ],
+   [
+    "Such systems are preferable to separate services handling separate tasks.",
+    20
+   ],
+   [
+    "Cheap hardware and storage have since made it affordable to many more users.",
+    3
+   ],
+   [
+    "Larger companies instead use the cloud to expand their existing IT capacity.",
+    20
+   ],
+   [
+    "Business and desktop applications are also among the main uses to date.",
+    20
+   ],
+   [
+    "These gains come best from integrated, modular systems covering a whole business process.",
+    20
+   ],
+   [
+    "Adding and customising functions as needed lets a company streamline its work.",
+    20
+   ],
+   [
+    "The benefits an organisation gets depend on how big it is.",
+    20
+   ],
+   [
+    "Companies now also expect greater productivity from the cloud.",
+    25
+   ]
+  ],
+  "cut": {
+   "1": "Point 3 says it with cause",
+   "2": "Common knowledge about cloud",
+   "4": "Only announces speed examples",
+   "6": "Restates what retailer example shows",
+   "8": "Only announces the demand point",
+   "9": "Familiar peaks, readers know them",
+   "10": "Capacity dilemma is widely known",
+   "12": "Bare heading for what follows",
+   "14": "Obvious consequence of point 13",
+   "18": "Only announces point 19",
+   "20": "Praise of wider access",
+   "21": "Only announces collaboration point",
+   "22": "Familiar benefit of shared tools",
+   "23": "Bare heading",
+   "24": "Point 25 says the same"
+  }
+ },
+ "cc-87151ca71690ce": {
+  "A": [
+   "federal safety rules assign same value to prevented death regardless of income",
+   "agencies use population-wide average value of statistical life",
+   "DOT figure ~ $13 million",
+   "egalitarian uniformity worth defending",
+   "theory underlying value of statistical life based on willingness to pay",
+   "willingness to pay depends on ability to pay",
+   "cost-benefit logic would value safety improvement higher for business travelers",
+   "agencies decline income weighting, use average instead",
+   "agencies count compliance costs dollar for dollar",
+   "assumes dollar hurts poor and rich equally",
+   "distributional weighting adjusts gains/losses by economic position",
+   "2023 OMB Circular A-4 revision allowed weighting with elasticity 1.4",
+   "2025 administration withdrew revision, restored 2003 circular",
+   "reviving weighting strongest where costs and benefits fall on different people",
+   "rule raises rents/bus fares for low-income, protects affluent",
+   "unweighted analysis may show net benefits but trade off bad for payers",
+   "pollution standard protects poor at expense of shareholders",
+   "unweighted totals understate worth",
+   "weights must apply to both sides",
+   "weighting costs with uniform life value mixes methods, double equity count",
+   "coherent approach estimates willingness to pay vs income, weight values and costs",
+   "under common assumptions, adjustments offset, result close to uniform value",
+   "objections serious",
+   "elasticity choice ethical, small changes flip net benefit sign",
+   "cost-bearer data poor",
+   "Congress mandates varied, few invite redistribution",
+   "economists say taxes/transfers more efficient",
+   "courts may be skeptical of agency readings",
+   "concerns justify discipline, not silence",
+   "agencies report unweighted baseline, show who gains/pays",
+   "for lopsided incidence, present weighted sensitivity across elasticities",
+   "decision makers should state which result relied on and why",
+   "equal values for equal risks remain public-facing norm",
+   "analysis that never asks who bears bill still makes distributional judgment without showing it"
+  ],
+  "use": [
+   [
+    "Regulation lowers all workers' pay together, so relative incomes stay unchanged.",
+    8
+   ],
+   [
+    "Buying safety alone costs wages or money, leaving less to spend than peers.",
+    8
+   ],
+   [
+    "Possible reason: relative safety also matters to people, offsetting relative income effects.",
+    8
+   ],
+   [
+    "Even nearly doubling a statistical life's value barely affects which broad policies pay off.",
+    8
+   ],
+   [
+    "Robert Frank and Cass Sunstein proposed that increase in a University of Chicago Law Review article.",
+    8
+   ],
+   [
+    "Frank and Sunstein's suggested figure is still below careful studies' optimistic value.",
+    8
+   ],
+   [
+    "First problem: nobody can tell whom a given person compares themselves with.",
+    8
+   ],
+   [
+    "Hence, Frank and Sunstein say, people might pay more for mandated safety, justifying higher estimates.",
+    8
+   ],
+   [
+    "Econometric work generally finds such effects unlikely to be uniquely identified, or negligibly small.",
+    8
+   ],
+   [
+    "Researchers must therefore pick a group beforehand, perhaps wrongly.",
+    8
+   ],
+   [
+    "Surveys also haven't firmly established the typical person's reference group.",
+    8
+   ],
+   [
+    "They then have to net out that group's behavioral effects on the individual.",
+    8
+   ],
+   [
+    "Statistical models give no single way to identify that comparison group.",
+    8
+   ],
+   [
+    "Their idea offers a fairly simple answer to longstanding calls to consider distribution.",
+    8
+   ],
+   [
+    "Evaluations often give both pessimistic and optimistic values for expected benefits.",
+    8
+   ],
+   [
+    "Standard estimates rest on individuals' willingness to pay for safer jobs or products.",
+    5
+   ],
+   [
+    "No reason to think relative standing generally matters to personal decisions.",
+    8
+   ],
+   [
+    "Doubts: relative position effects may not be measurable with any accuracy.",
+    8
+   ],
+   [
+    "Agencies shouldn't inflate safety regulation values to account for relative economic position.",
+    8
+   ],
+   [
+    "Agencies should also actually rely on such studies more when recommending regulations.",
+    32
+   ],
+   [
+    "More important: agencies should follow the careful cost-benefit framework more closely.",
+    32
+   ]
+  ],
+  "cut": {
+   "2": "Repeats point 1",
+   "5": "Point 6 carries the theory",
+   "8": "Repeats points 1 and 2",
+   "10": "Implied by dollar-for-dollar counting",
+   "16": "Rent example already shows this",
+   "18": "Restates the pollution example",
+   "23": "Only announces the objections",
+   "29": "Summary; recommendations say it",
+   "33": "Repeats point 4",
+   "34": "Closing remark"
+  }
+ },
+ "cc-9f7e9b65a1be6a": {
+  "A": [
+   "choosing shoes feels tricky",
+   "start with mood of outfit",
+   "outfit mood: relaxed, polished, dressed up",
+   "shoe should match mood",
+   "jeans + sweater + sneakers or ankle boots",
+   "tailored suit + loafers or pointed flats",
+   "mixing moods can be lovely",
+   "let one piece contrast, keep rest calm",
+   "consider proportion",
+   "wide-leg trousers + shoe with height or slim toe",
+   "avoid fabric swallowing feet",
+   "slim/cropped pants show shoe fully",
+   "midi skirts hem location matters",
+   "pointed flat, low-cut pump, fitted boot create long line",
+   "ankle straps can shorten leg visually",
+   "try on with full outfit",
+   "color neutrals: black, tan, cream, chocolate brown",
+   "go with almost everything",
+   "shoe close to skin tone elongates legs",
+   "simple outfit + red flat or metallic sandal adds personality",
+   "no need to match bag exactly",
+   "shades that feel related suffice",
+   "consider season and plans",
+   "suede good on crisp dry day, bad in downpour",
+   "walking a lot → cushioned sole or sturdy block heel",
+   "grass → flats or wedges",
+   "long standing → broken-in shoes",
+   "avoid wincing",
+   "shop later in day",
+   "feet fuller later",
+   "walk around few minutes",
+   "picture at least three outfits that work with pair",
+   "if none, shoe not for wardrobe",
+   "trust own reaction",
+   "take quick mirror photo with two pairs",
+   "often know right away which feels like you",
+   "rules help, if pair makes you taller and smile → good choice"
+  ],
+  "use": [
+   [
+    "Short people should avoid shoes ending just above the ankle, whatever their colour.",
+    15
+   ],
+   [
+    "Such ankle-height styles can make you appear stumpy.",
+    9
+   ],
+   [
+    "The office differs: don't wear gladiator thongs there.",
+    23
+   ],
+   [
+    "Very high metallic platforms should also stay at home.",
+    23
+   ],
+   [
+    "Colourful outfits usually pair best with nude shoes.",
+    19
+   ],
+   [
+    "Such sandals are very popular now and display your pedicure.",
+    23
+   ],
+   [
+    "If you're wary of colour, try textured black shoes: lace, snakeskin or studs.",
+    20
+   ],
+   [
+    "Still, a surprising shoe colour can occasionally make a colourful look more exciting.",
+    20
+   ],
+   [
+    "Wedges are another option there: stylish yet comfortable for all-day walking and working.",
+    25
+   ],
+   [
+    "Keep decoration minimal, as too much flair looks tacky in such formal settings.",
+    23
+   ],
+   [
+    "Espadrilles also work, having been a hot-weather staple for years.",
+    23
+   ],
+   [
+    "Instead wear delicate, colourful sandals with summer dresses.",
+    23
+   ],
+   [
+    "In conservative offices, smart shoes can still brighten a dull power suit.",
+    23
+   ],
+   [
+    "Try neutral patent leather pumps, which refresh any outfit.",
+    23
+   ],
+   [
+    "Relaxed workplaces allow more colour and texture in your shoes.",
+    23
+   ],
+   [
+    "How much further you can go depends on your workplace's dress code.",
+    23
+   ],
+   [
+    "Colour is the area where shoes can make the biggest difference.",
+    17
+   ]
+  ],
+  "cut": {
+   "1": "Every reader knows this",
+   "3": "Examples already show the moods",
+   "4": "Repeats point 2",
+   "7": "Point 8 says it better",
+   "9": "Only announces what follows",
+   "11": "Point 10 already covers it",
+   "12": "Obvious to any reader",
+   "18": "Common knowledge about neutrals",
+   "22": "Repeats point 21",
+   "23": "Only announces the examples",
+   "28": "Obvious advice",
+   "30": "Commonly known reason for 29",
+   "34": "Generic advice; 35 gives method",
+   "36": "Adds nothing to point 35",
+   "37": "Closing summary"
+  }
+ },
+ "cc-b6845469d93f7e": {
+  "A": [
+   "Main Street storefronts attract pedestrians",
+   "good Main Street, baker, cobbler, bookshop",
+   "storefront built for people on foot, about three miles an hour, arm's length",
+   "transparency is first quality",
+   "window lets passerby see past display into shop life",
+   "people, light, movement",
+   "tinted glass, full-height posters, backs of shelving turn window into wall",
+   "walkers treat walls as something to get past",
+   "low sill, knee to waist height, goods close, children look",
+   "rhythm matters",
+   "older commercial blocks narrow fronts, short walk delivers new door, color, smell every few seconds",
+   "wide frontage slows pace",
+   "tenant can divide face into bays, each display, more than one door in use",
+   "entrance should be obvious and easy",
+   "recessed doorway offers shelter from rain, pause, room for door swing",
+   "level with sidewalk or gently ramped",
+   "wide enough for wheelchair or stroller",
+   "light enough to open with one hand full",
+   "signs need to speak to walker and driver",
+   "small blade sign over sidewalk readable from half a block away",
+   "lettering on glass rewards person standing there",
+   "awning adds shade, invites linger",
+   "posted hours save everyone a rattled handle",
+   "evening matters",
+   "dark windows feel closed even when corner restaurant open",
+   "warm modest lighting left on for few hours after closing makes walk to dinner pleasant",
+   "many people find more comfortable",
+   "solid roll-down shutters do opposite",
+   "open grille keeps window visible when security concern",
+   "you can help without owning",
+   "tell shopkeepers which windows made you stop",
+   "ask planning board about local rules: clear ground-floor glass, projecting signs, awnings, bench or flower box out front",
+   "some towns offer small facade grants",
+   "take walk slowly at dusk, notice where feet pause",
+   "those spots are town's best teachers, most of what they do can be borrowed by building next door"
+  ],
+  "use": [
+   [
+    "Height aids cooling because warm air rises.",
+    9
+   ],
+   [
+    "Height permits transoms, which bring daylight deeper inside.",
+    9
+   ],
+   [
+    "Arcades and colonnades thereby give upstairs residents extra living space.",
+    22
+   ],
+   [
+    "Conventional retail forgets them since it targets fast-moving drivers.",
+    3
+   ],
+   [
+    "Modern aluminum or hollow metal frequently disappoints on this count.",
+    13
+   ],
+   [
+    "Even better is extending the building itself over the sidewalk.",
+    22
+   ],
+   [
+    "Galleries instead provide those residents with outdoor space.",
+    22
+   ],
+   [
+    "Glazing also signals a shop rather than a private residence.",
+    9
+   ],
+   [
+    "Storefronts should stand far taller than upper floors.",
+    4
+   ],
+   [
+    "Both approaches give stores sheltered room to display goods outside.",
+    22
+   ],
+   [
+    "Band signs reach passing street traffic.",
+    19
+   ],
+   [
+    "Tall storefronts also accommodate a range of merchandise.",
+    9
+   ],
+   [
+    "Pedestrians view things closely, so storefronts need slim, detailed elements.",
+    3
+   ],
+   [
+    "Wood, metal and stone allow careful craftwork matching neighborhood character.",
+    13
+   ],
+   [
+    "It admits daylight too.",
+    5
+   ],
+   [
+    "Awnings are the bare minimum for every store.",
+    22
+   ],
+   [
+    "These ideas are old, yet frequently forgotten.",
+    3
+   ],
+   [
+    "Done well, storefront design helps local businesses thrive.",
+    1
+   ]
+  ],
+  "cut": {
+   "1": "Every reader already knows this",
+   "2": "Praise and scene-setting",
+   "4": "Only announces the window points",
+   "6": "Repeats view into shop life",
+   "8": "Restates that walls deter walkers",
+   "10": "Only announces the next points",
+   "12": "Implied by narrow-front contrast",
+   "14": "Announces the entrance details",
+   "19": "Announces the sign examples",
+   "23": "Common knowledge about posting hours",
+   "24": "Only announces the evening section",
+   "27": "Vague filler, adds nothing",
+   "30": "Only announces the actions",
+   "35": "Closing remark praising storefronts"
+  }
+ },
+ "cc-b757dfb00d3ec2": {
+  "A": [
+   "starting point often job title, but better own experience",
+   "think back over past years, pick specific days, good/bad",
+   "specific complaint like \"lose energy when afternoon chopped into meetings\"",
+   "specific complaints give actionable insight",
+   "pay attention to absorbing activities, outside paid work",
+   "look past subject to verb (organising, teaching, repairing, persuading, investigating)",
+   "activities can be done in many industries",
+   "strengths visible to others often hidden from self",
+   "consider conditions needed for job satisfaction",
+   "assess independence, pace, teamwork preference, manager style",
+   "money, hours, travel, physical demands",
+   "few jobs offer everything, need to prioritize non-compromisable vs nice-to-have",
+   "test rough picture against reality",
+   "find people in desired work, ask about recent day, frustrations, turnover",
+   "answers reveal more than adverts",
+   "try small version via volunteering, short course, freelance, shadowing",
+   "experiment costs less than retraining",
+   "during interviews assess employer too",
+   "ask about success measurement, decision process, last person in role, future colleagues",
+   "concrete vs vague answers, freedom to disagree",
+   "indicates workplace culture",
+   "questionnaires/personality tests as prompts, not verdicts",
+   "interests and circumstances change",
+   "aim for next step noticeably better, room to learn",
+   "write expectations, check after six months",
+   "review makes following choice easier"
+  ],
+  "use": [
+   [
+    "To finish at 5 p.m., avoid front-line customer service.",
+    11
+   ],
+   [
+    "Your industry may settle the hours, since some jobs require after-hours follow-up.",
+    11
+   ],
+   [
+    "Emerging industries, and their exciting opportunities, are often found in smaller organizations.",
+    10
+   ],
+   [
+    "They also tend to provide better, more traditional benefits.",
+    10
+   ],
+   [
+    "Others perform better working whenever inspiration or the moment strikes.",
+    10
+   ],
+   [
+    "If work-family balance comes first, check how each workplace accommodates family and downtime.",
+    11
+   ],
+   [
+    "Established, possibly larger, organizations offer greater stability.",
+    10
+   ],
+   [
+    "So understanding current technology and its direction can raise your value to employers.",
+    16
+   ],
+   [
+    "Training or online courses can boost your marketability before job hunting.",
+    16
+   ],
+   [
+    "Flat organizations usually spread responsibility among many employees.",
+    19
+   ],
+   [
+    "Hierarchical organizations hand decisions down from the top.",
+    19
+   ],
+   [
+    "Some people thrive on fixed schedules, like weekdays from 9 to 5.",
+    10
+   ],
+   [
+    "Technology-focused organizations are increasingly common.",
+    16
+   ],
+   [
+    "Career change is hard, whatever direction you choose.",
+    23
+   ]
+  ],
+  "cut": {
+   "4": "Repeats point 3's value",
+   "7": "Obvious after verb point",
+   "9": "Only announces points 10–11",
+   "15": "Praises the advice just given",
+   "17": "Self-evident",
+   "18": "Announces point 19",
+   "21": "Restates what answers reveal",
+   "23": "Everyone knows this",
+   "26": "Closing remark"
+  }
+ },
+ "cc-cb2d8e5b4a40cf": {
+  "A": [
+   "application security should not depend on source code secrecy",
+   "companies keep code private for commercial value, but system must stay defensible if code exposed",
+   "idea old",
+   "19th century, Auguste Kerckhoffs, cipher secure when only key hidden",
+   "software deserves same test",
+   "source code copied to laptops, build servers, contractors, vendors",
+   "repositories breached, employees leave, apps decompiled or probed",
+   "once leaked, code cannot be reclaimed",
+   "password rotated minutes, redesign months",
+   "secrecy can add friction",
+   "attacker without code takes longer to find flaw, delay valuable layer",
+   "danger when secrecy becomes excuse",
+   "hidden admin address without auth, homemade encryption, browser-only permission check",
+   "these are vulnerabilities regardless of notice",
+   "assume design known, protect where verifiable and maintainable",
+   "enforce server‑side authorization on every request",
+   "use well‑reviewed cryptographic libraries",
+   "keep keys, tokens, passwords out of repo, store in secrets manager, rotate exposed ones",
+   "validate untrusted input, give components minimal access",
+   "organizations must make this practical",
+   "budget time for threat modeling, code review, dependency updates, independent testing, researcher reporting",
+   "ask before release: if repo online tomorrow, what fixes urgent?",
+   "publishing code does not guarantee security; requires capable review and patching",
+   "keeping code private does not guarantee security",
+   "treat secrecy as bonus, build defenses that hold without it"
+  ],
+  "use": [
+   [
+    "Code usually sits in version control built to protect integrity, not secrecy.",
+    6
+   ],
+   [
+    "Many of these locations are much less protected than production.",
+    6
+   ],
+   [
+    "Some may have taken it home to work on or reuse elsewhere.",
+    6
+   ],
+   [
+    "This is especially true of bytecode languages like Java and .NET.",
+    7
+   ],
+   [
+    "Developers may have backed code up to home directories or other storage.",
+    6
+   ],
+   [
+    "Compiled code can reveal source because reverse engineering it is easy.",
+    7
+   ],
+   [
+    "Compiled code has probably spread further: test, staging and production machines.",
+    7
+   ],
+   [
+    "Backup tapes, compile servers and other build machines also hold it.",
+    6
+   ],
+   [
+    "Your code is probably far less secret than you believe.",
+    5
+   ],
+   [
+    "Gauge exposure by asking where code lives and who can reach it.",
+    7
+   ],
+   [
+    "Examples of such property include business processes and trade secret algorithms.",
+    2
+   ],
+   [
+    "Judge source theft risk by your real environment, not what standards prescribe.",
+    22
+   ],
+   [
+    "Many organizations still believe application security depends on hiding the code.",
+    12
+   ]
+  ],
+  "cut": {
+   "3": "Announces point 4; adds nothing",
+   "5": "Restates point 1",
+   "6": "Readers know code gets copied",
+   "7": "Familiar exposure routes; point 2 covers",
+   "10": "Point 11 says this concretely",
+   "14": "Repeats points 12 and 13",
+   "15": "Restates thesis; specific steps follow",
+   "20": "Only announces point 21",
+   "24": "Repeats the article's main argument",
+   "25": "Closing summary of earlier points"
+  }
+ },
+ "cc-d2d8f8ad471284": {
+  "A": [
+   "government debt impact varies by purpose, timing, cost",
+   "ask whether debt is bad, expect two answers",
+   "Washington heading for ruin vs. borrowing in own currency safe",
+   "depends on why, when, cost",
+   "deficit = spend minus collect",
+   "debt = accumulation of deficits",
+   "use borrowing in recession to protect jobs, incomes",
+   "use borrowing in wars, pandemics to spread costs",
+   "invest in research, infrastructure, health to grow economy",
+   "large deficits in ordinary times problematic",
+   "US deficits ~6% of GDP, high without recession or war",
+   "public debt ~1 year GDP, last seen WWII",
+   "near capacity, borrowing competes with private savings",
+   "pushes up mortgage, business loan rates, discourages investment",
+   "extra spending/tax cuts add inflation",
+   "net interest ~ $1 trillion/year, rivals defense budget",
+   "servicing debt limits new priorities, reduces emergency response room",
+   "US not a household, no retirement age for debt",
+   "issues dollar, world wants it",
+   "Treasury bonds cornerstone of global finance",
+   "debt manageable if growth >= interest rate, budget balanced",
+   "investors' confidence level unknown",
+   "uncertainty ≠ complacency",
+   "projections debt rising faster than economy, driven by interest, health care, retirement",
+   "fixing not paying off overnight, avoid harm",
+   "gradually shrink deficits until debt growth stops relative to income",
+   "mix higher taxes, slower spending growth, growth‑boosting policies",
+   "political hard part, choosing who pays",
+   "waiting makes choices more painful"
+  ],
+  "use": [
+   [
+    "A project profitable at 2 percent rates might fail at 5 percent.",
+    14
+   ],
+   [
+    "Their reasoning: accounting makes a government deficit someone else's surplus.",
+    9
+   ],
+   [
+    "Deficits averaged 2.8 percent of GDP annually from 1966 to 2015, per CBO.",
+    11
+   ],
+   [
+    "That argument overlooks how money creation can affect prices.",
+    19
+   ],
+   [
+    "Less private investment slows capital accumulation, which holds back growth.",
+    14
+   ],
+   [
+    "Markets would likely have allocated that capital more efficiently than government.",
+    13
+   ],
+   [
+    "Covering deficits requires central bank money creation or borrowing from the public.",
+    6
+   ],
+   [
+    "That recession boost applies when liquidity is abundant.",
+    7
+   ],
+   [
+    "Some claim deficits actually help growth.",
+    9
+   ],
+   [
+    "These costs grow in importance as debt accumulates.",
+    17
+   ]
+  ],
+  "cut": {
+   "1": "Announces what point 4 says",
+   "2": "Setup only; no information",
+   "3": "Framing; the answer follows anyway",
+   "5": "Readers already know this",
+   "6": "Readers already know this",
+   "8": "Third example; two suffice",
+   "18": "Familiar point; 19 carries argument",
+   "20": "Repeats dollar demand in 19",
+   "23": "Transition; says nothing actionable",
+   "25": "Point 26 states the goal",
+   "28": "Readers already know this"
+  }
+ },
+ "fresh|F01": {
+  "A": [
+   "fresh pesticide‑free produce",
+   "lifts mood",
+   "reduces food‑miles",
+   "adds green to grey surroundings",
+   "no sprawling backyard needed",
+   "assess balcony space",
+   "sunlight track 10 am–2 pm",
+   "ideal 4–6+ hours direct sun",
+   "weight capacity load limit posted",
+   "ideal ≥50 kg/m²",
+   "wind observe prevailing breezes",
+   "ideal sheltered corner or windbreak",
+   "water access easy running water",
+   "railings sturdy, secure mounting",
+   "root depth lettuce/herbs ~15 cm",
+   "root depth peppers/tomatoes 30–45 cm",
+   "volume shallow veggies 1 gal/plant",
+   "volume deep veggies 3–5 gal/plant",
+   "plastic/fabric grow bags light inexpensive retain moisture",
+   "terracotta porous water evaporates faster need frequent watering",
+   "recycled wood/metal trays sturdy fit odd shapes",
+   "drainage holes 2–4 mm, gravel layer 2 cm",
+   "mobility caster wheels lockable",
+   "leafy greens sun 4–5 h, shallow trays 2 in depth, continuous sowing, harvest 30–45 d",
+   "radishes sun 4–6 h, 1 gal pots, thin seedlings 5 cm apart, harvest 25–35 d",
+   "bush beans sun 5–6 h, 2 gal pot, trellis support, harvest 55–65 d",
+   "cherry tomatoes sun 6–8 h, 5 gal pot, stake, prune suckers, harvest 60–80 d",
+   "peppers sun 6 h, 3 gal pot, keep soil warm, harvest 70–85 d",
+   "herbs sun 4–6 h, 1–2 gal pots, harvest leaves often, continuous",
+   "start 2–3 varieties you love",
+   "potting mix high‑quality well‑draining",
+   "DIY blend 1 compost + 1 peat/coconut + 1 perlite/vermiculite",
+   "slow‑release granular 14‑14‑14 at planting",
+   "liquid feed every 2–3 weeks half strength",
+   "fill container 2–3 cm below rim",
+   "create depression, place seedling, backfill gently",
+   "water until drainage runs out",
+   "morning watering best",
+   "check soil moisture finger 2 cm",
+   "containers dry 2–3× faster than ground beds",
+   "daily summer, every 2–3 days cooler months",
+   "self‑watering spikes or reservoir pots reduce labor",
+   "prevention first, space plants, prune lower leaves keep soil dry",
+   "beneficial insects neem oil or garlic‑pepper spray deter aphids/spider mites",
+   "physical barriers netting or fine mesh keep birds/insects away",
+   "quick action isolate plant, remove diseased leaves, treat promptly",
+   "harvest early often, snip outer lettuce leaves encourage new growth",
+   "succession planting sow next batch as soon as crop finishes",
+   "season extension lightweight frost cloth or move to sunny windowsill",
+   "week 1 measure balcony, pick containers, buy mix, fertilizer, seeds",
+   "week 2 fill pots, add slow‑release fertilizer, sow lettuce/spinach/radish, water",
+   "week 3 plant bush beans, cherry tomato seedlings, install trellis",
+   "week 4 begin liquid feeding half‑strength, check pests, treat if needed",
+   "week 5–8 harvest lettuce/radishes, pinch tomato suckers, plant second lettuce round",
+   "week 9+ continue feeding, watering, harvesting, rotate crops each season",
+   "start small one or two containers build confidence",
+   "document journey journal or Instagram story track sowing/harvest dates, pest issues",
+   "enjoy process joy of plucking fresh cherry tomato from high‑rise pot outweighs hiccups",
+   "the joy of plucking a fresh cherry tomato from a pot you tended on a high‑rise is a reward that far outweighs any initial hiccups",
+   "balcony gardening proves that even a concrete jungle can blossom with fresh, home‑grown food",
+   "Happy planting!"
+  ],
+  "use": [
+   [
+    "bees still reach and pollinate plants many storeys up",
+    44
+   ],
+   [
+    "higher balconies mostly escape slugs and rodents",
+    45
+   ],
+   [
+    "shops otherwise throw away the buckets flour or olives came in",
+    21
+   ],
+   [
+    "food-grade buckets from supermarkets and bakeries are often free",
+    21
+   ],
+   [
+    "repeated wilting can stop plants producing and push them to seed early",
+    40
+   ],
+   [
+    "tiny pots wilt again and again, which harms roots, leaves and fruit",
+    40
+   ],
+   [
+    "hanging baskets dry quickly because wind reaches them from all sides",
+    40
+   ],
+   [
+    "about 100 square feet can grow enough vegetables to give away",
+    5
+   ],
+   [
+    "garden soil can also bring slugs along",
+    31
+   ],
+   [
+    "filling containers nearly to the top gives a water reserve",
+    35
+   ],
+   [
+    "cheap small containers are a common reason balcony vegetable gardens fail",
+    18
+   ],
+   [
+    "corn, asparagus and rhubarb want more room than a balcony has",
+    29
+   ],
+   [
+    "garden soil packs into a hard mass in containers",
+    31
+   ],
+   [
+    "balconies often get more sun than they first appear to",
+    7
+   ],
+   [
+    "container size matters more than anything else",
+    18
+   ],
+   [
+    "deep boxes on the railing add room without using floor",
+    14
+   ],
+   [
+    "a hose from the kitchen sink makes watering much easier",
+    13
+   ],
+   [
+    "punch drainage holes in the bottom and wash them first",
+    22
+   ]
+  ],
+  "cut": {
+   "1": "Known benefit, praises the subject",
+   "2": "Praise readers don't need",
+   "3": "Praise, nothing to act on",
+   "4": "Praise of the subject",
+   "5": "Readers already know this",
+   "6": "Only announces the following points",
+   "11": "Point 12 gives the action",
+   "13": "Obvious convenience",
+   "19": "Common knowledge about light pots",
+   "21": "Unneeded third container option",
+   "23": "Optional, self-evident convenience",
+   "31": "Point 32 gives the specifics",
+   "36": "Basic planting everyone knows",
+   "38": "Common watering knowledge",
+   "42": "Optional convenience, not essential",
+   "46": "Generic advice readers already know",
+   "48": "Repeats sowing in 24, 54",
+   "50": "Repeats earlier setup points",
+   "55": "Repeats feeding, watering, harvesting",
+   "57": "Extra, not needed to garden",
+   "58": "Closing sentiment",
+   "59": "Repeats point 58",
+   "60": "Summary and praise",
+   "61": "Sign-off"
+  }
+ },
+ "fresh|F02": {
+  "A": [
+   "Brain active during sleep, not idle",
+   "Night cycles: N1, N2/N3, REM, each serves cognition",
+   "N1 light sleep – first 5–10 min of cycle, disengage stress",
+   "N2 light‑deep – 45–55 % of sleep, consolidates procedural memory",
+   "N3 slow‑wave – first half night, restores energy, clears waste, strengthens declarative memory",
+   "REM – increases toward morning, integrates emotions, fuels creativity, solidifies complex problem‑solving",
+   "Nature Neuroscience 2023 – ≥ 8 h quality sleep after learning → up to 30 % more retention a week later vs < 6 h",
+   "Meta‑analysis 62 studies 2022 – chronic sleep restriction → lower grades, diminished attention, higher anxiety/depression",
+   "Sleep prerequisite for brain’s “file‑and‑store” operations",
+   "Skipping sleep = studying with half‑filled hard drive",
+   "Poor sleep impairs attention and reaction time",
+   "24 h only 5 h sleep → Stroop test performance ≈ BAC 0.05 %",
+   "Simple classroom tasks feel like riddles",
+   "Weakened memory encoding",
+   "Hippocampus less efficient after deprivation → new facts fuzzy",
+   "Mood volatility",
+   "Low sleep heightens amygdala reactivity → minor setbacks catastrophic, irritability toward peers/teachers",
+   "Physical health consequences",
+   "Hormonal imbalance (↑cortisol, ↓growth hormone) → stunt growth, reduce immunity, increase weight gain → erode motivation",
+   "Long‑term academic trajectory",
+   "University of Michigan 2024 longitudinal 10,000 high‑schoolers – each extra hour sleep → +0.12 GPA over 4 yrs, independent of SES",
+   "Common barriers to good sleep",
+   "Irregular schedules – disrupt circadian rhythm – late‑night gaming weekends, early Monday classes",
+   "Screen exposure – blue light suppresses melatonin – TikTok 30 min before bed",
+   "Academic pressure – “study until exhausted” → hyper‑arousal – all‑night cram before exams",
+   "Caffeine & energy drinks – stimulants linger 6–8 h – coffee at 4 p.m. to finish lab",
+   "Poor sleep environment – noise, temp, comfort affect architecture – dorm 78 °F, thin mattress",
+   "Proven strategies to sleep better",
+   "Create consistent sleep‑wake schedule – anchor bedtime/wake‑time same hour daily, even weekends",
+   "Aim 7–9 h teens 14‑18, 7–8 h young adults 19‑25",
+   "30–60 min wind‑down before lights‑out – no work, no screens",
+   "Optimize sleep environment – light: blackout curtains, dim night‑lamp/amber bulbs",
+   "Noise: white‑noise machine or earplugs",
+   "Temperature: keep ≈ 65 °F (18 °C)",
+   "Bedding: supportive mattress, breathable linens",
+   "Screen hygiene – enable Night Shift/f.lux/Twilight after 8 p.m.",
+   "Digital curfew – no phones/tablets/laptops 30 min before sleep",
+   "If device needed – blue‑light‑blocking protector, low brightness",
+   "Stop caffeine after 2 p.m. – tea, soda, chocolate contain caffeine",
+   "Avoid heavy/spicy/sugary foods 2 h before bed – reflux, blood‑sugar spikes",
+   "Light snack with tryptophan – banana, yogurt, almonds → melatonin",
+   "Exercise – 30 min aerobic 3‑5×/wk improves quality, 4 h before bed for vigorous, light stretching/yoga closer to bedtime",
+   "Cognitive wind‑down – progressive muscle relaxation, 4‑7‑8 breathing, journaling 5 min",
+   "Sleep‑tracking – wearable or app feedback, use data as guide, adjust gradually",
+   "Seek professional help – insomnia, snoring, daytime sleepiness → sleep disorders, campus sleep clinics",
+   "Sample 7‑day student sleep plan – table with wake‑time, bed‑time, evening routine",
+   "Key take‑aways – keep wake‑time within 1 h week, later bedtime on weekends only if shift wake‑time, consistent relaxation cue each night",
+   "Closing thoughts – Sleep under‑appreciated academic enhancer",
+   "Sleep can be competitive advantage – B‑average vs honor roll."
+  ],
+  "use": [
+   [
+    "weekend social jetlag equals flying New York to Denver and back every weekend",
+    23
+   ],
+   [
+    "poor sleep hurts grades as much as binge drinking (Hartmann and Prichard)",
+    8
+   ],
+   [
+    "basketball players sleeping nine-plus hours made 9 percent more field goals",
+    11
+   ],
+   [
+    "people short of sleep underestimate how badly they perform",
+    12
+   ],
+   [
+    "stress predicted poor sleep more strongly than caffeine, alcohol or screens (Prichard's study)",
+    25
+   ],
+   [
+    "dropping one first-year course raises the odds of leaving university by 14 percent",
+    21
+   ],
+   [
+    "students' bodies struggle to fall asleep before midnight",
+    23
+   ],
+   [
+    "first-year students go to bed about 75 minutes later than as high school seniors",
+    23
+   ],
+   [
+    "too little sleep sets off fight-or-flight, raises blood sugar and brings cravings",
+    19
+   ],
+   [
+    "over half of students want to hear about sleep from their university, a quarter do",
+    45
+   ],
+   [
+    "poor sleep makes a freshman more likely to drop a course",
+    21
+   ],
+   [
+    "more than a third fall asleep in class at least weekly",
+    13
+   ],
+   [
+    "treating sleep problems would cost less than poor college results",
+    45
+   ],
+   [
+    "mindfulness helped students fall asleep faster",
+    43
+   ],
+   [
+    "over two-thirds of students report serious trouble with drowsiness",
+    13
+   ],
+   [
+    "students take daytime fatigue as normal and treat it with caffeine",
+    26
+   ]
+  ],
+  "cut": {
+   "1": "Readers already know this",
+   "2": "Only announces stages below",
+   "9": "Repeats memory findings above",
+   "10": "Analogy only restates point",
+   "11": "Common knowledge; Stroop example shows it",
+   "13": "Restates impairment without adding information",
+   "14": "Repeats memory consolidation points",
+   "15": "Repeats memory effects already covered",
+   "16": "Only announces the next point",
+   "18": "Bare heading announcing next point",
+   "20": "Bare heading announcing next point",
+   "22": "Only announces the barriers",
+   "24": "Screen advice repeats this later",
+   "27": "Environment fixes below cover it",
+   "28": "Only announces the strategies",
+   "33": "Obvious noise remedies",
+   "35": "Obvious bedding advice",
+   "38": "Third screen measure; two suffice",
+   "46": "Sample plan repeats the advice",
+   "48": "Closing remark praising the subject",
+   "49": "Closing praise, no new information"
+  }
+ },
+ "fresh|F03": {
+  "A": [
+   "remote hire impact on culture, productivity, revenue",
+   "onboarding opportunity to showcase professionalism",
+   "confusion risk if not intentional",
+   "create Remote‑Onboarding Playbook",
+   "2–3 pages max",
+   "list tools, login URLs, contacts, daily schedule, etiquette notes",
+   "single reference reduces “where do I click?” emails",
+   "set up all accounts before start date",
+   "email (company domain) – IT/ops – Day –3",
+   "Slack/Teams – Team lead – Day –3",
+   "Project‑management (Asana, ClickUp…) – Project manager – Day –3",
+   "Cloud storage (Google Drive, OneDrive) – Admin – Day –3",
+   "Payroll/HR portal (Gusto, BambooHR) – Finance – Day –3",
+   "VPN – IT – Day –2",
+   "Video‑conference (Zoom, Teams) – Team lead – Day –2",
+   "Industry‑specific software – Relevant manager – Day –1",
+   "use shared spreadsheet checklist",
+   "assign onboarding buddy (direct manager)",
+   "ship physical welcome kit (optional)",
+   "company‑branded notebook, pen, welcome letter, prepaid coffee card",
+   "tangible belonging sense",
+   "align expectations around communication",
+   "core hours 3–4‑hour overlap (e.g., 10 am–2 pm EST)",
+   "response time norms (Slack 1 hr, email 24 hrs)",
+   "meeting etiquette (video on first month, mute, Raise Hand)",
+   "draft Remote‑Work Policy",
+   "one‑page policy covering work‑hour expectations, overtime, equipment reimbursement ($50/month internet), security guidelines, data privacy",
+   "adapt free templates from SBA or SHRM",
+   "schedule First‑Day Kickoff Call (45 min)",
+   "attendees new hire, manager, onboarding buddy",
+   "agenda introductions, playbook walk‑through, confirm logins, set tone",
+   "outcome three things: functioning laptop, core tools access, clear short‑term task list",
+   "conduct Company Culture Mini‑Session (30 min)",
+   "5‑minute founder video, mission, values, remote work importance",
+   "ice‑breaker “Two truths and a lie” or virtual coffee breakout",
+   "assign first Starter Task",
+   "low‑stakes, visible, 2–3 hrs (e.g., formatting template, competitor research)",
+   "set up Buddy Check‑In",
+   "buddy sends Slack message within first hour, confirms headset, webcam, internet speed",
+   "daily structured check‑ins (15‑30 min)",
+   "morning stand‑up, afternoon optional wrap‑up",
+   "schedule Team Introductions (30 min each)",
+   "one‑on‑one virtual coffees with key teammates, brief host instructions",
+   "deliver core training in bite‑size modules",
+   "15‑minute video clips or interactive guides, LMS options (Google Classroom, Notion, TalentLMS)",
+   "collect immediate feedback via 5‑question Google Form",
+   "questions about kit, tool access, communication clarity, enjoyment, improvement",
+   "transition to Project‑Based Work (weeks 2‑4)",
+   "small solo project, clear brief, success criteria, deadline, mentor review drafts",
+   "formalize Weekly Review Meetings (30 min Friday)",
+   "structure what accomplished, next, blockers, takeaway",
+   "encourage social connection",
+   "virtual coffee roulette (Donut), non‑work channel (#watercooler, #fun‑zone)",
+   "review equipment & expenses month 1",
+   "confirm hardware ergonomic, reimburse stipends, capture receipts",
+   "30‑day milestone – competence in core tasks, communication comfort",
+   "60‑day milestone – lead meeting, present update, contribute ideas",
+   "90‑day milestone – performance review, set next quarter objectives, confirm cultural fit",
+   "use simple rubric (Exceeds, Meets, Needs improvement)",
+   "ask employee what helps effectiveness, act on suggestions",
+   "automation & tools",
+   "checklist & task tracking – Trello or Asana Free tier",
+   "document storage – Google Workspace Starter",
+   "video meetings – Zoom free 40‑min, Microsoft Teams",
+   "password management – Bitwarden Free team plan",
+   "time‑zone coordination – World Time Buddy, Slack status",
+   "surveys – Google Forms, Typeform free",
+   "employee handbook – Notion public template",
+   "automate repetitive steps (Zapier workflow welcome email)",
+   "storytelling – share customer success, founder anecdotes, problem‑solving videos",
+   "recognition – public shout‑outs in #wins or all‑hands",
+   "transparency – shared roadmap (Miro, Notion)",
+   "quick checklist recap",
+   "playbook drafted, accounts created, welcome kit shipped, policy finalized, kickoff call scheduled, buddy briefed, starter task identified, weekly check‑in calendar set, training modules ≤15 min, 30/60/90 review dates entered",
+   "print list, stick on wall or virtual kanban, tick off items"
+  ],
+  "use": [
+   [
+    "newcomers see gaps that veterans no longer notice",
+    60
+   ],
+   [
+    "buddies matter more for remote people, who meet fewer faces",
+    18
+   ],
+   [
+    "a buddy passes on the unwritten rules",
+    18
+   ],
+   [
+    "when travel isn't possible, send a teammate to work beside the hire",
+    53
+   ],
+   [
+    "fast companies rush newcomers past getting to know people, so slow down on purpose",
+    52
+   ],
+   [
+    "a standard survey spares new hires inventing an introduction",
+    42
+   ],
+   [
+    "a simple checklist does for one hire a month, several need better tools",
+    17
+   ],
+   [
+    "explaining how each team serves the company's goals prevents silos",
+    42
+   ],
+   [
+    "bring remote hires to headquarters for a few days",
+    53
+   ],
+   [
+    "shared meals build rapport faster than work talk alone",
+    53
+   ],
+   [
+    "start by asking current staff about their own first days",
+    4
+   ],
+   [
+    "meetings with team leads show whom to ask about what",
+    42
+   ],
+   [
+    "a Meet the Team document shows newcomers who everyone is",
+    43
+   ],
+   [
+    "try several tracking tools before committing to one",
+    62
+   ]
+  ],
+  "cut": {
+   "1": "Common knowledge; only introduces topic",
+   "2": "Praise of the subject",
+   "3": "Readers already know this",
+   "7": "Restates the playbook's obvious benefit",
+   "8": "Account list and dates show this",
+   "17": "Generic tracking advice",
+   "20": "Minor detail of optional kit",
+   "21": "Praise of the welcome kit",
+   "22": "Only announces the next points",
+   "26": "Next point says the same",
+   "38": "Only announces buddy check-in details",
+   "44": "Next point specifies module format",
+   "52": "Only announces the next point",
+   "61": "Heading that only announces",
+   "62": "Repeats project-management tool point",
+   "63": "Repeats cloud storage point",
+   "64": "Repeats video-conference point",
+   "66": "Minor, optional tool suggestion",
+   "67": "Repeats feedback form point",
+   "68": "Playbook and policy already cover",
+   "70": "General culture advice, not onboarding",
+   "71": "General culture advice, not onboarding",
+   "72": "General culture advice, not onboarding",
+   "73": "Announces a recap",
+   "74": "Summary of earlier points",
+   "75": "Closing advice everyone knows"
+  }
+ },
+ "fresh|F04": {
+  "A": [
+   "EV sales >10 million units 2023, major manufacturers offer electric models",
+   "Families juggle school runs, grocery trips, weekend get‑aways, tight budgets",
+   "Decision to replace gasoline car consequential",
+   "Lower operating expenses",
+   "Electricity 2–3× cheaper per mile than gasoline",
+   "15,000 mi/year family saves $1,000–$1,500 annually",
+   "Conventional sedan service $800/yr, EV owners $300–$500 less",
+   "Higher purchase price",
+   "EVs 15–30 % more than comparable gasoline models after tax credits",
+   "Federal tax credit up to $7,500 US",
+   "Higher loan amounts → larger monthly payments",
+   "Financial calculus hinges on ownership length",
+   "5‑year horizon often yields net savings if home charging off‑peak",
+   "Sufficient range for daily life",
+   "Modern EVs 250–350 mi/charge, premium >400 mi",
+   "Daily commute <80 mi rarely issues",
+   "Consistent miles per charge simplifies planning",
+   "Long trips require planning",
+   "Thousands of fast‑charging stations US, Europe, China, coverage uneven",
+   "150 kW DC fast charger 20–30 min for ~100 mi",
+   "Families with tight schedules find this inconvenient vs 5‑min fuel stop",
+   "Home charging convenience",
+   "Level 2 charger 240 V overnight, full tank each day",
+   "Smart chargers integrate with demand‑response, cheapest or renewable power",
+   "Up‑front installation expenses",
+   "Electrical upgrades: new breaker, conduit, panel upgrade",
+   "Installation $500–$2,500 depending on complexity",
+   "Multi‑car households increase capacity and cost",
+   "Evaluate home electrical capacity early",
+   "Reduced emissions",
+   "Zero tailpipe emissions, benefit for children outdoors, urban areas",
+   "Pairing with rooftop solar shrinks carbon footprint",
+   "Manufacturing footprint",
+   "Battery production uses lithium, cobalt, nickel, environmental and human‑rights concerns",
+   "Lifecycle emissions lower than gasoline but upfront impact non‑trivial",
+   "Battery recycling rates improving but not universal",
+   "Long‑term emissions benefits outweigh manufacturing impacts if vehicle kept ~10 yr",
+   "Flexible interior layout",
+   "Flat floor, more rear legroom, low load floor, easy strollers, sports gear",
+   "Frunk extra storage for groceries, diaper bag",
+   "Battery pack intrusion",
+   "Reduced trunk volume, compact EV 20 % less luggage vs conventional counterpart",
+   "Few EVs offer third row, limiting large families unless larger crossover or minivan‑style EV",
+   "Test cargo space with usual family haul before buying",
+   "Strong residuals",
+   "2023 Tesla Model Y retained ~70 % MSRP after 3 yrs",
+   "Used‑EV demand rising as governments phase out ICVs",
+   "Rapid tech evolution",
+   "Battery energy density and charging speeds improve yearly",
+   "New EV may feel dated in 5 yrs, affecting trade‑in",
+   "Some makers lock features behind subscription fees, increasing ownership cost",
+   "Choose model with strong brand reputation, upgrade‑friendly software roadmap",
+   "High safety ratings",
+   "Rigid battery pack acts as crumple zone, top safety scores in crash tests",
+   "Many EVs ship with automatic emergency braking, lane‑keeping, adaptive cruise as standard",
+   "New‑vehicle reliability concerns",
+   "Early‑model teething problems: door handles, software glitches, charge‑port reliability",
+   "Over‑the‑air updates patch issues but can frustrate owners",
+   "Look for EVs on market 1–2 model years, check reliability ratings (Consumer Reports, J.D. Power)",
+   "Final verdict",
+   "Driving patterns: most trips <200 mi/day → range non‑issue",
+   "Home charging feasibility: Level 2 setup game‑changer",
+   "Budget horizon: 5 yr or longer tilts economics toward EV",
+   "Values: environmental stewardship, safety compelling",
+   "Savings on fuel, maintenance, convenience of home charging, zero tailpipe emissions often outweigh higher upfront price and charging inconvenience for families with infrastructure support."
+  ],
+  "use": [
+   [
+    "a home charger can cost nearly as much as a year of petrol for an old car",
+    27
+   ],
+   [
+    "without private parking a home charger may be impossible",
+    22
+   ],
+   [
+    "price caps on grants can count the options too",
+    10
+   ],
+   [
+    "keeping an older petrol car covers long trips and heavy loads",
+    18
+   ],
+   [
+    "public chargers can be broken or refuse your card",
+    19
+   ],
+   [
+    "grants get cut or withdrawn with little warning",
+    10
+   ],
+   [
+    "cheap night tariffs may need a smart meter",
+    13
+   ],
+   [
+    "look where the car's charging port sits before choosing the wall",
+    29
+   ],
+   [
+    "check the car's charging rate, it may be set to a lower speed",
+    23
+   ],
+   [
+    "ask for a free site survey, since running cable across a property is costly",
+    27
+   ],
+   [
+    "check the installer is approved for the grant before booking",
+    27
+   ],
+   [
+    "free chargers at supermarkets can cut costs a lot",
+    19
+   ],
+   [
+    "many charging networks mean many apps on your phone",
+    19
+   ],
+   [
+    "brochures are full of jargon, so learn the terms first",
+    59
+   ]
+  ],
+  "cut": {
+   "1": "Background scene-setting readers know",
+   "2": "Generic scene-setting",
+   "3": "Obvious",
+   "4": "Only announces points 5–7",
+   "8": "Only announces point 9",
+   "11": "Common knowledge",
+   "12": "Point 13 says it concretely",
+   "14": "Only announces point 15",
+   "17": "Says little readers don't know",
+   "18": "Only announces charging details",
+   "21": "Obvious from charging time",
+   "22": "Only announces points 23–24",
+   "25": "Only announces points 26–27",
+   "30": "Only announces emissions points",
+   "31": "Widely known; praises EVs",
+   "33": "Heading only; 34 covers it",
+   "35": "Point 37 covers this",
+   "38": "Only announces interior points",
+   "41": "Point 42 gives the effect",
+   "45": "Point 46 shows it",
+   "48": "Only announces points 49–50",
+   "49": "Point 50 carries the consequence",
+   "53": "Only announces point 54",
+   "56": "Only announces point 57",
+   "60": "Heading only",
+   "62": "Repeats home charging points",
+   "63": "Repeats point 13",
+   "64": "Vague summary of earlier points",
+   "65": "Closing summary repeats everything"
+  }
+ },
+ "fresh|F10": {
+  "A": [
+   "Istanbul spans two continents, seven hills, 1000+ years history",
+   "three days enough to feel pulse, not rush treasures",
+   "balance famous sights with everyday rhythms",
+   "Old City focus",
+   "start early in Sultanahmet, historic peninsula",
+   "breakfast: simit, sheep cheese, olives, tomatoes, tulip tea",
+   "Turkish breakfast slow affair, watch street come alive",
+   "Hagia Sophia",
+   "built 6th century Byzantine cathedral, later Ottoman mosque, vast dome",
+   "look up mosaics, graffiti Viking visitors",
+   "Blue Mosque",
+   "six minarets, Iznik tiles, remove shoes, dress modestly, visit outside prayer times, courtyard busy",
+   "lunch options",
+   "Sultanahmet Köftecisi grilled meatballs, side streets lokanta ready‑made dishes",
+   "Topkapı Palace",
+   "sultans home 4 centuries, courtyards, kitchens, Harem, explore slowly",
+   "Basilica Cistern",
+   "6th century reservoir, columns, shallow water, hushed cathedral atmosphere",
+   "finish day underground",
+   "evening",
+   "stroll waterfront, watch sunset Sea of Marmara",
+   "Day Two: Bazaars, Bridges, Hills",
+   "start Grand Bazaar, 60+ streets, thousands shops, haggling friendly, unhurried",
+   "hand‑woven carpets, ceramics, leather goods, lamps",
+   "maze part of fun",
+   "Spice Bazaar",
+   "saffron, sumac, Turkish delight, dried fruit, buy pistachios, lokum",
+   "Galata Bridge",
+   "fishermen railings, restaurants lower deck, plate balık ekmek fish sandwich boat",
+   "Galata Tower",
+   "sweeping views old city skyline",
+   "Istiklal Avenue",
+   "pedestrian boulevard, bookshops, record stores, historic buildings",
+   "ride red tram to top, wander Cihangir, Çukurcuma cafés, antique shops",
+   "evening dinner",
+   "rakı anise spirit cloudy with water, meze, Meyhanes taverns",
+   "Day Three: Bosphorus, Asian Side",
+   "public ferry Bosphorus, inexpensive fare, views palaces, yalıs, mansions",
+   "open deck, wind, gulls, ferry to Kadıköy 20 min, daily commuter life",
+   "Kadıköy",
+   "Güneşli Bahçe market olives, cheeses, spices, produce, cafés, street art, relaxed district",
+   "optional return European side",
+   "Dolmabahçe Palace 19th century, crystal chandeliers, gilded halls",
+   "Süleymaniye Mosque Mimar Sinan, quiet sweeping views",
+   "farewell meal",
+   "Ottoman‑inspired dishes, kebab house, baklava, künefe, Turkish coffee, read grounds if host offers",
+   "Practical Tips",
+   "Istanbul Card trams, metros, ferries",
+   "carry cash small shops, most restaurants card",
+   "dress modestly mosques, ask before photographing people",
+   "comfortable shoes hills steep cobblestones",
+   "three days never enough, want return."
+  ],
+  "use": [
+   [
+    "some booking sites may be blocked, so reserve before arriving",
+    47
+   ],
+   [
+    "palace and harem tickets are sold separately",
+    16
+   ],
+   [
+    "some ticket offices take only lira",
+    49
+   ],
+   [
+    "agree on the fare before getting into a taxi, some skip the meter",
+    48
+   ],
+   [
+    "a rooftop bar can replace a paid lookout",
+    31
+   ],
+   [
+    "the Spice Bazaar suits small gifts and overwhelms less than the Grand Bazaar",
+    27
+   ],
+   [
+    "check closing days and prayer times before planning the day",
+    47
+   ],
+   [
+    "ask about lifts, many older buildings have none",
+    51
+   ],
+   [
+    "print the e-visa before you travel",
+    47
+   ],
+   [
+    "autumn cools fast, so pack warm layers",
+    51
+   ],
+   [
+    "airport security queues are long, so arrive earlier than usual",
+    52
+   ],
+   [
+    "a food tour early on teaches you the neighbourhoods",
+    7
+   ],
+   [
+    "hotel staff often speak good English",
+    49
+   ],
+   [
+    "ordinary big-city street smarts still apply",
+    50
+   ]
+  ],
+  "cut": {
+   "1": "Scene-setting readers already know",
+   "2": "Announcement and praise",
+   "3": "Generic framing",
+   "4": "Point 5 already says it",
+   "7": "Atmosphere, nothing to act on",
+   "13": "Only announces point 14",
+   "19": "Filler transition",
+   "20": "Bare heading; point 21 covers",
+   "24": "Expected bazaar goods",
+   "25": "Filler remark",
+   "31": "Obvious for a tower",
+   "33": "Generic description of the avenue",
+   "42": "Returning is obvious",
+   "45": "Only announces point 46",
+   "47": "Heading only announces tips",
+   "51": "Common knowledge for sightseeing",
+   "52": "Closing remark"
+  }
+ },
+ "fresh|F11": {
+  "A": [
+   "food waste expensive, easy overlook",
+   "waste costs ingredients labor energy revenue loss",
+   "industry estimates share of food discarded",
+   "loss impacts profitability for thin‑margin owners",
+   "no expensive equipment needed to reduce waste",
+   "requires attention planning habits",
+   "first step is measurement",
+   "few owners track trash precisely",
+   "log discarded food for 1‑2 weeks, item quantity reason",
+   "reasons include spoiled, over‑prepped, plate waste, trim",
+   "patterns often surprising",
+   "more salad component prep than sales, garnish left on plates",
+   "knowing waste location targets efforts",
+   "purchasing is next lever",
+   "ordering too much common waste cause",
+   "review sales history, build par levels min/max per ingredient",
+   "order smaller amounts more frequently, especially perishables",
+   "suppliers adjust quantities, accept substitutions, realistic specialty use",
+   "unusual ingredient sits weeks, drains cash quietly",
+   "inventory organization matters",
+   "adopt first‑in, first‑out system",
+   "label with date, store visible",
+   "raw below ready‑to‑eat, spoil quickly near front",
+   "organized storage reduces forgotten containers",
+   "menu design can prevent waste",
+   "ingredients in multiple dishes support several items",
+   "cilantro for soup, sauce, garnish",
+   "rotating daily special uses near‑expiry ingredients, limit menu variety",
+   "fewer, well‑chosen ingredients mean less spoilage",
+   "prep practices deserve attention",
+   "batch‑prep only expected sales, use scheduled prep lists",
+   "plan trim and scraps intentionally",
+   "peels bones → stocks, stems pickled, bread ends → croutons, pudding",
+   "train staff to view by‑products as resources",
+   "portion control important",
+   "standardized recipes with measured portions",
+   "weigh proteins, use scoops, enforce specs",
+   "consistent portions protect food cost and waste numbers",
+   "consider unsellable food disposition",
+   "food rescue orgs/food banks accept surplus if safe",
+   "partner with farms for scraps to feed animals or compost",
+   "small compost bin reduces landfill, lowers hauling costs",
+   "reducing waste is ongoing culture",
+   "involve team, share numbers, celebrate progress",
+   "cooks/servers see less waste = better profit, sustainability, become partners",
+   "small consistent changes add significant yearly savings, position restaurant as thoughtful, resource‑respecting business."
+  ],
+  "use": [
+   [
+    "stock from vegetable peels cut one soup's food cost from 28 to 12 percent (UMass Amherst)",
+    33
+   ],
+   [
+    "chard stems cost the same per pound as the leaves",
+    32
+   ],
+   [
+    "throwing the stems away in effect doubles the price of the leaves",
+    32
+   ],
+   [
+    "chef Dan Barber bakes cheese whey into bread and turns juice pulp into veggie burgers",
+    33
+   ],
+   [
+    "people overbuy because they fear running out",
+    15
+   ],
+   [
+    "order fewer pastries for business breakfasts, guests take what is there",
+    31
+   ],
+   [
+    "a no-waste kitchen takes constant gentle pressure, harder than finding uses for scraps",
+    43
+   ],
+   [
+    "a menu line like 'risotto with farm vegetables' leaves room to change the plate",
+    28
+   ],
+   [
+    "ageing product can feed the staff meal",
+    28
+   ],
+   [
+    "take a dish off when the ingredients run out",
+    28
+   ],
+   [
+    "carrot tops go into pesto, peels into stock",
+    33
+   ],
+   [
+    "melon rind can be pickled",
+    33
+   ],
+   [
+    "rotisserie carcasses enrich soup, extra grains become bread or rice pudding",
+    33
+   ],
+   [
+    "leftover omelette prep can become fried rice, cheese and meat ends a chef's salad",
+    33
+   ],
+   [
+    "kitchens overlook scraps that could become stock, preserved lemons or syrup",
+    33
+   ]
+  ],
+  "cut": {
+   "1": "Announces topic; reader knows",
+   "2": "Common knowledge about waste costs",
+   "4": "Repeats that waste costs money",
+   "6": "Generic; later steps show this",
+   "8": "Obvious lead-in to logging",
+   "11": "Only announces the examples",
+   "13": "Restates why measurement matters",
+   "14": "Announces purchasing points",
+   "19": "Restates over-ordering problem",
+   "20": "Announces storage points",
+   "24": "Summary of storage advice",
+   "25": "Announces menu points",
+   "29": "Summarizes menu advice",
+   "30": "Announces prep points",
+   "35": "Announces portion points",
+   "38": "Obvious benefit of portioning",
+   "43": "Platitude; next point acts",
+   "45": "Elaborates benefit of involving team",
+   "46": "Closing summary and praise"
+  }
+ }
+}

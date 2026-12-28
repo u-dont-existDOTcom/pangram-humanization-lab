@@ -17,5 +17,6 @@ Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewri
 
 **3. A temperature for ideas and references.** How unpredictable may ideas and references get? The more average the ideas, the more has to be done to a text; now and then a rarer reference helps without changing what is said. Joel's examples in the home office text: "a separate room" to "a Feng shui master", "(the sun won't be jealous!)".
 - These also go into the log and can be undone one by one.
+- **28 December, where the references could come from** (`bigger-rewriter-20261226/RESULTS.md`, 14:35): points looked up in articles people have published on the subject raise the Human share from 47% to 66 to 80% on average; points a model thinks up don't. So each added point can carry its source in the log. Still to do: place them so that the text stays clear, and check every fact against its source.
 
 **How 1 and 3 could be trained in, not only asked for:** when the pairs are made, measure in each how many explanations and how many unexpected references the person's side has that the AI side lacks, and put the two levels in front of the source text. The user's settings then set the same two levels.
