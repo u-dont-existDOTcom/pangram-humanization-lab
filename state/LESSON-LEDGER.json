@@ -2609,6 +2609,17 @@
       "source_path": "state/generation/deepseek-writer-pilot-20261228/RESULTS.md",
       "source_ref": "gpt/deepseek-writer-pilot-20261228",
       "source_sha256": "3135e4caef1c87ad3b7c71838b15e7bdf9b3e59c5b6fdb80c221cb9f699785e1"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "Both independent blinded graders preferred either one-pass full-source checker repair to actual selected best-of-64 and direct DeepSeek on all six synthetic topics, with six source-relative ready articles per repaired arm. GPT preferred three and tied three against Claude by both graders.",
+      "id": "L-27fb06d646-01",
+      "promoted_to": [],
+      "reason": "Operational pilot confounds full-source access, settings, target length and compute, uses six cases and model judges, no new Pangram measurements. Needs more cases and matched settings before general promotion.",
+      "recorded_at_utc": "2026-12-28T14:21:21.986315+00:00",
+      "source_path": "state/generation/best64-source-checker-pilot-20261228/RESULTS.md",
+      "source_ref": "gpt/deepseek-writer-pilot-20261228",
+      "source_sha256": "27fb06d6464af856e615dea79ce892e0fe4413f0607dd2a25b376be853f25fb8"
     }
   ],
   "schema_version": 1
