@@ -35,7 +35,7 @@ if __name__ == '__main__':
         O = {}
         for k, x in C.items():
             if ':%s|' % ARM not in k: continue
-            i = k.split('|', 1)[1].split('#')[0]; req = re.search(r'<request>\n(.*?)\n</request>', G[ARM + '|' + i], re.S)[1]; O[k] = P % (req, '\n'.join('- ' + n for n in M[i]['notes']), num(x['text']))
+            i = k.split('|', 1)[1].split('#')[0]; req = re.search(r'<request>\n(.*?)\n</request>', G[ARM + '|' + i], re.S)[1]; i = i if i in M else ARM + '|' + i; O[k] = P % (req, '\n'.join('- ' + n for n in M[i]['notes']), num(x['text']))
         json.dump(O, open(sys.argv[2], 'w'), ensure_ascii=False); print(len(O), max(len(x) for x in O.values()))
     else:
         A = json.load(open(sys.argv[2])); N = {}; L = {}; g = random.Random(38)
