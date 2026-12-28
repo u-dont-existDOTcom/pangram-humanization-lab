@@ -1613,3 +1613,60 @@ The first column and the second differ in the notes too: up to 13 commonplace po
 **Technical:** the 740 MB adapter goes up in 6 minutes in 12 streams (`upmany.py`) instead of more than an hour in one. Machine $1.76, given back 19:35.
 
 **Next, when there are credits:** the 15 final texts that weren't read (`checks106.json`), the same texts before repair to see what turns a section, and fewer points with 27 words each so that the length stays near the draft's.
+
+## 23:00 UTC, 28 Dec: room for each point is what counts, borrowed points aren't needed. On twelve drafts nothing was tuned on: 0% before, 81 to 86% Human on average after the first try, 7 to 8 of 12 fully Human. New: a first reader who asks the author, and a loop from editor to writer
+
+133 readings, machines $3.34 (one gave out while loading, $0.56). Files in `job61/`. The writer is still n16, nothing was trained. Readings are of the first random try, nothing chosen.
+
+**1. The texts of the last round that weren't read.** All 24 after repair and fact pass: 87% on average, 12 of 24 fully Human (18 shorter drafts 87%, 10; six long ones 88%, 2). The balcony text was [100%](https://www.pangram.com/history/c3a7921c-bd7f-4ec9-b365-6fd3c5cacc9c) before the repair and [90%](https://www.pangram.com/history/dbf771cd-7fed-4861-921a-a16dda686c2b) after it, the electric car [71%](https://www.pangram.com/history/ccedb141-0f8d-421d-bfbc-f0ce3692849f) and [52%](https://www.pangram.com/history/be648d74-3642-41ed-a36f-c44812cd126c). In the balcony text the section that turned hadn't been touched at all. So a few changed words elsewhere can turn a finished section, and Pangram has to come after the last change.
+
+**2. Room, not borrowed points** (`room62.py`, the 18 drafts, each written whole):
+
+| what the writer gets | words (drafts 580) | mean | fully Human |
+|---|---|---|---|
+| kept points and as many borrowed ones, 27 words each (19:40) | 930 | 76% | 11 of 18 |
+| kept points and one borrowed for every three, 27 words | 680 | 69% | 10 of 18 |
+| **the draft's kept points alone, 27 words each** | 630 | 80% | 13 of 18 |
+| **the same, 36 words each** | 720 | **90%** | **13 of 18** |
+
+The commonplaces of the draft are cut as before, each with its reason, and the writer may add reasons and explanations. This corrects 14:35 and 18:10: borrowed points helped there because they brought room, or an equal amount of other text; with enough room the draft's own points do as well or better (36 words against as many borrowed ones: 15 points more, standard error 10). Nothing from outside means no strange facts, no sources to check, no article retold.
+
+**3. Twelve new drafts** (`fresh60.py`: six by GPT 6.2, six by Claude Sonnet; the first six read 0% Human, the others weren't read). Own kept points, 36 words each, long ones in sections (whole instead of in sections they bring 65% against 77%).
+
+| new draft | as written | small repairs | editor and writer, one round | two rounds |
+|---|---|---|---|---|
+| first 5K run (GPT, 653 words) | [100%](https://www.pangram.com/history/6608278c-78c2-4624-8481-c79b1c96c239) | [100%](https://www.pangram.com/history/82d620b2-f901-4c64-92c4-5a918e154bf7) | [100%](https://www.pangram.com/history/75e68798-c25a-423f-b615-ef8cd40535e3) | [100%](https://www.pangram.com/history/46deb500-4659-419d-b098-c6f5e08f49c4) |
+| reading aloud to children (Claude, 704) | [100%](https://www.pangram.com/history/0fcda1dc-021e-4774-900f-6a14eabf1644) | [100%](https://www.pangram.com/history/9599c6d8-7f08-4955-8c37-ec5cb4abca01) | [100%](https://www.pangram.com/history/bcdd603d-3870-4fd3-bf1b-57557b891495) | [100%](https://www.pangram.com/history/9950ca19-1f2e-4bb3-9e57-defc3eeba30b) |
+| negotiating a salary (GPT, 756) | [100%](https://www.pangram.com/history/4454b31c-df8b-4263-beec-7def21e517da) | [80%](https://www.pangram.com/history/115264d7-9328-4ecb-a58d-809763a1e032) | [100%](https://www.pangram.com/history/1d9c1813-6499-4b64-8f70-bded0d16df9e) | [100%](https://www.pangram.com/history/9c94a104-dce6-4e9b-a007-86cfca40220c) |
+| renting or buying (Claude, 770) | [100%](https://www.pangram.com/history/3d370a00-5c0c-466b-bf12-130e66c92235) | [100%](https://www.pangram.com/history/64ee8fb3-03b1-404f-967b-5685fc78d419) | [100%](https://www.pangram.com/history/cea606e5-374a-41ca-be15-74359ca4fab0) | [100%](https://www.pangram.com/history/30fe25f7-d405-440a-b215-7107fec06374) |
+| how the bicycle changed life (GPT, 654) | [100%](https://www.pangram.com/history/df09b788-7320-4069-8734-b82668e8a2c7) | [100%](https://www.pangram.com/history/e0f91d0d-527b-44aa-ad0b-8e1d27c71a93) | [100%](https://www.pangram.com/history/3aa8a4fe-3bc2-46fa-8670-90a051219e79) | [100%](https://www.pangram.com/history/1abb4628-aae3-4d55-b599-9ad9705406f4) |
+| cutting the electricity bill (Claude, 681) | [71%](https://www.pangram.com/history/716655f0-0c15-49ce-b0eb-749123b3c0fc) | [45%](https://www.pangram.com/history/6217ffd8-b4e1-4969-a7a0-5b9e82a20e9b) | [52%](https://www.pangram.com/history/8b1bf8c0-4c21-483c-b1a1-ffef6e837efa) | [36%](https://www.pangram.com/history/d2266094-5fb9-491e-8e2e-a39578ae8a8b) |
+| social media for a bakery (GPT, 1,271) | [41%](https://www.pangram.com/history/606aa803-8694-4833-b4b5-6e7c056cbf29) | [30%](https://www.pangram.com/history/d481a800-1b6e-44b6-bf68-e15fe4056cd7) | [29%](https://www.pangram.com/history/a18d3e67-5f75-478b-b748-09bcd9236441) | [16%](https://www.pangram.com/history/2e89e5f2-2adf-4095-8e5d-138ab19ff71d) |
+| nature in cities (Claude, 1,210) | [96%](https://www.pangram.com/history/d0253c6f-08a7-42f8-b127-1288aabfc058) | [95%](https://www.pangram.com/history/e7cd7384-4b00-4ba7-bedf-78afd611bea2) | [100%](https://www.pangram.com/history/368a4aa0-d9ed-488d-ae1e-bab42e82ccdc) | [100%](https://www.pangram.com/history/4be030b8-dcc6-4944-bfbd-a7ee66ab6931) |
+| cover letter (GPT, 1,344) | [77%](https://www.pangram.com/history/3cc49df6-4649-4874-b116-841905e82ab6) | [57%](https://www.pangram.com/history/0fc6832a-2275-4a8a-8eb8-27d8708032a1) | [42%](https://www.pangram.com/history/f77d3bf5-3f5a-4b3d-be16-36794f483966) | [51%](https://www.pangram.com/history/8e8e140b-9246-4b5b-b81a-43b51e95038e) |
+| flying with a toddler (Claude, 1,241) | [46%](https://www.pangram.com/history/e8f94d9f-fda5-4c27-8ae4-a9f1ef75bf13) | [37%](https://www.pangram.com/history/e4e2d519-0059-40c4-bd0d-ca8c94e93664) | [86%](https://www.pangram.com/history/63a2a217-13a7-4483-9db6-e3ece24f204b) | [86%](https://www.pangram.com/history/57dd163e-d6fa-49b6-b59d-fcce9d447330) |
+| what causes inflation (GPT, 1,243) | [100%](https://www.pangram.com/history/aaf42cba-e5ba-4f62-99d7-c1d22312e6ff) | [100%](https://www.pangram.com/history/1f2eaef3-5a81-4fb9-af46-ea1b9a7d093d) | [100%](https://www.pangram.com/history/5574b39a-1a23-400b-96e8-ebbf81dc08e4) | [86%](https://www.pangram.com/history/cec9ebf6-80ee-45d7-841f-c2af33f74fc0) |
+| solar panels (Claude, 1,175) | [100%](https://www.pangram.com/history/33799e3d-ddec-4f2f-99c3-867e2a1c9227) | [83%](https://www.pangram.com/history/35b654bb-cfde-4f9a-870f-34156ae85f52) | [100%](https://www.pangram.com/history/839400fe-90ce-4b28-b108-1e84a8360d2e) | [100%](https://www.pangram.com/history/71685ad8-fb5c-4969-8031-6a13bbd0f1de) |
+| **mean, fully Human** | 86%, 7 of 12 | 77%, 5 of 12 | 84%, 8 of 12 | 81%, 7 of 12 |
+
+Up to 800 words 5 of 6 pass in every version but one; long ones 2 to 3 of 6.
+
+**4. How well do they read, and are they right?** Strict comparison with the whole draft (Claude Sonnet), and a careful reader (Claude Haiku), for 1,130 to 1,280 words:
+
+| | facts of its own | said differently | missing | clear | senseless | invented (reader) |
+|---|---|---|---|---|---|---|
+| as written | 11.6 | 11.7 | 4.6 | 5.5 | 1.5 | 2.1 |
+| small repairs, four passes | 6.8 | 10.1 | 4.1 | 6.4 to 6.8 | 0.8 to 1.0 | 0.6 to 0.7 |
+| loop, one round | 9.2 | 12.0 | 3.7 | 5.6 to 6.1 | 1.1 to 1.3 | 1.3 to 2.0 |
+| loop, two rounds | 6.8 | 13.2 | 3.3 | 5.6 | 1.1 | 1.2 |
+
+This is the weak side. The strict reader counts small things too, but about ten statements an article that aren't quite the author's are too many.
+
+**5. The loop from editor to writer** (Joel's idea, `loop77.py`): the editor (gpt-oss-120b) only says what is wrong in a passage and what it has to say; the writer writes it anew, ten tries, going on from the text before it; the editor takes the first try without a fault. In two rounds 60 of about 320 passages were written anew, 23 cut, for 25 no try was without a fault. The texts keep their reading better than with small repairs (8 and 7 of 12 against 5; too few to be sure), and nothing of the content gets lost. But they don't get clearer: a writer who has never learned to take a note makes new slips with each new passage. That is what has to be trained.
+
+**6. The first reader** (Joel, 21:53; `screen72.py`): looks for what is confusing, contradictory, underexplained, overexplained or badly explained. What three of four readings would mend alike is mended and logged; what only the author can know becomes a question with two or three suggestions that can be put in as they stand. On 52 drafts: about one question a draft. Good ones: "Should this refer to roof lifespan or panel lifespan?" (solar draft), and whether the mortgage principal counts as a cost or as equity (the draft says both). Two faults found and changed, not tested yet: it asked the author about slips of our own writer, so now his own draft decides whether he is asked; and one suggestion had an invented figure, so suggestions with a figure or a source the draft doesn't have are thrown out. It missed the contradiction Joel had found in the emergency fund draft ("a percentage or a set amount").
+**Rule from Joel (21:55):** the tool never makes something up to pass. A place it can't say right stays or becomes a question, and that isn't counted as a failure of the tool. Every round reports three numbers: passes, invented facts left, questions asked. [An example all the way through](job61/example-renting-or-buying.md).
+
+**7. GPT's recommendations of 21:25** (`best64-source-checker-pilot-20261228/TRAINING-LANE-RECOMMENDATIONS.md`): taken over are the whole draft as the measure for the checker (`source76.py`), hard limits for training examples (no example with a wrong or invented claim or a missing condition counts as good; examples where nothing has to be changed), and quality judged apart from Pangram. Not taken over: GPT or Claude as teachers, their output stays out of training data. Its own trial shows the other side: whole texts repaired by GPT or Claude were rated 9 of 10, and all 12 read 0% Human.
+
+**Next:** teach the writer to revise. Pairs from human texts: an open model damages a passage in a known way (wrong figure, lost condition, invented detail, muddled reason, repetition), the editor's note says what is wrong, the target is the human passage as it was; about a third of the examples need no change. Then the same twelve drafts again.

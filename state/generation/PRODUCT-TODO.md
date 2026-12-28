@@ -2,6 +2,17 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 28 December 2026, 21:53 to 22:16 UTC, from Joel
+
+**4. A first reader who asks.** The tool screens for what isn't explained well, overexplained, underexplained, confusing or contradictory. What can't obviously be fixed stays as a question for the author, with some suggestions. First version: `bigger-rewriter-20261226/job61/screen72.py`, [example](bigger-rewriter-20261226/job61/example-renting-or-buying.md).
+- The article works without an answer; each suggestion can be put in with one click.
+- **Never make something up to pass.** If the tool can't figure out how to say something right, that isn't a fault of the system; other humanizers would probably invent something at that point, ours doesn't. Questions are counted by themselves, not as failures.
+- To do: ask only about what the author's own draft leaves open, never about our writer's slips; check again after an answer has been put in.
+
+**5. The editor sends work back to the writer**, the way people do it, instead of repairing the text himself (`job61/loop77.py`). The log shows for each passage what the editor objected to, before and after.
+
+**Changed by the results of 28 December, 23:00:** outside points are no longer the standard way (see below at 3). The draft's own points with enough room do as well, so an outside reference is an extra the user can switch on.
+
 ## 27 December 2026, 07:07 UTC, from Joel
 
 **1. A setting for how much the tool may explain.** AI texts say things that are no use to the reader because they aren't explained. A person says why a thing matters, and that is also the better writing. The tool then has to guess what the writer meant, which Joel finds justifiable if it is done smartly, but the user decides how far it goes.
