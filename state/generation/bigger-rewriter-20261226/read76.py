@@ -1,0 +1,18 @@
+# every reading of the two new writers, against what was known before: old detector, editor's rating, commas, lists, length.   python3 read76.py [scores of another detector by key ...]
+import json, re, sys, statistics as st, collections
+H = '/mnt/hdd/home/joel/claude-train/run13/out/texts/'; J = lambda f: json.load(open(f)); w = lambda t: max(1, len(t.split()))
+X = {'n15:s0|fresh|F06#12': 45, 'n15:s2|fresh|F07#6': 100, 'n15:s2|fresh|F08#6': 100, 'n15:s2|fresh|F09#7': 36, 'n16:s0|fresh|F02#10': 0, 'n16:s0|fresh|F05#14': 100, 'n16:s1|fresh|F12#5': 47, 'n16:s2|fresh|F11#8': 36, 'n16:s1|fresh|F10#8': 34, 'n16:s1|fresh|F09#3': 100, 'n16:s1|fresh|F08#12': 100, 'n16:s0|fresh|F07#2': 100, 'n16:s2|fresh|F06#1': 100,
+ 'n16:s2|fresh|F01#14': 63, 'n16:s1|fresh|F03#3': 0, 'n16:s2|fresh|F04#4': 88, 'n16:s0|fresh|F01#2': 0, 'n16:s0|fresh|F02#5': 0, 'n16:s1|fresh|F03#5': 39, 'n16:s1|fresh|F04#7': 33, 'n16:s1|fresh|F05#4': 49, 'n16:s1|fresh|F06#15': 100, 'n16:s0|fresh|F07#8': 100, 'n16:s0|fresh|F08#14': 41, 'n16:s0|fresh|F09#5': 0, 'n16:s0|fresh|F10#3': 0, 'n16:s0|fresh|F11#2': 0, 'n16:s1|fresh|F12#15': 100,
+ 'n16:s0|model|cc-1893da80266268#11': 0, 'n16:s0|model|cc-69394d8774760a#14': 0, 'n16:s0|model|cc-9f7e9b65a1be6a#6': 91, 'n16:s0|model|cc-b6845469d93f7e#6': 0, 'n16:s0|nb|B003#9': 0, 'n16:s0|nb|B014#0': 0, 'n16:s0|nb|B036#13': 0, 'n16:s0|nb|B041#3': 0}
+X.update(J('read76-n.json') if __import__('os').path.exists('read76-n.json') else {})
+if __name__ == '__main__':
+    O = {s: J(H + s + '.json') for s in ('n15', 'n16')}; W = {s: J(H + 'w8-%s.json' % s) for s in O}; A = J('rate13.json'); three = re.compile(r"[\w’'()-]+(?: [\w’'()-]+){0,6}, [\w’'()-]+(?: [\w’'()-]+){0,6},? (?:and|or) [\w’'-]+"); rk = lambda x: [st.mean([i for i, z in enumerate(sorted(x)) if z == v]) for v in x]; rho = lambda a, b: st.correlation(rk(a), rk(b)); R = []
+    for k, r in X.items():
+        s, q = k.split(':', 1); b, i = q.rsplit('#', 1); t = O[s][b][int(i)]['t']; z = A.get(k) or {}; R.append(dict(k=k, r=r, w8=W[s][q][0], words=w(t), commas=t.count(',') / w(t) * 100, lists=len(three.findall(t)) / w(t) * 100, I=len(re.findall(r"\b(I|my|I'm|I've)\b", t)) / w(t) * 100, you=len(re.findall(r"\byou(r|rs)?\b", t, re.I)) / w(t) * 100, clear=z.get('clear'), invented=z.get('invented'), senseless=z.get('senseless'), wrong=z.get('wrong'), missing=z.get('missing')))
+    for g, L in (('all', R), ('n16, fresh', [x for x in R if x['k'].startswith('n16') and '|fresh|' in x['k']])):
+        print(g, len(L), 'fully Human', sum(x['r'] >= 95 for x in L), 'mean %.0f' % st.mean(x['r'] for x in L), '| order with the reading:', ' '.join('%s %.2f' % (m, rho([x[m] for x in L if x[m] is not None], [x['r'] for x in L if x[m] is not None])) for m in ('w8', 'words', 'commas', 'lists', 'I', 'you', 'clear', 'invented', 'senseless', 'wrong', 'missing')))
+    a = [x for x in R if x['r'] >= 95]; b = [x for x in R if x['r'] < 95]; print('w8 apart: %.2f' % st.mean((p['w8'] > n['w8']) + .5 * (p['w8'] == n['w8']) for p in a for n in b))
+    for lo, hi in ((-9, -3), (-3, -1), (-1, 9)): L = [x['r'] for x in R if lo <= x['w8'] < hi]; print('w8 %d to %d: %d texts, %d fully Human, mean %.0f' % (lo, hi, len(L), sum(r >= 95 for r in L), st.mean(L)))
+    if __import__('os').path.exists('read76-n.json') or len(X) == 40:
+        V = {}; [V.update(J(f)) for f in sys.argv[1:]]; L = [(V[k][0], r) for k, r in X.items() if k in V]
+        if L: print('other detector: %d texts, order %.2f, apart %.2f' % (len(L), rho([a for a, _ in L], [r for _, r in L]), st.mean((p > n) + .5 * (p == n) for p, x in L if x >= 95 for n, y in L if y < 95)))
