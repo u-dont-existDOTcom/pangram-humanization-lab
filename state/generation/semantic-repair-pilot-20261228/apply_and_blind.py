@@ -1,11 +1,11 @@
-import json,hashlib,random
+import argparse,json,hashlib,random
 from pathlib import Path
-P=Path(__file__).parent
+ap=argparse.ArgumentParser(); ap.add_argument('--selection',type=Path,required=True); ap.add_argument('--packet-dir',type=Path,default=Path(__file__).parent); args=ap.parse_args(); P=args.packet_dir
 topics=['F01','F05','F09','F11']
 def read(name): return json.loads((P/name).read_text())
 def save(name,blob): (P/name).write_text(json.dumps(blob,ensure_ascii=False,indent=2)+'\n')
 def sha(t):return hashlib.sha256(t.encode()).hexdigest()
-sel=json.loads((P.parent/'jepa-pretrained-pilot/selection.json').read_text())
+sel=json.loads(args.selection.read_text())
 patches={a:read(f'{a}-patches.json') for a in ('C','S')}
 rng=random.Random(1282026)
 result={}

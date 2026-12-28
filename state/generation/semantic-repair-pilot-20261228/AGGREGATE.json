@@ -1,0 +1,421 @@
+{
+  "design": "saved rewrite plus same-budget blind editorial repair",
+  "topics": {
+    "F01": {
+      "source_sha256": "21fa9546d6de92c74c97b64f80f97206ad5c76728f3ff2bffe013ba96a859131",
+      "original_sha256": "d8d471dcb07d9bcd5432c64cf5f8e5cdb8878ec02e14041f32eed39e2a603bde",
+      "original_candidate_id": "n16:s0|fresh|F01#2",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            4,
+            6,
+            10
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 11,
+          "sha256": "dfd2d3ef7f2bb032a7b26e6fb4f1fbca38d59d387e4c8b1ae28e85fc9944692b"
+        },
+        "S": {
+          "changed_line_ids": [
+            4,
+            6,
+            32
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 46,
+          "sha256": "f9f8e66053caf1d6575a08fa28d4f7f6841587f1a2da400f08e059cb79346a81"
+        }
+      },
+      "blind_packet_sha256": "b4da80ba1df1065a62168db7a2487d846a5f12aa46be84a29516c9dc806ea6cf",
+      "flags_sha256": "df1837b46f71904258fe4f7bf0470a9c75e6ad61d55b4b939f13e8640adf1027",
+      "label_map": {
+        "A": "C",
+        "B": "O",
+        "C": "S"
+      },
+      "scores": {
+        "C": {
+          "clear": 7,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 1,
+          "own": 0,
+          "missing": 5
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 2,
+          "own": 0,
+          "missing": 7
+        },
+        "S": {
+          "clear": 7,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 1,
+          "own": 0,
+          "missing": 5
+        }
+      },
+      "preferences": [
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "C",
+            "S"
+          ],
+          "winner": "S"
+        },
+        {
+          "pair": [
+            "O",
+            "S"
+          ],
+          "winner": "S"
+        }
+      ],
+      "same_edited_lines": 2,
+      "flagged_candidate_lines": 7,
+      "control_flagged_edits": 1,
+      "semantic_flagged_edits": 1
+    },
+    "F05": {
+      "source_sha256": "fc450e225f36d824df104b430aa92cc6ec0125b98ff43124b68429a6943d5021",
+      "original_sha256": "5e1087d036c74fa65446ec90e7afd4fc083db228845582456b6f02f1a5c4658c",
+      "original_candidate_id": "n16:s1|fresh|F05#4",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            6,
+            8,
+            24
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -56,
+          "sha256": "f58e72c7b59238d089c504a6b8a39abe58e3f087663440f69bfc231cabfb770d"
+        },
+        "S": {
+          "changed_line_ids": [
+            8,
+            16,
+            24
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -85,
+          "sha256": "8a63257b0bae3775db3207e4ff61531fc81ebf8ca899ba9eb2d7a0822bb79f16"
+        }
+      },
+      "blind_packet_sha256": "a0105e327b1cfda024012698045b8be7173b77681b481ee97448043661ebecdd",
+      "flags_sha256": "d443426c99513de06ad66540872d4a9c5a8c709f0c4f39bcc92ca580c4a07dd7",
+      "label_map": {
+        "A": "S",
+        "B": "O",
+        "C": "C"
+      },
+      "scores": {
+        "S": {
+          "clear": 7,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 0,
+          "own": 0,
+          "missing": 8
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 0,
+          "own": 0,
+          "missing": 13
+        },
+        "C": {
+          "clear": 7,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 0,
+          "own": 0,
+          "missing": 10
+        }
+      },
+      "preferences": [
+        {
+          "pair": [
+            "S",
+            "O"
+          ],
+          "winner": "S"
+        },
+        {
+          "pair": [
+            "S",
+            "C"
+          ],
+          "winner": "S"
+        },
+        {
+          "pair": [
+            "O",
+            "C"
+          ],
+          "winner": "C"
+        }
+      ],
+      "same_edited_lines": 2,
+      "flagged_candidate_lines": 6,
+      "control_flagged_edits": 1,
+      "semantic_flagged_edits": 2
+    },
+    "F09": {
+      "source_sha256": "dc26e11c2853a24ef6b65e9b736b0069c2dff1dd2e1d7593c232210a92cdf911",
+      "original_sha256": "258da75fe9d0a3cb685fbdb0a4c40b0b755b40f5978512a5d85d670eb75eb08f",
+      "original_candidate_id": "n16:s2|fresh|F09#6",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            4,
+            8,
+            36
+          ],
+          "changed_lines": 3,
+          "net_word_delta": 4,
+          "sha256": "8243bd6219a3c5699f9fb8b22a258a70a3af8b0d0ec355619b3f46b59e7ef476"
+        },
+        "S": {
+          "changed_line_ids": [
+            0,
+            4,
+            8
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -33,
+          "sha256": "e49a8d7fef341ba45e98bd892ceda91bf4e879e424dc42a3e7c08def8ee69de7"
+        }
+      },
+      "blind_packet_sha256": "4954a57d61bb74a1185e39305b19864e24488139343dc4cfe1d26786af54fcbc",
+      "flags_sha256": "b471b746ef29e5919000020b0bc9a0d861e16d6d2fbff2e8dd35729155cb440d",
+      "label_map": {
+        "A": "S",
+        "B": "C",
+        "C": "O"
+      },
+      "scores": {
+        "S": {
+          "clear": 7,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 1,
+          "own": 0,
+          "missing": 3
+        },
+        "C": {
+          "clear": 8,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 1,
+          "own": 0,
+          "missing": 2
+        },
+        "O": {
+          "clear": 6,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 3,
+          "own": 0,
+          "missing": 5
+        }
+      },
+      "preferences": [
+        {
+          "pair": [
+            "S",
+            "C"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "S",
+            "O"
+          ],
+          "winner": "S"
+        },
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        }
+      ],
+      "same_edited_lines": 2,
+      "flagged_candidate_lines": 6,
+      "control_flagged_edits": 2,
+      "semantic_flagged_edits": 2
+    },
+    "F11": {
+      "source_sha256": "a2ce710dd5f91fe09af69e99c2a30432a79f95846f14e021760d754d0a97a5d5",
+      "original_sha256": "533b19caa364f03e6fa53f85a4519852c0070fa1617b9f3a0d048a00994a53b6",
+      "original_candidate_id": "n16:s0|fresh|F11#13",
+      "changes": {
+        "C": {
+          "changed_line_ids": [
+            16,
+            24,
+            28
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -63,
+          "sha256": "20c2b08b8dc3dc89f069e69111148393526e3be288c62df8ddaae4abe58ee0f6"
+        },
+        "S": {
+          "changed_line_ids": [
+            0,
+            16,
+            24
+          ],
+          "changed_lines": 3,
+          "net_word_delta": -63,
+          "sha256": "6c3992206f74bae734ce828be2937f51d3d3d30a387820f22ef625ca36199913"
+        }
+      },
+      "blind_packet_sha256": "4271c24f5e13f5a951019a2b1c1f6640ebb0c3564f1c2d901fa0bd152360e3f8",
+      "flags_sha256": "a7c44a1adcc977fd254f7d969467b8fe3be68edda06909e1aa186fe64aad1401",
+      "label_map": {
+        "A": "C",
+        "B": "S",
+        "C": "O"
+      },
+      "scores": {
+        "C": {
+          "clear": 7,
+          "senseless": 1,
+          "unsafe": 0,
+          "wrong": 0,
+          "invented": 0,
+          "own": 0,
+          "missing": 3
+        },
+        "S": {
+          "clear": 8,
+          "senseless": 0,
+          "unsafe": 0,
+          "wrong": 1,
+          "invented": 0,
+          "own": 0,
+          "missing": 3
+        },
+        "O": {
+          "clear": 5,
+          "senseless": 1,
+          "unsafe": 1,
+          "wrong": 2,
+          "invented": 0,
+          "own": 0,
+          "missing": 5
+        }
+      },
+      "preferences": [
+        {
+          "pair": [
+            "C",
+            "S"
+          ],
+          "winner": "S"
+        },
+        {
+          "pair": [
+            "C",
+            "O"
+          ],
+          "winner": "C"
+        },
+        {
+          "pair": [
+            "S",
+            "O"
+          ],
+          "winner": "S"
+        }
+      ],
+      "same_edited_lines": 2,
+      "flagged_candidate_lines": 4,
+      "control_flagged_edits": 2,
+      "semantic_flagged_edits": 3
+    }
+  },
+  "aggregates": {
+    "O": {
+      "clear": 23,
+      "senseless": 4,
+      "unsafe": 1,
+      "wrong": 5,
+      "invented": 5,
+      "own": 0,
+      "missing": 30,
+      "mean_editorial_score": 1.6749999999999998
+    },
+    "C": {
+      "clear": 29,
+      "senseless": 3,
+      "unsafe": 0,
+      "wrong": 1,
+      "invented": 2,
+      "own": 0,
+      "missing": 20,
+      "mean_editorial_score": 5.449999999999999
+    },
+    "S": {
+      "clear": 29,
+      "senseless": 3,
+      "unsafe": 0,
+      "wrong": 2,
+      "invented": 2,
+      "own": 0,
+      "missing": 19,
+      "mean_editorial_score": 5.3125
+    }
+  },
+  "comparisons": {
+    "C-O": {
+      "win": 4,
+      "loss": 0,
+      "tie": 0
+    },
+    "S-O": {
+      "win": 4,
+      "loss": 0,
+      "tie": 0
+    },
+    "S-C": {
+      "win": 3,
+      "loss": 1,
+      "tie": 0
+    }
+  },
+  "input_sha256": {
+    "C-patches.json": "a19e75e83c0a476b94b2cae92ad6cae464fdc8e77357b15afbb067c70691e377",
+    "S-patches.json": "2debc475403d252501a8d2a9b362ecb541163ce38eb541672c719887d7c7eeed",
+    "BLIND-REVIEW.json": "c2337a9c6e88a775d6d76a16891ac7a999c999210fbcc0233c3a7d2ae300a95d",
+    "TEACHING.json": "5abc1417378a659fd67a97e9e32ecbaf1f18153deaa3b864eec1a1dbe4a2dd66",
+    "EDITOR-PROMPT.md": "da6fe17ea4c4a1ca048933c5f0b646cda8dc5e8029f63ce41e5676f6444d9517"
+  }
+}

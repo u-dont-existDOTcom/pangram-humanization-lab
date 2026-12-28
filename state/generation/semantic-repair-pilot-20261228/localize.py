@@ -1,11 +1,13 @@
-import json,re,hashlib
+import argparse,json,re,hashlib
 from pathlib import Path
 import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer
-P=Path(__file__).parent
-M=Path('/mnt/hdd/home/joel/jepa-pretrained-pilot-20261228')
-D=Path('/mnt/hdd/home/joel/claude-train')
+parser=argparse.ArgumentParser()
+parser.add_argument('--pretrained-pilot',type=Path,required=True,help='Prior pilot directory (model/ and selection.json)')
+parser.add_argument('--rewriter-root',type=Path,required=True,help='Saved run12 and run13 directories')
+parser.add_argument('--out',type=Path,default=Path(__file__).parent)
+a=parser.parse_args(); P=a.out; P.mkdir(parents=True,exist_ok=True); M=a.pretrained_pilot; D=a.rewriter_root
 SRC=D/'run12/out/texts/drafts-all.json'; TEXT=D/'run13/out/texts/n16.json'
 sel=json.loads((M/'selection.json').read_text())
 source=json.loads(SRC.read_text()); texts=json.loads(TEXT.read_text())
@@ -44,5 +46,6 @@ for d in ('F01','F05','F09','F11'):
     packet={'topic':d,'source':ref,'candidate':orig,'source_lines':a,'candidate_lines':z,'source_sha256':sha(ref),'candidate_sha256':sha(orig)}
     flags={'source_low_matches':lowest(sim,a_s,z_s),'candidate_low_matches':lowest(sim.T,z_s,a_s)}
     (P/f'{d}-base.json').write_text(json.dumps(packet,ensure_ascii=False,indent=2))
+    (P/f'{d}-original.json').write_text(json.dumps(orig,ensure_ascii=False))
     (P/f'{d}-flags.json').write_text(json.dumps(flags,ensure_ascii=False,indent=2))
     print(d,len(a_s),len(z_s),'source flags', [x['cosine'] for x in flags['source_low_matches']], 'candidate flags', [x['cosine'] for x in flags['candidate_low_matches']],flush=True)
