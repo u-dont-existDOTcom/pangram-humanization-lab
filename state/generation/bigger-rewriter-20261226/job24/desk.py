@@ -7,6 +7,6 @@ if __name__ == '__main__':
         for f in sorted(glob.glob('q/*.json')):
             n = os.path.basename(f)[:-5]
             if os.path.exists('q/%s.done' % n): continue
-            D = json.load(open(f)); N = D.pop('_n', 8); K = list(D); R = m.generate([D[k] for k in K], SamplingParams(n=N, temperature=1.0, top_p=.95, max_tokens=2600, stop=['</target_text>'], seed=24), use_tqdm=False)
+            D = json.load(open(f)); N = D.pop('_n', 8); TP, TT, MP = D.pop('_top_p', .95), D.pop('_t', 1.0), D.pop('_min_p', 0.0); K = list(D); R = m.generate([D[k] for k in K], SamplingParams(n=N, temperature=TT, top_p=TP, min_p=MP, max_tokens=2600, stop=['</target_text>'], seed=24), use_tqdm=False)
             json.dump({k: [dict(t=c.text.strip(), ended=c.finish_reason == 'stop') for c in r.outputs] for k, r in zip(K, R)}, open('out/texts/x.part', 'w'), ensure_ascii=False); os.rename('out/texts/x.part', 'out/texts/%s.json' % n); open('q/%s.done' % n, 'w').write('done'); print('WRITTEN', n, len(K), 'x', N, flush=True)
         time.sleep(2)
