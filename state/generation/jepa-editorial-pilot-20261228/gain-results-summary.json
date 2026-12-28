@@ -1,0 +1,581 @@
+{
+  "raw_n": 251,
+  "exclusion": {
+    "too short or fewer than 3 sentences": 66,
+    "within-lane duplicate before/after": 1
+  },
+  "training_lane_counts": {
+    "bad-trips": 32,
+    "healing-the-gut": 6,
+    "hearthwork": 9,
+    "inner-child-therapy": 14,
+    "inner-signal": 44,
+    "intentional-communities": 2,
+    "neuro-de-armoring": 32,
+    "romance": 42,
+    "somatic-therapies": 3
+  },
+  "regression_raw_n": 17,
+  "main": {
+    "n": 184,
+    "pooled": {
+      "lexical": 0.5353260869565217,
+      "latent_adjacency": 0.6195652173913043,
+      "fixed_JEPA": 0.5271739130434783,
+      "joint_JEPA": 0.5869565217391305,
+      "baseline": 0.7907608695652174,
+      "baseline_plus_JEPA": 0.7744565217391305
+    },
+    "macro": {
+      "lexical": 0.5316533389450055,
+      "latent_adjacency": 0.5800840748757415,
+      "fixed_JEPA": 0.5166521364438031,
+      "joint_JEPA": 0.547160594035594,
+      "baseline": 0.770076759660093,
+      "baseline_plus_JEPA": 0.7568492464325797
+    },
+    "by_lane": {
+      "bad-trips": {
+        "n": 32,
+        "lexical": 0.625,
+        "latent_adjacency": 0.71875,
+        "fixed_JEPA": 0.53125,
+        "joint_JEPA": 0.59375,
+        "baseline": 0.84375,
+        "baseline_plus_JEPA": 0.84375
+      },
+      "healing-the-gut": {
+        "n": 6,
+        "lexical": 0.6666666666666666,
+        "latent_adjacency": 0.5,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.16666666666666666,
+        "baseline": 0.6666666666666666,
+        "baseline_plus_JEPA": 0.6666666666666666
+      },
+      "hearthwork": {
+        "n": 9,
+        "lexical": 0.4444444444444444,
+        "latent_adjacency": 0.7777777777777778,
+        "fixed_JEPA": 0.4444444444444444,
+        "joint_JEPA": 0.6666666666666666,
+        "baseline": 0.8888888888888888,
+        "baseline_plus_JEPA": 0.8888888888888888
+      },
+      "inner-child-therapy": {
+        "n": 14,
+        "lexical": 0.7857142857142857,
+        "latent_adjacency": 0.6428571428571429,
+        "fixed_JEPA": 0.35714285714285715,
+        "joint_JEPA": 0.5,
+        "baseline": 0.9285714285714286,
+        "baseline_plus_JEPA": 0.8571428571428571
+      },
+      "inner-signal": {
+        "n": 44,
+        "lexical": 0.5227272727272727,
+        "latent_adjacency": 0.5568181818181818,
+        "fixed_JEPA": 0.42045454545454547,
+        "joint_JEPA": 0.6022727272727273,
+        "baseline": 0.7159090909090909,
+        "baseline_plus_JEPA": 0.7159090909090909
+      },
+      "intentional-communities": {
+        "n": 2,
+        "lexical": 0.5,
+        "latent_adjacency": 0.5,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.5,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "neuro-de-armoring": {
+        "n": 32,
+        "lexical": 0.359375,
+        "latent_adjacency": 0.453125,
+        "fixed_JEPA": 0.515625,
+        "joint_JEPA": 0.609375,
+        "baseline": 0.625,
+        "baseline_plus_JEPA": 0.625
+      },
+      "romance": {
+        "n": 42,
+        "lexical": 0.5476190476190477,
+        "latent_adjacency": 0.7380952380952381,
+        "fixed_JEPA": 0.7142857142857143,
+        "joint_JEPA": 0.6190476190476191,
+        "baseline": 0.9285714285714286,
+        "baseline_plus_JEPA": 0.8809523809523809
+      },
+      "somatic-therapies": {
+        "n": 3,
+        "lexical": 0.3333333333333333,
+        "latent_adjacency": 0.3333333333333333,
+        "fixed_JEPA": 0.6666666666666666,
+        "joint_JEPA": 0.6666666666666666,
+        "baseline": 0.3333333333333333,
+        "baseline_plus_JEPA": 0.3333333333333333
+      }
+    }
+  },
+  "main_diff_95pct_lane_bootstrap": [
+    -0.038301963993453356,
+    0.0
+  ],
+  "high_overlap": {
+    "n": 90,
+    "pooled": {
+      "lexical": 0.5388888888888889,
+      "latent_adjacency": 0.6222222222222222,
+      "fixed_JEPA": 0.5444444444444444,
+      "joint_JEPA": 0.6444444444444445,
+      "baseline": 0.75,
+      "baseline_plus_JEPA": 0.7277777777777777
+    },
+    "macro": {
+      "lexical": 0.4747639573070608,
+      "latent_adjacency": 0.5109092775041051,
+      "fixed_JEPA": 0.5586720032840722,
+      "joint_JEPA": 0.6299568965517242,
+      "baseline": 0.6610221674876847,
+      "baseline_plus_JEPA": 0.7649014778325123
+    },
+    "by_lane": {
+      "bad-trips": {
+        "n": 7,
+        "lexical": 0.5714285714285714,
+        "latent_adjacency": 0.5714285714285714,
+        "fixed_JEPA": 0.42857142857142855,
+        "joint_JEPA": 0.42857142857142855,
+        "baseline": 0.7142857142857143,
+        "baseline_plus_JEPA": 0.7142857142857143
+      },
+      "healing-the-gut": {
+        "n": 1,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "inner-child-therapy": {
+        "n": 10,
+        "lexical": 0.7,
+        "latent_adjacency": 0.6,
+        "fixed_JEPA": 0.4,
+        "joint_JEPA": 0.6,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 0.9
+      },
+      "inner-signal": {
+        "n": 21,
+        "lexical": 0.5238095238095238,
+        "latent_adjacency": 0.6428571428571429,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.7380952380952381,
+        "baseline": 0.6428571428571429,
+        "baseline_plus_JEPA": 0.6428571428571429
+      },
+      "intentional-communities": {
+        "n": 2,
+        "lexical": 0.5,
+        "latent_adjacency": 0.5,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.5,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "neuro-de-armoring": {
+        "n": 18,
+        "lexical": 0.4166666666666667,
+        "latent_adjacency": 0.5833333333333334,
+        "fixed_JEPA": 0.4166666666666667,
+        "joint_JEPA": 0.5833333333333334,
+        "baseline": 0.5,
+        "baseline_plus_JEPA": 0.5
+      },
+      "romance": {
+        "n": 29,
+        "lexical": 0.5862068965517241,
+        "latent_adjacency": 0.6896551724137931,
+        "fixed_JEPA": 0.7241379310344828,
+        "joint_JEPA": 0.6896551724137931,
+        "baseline": 0.9310344827586207,
+        "baseline_plus_JEPA": 0.8620689655172413
+      },
+      "somatic-therapies": {
+        "n": 2,
+        "lexical": 0.5,
+        "latent_adjacency": 0.5,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.5,
+        "baseline": 0.5,
+        "baseline_plus_JEPA": 0.5
+      }
+    }
+  },
+  "regression": {
+    "n": 15,
+    "pooled": {
+      "lexical": 0.6,
+      "latent_adjacency": 0.5333333333333333,
+      "fixed_JEPA": 0.6,
+      "joint_JEPA": 0.6,
+      "baseline": 0.6666666666666666,
+      "baseline_plus_JEPA": 0.5333333333333333
+    },
+    "macro": {
+      "lexical": 0.7142857142857143,
+      "latent_adjacency": 0.6666666666666666,
+      "fixed_JEPA": 0.42857142857142855,
+      "joint_JEPA": 0.42857142857142855,
+      "baseline": 0.7619047619047619,
+      "baseline_plus_JEPA": 0.6666666666666666
+    },
+    "by_lane": {
+      "bad-trips": {
+        "n": 7,
+        "lexical": 0.7142857142857143,
+        "latent_adjacency": 0.5714285714285714,
+        "fixed_JEPA": 0.5714285714285714,
+        "joint_JEPA": 0.5714285714285714,
+        "baseline": 0.5714285714285714,
+        "baseline_plus_JEPA": 0.2857142857142857
+      },
+      "neuro-de-armoring": {
+        "n": 7,
+        "lexical": 0.42857142857142855,
+        "latent_adjacency": 0.42857142857142855,
+        "fixed_JEPA": 0.7142857142857143,
+        "joint_JEPA": 0.7142857142857143,
+        "baseline": 0.7142857142857143,
+        "baseline_plus_JEPA": 0.7142857142857143
+      },
+      "romance": {
+        "n": 1,
+        "lexical": 1.0,
+        "latent_adjacency": 1.0,
+        "fixed_JEPA": 0.0,
+        "joint_JEPA": 0.0,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      }
+    }
+  },
+  "controls_shuffle": {
+    "n": 184,
+    "pooled": {
+      "lexical": 0.5869565217391305,
+      "latent_adjacency": 0.6005434782608695,
+      "fixed_JEPA": 0.4673913043478261,
+      "joint_JEPA": 0.532608695652174,
+      "baseline": 0.483695652173913,
+      "baseline_plus_JEPA": 0.4945652173913043
+    },
+    "macro": {
+      "lexical": 0.6535042889209556,
+      "latent_adjacency": 0.5996898548981882,
+      "fixed_JEPA": 0.5329184704184704,
+      "joint_JEPA": 0.5724406766073433,
+      "baseline": 0.4765963203463203,
+      "baseline_plus_JEPA": 0.5239097322430655
+    },
+    "by_lane": {
+      "bad-trips": {
+        "n": 32,
+        "lexical": 0.59375,
+        "latent_adjacency": 0.5625,
+        "fixed_JEPA": 0.375,
+        "joint_JEPA": 0.40625,
+        "baseline": 0.5,
+        "baseline_plus_JEPA": 0.53125
+      },
+      "healing-the-gut": {
+        "n": 6,
+        "lexical": 0.8333333333333334,
+        "latent_adjacency": 0.6666666666666666,
+        "fixed_JEPA": 0.6666666666666666,
+        "joint_JEPA": 0.8333333333333334,
+        "baseline": 0.3333333333333333,
+        "baseline_plus_JEPA": 0.5
+      },
+      "hearthwork": {
+        "n": 9,
+        "lexical": 0.4444444444444444,
+        "latent_adjacency": 0.3888888888888889,
+        "fixed_JEPA": 0.6666666666666666,
+        "joint_JEPA": 0.4444444444444444,
+        "baseline": 0.6666666666666666,
+        "baseline_plus_JEPA": 0.5555555555555556
+      },
+      "inner-child-therapy": {
+        "n": 14,
+        "lexical": 0.5357142857142857,
+        "latent_adjacency": 0.6071428571428571,
+        "fixed_JEPA": 0.5714285714285714,
+        "joint_JEPA": 0.6428571428571429,
+        "baseline": 0.5714285714285714,
+        "baseline_plus_JEPA": 0.35714285714285715
+      },
+      "inner-signal": {
+        "n": 44,
+        "lexical": 0.6022727272727273,
+        "latent_adjacency": 0.7159090909090909,
+        "fixed_JEPA": 0.3409090909090909,
+        "joint_JEPA": 0.45454545454545453,
+        "baseline": 0.45454545454545453,
+        "baseline_plus_JEPA": 0.5227272727272727
+      },
+      "intentional-communities": {
+        "n": 2,
+        "lexical": 0.75,
+        "latent_adjacency": 1.0,
+        "fixed_JEPA": 0.5,
+        "joint_JEPA": 0.5,
+        "baseline": 0.5,
+        "baseline_plus_JEPA": 1.0
+      },
+      "neuro-de-armoring": {
+        "n": 32,
+        "lexical": 0.5625,
+        "latent_adjacency": 0.515625,
+        "fixed_JEPA": 0.4375,
+        "joint_JEPA": 0.65625,
+        "baseline": 0.40625,
+        "baseline_plus_JEPA": 0.34375
+      },
+      "romance": {
+        "n": 42,
+        "lexical": 0.5595238095238095,
+        "latent_adjacency": 0.6071428571428571,
+        "fixed_JEPA": 0.5714285714285714,
+        "joint_JEPA": 0.5476190476190477,
+        "baseline": 0.5238095238095238,
+        "baseline_plus_JEPA": 0.5714285714285714
+      },
+      "somatic-therapies": {
+        "n": 3,
+        "lexical": 1.0,
+        "latent_adjacency": 0.3333333333333333,
+        "fixed_JEPA": 0.6666666666666666,
+        "joint_JEPA": 0.6666666666666666,
+        "baseline": 0.3333333333333333,
+        "baseline_plus_JEPA": 0.3333333333333333
+      }
+    }
+  },
+  "controls_duplicate": {
+    "n": 184,
+    "pooled": {
+      "lexical": 0.0,
+      "latent_adjacency": 0.0,
+      "fixed_JEPA": 1.0,
+      "joint_JEPA": 0.9836956521739131,
+      "baseline": 0.8478260869565217,
+      "baseline_plus_JEPA": 0.907608695652174
+    },
+    "macro": {
+      "lexical": 0.0,
+      "latent_adjacency": 0.0,
+      "fixed_JEPA": 1.0,
+      "joint_JEPA": 0.9923039923039924,
+      "baseline": 0.849081088664422,
+      "baseline_plus_JEPA": 0.9447601010101011
+    },
+    "by_lane": {
+      "bad-trips": {
+        "n": 32,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.84375,
+        "baseline_plus_JEPA": 0.75
+      },
+      "healing-the-gut": {
+        "n": 6,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.8333333333333334,
+        "baseline_plus_JEPA": 1.0
+      },
+      "hearthwork": {
+        "n": 9,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.8888888888888888,
+        "baseline_plus_JEPA": 1.0
+      },
+      "inner-child-therapy": {
+        "n": 14,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "inner-signal": {
+        "n": 44,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 0.9545454545454546,
+        "baseline": 0.9090909090909091,
+        "baseline_plus_JEPA": 0.9090909090909091
+      },
+      "intentional-communities": {
+        "n": 2,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "neuro-de-armoring": {
+        "n": 32,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.5,
+        "baseline_plus_JEPA": 0.84375
+      },
+      "romance": {
+        "n": 42,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 0.9761904761904762,
+        "baseline": 1.0,
+        "baseline_plus_JEPA": 1.0
+      },
+      "somatic-therapies": {
+        "n": 3,
+        "lexical": 0.0,
+        "latent_adjacency": 0.0,
+        "fixed_JEPA": 1.0,
+        "joint_JEPA": 1.0,
+        "baseline": 0.6666666666666666,
+        "baseline_plus_JEPA": 1.0
+      }
+    }
+  },
+  "recent_n": 16,
+  "recent_correlations": {
+    "lexical": {
+      "clear": 0.016931165741072875,
+      "senseless": 0.0574961310059464,
+      "wrong": -0.2447752533397626,
+      "invented": 0.05655162653276263,
+      "missing": 0.06477784504307094
+    },
+    "latent_adjacency": {
+      "clear": 0.33185084852502833,
+      "senseless": -0.14762520123148398,
+      "wrong": -0.41471476043552136,
+      "invented": 0.36312097036826535,
+      "missing": 0.21391753479339706
+    },
+    "fixed_JEPA": {
+      "clear": -0.3250783822285992,
+      "senseless": 0.2377542714570216,
+      "wrong": 0.19956198998401026,
+      "invented": -0.07738643630799098,
+      "missing": -0.4353673771499419
+    },
+    "joint_JEPA": {
+      "clear": -0.5248661379732591,
+      "senseless": 0.2983583014362624,
+      "wrong": -0.010913546327250561,
+      "invented": -0.026787612568150723,
+      "missing": -0.17474953546502858
+    },
+    "baseline": {
+      "clear": 0.6433842981607691,
+      "senseless": -0.6029324008191136,
+      "wrong": 0.2120346143580109,
+      "invented": 0.2515059180009706,
+      "missing": -0.3118375331143182
+    },
+    "baseline_plus_JEPA": {
+      "clear": 0.6433842981607691,
+      "senseless": -0.6386732390119992,
+      "wrong": 0.17929397537625924,
+      "invented": 0.26043512219035425,
+      "missing": -0.28622768739961574
+    }
+  },
+  "diagnostics": {
+    "bad-trips": {
+      "n_training_transitions": 1127,
+      "target_avg_std": 0.11634782447221997,
+      "target_effective_rank": 30.72345222329905
+    },
+    "healing-the-gut": {
+      "n_training_transitions": 1358,
+      "target_avg_std": 0.1162872730153098,
+      "target_effective_rank": 30.637764686407454
+    },
+    "hearthwork": {
+      "n_training_transitions": 1352,
+      "target_avg_std": 0.11523343624313807,
+      "target_effective_rank": 30.393895162388336
+    },
+    "inner-child-therapy": {
+      "n_training_transitions": 1323,
+      "target_avg_std": 0.11580884943675383,
+      "target_effective_rank": 30.56455773846532
+    },
+    "inner-signal": {
+      "n_training_transitions": 850,
+      "target_avg_std": 0.11734419351641849,
+      "target_effective_rank": 30.96868364978132
+    },
+    "intentional-communities": {
+      "n_training_transitions": 1388,
+      "target_avg_std": 0.11530522506352034,
+      "target_effective_rank": 30.517787080282726
+    },
+    "neuro-de-armoring": {
+      "n_training_transitions": 1178,
+      "target_avg_std": 0.11633444347877551,
+      "target_effective_rank": 30.680015145244226
+    },
+    "romance": {
+      "n_training_transitions": 1217,
+      "target_avg_std": 0.11639179355358631,
+      "target_effective_rank": 30.46731976764399
+    },
+    "somatic-therapies": {
+      "n_training_transitions": 1367,
+      "target_avg_std": 0.11604083432264756,
+      "target_effective_rank": 30.71419591948592
+    }
+  },
+  "input_hashes": {
+    "SOURCES.json": "fe0003ffbd09d7b3acffa7391f168110be5b12ac3dbd89560d4666fdc700bb94",
+    "pairs-0.json": "f7dd6d898d0d1c66e3f2a136222ada755ee4d3541344f3013dfa92c52dc391f1",
+    "pairs-1.json": "1a9f07a116aca005e9fcca9eaba0307ba08d92fa9c1e10e795944d1dec728b75",
+    "pairs-10.json": "d1feda60007707b2037006f377df3ea94d238e73230c9335dfcad2aff903b340",
+    "pairs-11.json": "107dbf0619cf4e58bf5b2a604f8222174a97a6d599242afeccd139aec0215d5c",
+    "pairs-12.json": "7bea5a4d4f3e400ed22845e9b7aaa75b2789e4389609e948f6ac4ebdb410831b",
+    "pairs-2.json": "aa9186a84b82b62d9adf39a0afcedd3b59170dad07b942dde84d7cc0e1a9cba1",
+    "pairs-3.json": "f945b41c99e11ec1c6b477d96f700f78303b264bcc2b427170533f7518a4505f",
+    "pairs-4.json": "68186e177f50f246747d05353261e219a95396f36511f20aa0d7ade570b47b54",
+    "pairs-5.json": "279b21a5381d84a99fd27515b4829dd263b7b3370a365e1c340d3b9e2617b23b",
+    "pairs-6.json": "fa4b79eec5d0823b1b9bb5a10262a0a2de9d7ba2127e42e3e3501166c1a6f340",
+    "pairs-7.json": "2b868740c57db108f2d69400cb7fdfc3eda9b8096ef362eeea2f6948df852c6a",
+    "pairs-8.json": "68aa737730c854a7cd4305989ac98098f6d099eaf5a1c42ff77fbc0f0a63e677",
+    "pairs-9.json": "abd12e48eaac626c94772e8a5e366b0dd0a6410621c418e09415ad11ba09808c",
+    "recent.json": "5d9412481b6aaae8d778d344fef7f0b7094242e02d7aa8e4f3347e43eaad7391",
+    "regression.json": "034282f920caba5fa3b505a02433c10601dfec5611df37bbfc746f15d9887ca8",
+    "slop.json": "8d2583ca0e1e58c2d851e3c2b40fee76636c1d15d7e3762622b65bf82ab98bba"
+  }
+}
