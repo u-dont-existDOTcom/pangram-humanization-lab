@@ -1,0 +1,201 @@
+{
+  "trial_id": "deepseek-writer-trial-20261228",
+  "status": "BLOCKED_AUTH_401",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider_requested": "deepseek",
+  "reserved_calls": 12,
+  "submitted_calls": 1,
+  "provider_accepted_calls": 0,
+  "completed_calls": 0,
+  "remaining_unsent": 11,
+  "verified_billed_cost_usd": null,
+  "observed_usage": null,
+  "hard_authorized_spend_usd": "0.10",
+  "frozen_budget_upper_bound_usd": "0.032460120",
+  "result": {
+    "topic": "F01",
+    "arm": "D",
+    "prompt_sha256": "a04260a53066b1d13dcae2601b53e23a1714afa7ac0997fdf8f0651303bd3648",
+    "requested_model": "deepseek/deepseek-v4.1-flash-1214",
+    "upper_bound_usd": "0.002158695",
+    "http_status": 401,
+    "error": {
+      "code": "HTTP_ERROR",
+      "provider_code": 401,
+      "message": "User not found."
+    }
+  },
+  "auth_get_status": 401,
+  "cases": [
+    {
+      "topic": "F01",
+      "archived_mistral_key": "s0|fresh|F01",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": true,
+      "sha256": {
+        "source": "21fa9546d6de92c74c97b64f80f97206ad5c76728f3ff2bffe013ba96a859131",
+        "prompt": "fcdc0f5da472ce0c57ff00f324060156769050009520777b3c35474bfc9c7d05",
+        "mistral": "0845be8b63087a2c3b3a746b940169fb4735c885cf99e1de8a15f9fb5446cb55"
+      },
+      "source_words": 1230,
+      "mistral_words": 1588,
+      "target_words": 1250
+    },
+    {
+      "topic": "F03",
+      "archived_mistral_key": "s0|fresh|F03",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": false,
+      "sha256": {
+        "source": "ef25209ecd6f7b73b0ebb4a698f7172170869c4960e0809561a2e1b2dc2fe1b2",
+        "prompt": "e4ce6511131bfeb7550c32cf8251020b236872495900bc954bea8d75cd8c3527",
+        "mistral": "33e3361360be8dded9615f48032a2717940219ffd883a281fb11dd763b8dcbb4"
+      },
+      "source_words": 1531,
+      "mistral_words": 1663,
+      "target_words": 1550
+    },
+    {
+      "topic": "F05",
+      "archived_mistral_key": "s0|fresh|F05",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": true,
+      "sha256": {
+        "source": "fc450e225f36d824df104b430aa92cc6ec0125b98ff43124b68429a6943d5021",
+        "prompt": "97aa7a240b82707d11da8d43da54024dc0149b1b02be8cd1a5aae9b2264eb122",
+        "mistral": "a53df1f8f75c9bd949035f6e598dcebdf211d1bb549f59c034ec85c07cb8f77e"
+      },
+      "source_words": 1310,
+      "mistral_words": 1171,
+      "target_words": 1300
+    },
+    {
+      "topic": "F09",
+      "archived_mistral_key": "s0|fresh|F09",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": true,
+      "sha256": {
+        "source": "dc26e11c2853a24ef6b65e9b736b0069c2dff1dd2e1d7593c232210a92cdf911",
+        "prompt": "248128c4da00a583ff54ddc368f302d41cbaf9efa3449968be62e847510584e7",
+        "mistral": "e5c709f6f5157f5083720b5afcf255f07ac9f63ab770e14589e237a5a858f455"
+      },
+      "source_words": 676,
+      "mistral_words": 781,
+      "target_words": 700
+    },
+    {
+      "topic": "F10",
+      "archived_mistral_key": "s0|fresh|F10",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": true,
+      "sha256": {
+        "source": "b7efc09b31b093a9ccbe4401b97d8b7d19a1b92475d2a35af073c8151663cb55",
+        "prompt": "83e93c1c6e0ff2cef4a7361e1afa30a6cc73f5cbedb47f06cdd052bc1de0019f",
+        "mistral": "b8fb1d2acb7113b862c42cd8c4eb6df9ec78a0311ae2c5c910a0bc6637be1bca"
+      },
+      "source_words": 760,
+      "mistral_words": 1195,
+      "target_words": 750
+    },
+    {
+      "topic": "F11",
+      "archived_mistral_key": "s0|fresh|F11",
+      "archived_mistral_index": 0,
+      "archived_mistral_ended": true,
+      "sha256": {
+        "source": "a2ce710dd5f91fe09af69e99c2a30432a79f95846f14e021760d754d0a97a5d5",
+        "prompt": "07addde53a41bbe36a35f44784cc1403b41fe28d25415577c856a5f404d556a2",
+        "mistral": "b321c0e9c2f22715842fa4e0be6a9027ce25da4ee2c40629d3e6b13c7e62a0d1"
+      },
+      "source_words": 733,
+      "mistral_words": 981,
+      "target_words": 750
+    }
+  ],
+  "planned_payloads": [
+    {
+      "topic": "F01",
+      "arm": "D",
+      "prompt_sha256": "a04260a53066b1d13dcae2601b53e23a1714afa7ac0997fdf8f0651303bd3648",
+      "upper_bound_usd": "0.002158695",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F01",
+      "arm": "H",
+      "prompt_sha256": "0bea4f5a2135f9a13be99462989eed7a5c1d07c3b7a863f948db309debe02b73",
+      "upper_bound_usd": "0.003749130",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F03",
+      "arm": "D",
+      "prompt_sha256": "d429acd1ec76a03e8d1baa322b5354c6b54c8570b37819e66381cb679bc1ac62",
+      "upper_bound_usd": "0.002354385",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F03",
+      "arm": "H",
+      "prompt_sha256": "3c4cf2360422de8cd15ef23ef856493dadb557f6990fe0392000f0d9c9b7ab3e",
+      "upper_bound_usd": "0.004154205",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F05",
+      "arm": "D",
+      "prompt_sha256": "d0172733ac7fb2dfdd460146794245a16cfa394e9d333526ae9c880c537a84ae",
+      "upper_bound_usd": "0.001967790",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F05",
+      "arm": "H",
+      "prompt_sha256": "41514324e3aeab6911a3d0ab6e186d34955bd2135353c87c2addfeac0f58791c",
+      "upper_bound_usd": "0.003198855",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F09",
+      "arm": "D",
+      "prompt_sha256": "1302a9e862ef59bad14a5edc29d5753fa2dffc329f112179d2520a4eab1d85f0",
+      "upper_bound_usd": "0.001860210",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F09",
+      "arm": "H",
+      "prompt_sha256": "ccaedb8f6587ad9e751ad90c28a47b08fc583c4b6dda0fb00a42d8260779e446",
+      "upper_bound_usd": "0.002734050",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F10",
+      "arm": "D",
+      "prompt_sha256": "99b4cd33c7c63ac6d5f2da32aa8634d1291c6df06ed36583c759e5d9db11f5e0",
+      "upper_bound_usd": "0.002025870",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F10",
+      "arm": "H",
+      "prompt_sha256": "d750c3cf9acf313ea140cc592f783323d1f97d1f46a2c5ea5d8b44a92eb6cca6",
+      "upper_bound_usd": "0.003263535",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F11",
+      "arm": "D",
+      "prompt_sha256": "59a31cda6a356684320b5a75ed7fa917525232aba7268368ac5556c24e9a488f",
+      "upper_bound_usd": "0.001984785",
+      "max_tokens": 2200
+    },
+    {
+      "topic": "F11",
+      "arm": "H",
+      "prompt_sha256": "7f0b8dc47925390d125d0191f9a85aaf44395580825ccd17bc949008a2e2d3df",
+      "upper_bound_usd": "0.003008610",
+      "max_tokens": 2200
+    }
+  ]
+}
