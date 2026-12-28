@@ -1,0 +1,2004 @@
+{
+ "fresh|F07": {
+  "log": [
+   {
+    "kind": "cut",
+    "s": 5,
+    "old": "It's neither.",
+    "new": "",
+    "why": "overexplained: Sentence adds no new info after saying it’s not magic or jargon."
+   },
+   {
+    "kind": "changed",
+    "s": 39,
+    "old": "**Choose accounts that compound.** Most savings accounts, certificates of deposit, and retirement investments compound interest or returns.",
+    "new": "Choose accounts that compound interest; most savings accounts, certificates of deposit, and retirement funds do.",
+    "why": "confusing: \"or returns\" makes it unclear what kind of accounts compound."
+   },
+   {
+    "kind": "changed",
+    "s": 42,
+    "old": "**Keep an eye on inflation.** A 4% rate sounds good, but if prices rise 3% per year, your real gain is much smaller.",
+    "new": "Keep an eye on inflation. A 4% rate sounds good, but if prices rise 3% per year, your real gain is much smaller; your real return is roughly the nominal rate minus inflation.",
+    "why": "underexplained: Inflation note doesn’t explain how to get the real return."
+   }
+  ],
+  "questions": []
+ },
+ "fresh|F08": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "Play is another factor, since littermates teach each other bite inhibition through play, and a puppy taken from its mother and littermates too early may not have learned how hard is too hard.",
+    "new": "Play is another factor, since littermates teach each other bite inhibition through play, and a puppy taken from its mother and littermates too early may not have learned how hard is too hard for them.",
+    "why": "confusing: \"how hard is too hard\" is vague"
+   },
+   {
+    "kind": "changed",
+    "s": 22,
+    "old": "When he bites, say a firm \"Ouch!\" or \"Too bad!\" in a calm but clear voice, then stop all interaction.",
+    "new": "When he bites, say a firm but calm \"Ouch!\" or \"Too bad!\" in a clear voice, then stop all interaction.",
+    "why": "contradictory: “firm” conflicts with “calm” in the voice instruction."
+   }
+  ],
+  "questions": []
+ },
+ "fresh|F09": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "Each stumbling conversation builds resilience and patience, both with oneself and with others.",
+    "new": "Yet this discomfort is productive, as it pushes you to practice, adapt, and grow.",
+    "why": "underexplained: Statement 'Yet this discomfort is productive' lacks reason."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Some studies have also suggested that lifelong bilingualism may delay the onset of dementia symptoms, although researchers continue to debate how strong this effect is."
+    ],
+    "what": "Talks about lifelong bilingualism delaying dementia, but article focuses on adults who start later.",
+    "question": "Do you want to claim that starting a language as an adult also delays dementia, or only that lifelong bilingualism does?",
+    "suggestions": [
+     "Lifelong bilingualism may delay dementia, and starting a new language later can still provide cognitive benefits, though the effect on dementia is less clear.",
+     "While lifelong bilingualism appears to postpone dementia, adult learners can still enjoy improved brain health without guaranteeing a delay in dementia onset.",
+     "Research on dementia focuses on lifelong bilinguals; adult beginners should view language learning as a mental workout rather than a proven dementia preventive."
+    ]
+   }
+  ]
+ },
+ "fresh|F10": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 27,
+    "old": "Ride the nostalgic red tram to the top, then wander the side streets of Cihangir or Çukurcuma, where cafés and antique shops invite a slow afternoon.\\n\\nEnd the evening with dinner and a glass of rakı, the anise-flavored spirit that turns cloudy with water.",
+    "new": "Walk up to the top of Galata Tower for sweeping views of the old city's skyline, then wander the side streets of Cihangir or Çukurcuma, where cafés and antique shops invite a slow afternoon.",
+    "why": "badly explained: Red tram does not go to Galata Tower"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Allow time to look up at the mosaics and to notice the graffiti left by Viking visitors centuries ago."
+    ],
+    "what": "mentions Viking graffiti in Hagia Sophia without explanation or evidence",
+    "question": "Is there really Viking graffiti in Hagia Sophia?",
+    "suggestions": [
+     "There is no known Viking graffiti; omit that reference.",
+     "If you wish to mention unusual markings, refer to the Ottoman-era calligraphy on the walls.",
+     "Alternatively, highlight the restored mosaics as the main visual attraction."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Read the grounds if your host offers.\\n\\nPRACTICAL TIPS\\n\\nBuy an Istanbul Card for trams, metros, and ferries."
+    ],
+    "what": "Phrase 'Read the grounds' is unclear to readers",
+    "question": "Did you intend to refer to Turkish coffee fortune‑telling?",
+    "suggestions": [
+     "Read the coffee grounds for a fortune if your host offers.",
+     "Ask your host to read the coffee grounds for you, a common Turkish tradition."
+    ]
+   }
+  ]
+ },
+ "fresh|F11": {
+  "log": [],
+  "questions": []
+ },
+ "fresh|F12": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "Used this way, the tool acts as a second reader.",
+    "new": "Used this way, the tool acts as a second reader by providing initial comments that the teacher can then refine.",
+    "why": "underexplained: Why the tool is a \"second reader\" is not explained"
+   },
+   {
+    "kind": "cut",
+    "s": 21,
+    "old": "That last point matters.",
+    "new": "",
+    "why": "overexplained: Sentence adds no new information after previous point."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Drafting emails to parents, summarizing meeting notes, writing report card comments, and organizing spreadsheets of grades are tasks that consume time but rarely require deep expertise.",
+     "Others fear pressure from administrators to do more with the time saved, so that efficiency gains turn into heavier workloads rather than relief."
+    ],
+    "what": "First says AI eases admin work, later warns it may increase workload",
+    "question": "Do you intend to say AI reduces workload overall, or that it may shift work to other areas?",
+    "suggestions": [
+     "While AI eases routine administrative tasks, schools may still expect teachers to take on additional responsibilities with the time saved.",
+     "AI lightens paperwork, but administrators might use the freed time to demand more instructional planning, potentially increasing overall workload.",
+     "The tools reduce some tasks, yet without clear policies the saved time can be reallocated to new duties, so the net effect varies."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Others have rethought assessment altogether."
+    ],
+    "what": "Vague claim “rethought assessment altogether”",
+    "question": "What specific changes to assessment are you referring to?",
+    "suggestions": [
+     "Some teachers are replacing traditional tests with project‑based evaluations that emphasize process over final grades.",
+     "Others are using AI‑generated formative feedback as the primary means of assessing student progress.",
+     "A number of schools are experimenting with competency‑based grading supported by AI analytics."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "At their best, they give teachers back a little of the time they need to use them.\\n\\nThe daily work of teaching is therefore changing in practical ways."
+    ],
+    "what": "Unclear meaning of “time they need to use them”",
+    "question": "What do you intend to convey about the time teachers gain?",
+    "suggestions": [
+     "At their best, they free up enough time for teachers to focus on the instructional work that truly requires their expertise.",
+     "When used effectively, they return a modest amount of teachers’ time, which they can then invest in student interaction.",
+     "Optimally, they provide teachers with extra minutes each week to apply the tools in their own teaching."
+    ]
+   }
+  ]
+ },
+ "fresh|F01": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 88,
+    "old": "* **Beneficial Insects** – Small jars of dried neem oil or a few drops of homemade garlic‑pepper spray deter aphids and spider mites.",
+    "new": "Beneficial treatments – Small bottles of neem oil or a few drops of homemade garlic-pepper spray deter aphids and spider mites.",
+    "why": "confusing: \"Small jars of dried neem oil\" contradicts the heading “Beneficial Insects”."
+   },
+   {
+    "kind": "changed",
+    "s": 104,
+    "old": "| **2** | Fill pots, add slow‑release fertilizer, sow lettuce, spinach, and radish seeds.",
+    "new": "| **2** | Fill pots, add slow-release fertilizer, sow lettuce, spinach, and radish seeds, then water thoroughly. |",
+    "why": "badly explained: “Water thoroughly” is separated from sowing step, confusing order"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "| **Sunlight** | Track how many hours of direct sun each spot gets, especially between 10 am–2 pm when the sun is strongest. | 4–6+ hours of direct sun. |",
+     "| **Weight Capacity** | Look up the balcony’s load limit (usually posted on building plans) and estimate the weight of soil, containers, and water. | At least 50 kg (110 lb) per m² is plenty for most container setups. |",
+     "| **Wind** | Observe prevailing breezes; strong gusts can tip over pots or dry soil quickly. | A sheltered corner or windbreak (e.g., lattice, tall potted shrubs). |",
+     "| **Water Access** | Is there a nearby faucet?",
+     "If not, you’ll need a bucket or a hose reel. | Easy access to running water makes daily watering realistic. |",
+     "| **Railings & Safety** | Ensure railings are sturdy and that any hanging baskets can’t swing into the street. | Secure mounting points or freestanding stands. |",
+     "If you have at least 4–6 hours of sun and a safe, sturdy balcony, you’re ready to start."
+    ],
+    "what": "Readiness statement ignores weight, wind, water, and railing criteria",
+    "question": "Should the “ready to start” condition also mention weight capacity, wind protection, water access, and railing safety?",
+    "suggestions": [
+     "If you have at least 4–6 hours of sun, a safe, sturdy balcony, and meet the weight, wind, and water‑access requirements, you’re ready to start.",
+     "You’re ready to start once you have adequate sun, a stable balcony, and have confirmed load capacity, wind protection, water access, and secure railings."
+    ]
+   }
+  ]
+ },
+ "fresh|F02": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 8,
+    "old": "During the night, it cycles through several stages—light sleep (N1), deeper slow‑wave sleep (N2/N3), and rapid‑eye‑movement (REM) sleep—each serving a distinct purpose for cognition.",
+    "new": "During the night, it cycles through several stages—light sleep (N1), light-deep sleep (N2), deep slow-wave sleep (N3), and rapid-eye-movement (REM) sleep—each serving a distinct purpose for cognition.",
+    "why": "confusing: N2 incorrectly called deeper slow‑wave sleep"
+   },
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "Research published in *Nature Neuroscience* (2023) shows that students who obtain ≥ 8 hours of quality sleep after a learning session retain up to 30 % more information a week later than peers who sleep < 6 hours.",
+    "new": "Research published in *Nature Neuroscience* (2023) shows that students who obtain ≥ 8 hours of quality sleep (uninterrupted, deep sleep) after a learning session retain up to 30 % more information a week later than peers who sleep < 6 hours.",
+    "why": "underexplained: What counts as “quality sleep” not defined"
+   },
+   {
+    "kind": "changed",
+    "s": 23,
+    "old": "**Impaired attention and reaction time** – After 24 hours of only 5 hours of sleep, students perform as poorly on a Stroop test as when they have a blood alcohol concentration of 0.05 %.",
+    "new": "After a full day with only 5 hours of sleep, students perform on a Stroop test as poorly as when they have a blood alcohol concentration of 0.05 %.",
+    "why": "confusing: Wording \"After 24 hours of only 5 hours of sleep\" is confusing."
+   }
+  ],
+  "questions": []
+ },
+ "fresh|F03": {
+  "log": [],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Assign a single “onboarding buddy”",
+     "(typically the direct manager) who verifies every item and marks it completed."
+    ],
+    "what": "Buddy usually a peer, not the manager; role unclear",
+    "question": "Should the onboarding buddy be the direct manager or a peer colleague?",
+    "suggestions": [
+     "Assign a peer teammate as the onboarding buddy; the manager oversees progress separately.",
+     "Keep the manager as the buddy for small teams where a peer isn’t available.",
+     "Let the manager choose a suitable colleague to act as the buddy for each new hire."
+    ]
+   },
+   {
+    "kind": "badly explained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Automate repetitive steps (e.g., a Zapier workflow that sends a “Welcome” email with all login credentials once the HR form is submitted)."
+    ],
+    "what": "Suggests emailing login credentials, which is a security risk",
+    "question": "Do you intend to send login credentials by email, or should a more secure method be used?",
+    "suggestions": [
+     "Automate repetitive steps (e.g., a Zapier workflow that sends a “Welcome” email with a link to a secure portal where the new hire can retrieve login credentials after the HR form is submitted).",
+     "Automate repetitive steps (e.g., a Zapier workflow that notifies the IT team to provision accounts and shares temporary passwords via a secure password‑manager invitation)."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Deliver Core Training in Bite‑Size Modules",
+     "- Break any necessary compliance or tool training into 15‑minute video clips or interactive guides.",
+     "- Use a learning‑management system (LMS) like Google Classroom, Notion, or a free trial of TalentLMS to track completion.",
+     "### 3.4."
+    ],
+    "what": "Notion listed as LMS though not a typical LMS",
+    "question": "Do you intend Notion to serve as a full LMS or just a content hub for training materials?",
+    "suggestions": [
+     "Use a dedicated LMS such as TalentLMS or Google Classroom; Notion can host the training files but isn’t a full LMS.",
+     "Replace “Notion” with “Loom” for video‑based training, keeping TalentLMS for tracking.",
+     "Mention that Notion works as a simple knowledge base, while a true LMS like TalentLMS handles progress tracking."
+    ]
+   },
+   {
+    "kind": "contradictory",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Transition to “Project‑Based”",
+     "Work",
+     "Assign a small, solo project aligned with the employee’s role.",
+     "Provide a clear brief, success criteria, and a deadline.",
+     "Pair the new hire with a mentor who can review drafts and answer questions asynchronously.",
+     "### 4.2."
+    ],
+    "what": "Mentor introduced after buddy role, unclear who guides the new hire",
+    "question": "Is the mentor a separate role from the onboarding buddy, or should the buddy also act as mentor for the project?",
+    "suggestions": [
+     "Clarify that the onboarding buddy remains the primary point of contact, while a subject‑matter mentor provides project‑specific guidance.",
+     "Combine the roles: the onboarding buddy also serves as the mentor for the first solo project."
+    ]
+   }
+  ]
+ },
+ "fresh|F04": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 13,
+    "old": "* **Fuel savings** – Electricity is typically 2–3 times cheaper than gasoline on a per‑mile basis.",
+    "new": "* **Fuel savings** – Electricity is typically 2–3 times cheaper than gasoline on a per-mile basis (e.g., $0.13/kWh vs. $3.50/gal).",
+    "why": "underexplained: Fuel‑savings claim lacks concrete basis"
+   },
+   {
+    "kind": "changed",
+    "s": 49,
+    "old": "* **Smart‑charging benefits** – Many chargers integrate with utility demand‑response programs, allowing you to charge when electricity is cheapest or sourced from renewables.",
+    "new": "* **Smart-charging benefits** – Many chargers integrate with utility demand-response programs, which automatically shift charging to times when electricity is cheapest or sourced from renewables.",
+    "why": "underexplained: demand‑response programs not explained"
+   },
+   {
+    "kind": "changed",
+    "s": 56,
+    "old": "In many cases, a modest investment in a Level 2 charger pays for itself within a few years through fuel savings and added convenience.",
+    "new": "In many cases, a modest investment in a Level 2 charger pays for itself within 3–5 years through fuel savings and added convenience.",
+    "why": "underexplained: Payback period for home charger not quantified"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "badly explained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "* **Predictable daily usage** – Unlike gasoline cars, where fuel consumption fluctuates with traffic, EVs provide a consistent “miles per charge” figure, making trip planning straightforward."
+    ],
+    "what": "claims EV consumption is always consistent, which is inaccurate",
+    "question": "Should the statement acknowledge that EV efficiency can still vary with conditions?",
+    "suggestions": [
+     "Unlike gasoline cars, EV energy use can vary with traffic, speed, and temperature, though it often remains more predictable than fuel consumption.",
+     "While EVs provide a clear miles‑per‑charge figure, real‑world consumption still fluctuates with driving conditions.",
+     "EVs generally show consistent efficiency, but factors like weather and driving style can affect range."
+    ]
+   },
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "For a family whose daily commute and errands total under 80 miles, range is rarely an issue.",
+     "**Driving patterns** – If most trips are under 200 miles a day, range is a non‑issue."
+    ],
+    "what": "different daily‑miles thresholds for range being non‑issue",
+    "question": "Which mileage threshold should be used for families’ daily driving to assess range adequacy?",
+    "suggestions": [
+     "For a family whose daily commute and errands total under 80 miles, range is rarely an issue.",
+     "If most trips are under 200 miles a day, range is a non‑issue.",
+     "If typical daily driving stays under 150 miles, range concerns are minimal."
+    ]
+   }
+  ]
+ },
+ "fresh|F05": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 19,
+    "old": "If a required skill isn’t on your résumé, be ready to explain how you can quickly get up to speed. |",
+    "new": "If a required skill isn’t on your résumé, be ready to explain how you can quickly get up to speed.",
+    "why": "badly explained: Table row ends with stray pipe and incomplete sentence."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "* **Case study** – Follow the classic consulting framework: clarify the problem, structure the analysis, drill down with data, and propose actionable recommendations."
+    ],
+    "what": "The consulting framework steps are named but not explained.",
+    "question": "Which specific steps of the consulting framework should the candidate follow?",
+    "suggestions": [
+     "First, clarify the problem by restating it in your own words; second, structure the analysis using a MECE framework; third, drill down with data to support your hypotheses; finally, propose actionable recommendations backed by evidence.",
+     "Start by defining the objective, then break the problem into logical sections, analyze each with relevant data, and conclude with clear, prioritized recommendations.",
+     "Identify the core question, outline a step‑by‑step plan, gather and interpret data, and finish with concrete next steps for the client."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "| **Spot the gaps** | If you see a gap (e.g., they need “experience with Tableau” and you only know PowerBI), prepare a concise story about how you’ve learned new tools before and outline a 30‑day plan for onboarding to Tableau. |"
+    ],
+    "what": "No guidance on what a 30‑day onboarding plan should contain.",
+    "question": "What should the 30‑day onboarding plan include?",
+    "suggestions": [
+     "Outline a 30‑day plan that lists the key Tableau functions you’ll master each week and milestones to demonstrate proficiency.",
+     "Propose a 30‑day learning schedule: week 1 review basics, week 2 complete a sample dashboard, week 3 apply to a project, week 4 present results.",
+     "Sketch a 30‑day roadmap detailing daily tutorials, hands‑on practice, and a final mini‑project to showcase your Tableau skills."
+    ]
+   }
+  ]
+ },
+ "fresh|F06": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 6,
+    "old": "In roughly eight centuries, tea moved from an exotic curiosity to a daily ritual that defines British culture.",
+    "new": "In roughly four centuries, tea moved from an exotic curiosity to a daily ritual that defines British culture.",
+    "why": "contradictory: Eight centuries overstated; tea arrived only ~3½ centuries ago."
+   },
+   {
+    "kind": "changed",
+    "s": 13,
+    "old": "At this point, tea was a rare, expensive import—often more valuable than gold to the average merchant.",
+    "new": "At this point, tea was a rare, expensive import—often more valuable than gold to the average merchant in terms of profit.",
+    "why": "confusing: “more valuable than gold” unclear what value means"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "* **The “Tea Act” of 1773:** Intended to rescue the financially floundering EIC, the Act allowed the Company to sell tea directly to the colonies, bypassing colonial merchants.",
+     "While the act sparked the Boston Tea Party in America, it also lowered tea’s price in Britain, encouraging wider domestic sales."
+    ],
+    "what": "Tea Act’s effect on Britain is unclear",
+    "question": "Did you intend the Tea Act of 1773 to lower tea prices in Britain, or should its impact be limited to the American colonies?",
+    "suggestions": [
+     "The Tea Act of 1773, aimed at the American colonies, inadvertently lowered tea’s price in Britain by reducing import costs.",
+     "Although the Tea Act of 1773 was intended for the colonies, it also helped lower tea prices in Britain.",
+     "The Tea Act of 1773 primarily affected colonial trade, and its influence on British tea prices was minimal."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "* **The “Tea Bag”",
+     "Invention (1908):** Thomas Lipton, a Scottish entrepreneur, introduced a pocket‑size “Lipton’s Tea” brand and later (1908) sponsored the first commercial tea bags in the United States.",
+     "Though tea bags didn’t catch on in Britain until after World War II, the idea of convenient, pre‑measured tea foreshadowed a future where tea could be brewed anywhere, even in a soldier’s trench."
+    ],
+    "what": "Attribution of tea‑bag invention to Thomas Lipton is inaccurate and lacks context.",
+    "question": "What attribution for the invention of the tea bag does the author intend?",
+    "suggestions": [
+     "Thomas Lipton promoted the first commercial tea bags in the United States in 1908, building on Melitta Bentz's earlier invention.",
+     "The tea bag was invented by German entrepreneur Melitta Bentz in 1908, and Lipton later popularized its use in Britain after WWII.",
+     "Lipton introduced a pocket‑size tea brand in 1908, while the first tea bags were developed by Melitta in the same year."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "The tea bag, introduced to the UK in 1953 by the American firm Lipton, became a symbol of modern convenience."
+    ],
+    "what": "Lipton described as American firm, but is British",
+    "question": "Was Lipton an American firm when the tea bag arrived in the UK, or should it be described differently?",
+    "suggestions": [
+     "The tea bag, introduced to the UK in 1953 by Lipton—a British‑owned brand—became a symbol of modern convenience.",
+     "In 1953, the UK saw its first tea bags, marketed by Lipton, which was then part of a British company.",
+     "Lipton, originally a British brand, brought tea bags to the UK in 1953, marking a shift toward convenience."
+    ]
+   }
+  ]
+ },
+ "nb|N1": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "Many electronic devices continue consuming small amounts of electricity even when turned off.",
+    "new": "Many electronic devices continue consuming small amounts of electricity even when turned off (standby power).",
+    "why": "underexplained: standby power not defined for turned‑off devices"
+   },
+   {
+    "kind": "changed",
+    "s": 23,
+    "old": "Hot water consumption is another area where households can reduce electricity costs if they use electric water heating.",
+    "new": "Hot water consumption is another area where households can cut electricity costs, especially if they heat water with electric water heaters.",
+    "why": "underexplained: Phrase 'if they use electric water heating' is vague"
+   },
+   {
+    "kind": "changed",
+    "s": 25,
+    "old": "These small adjustments can also help lower water bills.",
+    "new": "These small adjustments can also help lower water bills because using less hot water reduces the amount of water you consume.",
+    "why": "underexplained: How reduced hot‑water use lowers water bills isn’t explained."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Fortunately, reducing electricity consumption does not necessarily mean sacrificing comfort or making expensive upgrades."
+    ],
+    "what": "Later advice (closing doors/windows) may imply comfort sacrifice",
+    "question": "Do you consider keeping doors and windows closed while heating or cooling a comfort sacrifice?",
+    "suggestions": [
+     "Reducing electricity consumption can be achieved without sacrificing comfort, as many savings come from simple habit changes rather than major adjustments.",
+     "While some energy‑saving actions may slightly affect comfort, most can be implemented without noticeable inconvenience.",
+     "Comfort can be maintained by combining modest thermostat adjustments with other low‑impact measures, avoiding any major lifestyle changes."
+    ]
+   }
+  ]
+ },
+ "nb|N2": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "Although the technology might appear complicated, it works using a surprisingly simple principle: fighting sound with sound.",
+    "new": "Although the technology might appear complicated, it works using a simple principle: generating sound that cancels noise.",
+    "why": "underexplained: phrase \"fighting sound with sound\" adds no value"
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "When two identical sound waves meet in exactly opposite patterns, they cancel each other out.",
+    "new": "When two sound waves of equal amplitude are exactly out of phase, they cancel each other out.",
+    "why": "confusing: ‘identical … opposite patterns’ contradict each other"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Many noise-cancelling headphones also use something called passive noise cancellation, or passive noise isolation."
+    ],
+    "what": "\"Passive noise cancellation\" sounds like a contradiction",
+    "question": "Should the term be \"passive noise isolation\" only, or do you intend to describe a passive reduction effect?",
+    "suggestions": [
+     "Many noise‑cancelling headphones also use passive noise isolation, which blocks sound without electronics.",
+     "Many headphones combine active cancellation with passive noise isolation, a purely physical method of reducing sound.",
+     "In addition to active cancellation, some models employ passive noise isolation, a non‑electronic way to block external noise."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Imagine two waves moving across water.",
+     "If the highest point of one wave meets the lowest point of another, they can flatten each other."
+    ],
+    "what": "Water‑wave analogy may mislead because sound behaves differently in air",
+    "question": "Do you want to keep the water analogy as a simple picture, or replace it with a more accurate acoustic example?",
+    "suggestions": [
+     "Imagine two sound waves in the air meeting out of phase, just as opposite water ripples can cancel each other.",
+     "Think of two opposite peaks in a water ripple meeting and flattening; sound waves behave similarly in the air.",
+     "Picture two waves on a pond that meet crest‑to‑trough and cancel, analogous to out‑of‑phase sound waves."
+    ]
+   }
+  ]
+ },
+ "nb|N3": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "Begin Saturday morning with a coffee and a pastel de nata at a traditional bakery before heading to São Bento railway station.",
+    "new": "Begin Saturday morning with a coffee and a pastel de nata (a custard-tart pastry) at a traditional bakery before heading to São Bento railway station.",
+    "why": "underexplained: pastel de nata mentioned without any description"
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "Order a francesinha, a hearty local sandwich layered with meat, covered in melted cheese and served with a rich, spicy sauce.",
+    "new": "Order a francesinha, a hearty local sandwich layered with meat, covered in melted cheese and served with a rich, spicy sauce (a tomato-based sauce with beer and whisky).",
+    "why": "underexplained: What is the sauce on a francesinha?"
+   }
+  ],
+  "questions": []
+ },
+ "nb|N4": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "Somewhere along the way, talking about work has become confused with doing it.",
+    "new": "Somewhere along the way, talking about work has become confused with actually doing work.",
+    "why": "confusing: Pronoun 'it' unclear what is being confused with work."
+   },
+   {
+    "kind": "changed",
+    "s": 11,
+    "old": "For employees whose work demands creativity, analytical thinking or sustained attention, a fragmented schedule can make an otherwise productive day almost worthless.",
+    "new": "For employees whose work demands creativity, analytical thinking or sustained attention, a fragmented schedule can make an otherwise productive day almost worthless, as constant interruptions erode deep focus.",
+    "why": "underexplained: Why fragmented schedule makes day worthless is unclear"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Recurring meetings should regularly be challenged rather than automatically renewed."
+    ],
+    "what": "Unclear what 'challenged' means for recurring meetings",
+    "question": "What do you mean by 'challenged' recurring meetings?",
+    "suggestions": [
+     "Recurring meetings should be reviewed periodically to determine if they are still needed.",
+     "Recurring meetings should be cancelled unless they serve a clear, current purpose."
+    ]
+   }
+  ]
+ },
+ "nb|B003": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "In response, the concept of the four-day working week—specifically the model where employees receive full pay for eighty percent of their standard hours while maintaining full productivity—has gained momentum.",
+    "new": "In response, the concept of the four-day working week—specifically the model where employees receive full pay while working only eighty percent of their standard hours, yet maintain full productivity—has gained momentum.",
+    "why": "confusing: pay vs hours unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "Employers should widely adopt this compressed schedule because it enhances cognitive efficiency, strengthens talent retention, and eliminates organizational waste, even if implementation requires careful planning across different industries.",
+    "new": "Employers should widely adopt this compressed schedule because it enhances cognitive efficiency, strengthens talent retention, and eliminates organizational waste such as unnecessary meetings and idle time, even if implementation requires careful planning across different industries.",
+    "why": "underexplained: What exactly is meant by “eliminates organizational waste”?"
+   },
+   {
+    "kind": "changed",
+    "s": 13,
+    "old": "When leadership introduced a trial four-day schedule, the constraint of having thirty-two hours instead of forty forced an immediate cultural shift.",
+    "new": "When leadership introduced a trial four-day schedule, the constraint of having thirty-two hours instead of forty forced an immediate cultural shift, because teams had to prioritize essential tasks.",
+    "why": "confusing: Why a 32‑hour limit forces a cultural shift."
+   }
+  ],
+  "questions": []
+ },
+ "nb|B014": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 5,
+    "old": "The idea responds to a familiar retail tension.",
+    "new": "The idea responds to the familiar retail tension between offering variety and managing inventory costs.",
+    "why": "underexplained: What is the “familiar retail tension”?"
+   },
+   {
+    "kind": "changed",
+    "s": 41,
+    "old": "Alder & Thread’s appropriate next step is conditional expansion.",
+    "new": "Alder & Thread’s appropriate next step is a conditional expansion, scaling to more locations only if pilot targets are met.",
+    "why": "underexplained: What is “conditional expansion”?"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "The company excludes delicate fabrics, highly seasonal designs, and low-priced basics."
+    ],
+    "what": "excludes low‑priced basics while price is cited as a barrier",
+    "question": "Why are low‑priced basics excluded if price is a barrier for customers?",
+    "suggestions": [
+     "The company excludes low‑priced basics because their thin margins make rental unprofitable.",
+     "Low‑priced basics are omitted to focus the pilot on higher‑margin items that better test the model.",
+     "We decided to leave out low‑priced basics, planning to add them later once the rental process is proven."
+    ]
+   }
+  ]
+ },
+ "nb|B036": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 26,
+    "old": "Each document should include the purpose, the frequency, the inputs, the step-by-step actions, the expected output, and the common problems with a short note on what to do.",
+    "new": "Each document should include the purpose, the frequency, the inputs, the step-by-step actions, the expected output, and the common problems, each with a short note on how to address it.",
+    "why": "underexplained: Phrase about common problems and a short note is vague."
+   },
+   {
+    "kind": "changed",
+    "s": 34,
+    "old": "Maintenance belongs in the process from the start.",
+    "new": "Document maintenance—regular reviews and updates—belongs in the process from the start.",
+    "why": "badly explained: 'Maintenance' is not defined; its role in the process is unclear."
+   }
+  ],
+  "questions": []
+ },
+ "nb|B041": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "On a tight irregular income, a vague fund gets spent.",
+    "new": "On a tight irregular income, a loosely defined fund gets spent.",
+    "why": "confusing: Phrase “vague fund” unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 38,
+    "old": "Protect the fund from predictable irregular costs.",
+    "new": "Protect the fund from predictable, yet irregular, costs.",
+    "why": "confusing: Predictable irregular costs contradict each other."
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-9f7e9b65a1be6a": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 2,
+    "old": "You've got an outfit you love, and then you're standing in front of the closet in one sneaker and one boot, wondering which way to go.",
+    "new": "You've got an outfit you love, and then you're standing in front of the closet with one sneaker and one boot, wondering which way to go.",
+    "why": "confusing: ‘in one sneaker and one boot’ unclear phrasing"
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "The trick is to let one piece do the contrasting and keep everything else calm.",
+    "new": "The trick is to let a single piece provide the contrast while keeping everything else calm.",
+    "why": "underexplained: “one piece” vague; reader doesn’t know what should contrast"
+   },
+   {
+    "kind": "changed",
+    "s": 22,
+    "old": "Choosing shades that feel related is plenty.",
+    "new": "Choosing shades that feel related is enough.",
+    "why": "confusing: Phrase 'is plenty' unclear; reader doesn't know meaning."
+   },
+   {
+    "kind": "changed",
+    "s": 24,
+    "old": "Suede is wonderful on a crisp, dry day and miserable in a downpour.",
+    "new": "Suede is wonderful on a crisp, dry day and unsuitable in a downpour.",
+    "why": "confusing: “miserable in a downpour” contradicts the positive tone"
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-1893da80266268": {
+  "log": [
+   {
+    "kind": "cut",
+    "s": 2,
+    "old": "The key word is supports.",
+    "new": "",
+    "why": "overexplained: Sentence repeats earlier point"
+   },
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "You are the presentation, and the aid earns its place only when it helps listeners understand or remember something that words alone would handle poorly.",
+    "new": "You are the presenter, and the aid earns its place only when it helps listeners understand or remember something that words alone would handle poorly.",
+    "why": "confusing: 'You are the presentation' unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "Credit the sources of your data and images, both on the aid and, where it matters, aloud.",
+    "new": "Credit the sources of your data and images, both on the aid itself and, when important, aloud.",
+    "why": "underexplained: Phrase 'where it matters' is vague."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Then prepare for failure."
+    ],
+    "what": "'Then prepare for failure' vague",
+    "question": "What specific actions do you intend by 'prepare for failure'?",
+    "suggestions": [
+     "Then plan for possible technical failures.",
+     "Then have contingency plans ready.",
+     "Then anticipate equipment problems and know how to respond."
+    ]
+   }
+  ]
+ },
+ "model|cc-69394d8774760a": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "Lighting matters more than many people expect.",
+    "new": "Lighting matters more than many people expect, because good lighting reduces eye strain and improves focus.",
+    "why": "underexplained: Why lighting matters is not explained."
+   },
+   {
+    "kind": "changed",
+    "s": 16,
+    "old": "Setting the desk at a right angle to the window usually works well.",
+    "new": "Setting the desk at a right angle to the window—so the screen faces away from direct sunlight—usually works well.",
+    "why": "confusing: unclear how desk angle relates to window position mentioned earlier"
+   },
+   {
+    "kind": "changed",
+    "s": 26,
+    "old": "Finally, make the space somewhere you do not mind being.",
+    "new": "Finally, make the space somewhere you're comfortable spending time.",
+    "why": "confusing: Awkward phrasing “make the space somewhere you do not mind being”"
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-b6845469d93f7e": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "A storefront built for people on foot has to work at about three miles an hour, at arm's length, and for someone who had no plan to come in.",
+    "new": "A storefront built for pedestrians must engage people moving at about three miles per hour, be visible at arm's length, and invite those who hadn't planned to enter.",
+    "why": "confusing: \"work at about three miles an hour\" unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "It should also be level with the sidewalk or gently ramped, wide enough for a wheelchair or stroller, and light enough to open with one hand full.",
+    "new": "It should also be level with the sidewalk or gently ramped, wide enough for a wheelchair or stroller, and light enough to open with one hand, even when the other is full.",
+    "why": "confusing: Phrase “light enough to open with one hand full” is unclear."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Posted hours save everyone a rattled handle."
+    ],
+    "what": "“rattled handle” makes no sense.",
+    "question": "What did you mean by “rattled handle”?",
+    "suggestions": [
+     "Posted hours save everyone from trying a door that might be locked.",
+     "Posting hours prevents wasted trips to closed shops.",
+     "Having hours posted avoids the frustration of a locked door."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Solid roll-down shutters do the opposite; where security is a concern, an open grille keeps the window visible."
+    ],
+    "what": "“do the opposite” lacks a clear reference.",
+    "question": "What is the opposite action you’re referring to?",
+    "suggestions": [
+     "Solid roll‑down shutters block light, while an open grille provides security and visibility.",
+     "Unlike roll‑down shutters, an open grille keeps the window visible while still deterring break‑ins.",
+     "Roll‑down shutters darken the storefront; an open grille offers both security and transparency."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Some towns offer small facade grants, and yours might be persuaded to start one."
+    ],
+    "what": "“your town might be persuaded to start one” is vague.",
+    "question": "How do you suggest encouraging a town to start a façade grant?",
+    "suggestions": [
+     "Some towns offer small façade grants, and you could encourage your municipality to create one.",
+     "If your town doesn’t have a façade grant, you might lobby the council to establish a program.",
+     "Many places provide façade grants; consider asking your town to adopt a similar initiative."
+    ]
+   }
+  ]
+ },
+ "nb|B007": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 23,
+    "old": "Using the internet's directory system, often bolstered by a technique called Anycast routing, the CDN intercepts the request and automatically directs it to the healthiest, geographically closest edge server—in this case, a server located right in London.",
+    "new": "Using the global DNS system, often bolstered by a technique called Anycast routing, the CDN intercepts the request and automatically directs it to the healthiest, geographically closest edge server—in this case, a server located right in London.",
+    "why": "confusing: vague phrase “internet's directory system”"
+   },
+   {
+    "kind": "changed",
+    "s": 28,
+    "old": "Because a CDN controls both the local edge server and the communication pathways back to the origin, it can keep persistent, pre-established connections open between its global nodes and the Seattle server.",
+    "new": "Because a CDN controls both the local edge server and the communication pathways back to the origin, it can keep persistent, pre-established TLS connections open between its global nodes and the Seattle server.",
+    "why": "underexplained: How CDNs keep persistent connections open is not explained."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "badly explained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "The primary mechanism a CDN uses to eliminate this transoceanic delay is caching."
+    ],
+    "what": "Claims caching eliminates transoceanic delay, which is inaccurate.",
+    "question": "Do you mean caching removes most of the delay for cached assets, or that it completely eliminates any transoceanic travel?",
+    "suggestions": [
+     "The primary mechanism a CDN uses to reduce this transoceanic delay is caching, which stores copies of files closer to users.",
+     "Caching, the main tool CDNs use, brings frequently requested files to edge servers, cutting the need for long‑distance trips.",
+     "By caching assets at edge locations, a CDN minimizes the distance data must travel, thereby greatly lowering transoceanic latency."
+    ]
+   }
+  ]
+ },
+ "nb|B018": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "To change that number, she must sign in.",
+    "new": "To change that number, she must first sign in, which requires the security code sent to the old phone.",
+    "why": "confusing: Unclear how signing in works when a code is sent to the old number"
+   },
+   {
+    "kind": "changed",
+    "s": 24,
+    "old": "Offline support should therefore be genuinely usable: affordable telephone access, trained staff, clear paper forms, and in-person help where the stakes justify it.",
+    "new": "Offline support should therefore be genuinely usable: affordable telephone access, trained staff, clear paper forms, and in-person help where the stakes—such as health or housing—justify it.",
+    "why": "underexplained: What “stakes” refer to is not defined"
+   },
+   {
+    "kind": "changed",
+    "s": 25,
+    "old": "A nominal alternative that requires hours on hold is hardly an alternative.",
+    "new": "A nominal alternative that requires hours on hold is hardly an alternative because it defeats the purpose of quick, accessible service.",
+    "why": "underexplained: What counts as a “nominal alternative” is vague"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Technology can make that easier, faster, and cheaper, but it is a means rather than a membership test."
+    ],
+    "what": "The term “membership test” is unclear",
+    "question": "What do you mean by “membership test”?",
+    "suggestions": [
+     "Technology can make that easier, faster, and cheaper, but it is a means rather than a barrier to access.",
+     "Technology can make that easier, faster, and cheaper, but it should not be used as a gatekeeper that decides who can use the service.",
+     "Technology can make that easier, faster, and cheaper, but it is a tool, not a test of eligibility."
+    ]
+   }
+  ]
+ },
+ "nb|B020": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 2,
+    "old": "A toaster that has reliably browned bread for four years suddenly refuses to keep its lever down.",
+    "new": "A toaster that has reliably browned bread for four years suddenly refuses to stay down when the lever is pressed.",
+    "why": "confusing: unclear phrase “keep its lever down”"
+   },
+   {
+    "kind": "changed",
+    "s": 5,
+    "old": "By Monday afternoon, the problem is solved, yet something substantial has been lost.",
+    "new": "By Monday afternoon, the problem is solved, yet something substantial—the habit of repairing and the knowledge it carries—has been lost.",
+    "why": "underexplained: what has been lost is vague"
+   },
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "Over the past several decades, however, the rise of ultra-efficient global supply chains and cheap manufacturing transformed durability from a selling point into a commercial liability.",
+    "new": "Over the past several decades, however, the rise of ultra-efficient global supply chains and cheap manufacturing transformed durability from a selling point into a commercial liability, because products that last longer sell fewer units.",
+    "why": "underexplained: how durability became a liability is not clear"
+   },
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "Choosing to mend what is broken requires patience in an era optimized for speed, yet the rewards are profound.",
+    "new": "Choosing to mend what is broken requires patience in an era optimized for speed, yet the rewards—lower expenses, reduced waste, and personal satisfaction—are profound.",
+    "why": "underexplained: rewards of repairing are not specified"
+   }
+  ],
+  "questions": []
+ },
+ "nb|B027": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 8,
+    "old": "Confirmation bias functions as an efficiency mechanism.",
+    "new": "Confirmation bias functions as an efficiency mechanism because it reduces the amount of information we need to process.",
+    "why": "underexplained: Why confirmation bias is an efficiency mechanism is unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 30,
+    "old": "In a similar vein, someone convinced that a trendy herbal supplement cures fatigue will notice every energetic morning after taking it, while attributing sluggish afternoons to bad weather or poor sleep rather than the supplement's ineffectiveness.",
+    "new": "In a similar vein, someone convinced that a trendy herbal supplement cures fatigue will notice every energetic morning after taking it, while attributing sluggish afternoons to bad weather or poor sleep rather than the supplement's ineffectiveness, as a typical illustration of how the bias works.",
+    "why": "underexplained: Example of herbal supplement lacks context; reader unsure if real or illustrative."
+   },
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "Although confirmation bias is deeply wired into human cognition, its influence on daily decisions is not inescapable.",
+    "new": "Although confirmation bias is deeply wired into human cognition, its influence on daily decisions can be mitigated.",
+    "why": "confusing: double negative 'not inescapable' may confuse readers"
+   },
+   {
+    "kind": "changed",
+    "s": 35,
+    "old": "Collaborating with others who hold different perspectives can also disrupt echo chambers, provided those dissenting voices are genuinely encouraged to speak up.",
+    "new": "Collaborating with others who hold different perspectives can also disrupt echo chambers, provided those dissenting voices are genuinely encouraged to speak up through an environment that values respectful disagreement.",
+    "why": "underexplained: how to ensure dissenting voices are genuinely encouraged is unclear"
+   }
+  ],
+  "questions": []
+ },
+ "nb|B031": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 5,
+    "old": "Meanwhile, the southern neighborhood sees water levels rise slowly and steadily, halting just before the doorsteps of the nearest homes.",
+    "new": "Meanwhile, the southern neighborhood sees water levels rise slowly and steadily, stopping just short of the doorsteps of nearby homes because the wetland’s elevation limits the surge.",
+    "why": "confusing: water halting just before doorsteps unclear why"
+   },
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "The vegetation forces the water to split into countless tiny pathways, creating micro-turbulence that converts the forward momentum of the wave into harmless heat and localized eddies.",
+    "new": "The vegetation forces the water to split into countless tiny pathways, creating micro-turbulence that dissipates the forward momentum of the wave as harmless heat and localized eddies.",
+    "why": "badly explained: turbulence converting momentum into harmless heat is vague"
+   },
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "Even submerged aquatic plants and oyster reefs on the seaward edge of a wetland trip up incoming waves, causing them to break and lose height long before they reach dry land.",
+    "new": "Even submerged aquatic plants and oyster reefs on the seaward edge of a wetland slow down incoming waves, causing them to break and lose height long before they reach dry land.",
+    "why": "confusing: \"trip up\" is informal and unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 20,
+    "old": "Although coastal wetland soils are often already damp from daily tides, the spaces between dead vegetation, root mats, and surface peat still trap and hold significant volumes of water above and just below the ground surface.",
+    "new": "Although coastal wetland soils are often already damp from daily tides, the spaces between dead vegetation, root mats, and surface peat still trap and hold significant volumes of water above and just below the ground surface; these porous spaces act like a sponge, retaining water.",
+    "why": "underexplained: how dead vegetation spaces trap water not explained"
+   },
+   {
+    "kind": "changed",
+    "s": 26,
+    "old": "Concrete barriers, by contrast, begin to degrade the moment they are built and cannot grow taller without expensive human intervention.",
+    "new": "Concrete barriers, by contrast, begin to degrade over time and cannot grow taller without expensive human intervention.",
+    "why": "overexplained: exaggerated claim that concrete degrades immediately"
+   },
+   {
+    "kind": "changed",
+    "s": 29,
+    "old": "A fast-moving storm with a high, brief surge is much more effectively absorbed by a wetland than a slow-moving storm that parks offshore for days, completely submerging the plants and saturating the basin.",
+    "new": "A fast-moving storm with a high, brief surge is more effectively absorbed by a wetland than a slow-moving storm that lingers offshore for days, fully submerging the plants and saturating the basin.",
+    "why": "confusing: comparison of fast‑moving vs slow‑moving storms unclear"
+   }
+  ],
+  "questions": []
+ },
+ "nb|B042": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 1,
+    "old": "An affordable weekend trip by train begins with a simple goal: spend more time enjoying a destination than paying for or travelling to it.",
+    "new": "An affordable weekend trip by train begins with a simple goal: spend more time enjoying a destination than on the cost or the travel itself.",
+    "why": "confusing: Unclear what “paying for or travelling to it” means."
+   },
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "Compare Friday evening departures with early Saturday trains, and check whether returning earlier on Sunday offers a worthwhile saving.",
+    "new": "Compare Friday evening departures with early Saturday trains, and check whether returning earlier on Sunday offers a worthwhile saving; balance the cheaper fare against any lost sightseeing time.",
+    "why": "underexplained: No guidance on weighing cheaper fares against lost time at the destination."
+   }
+  ],
+  "questions": []
+ },
+ "nb|B045": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "Use a table and a few labeled boxes: keep, shred, scan, and ask.",
+    "new": "Use a simple table (e.g., a spreadsheet or sheet of paper) and a few labeled boxes: keep, shred, scan, and ask.",
+    "why": "confusing: What does “table” refer to?"
+   },
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "If you are unsure whether a paper still matters, place it in the ask box rather than guessing.",
+    "new": "If you are unsure whether a paper still matters, place it in the ask box (to review later) rather than guessing.",
+    "why": "confusing: “ask” box is never explained what to do with it"
+   },
+   {
+    "kind": "changed",
+    "s": 21,
+    "old": "The Riveras added a thin “current year” folder at the front of the money group so this year’s unpaid bills and tax documents stay separate from the archive.",
+    "new": "The Riveras added a thin “current year” folder at the front of the money group’s folder stack so this year’s unpaid bills and tax documents stay separate from the archive.",
+    "why": "confusing: Unclear where the “current year” folder is placed."
+   },
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "Keep a backup separate from the computer, and protect tax and identity files with a strong password or device lock.",
+    "new": "Keep a backup separate from the computer (e.g., on an external drive or cloud service), and protect tax and identity files with a strong password or device lock.",
+    "why": "underexplained: What counts as a backup separate from the computer?"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "For everyday bills, a recent statement plus a record of payment is often enough once the account is closed and any dispute window has passed."
+    ],
+    "what": "Advice on keeping bills conflicts with earlier recommendation to keep originals.",
+    "question": "How long should families retain bill statements after an account is closed?",
+    "suggestions": [
+     "For everyday bills, keep the most recent statement and proof of payment for at least three years after the account is closed, then you may discard them.",
+     "For everyday bills, retain the latest statement and payment proof until the tax filing deadline for that year, then you can safely discard them."
+    ]
+   }
+  ]
+ },
+ "nb|B019": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 2,
+    "old": "Walk into almost any public library on a weekday afternoon and you will see something that should change how we think about these buildings.",
+    "new": "Walk into almost any public library on a weekday afternoon and you will see people seeking help with everyday tasks, which should change how we think about these buildings.",
+    "why": "confusing: “something” is vague; unclear what readers will see."
+   },
+   {
+    "kind": "changed",
+    "s": 8,
+    "old": "A session on basic home repair, such as patching drywall or stopping a running toilet.",
+    "new": "A session on basic home repair, such as patching drywall or stopping a running toilet, could be offered.",
+    "why": "badly explained: These are sentence fragments lacking a verb."
+   },
+   {
+    "kind": "changed",
+    "s": 19,
+    "old": "A workshop is a book you can ask questions of.",
+    "new": "A workshop functions like a book you can ask questions of.",
+    "why": "confusing: Metaphor “A workshop is a book you can ask questions of” is unclear."
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-d2d8f8ad471284": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "The better answer is that it depends on why the government borrows, when it does so and what the borrowing costs.",
+    "new": "The better answer is that it depends on why the government borrows, when it does so, and what the borrowing costs are.",
+    "why": "confusing: Missing verb after 'borrowing costs'."
+   },
+   {
+    "kind": "changed",
+    "s": 13,
+    "old": "The United States has recently been running annual deficits of around 6 percent of the economy, unusually high for a period without a deep recession or major war mobilization.",
+    "new": "The United States has recently been running annual deficits of around 6 percent of GDP, unusually high for a period without a deep recession or major war mobilization.",
+    "why": "underexplained: What does '6 percent of the economy' refer to?"
+   },
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "Debt held by the public is about as large as a full year's national output, a level last seen in the years around World War II.",
+    "new": "Debt held by the public is about as large as a full year's national output (roughly 100 percent of GDP), a level last seen in the years around World War II.",
+    "why": "underexplained: “as large as a full year's national output” lacks a concrete percentage."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Debt can stay manageable for a long time if the economy grows about as fast as, or faster than, the interest rate on it, provided the rest of the budget is not too far out of balance."
+    ],
+    "what": "'rest of the budget' vague, unclear condition",
+    "question": "What do you mean by 'rest of the budget'?",
+    "suggestions": [
+     "Debt can stay manageable for a long time if the economy grows about as fast as, or faster than, the interest rate on it, provided the primary budget balance remains roughly stable.",
+     "Debt can stay manageable for a long time if the economy grows about as fast as, or faster than, the interest rate on it, as long as overall spending does not vastly outpace revenues.",
+     "Debt can stay manageable for a long time if the economy grows about as fast as, or faster than, the interest rate on it, assuming the government's fiscal gap stays modest."
+    ]
+   },
+   {
+    "kind": "badly explained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Fixing this does not require paying off the debt or balancing the budget overnight, which could do real harm."
+    ],
+    "what": "“which could do real harm” is vague; what harm?",
+    "question": "What specific harm could result from trying to pay off the debt or balance the budget immediately?",
+    "suggestions": [
+     "Fixing this does not require paying off the debt or balancing the budget overnight, which could cause a sharp economic slowdown.",
+     "Fixing this does not require paying off the debt or balancing the budget overnight, which could trigger a recession by cutting essential spending.",
+     "Fixing this does not require paying off the debt or balancing the budget overnight, which could lead to higher unemployment and social unrest."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Interest is a growing burden too: net interest now costs about $1 trillion a year, rivaling the defense budget."
+    ],
+    "what": "No figure given for the defense budget to compare with $1 trillion.",
+    "question": "What is the current U.S. defense budget you wish to compare to?",
+    "suggestions": [
+     "Interest is a growing burden too: net interest now costs about $1 trillion a year, roughly equal to the current U.S. defense budget of about $[defense budget].",
+     "Interest is a growing burden too: net interest now costs about $1 trillion a year, which is comparable to the defense budget of approximately $[defense budget].",
+     "Interest is a growing burden too: net interest now costs about $1 trillion a year, an amount similar to the annual defense spending of $[defense budget]."
+    ]
+   }
+  ]
+ },
+ "model|cc-63854e4a2ef0c4": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "The answer grants the ruler something real.",
+    "new": "The answer grants the ruler legitimate authority over civic matters.",
+    "why": "confusing: “grants the ruler something real” is vague"
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "The book of Revelation goes further and pictures an empire that demands worship as a monster.",
+    "new": "The book of Revelation goes further and pictures the Roman empire that demands worship as a monster.",
+    "why": "underexplained: Which empire is called a monster is not named"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "Perhaps the most useful political habit the faith can teach is a certain freedom from politics."
+    ],
+    "what": "“freedom from politics” conflicts with later calls to vote and protest",
+    "question": "How should the “freedom from politics” be understood alongside civic participation?",
+    "suggestions": [
+     "The faith encourages a detachment from partisan zeal, while still engaging responsibly in public affairs.",
+     "It advises believers to keep their ultimate hope beyond politics, even as they vote and protest.",
+     "It teaches that Christians should not let politics define their identity, though they may act in the public sphere."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Augustine offered a lasting caution."
+    ],
+    "what": "What exact caution did Augustine offer?",
+    "question": "What specific caution did Augustine offer?",
+    "suggestions": [
+     "Augustine warned that earthly political power can corrupt the soul.",
+     "Augustine cautioned believers against placing the city of God under the control of secular rulers.",
+     "Augustine advised that the church should remain distinct from state authority to preserve its spiritual mission."
+    ]
+   },
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Christianity also gives reasons for restraint."
+    ],
+    "what": "Reasons for restraint are not given",
+    "question": "Which reasons for restraint does the article intend to cite?",
+    "suggestions": [
+     "Christianity teaches restraint because power can lead to pride and idolatry.",
+     "It argues for restraint since coercion undermines genuine faith.",
+     "It points to the biblical principle that believers should be meek and avoid domination."
+    ]
+   }
+  ]
+ },
+ "model|cc-87151ca71690ce": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "It also sits awkwardly with the theory underneath it, which is why the question of income weighting keeps returning.",
+    "new": "It also sits awkwardly with the underlying theory of an equal value of statistical life, which is why the question of income weighting keeps returning.",
+    "why": "confusing: Unclear what “the theory underneath it” refers to."
+   },
+   {
+    "kind": "changed",
+    "s": 12,
+    "old": "The 2023 revision of OMB Circular A-4 allowed agencies to do this, using an elasticity of marginal utility of 1.4.",
+    "new": "The 2023 revision of OMB Circular A-4 allowed agencies to do this, using an elasticity of marginal utility of 1.4 (a measure of how much extra income is valued by individuals).",
+    "why": "underexplained: Elasticity of marginal utility 1.4 is not explained."
+   },
+   {
+    "kind": "changed",
+    "s": 22,
+    "old": "Under common assumptions, the two adjustments partly offset on the benefit side, leaving something much closer to a uniform value than critics of either camp expect.",
+    "new": "Under common assumptions, the two adjustments—weighting benefits by income and weighting costs by income—partly offset on the benefit side, leaving something much closer to a uniform value than critics of either camp expect.",
+    "why": "confusing: “Two adjustments” are not identified."
+   },
+   {
+    "kind": "changed",
+    "s": 28,
+    "old": "These concerns justify discipline more than silence.",
+    "new": "These concerns justify careful analysis more than silence.",
+    "why": "underexplained: “justify discipline more than silence” vague"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "But they typically count compliance costs dollar for dollar, as though a dollar taken from a poor household hurts no more than one taken from a rich household."
+    ],
+    "what": "Unclear whether agencies truly treat compliance costs equally across income groups.",
+    "question": "Do agencies really count compliance costs dollar for dollar without any income‑adjustment?",
+    "suggestions": [
+     "But they typically count compliance costs dollar for dollar, assuming the monetary loss has the same impact regardless of household income.",
+     "But they typically count compliance costs dollar for dollar, without adjusting for the differing economic burden on poor versus rich households.",
+     "But they typically count compliance costs dollar for dollar, even though a dollar taken from a low‑income household may cause greater hardship than from a high‑income one."
+    ]
+   }
+  ]
+ },
+ "model|cc-2048fe1b5d58a8": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "Some of that is fine.",
+    "new": "Some of that is fine, such as the learning experience and new community connections.",
+    "why": "underexplained: Vague claim 'Some of that is fine' lacks clarification."
+   },
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "That person is also the most likely first user, and a project with a user has a reason to keep existing.",
+    "new": "That person is also the most likely first user, and a project with a user has a reason to continue existing.",
+    "why": "underexplained: phrase “keep existing” unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 17,
+    "old": "It takes a few minutes at the start and can be very hard to sort out months later, when contributors have scattered.",
+    "new": "It takes a few minutes at the start and can be very hard to sort out months later, when contributors have moved on.",
+    "why": "confusing: phrase ‘contributors have scattered’ is unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 30,
+    "old": "Organisers can collect the projects in one searchable catalogue with that status, a contact and a next step, then check back after one month and again after six.",
+    "new": "Organisers can collect the projects in one searchable catalogue with that status, a contact and a next step, then check back after one month and again after six months.",
+    "why": "confusing: ‘again after six’ missing time unit"
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-cb2d8e5b4a40cf": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "The idea is old.",
+    "new": "The idea of not relying on secrecy is old.",
+    "why": "confusing: 'The idea' unclear what it refers to"
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "Secrecy can still add friction.",
+    "new": "Secrecy can still add friction, slowing attackers.",
+    "why": "underexplained: 'add friction' vague, why it matters"
+   },
+   {
+    "kind": "changed",
+    "s": 22,
+    "old": "Publishing code does not make it secure, since public code helps only when capable people examine it and someone repairs what they find.",
+    "new": "Publishing code does not make it secure, since public code helps only when capable people examine it and the maintainers repair what they find.",
+    "why": "confusing: Who “repairs what they find” is unspecified."
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-b757dfb00d3ec2": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 1,
+    "old": "Choosing a new career often starts with a job title.",
+    "new": "Choosing a new career often starts with reflecting on your current work experience.",
+    "why": "contradictory: Sentence 1 says start with a job title, sentence 3 says start with your own work life."
+   },
+   {
+    "kind": "changed",
+    "s": 2,
+    "old": "Someone sees that a friend enjoys being a nurse, or reads that data analysts are in demand, and begins comparing courses.",
+    "new": "You might see that a friend enjoys being a nurse, or read that data analysts are in demand, and begin comparing courses.",
+    "why": "confusing: 'Someone' is vague; the reader doesn’t know who is meant."
+   },
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "Look past the subject to the verb.",
+    "new": "Look past the subject to the verb—focus on what you actually do, not just the job label.",
+    "why": "underexplained: 'Look past the subject to the verb' is unclear to the reader."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "An experiment that puts you off is still useful, since it costs much less than retraining for the wrong field."
+    ],
+    "what": "No indication how much cheaper an experiment is than retraining.",
+    "question": "How much cheaper is a short experiment compared to full retraining?",
+    "suggestions": [
+     "An experiment that puts you off is still useful, since it usually costs only a few days and a modest fee, far less than the months and tuition of retraining for the wrong field.",
+     "Even if an experiment discourages you, it’s valuable because it requires far less time and money than a full retraining program.",
+     "A brief trial may be disappointing, but it saves you the substantial expense and effort of enrolling in a full‑time course for a career that isn’t right."
+    ]
+   }
+  ]
+ },
+ "model|cc-7e10fb51fc8c46": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 24,
+    "old": "Every hour that skilled technologists spend replacing failed drives is an hour not spent improving the customer experience.",
+    "new": "Every hour that skilled technologists spend replacing failed drives is an hour not spent improving the customer experience; in the cloud, that hardware work is avoided.",
+    "why": "underexplained: Why technologists replace drives isn’t tied to cloud benefit"
+   },
+   {
+    "kind": "changed",
+    "s": 27,
+    "old": "Leaders should begin by asking what they want to do faster, better or for the first time, and then judge their cloud plans against those goals.",
+    "new": "Leaders should begin by asking what they want to do faster, what they want to do better, or what they want to do for the first time, and then judge their cloud plans against those goals.",
+    "why": "underexplained: Phrase \"faster, better or for the first time\" is ambiguous"
+   }
+  ],
+  "questions": []
+ },
+ "model|cc-5f435296af3a4e": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "They can also fail in crowd shots, dim rooms or livestreams.",
+    "new": "Opt-out systems can also fail in crowd shots, dim rooms or livestreams.",
+    "why": "confusing: \"They\" unclear whether it refers to opt‑out systems or something else"
+   },
+   {
+    "kind": "changed",
+    "s": 11,
+    "old": "Participants can usefully ask which failure would be harder to repair.",
+    "new": "Participants can ask which type of failure—opt-out or opt-in—would be harder to repair.",
+    "why": "confusing: Unclear what 'failure' means; which failure is being compared?"
+   }
+  ],
+  "questions": []
+ },
+ "new|H01": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 8,
+    "old": "For your first one, give yourself time to discover a rhythm you enjoy enough to come back to three days a week.",
+    "new": "For your first run, give yourself time to discover a rhythm you enjoy enough to train three days a week.",
+    "why": "confusing: phrase 'come back to three days a week' unclear"
+   },
+   {
+    "kind": "cut",
+    "s": 20,
+    "old": "1.",
+    "new": "",
+    "why": "confusing: sentences that are just numbers add no information"
+   },
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "During each jog, try saying a full sentence out loud.",
+    "new": "During each jog, try saying a full sentence out loud to help regulate your breathing and keep a steady rhythm.",
+    "why": "underexplained: reason for saying a sentence out loud not given"
+   },
+   {
+    "kind": "changed",
+    "s": 53,
+    "old": "If you’ve been using walk breaks, take the first one right on schedule, even if the crowd has you feeling unusually speedy.",
+    "new": "If you’ve been using walk breaks, start your first walk break at the scheduled time, even if the crowd makes you feel unusually speedy.",
+    "why": "confusing: 'take the first one right on schedule' unclear"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "That’s just under 29 minutes, including eight minutes of running."
+    ],
+    "what": "how total 29 minutes and 8 minutes of running calculated unclear",
+    "question": "How did you arrive at 29 minutes total and eight minutes of running?",
+    "suggestions": [
+     "That’s just under 30 minutes total, including eight minutes of running.",
+     "The session lasts about 29 minutes, with eight minutes spent jogging."
+    ]
+   }
+  ]
+ },
+ "new|H02": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "In a few pages your child might meet an enormous whale, a timid mouse, a lighthouse or a harvest.",
+    "new": "In a few pages your child might meet an enormous whale, a timid mouse, a lighthouse, or a harvest scene.",
+    "why": "confusing: 'a harvest' doesn't fit with other nouns."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Reading aloud isn't about raising the earliest reader on the street or ticking off another parenting task."
+    ],
+    "what": "Phrase ‘raising the earliest reader on the street’ is ambiguous.",
+    "question": "What did you intend by ‘raising the earliest reader on the street’?",
+    "suggestions": [
+     "Reading aloud isn’t about turning your child into the first reader on the block or checking off another parenting task.",
+     "Reading aloud isn’t about making your child the fastest reader in the neighborhood or completing another parenting to‑do list.",
+     "Reading aloud isn’t about forcing your child to become a prodigy reader or ticking another parenting box."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "One day your child will read on their own, and you may find you miss being asked."
+    ],
+    "what": "“you miss being asked” is ambiguous.",
+    "question": "What do you mean by “you miss being asked”?",
+    "suggestions": [
+     "One day your child will read on their own, and you may find you miss being asked to read to them.",
+     "One day your child will read on their own, and you may miss the moments when they ask you for a story.",
+     "One day your child will read on their own, and you may find you miss being asked for a story."
+    ]
+   }
+  ]
+ },
+ "new|H03": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 7,
+    "old": "Try saying, “I’m excited about joining the team.",
+    "new": "Try saying, “I’m excited about joining the team.”",
+    "why": "confusing: Missing closing quotation mark after quoted sentence"
+   },
+   {
+    "kind": "changed",
+    "s": 16,
+    "old": "You may get a more candid answer by asking about the budget for a hypothetical hire than by asking someone what they earn.",
+    "new": "You may get a more candid answer by asking the recruiter about the budget for a hypothetical hire than by asking someone what they earn.",
+    "why": "underexplained: Unclear who should be asked about the hypothetical hire budget"
+   },
+   {
+    "kind": "changed",
+    "s": 28,
+    "old": "Make clear that it depends on the responsibilities and benefits.",
+    "new": "Make clear that it depends on the responsibilities and benefits by stating your expectations vary with the role’s duties and total compensation.",
+    "why": "underexplained: How to make clear the salary depends on responsibilities and benefits"
+   },
+   {
+    "kind": "changed",
+    "s": 46,
+    "old": "A signing bonus could cover a bonus you’d forfeit by leaving your current job.",
+    "new": "A signing bonus can offset the bonus you would lose by leaving your current job.",
+    "why": "confusing: Unclear what “bonus you’d forfeit” refers to"
+   },
+   {
+    "kind": "changed",
+    "s": 50,
+    "old": "In the second year, the gap opens again.",
+    "new": "In the second year, the gap opens again because the signing bonus is a one-time payment.",
+    "why": "underexplained: Why the salary gap reopens after the first year is not explained"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Resist the urge to fill the pause by volunteering that you’d take less."
+    ],
+    "what": "Phrase “volunteering that you’d take less” is unclear",
+    "question": "What exactly do you mean by “volunteering that you’d take less”?",
+    "suggestions": [
+     "Resist the urge to fill the pause by saying you would accept a lower salary.",
+     "Resist the urge to fill the pause by offering to take less compensation.",
+     "Resist the urge to fill the pause by indicating you’re willing to settle for less."
+    ]
+   }
+  ]
+ },
+ "new|H04": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 14,
+    "old": "An owner has to sell or find tenants, and both take time and money.",
+    "new": "An owner who wants to move must sell, or if they rent out the home they must find tenants, and both options take time and money.",
+    "why": "confusing: Owner must sell or find tenants even if they stay"
+   },
+   {
+    "kind": "changed",
+    "s": 34,
+    "old": "Early mortgage payments go largely toward interest.",
+    "new": "Early mortgage payments go largely toward interest because interest is calculated on the high remaining balance at the start of the loan.",
+    "why": "underexplained: Why early mortgage payments go mainly to interest is not explained."
+   },
+   {
+    "kind": "changed",
+    "s": 48,
+    "old": "After paying the down payment and fees, would you still have several months of expenses in reserve?",
+    "new": "After paying the down payment and fees, would you still have several months of living expenses in reserve?",
+    "why": "underexplained: phrase \"several months of expenses\" vague"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "contradictory",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "With a repayment mortgage, part of each instalment reduces the debt, so the owners gradually hold more of their home.",
+     "It is rent against all the money an owner never gets back: interest, taxes, insurance, maintenance and transaction costs."
+    ],
+    "what": "sentence 25 says mortgage builds equity, 38 treats all owner money as never returned",
+    "question": "Do you intend to treat the mortgage principal as a cost or as equity in the comparison?",
+    "suggestions": [
+     "It is rent against the money an owner spends that does not build equity: interest, taxes, insurance, maintenance and transaction costs.",
+     "It is rent compared with the total out‑of‑pocket expenses of ownership, including the portion of the mortgage that goes toward interest, plus taxes, insurance, maintenance and transaction costs.",
+     "It is rent compared with the net cost of owning after accounting for the equity built from mortgage principal payments."
+    ]
+   }
+  ]
+ },
+ "new|H05": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 9,
+    "old": "It also put him a long way from the ground if he hit a rut and pitched over the handlebars.",
+    "new": "The high seat also put him far from the ground, so if he hit a rut he could pitch over the handlebars.",
+    "why": "confusing: Pronoun ‘It’ unclear; sentence hard to follow."
+   },
+   {
+    "kind": "changed",
+    "s": 30,
+    "old": "American suffragist Susan B.",
+    "new": "American suffragist Susan B. Anthony counted the bicycle among the greatest forces for women’s independence.",
+    "why": "underexplained: Sentence cuts off; name incomplete."
+   }
+  ],
+  "questions": []
+ },
+ "new|H06": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 8,
+    "old": "A high reading then points to something running that you've forgotten about.",
+    "new": "A high night-time reading compared with your usual usage indicates something is still running that you've forgotten about.",
+    "why": "confusing: What is a “high reading” compared to?"
+   },
+   {
+    "kind": "changed",
+    "s": 16,
+    "old": "If the temperature is adjustable, around 60°C (140°F) is a sensible setting.",
+    "new": "If the temperature is adjustable, around 60 °C (140 °F) is a sensible setting because it provides hot water while keeping energy use reasonable.",
+    "why": "underexplained: Why 60 °C (140 °F) is recommended for water‑heater temperature"
+   },
+   {
+    "kind": "changed",
+    "s": 17,
+    "old": "Don't go much lower in a storage tank, because bacteria can grow.",
+    "new": "Don't go much lower in a storage tank, because lower temperatures can allow Legionella bacteria to grow.",
+    "why": "underexplained: Why avoid lower temperature due to bacteria?"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 4,
+    "of": 4,
+    "place": [
+     "## Switch off the silent drain"
+    ],
+    "what": "The term 'silent drain' is unclear; likely meant 'standby draw'",
+    "question": "What did you intend by the heading 'Switch off the silent drain'?",
+    "suggestions": [
+     "## Switch off standby power draw",
+     "## Eliminate standby (silent) power consumption",
+     "## Turn off devices that draw power while appearing off"
+    ]
+   }
+  ]
+ },
+ "new|H07": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 3,
+    "old": "A caption that tells them the almond croissants come out of the oven at 8:15, cost $4 each and usually sell out by 10 gives them a reason to change their morning route.",
+    "new": "A caption that tells them the almond croissants are fresh at 8:15, cost $4 each and usually sell out by 10 gives them a reason to stop by your bakery.",
+    "why": "confusing: “change their morning route” unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 18,
+    "old": "Replace them whenever prices, hours or deadlines change.",
+    "new": "Replace the pinned menu and ordering instructions whenever prices, hours or deadlines change.",
+    "why": "confusing: Pronoun “them” has no clear antecedent."
+   },
+   {
+    "kind": "changed",
+    "s": 39,
+    "old": "Add the product name and price in readable text so people can follow along with the sound off.",
+    "new": "Add the product name and price in readable text so people can follow along without sound.",
+    "why": "confusing: \"sound off\" is vague"
+   }
+  ],
+  "questions": []
+ },
+ "new|H08": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 7,
+    "old": "Which kind a city turns out to be is largely a matter of choice.",
+    "new": "Which kind of city it becomes is largely a matter of choice.",
+    "why": "confusing: Awkward phrasing makes meaning unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 35,
+    "old": "Planning rules should identify these places before development is drawn up, so that they shape the design instead of being discovered in its way.",
+    "new": "Planning rules should identify these places before development is drawn up, so that they shape the design instead of being discovered later.",
+    "why": "confusing: Phrase 'discovered in its way' is unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 42,
+    "old": "A city map that shows where wildlife can and cannot move is a useful tool for deciding where the next pound or dollar should go.",
+    "new": "A city map that shows where wildlife can and cannot move is a useful tool for deciding where the next pound or dollar of funding should go.",
+    "why": "underexplained: What 'pound or dollar' refers to is not clear"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "badly explained",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "Planting should favour species suited to the local soil and climate, especially native ones that local insects have evolved alongside, while recognising that some non-native flowers also provide good forage and that a warming climate will change what thrives."
+    ],
+    "what": "Reason for allowing non‑native flowers not given",
+    "question": "What reason should be given for allowing non‑native flowers?",
+    "suggestions": [
+     "Planting should favour species suited to the local soil and climate, especially native ones that local insects have evolved alongside, while recognising that some non‑native flowers also provide good forage during seasonal gaps.",
+     "Planting should favour species suited to the local soil and climate, especially native ones that local insects have evolved alongside, while recognising that some non‑native flowers also provide nectar for pollinators when native blooms are scarce.",
+     "Planting should favour species suited to the local soil and climate, especially native ones that local insects have evolved alongside, while recognising that some non‑native flowers also support insects in urban settings where native options are limited."
+    ]
+   }
+  ]
+ },
+ "new|H09": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 10,
+    "old": "The best use of a cover letter is to give the reader a closer look at **how you do something the job requires**.",
+    "new": "The best use of a cover letter is to give the reader a closer look at **how you perform a key task the job requires**.",
+    "why": "underexplained: Vague phrasing \"how you do something the job requires\"."
+   },
+   {
+    "kind": "changed",
+    "s": 42,
+    "old": "The overlap is easy to see.",
+    "new": "The overlap between the evening-hours requirement and your after-five experience is easy to see.",
+    "why": "confusing: ‘The overlap is easy to see’ unclear what overlaps."
+   },
+   {
+    "kind": "changed",
+    "s": 75,
+    "old": "A restaurant manager applying for a purchasing role might write, “Over eight years managing restaurants, I’ve come to enjoy the early mornings I spend comparing supplier quotes and planning orders.",
+    "new": "“Over eight years managing restaurants, I’ve come to enjoy the early mornings I spend comparing supplier quotes and planning orders.”",
+    "why": "confusing: Missing closing quotation marks make the example hard to read."
+   }
+  ],
+  "questions": []
+ },
+ "new|H10": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 4,
+    "old": "A person who wants to walk, climb and announce opinions is being asked to sit still in a narrow seat for hours.",
+    "new": "A person who wants to walk, climb and be noisy is being asked to sit still in a narrow seat for hours.",
+    "why": "confusing: “announce opinions” unclear what it means"
+   },
+   {
+    "kind": "changed",
+    "s": 22,
+    "old": "**Pick your seats early.** A window seat contains a wanderer and offers a view.",
+    "new": "A window seat keeps a wandering child occupied and offers a view.",
+    "why": "confusing: \"contains a wanderer\" unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 58,
+    "old": "If you use screens, this is a fine day to relax the usual limits.",
+    "new": "If you use screens, this is a fine day to relax the usual limits on screen time.",
+    "why": "confusing: “relax the usual limits” vague"
+   },
+   {
+    "kind": "changed",
+    "s": 72,
+    "old": "Start when the plane begins its descent, which is often half an hour before landing.",
+    "new": "Start offering fluids at takeoff and again when the plane begins its descent, which is often half an hour before landing.",
+    "why": "badly explained: Ear relief timing contradicts earlier statement"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "Many passengers have been in your position, and those who haven't will survive."
+    ],
+    "what": "phrase \"those who haven't will survive\" unclear",
+    "question": "What do you mean by \"those who haven't will survive\"?",
+    "suggestions": [
+     "and those who haven't will manage just fine.",
+     "and those who haven't experienced it will get through it as well.",
+     "and passengers unfamiliar with the situation will still be okay."
+    ]
+   }
+  ]
+ },
+ "new|H11": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 18,
+    "old": "That basket also explains why a drop in inflation can be hard to spot at the checkout.",
+    "new": "That basket also explains why a drop in inflation can be hard to spot at the checkout, because the basket mixes many items, so a small overall change can be hidden in individual prices.",
+    "why": "underexplained: Why the basket makes a drop in inflation hard to see isn’t explained"
+   },
+   {
+    "kind": "changed",
+    "s": 31,
+    "old": "How much prices rise depends partly on how busy everyone was to begin with.",
+    "new": "How much prices rise depends partly on how close to full capacity the economy was before the demand increase.",
+    "why": "confusing: Phrase \"how busy everyone was to begin with\" is vague"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "underexplained",
+    "readers": 3,
+    "of": 4,
+    "place": [
+     "If creating money made a country richer by itself, it would be easy to give everyone a higher standard of living."
+    ],
+    "what": "Reasoning about creating money making a country richer is flawed",
+    "question": "What exactly do you mean by “creating money made a country richer by itself”?",
+    "suggestions": [
+     "If simply printing more money automatically increased a nation's wealth, raising living standards would be easy.",
+     "If expanding the money supply directly made a country richer, it would be simple to improve everyone's standard of living.",
+     "If generating additional currency alone boosted national wealth, policymakers could easily raise living standards."
+    ]
+   }
+  ]
+ },
+ "new|H12": {
+  "log": [
+   {
+    "kind": "changed",
+    "s": 15,
+    "old": "**Direction.** In the Northern Hemisphere, south-facing slopes usually produce the most over a year.",
+    "new": "**Direction.** In the Northern Hemisphere, south-facing slopes usually produce the most energy over a year.",
+    "why": "confusing: Missing what is produced most on a south‑facing roof"
+   },
+   {
+    "kind": "changed",
+    "s": 20,
+    "old": "Power optimizers or microinverters can limit the effect of partial shade, but they can't replace sunlight.",
+    "new": "Power optimizers or microinverters can limit the effect of partial shade by maximizing output of each panel, but they can't replace sunlight.",
+    "why": "underexplained: what optimizers/microinverters do not explained"
+   },
+   {
+    "kind": "changed",
+    "s": 45,
+    "old": "A very low advertised rate can hide a higher system price.",
+    "new": "A very low advertised interest rate can hide a higher system price.",
+    "why": "underexplained: The word 'rate' could refer to interest or price, unclear"
+   },
+   {
+    "kind": "changed",
+    "s": 78,
+    "old": "For example, a system costing 18,000 that saves 1,800 a year pays for itself in about 10 years, in whatever currency you use.",
+    "new": "For example, a system costing 18,000 (in your local currency) that saves 1,800 a year pays for itself in about 10 years.",
+    "why": "underexplained: Example omits currency, leaving the figure ambiguous"
+   }
+  ],
+  "questions": [
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "**Age and condition.** Panels can last 25 to 30 years or more."
+    ],
+    "what": "Section heading about roof age, but sentence talks about panel lifespan",
+    "question": "Should this sentence refer to roof lifespan or panel lifespan?",
+    "suggestions": [
+     "If you meant the roof, change the sentence to: \"If your roof is older than 20 years, consider its remaining lifespan before installing panels.\"",
+     "If you meant the panels, rewrite the heading to **Panel age and condition** and keep the sentence as is."
+    ]
+   },
+   {
+    "kind": "confusing",
+    "readers": 2,
+    "of": 4,
+    "place": [
+     "In the United States, the 30% federal Residential Clean Energy Credit is not available for homeowner-purchased systems installed after December 31, 2025."
+    ],
+    "what": "Future cutoff date may confuse readers reading the guide now",
+    "question": "Do you want to keep the 2025 cutoff, or update it to the current eligibility date?",
+    "suggestions": [
+     "In the United States, the 30 % federal Residential Clean Energy Credit is available for systems installed through December 31, 2025.",
+     "In the United States, the 30 % federal Residential Clean Energy Credit is currently available for systems installed up to [date]."
+    ]
+   }
+  ]
+ }
+}

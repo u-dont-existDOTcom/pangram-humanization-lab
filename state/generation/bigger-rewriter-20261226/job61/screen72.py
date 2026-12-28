@@ -16,6 +16,7 @@ Find the places where a reader stops, shakes his head or skips:
 - badly explained: the reason given isn't one, the example shows something else, or the steps stand in the wrong order.
 
 Decide for each whether the repair is obvious. It is obvious when the points, the article itself or common knowledge settle it and no author would object. Then give the changed sentences, as few words changed as possible, in the plain tone of the sentences around them. To explain something, add at most one short sentence to the end of the sentence it belongs to. To cut, give an empty string.
+The author is asked only about what HIS OWN DRAFT leaves open. If the draft (POINTS, or ORIGINAL where it is given) settles it, the mistake is ours: repair it and don't ask.
 It is NOT obvious when only the author can know what he meant, which of two things is right, or what he would say here. Then change nothing. Put one short question to the author, and give two or three suggestions that differ in meaning, each a finished sentence he could take over as it is. Never make up a fact in a suggestion: where a figure, name or experience of his is needed, put what is missing in [brackets].
 
 Only places that matter to a reader, the worst first, at most eight. Nothing about style, tone, commas or informal wording. If there is nothing, reply with [].
@@ -38,7 +39,10 @@ def read(s):
         if not isinstance(e, dict): continue
         S = e.get('s'); S = [int(x) for x in (S if isinstance(S, list) else [S]) if str(x).isdigit()]; k = str(e.get('kind', '')).lower().strip()
         if S and k in KINDS: O.append(dict(s=S, kind=k, what=str(e.get('what', '')), fix=[f for f in e.get('fix') or [] if isinstance(f, dict) and str(f.get('s', '')).isdigit()], question=str(e.get('question') or ''), suggestions=[str(z) for z in e.get('suggestions') or []]))
+    
     return O
+def made_up(g, t):   # a suggestion never brings a figure or a source the author hasn't given
+    x = re.sub(r'\[[^\]]*\]', '', g); return any(d not in t for d in re.findall(r'\d[\d.,]*\d|\d', x)) or any(w in x.lower() and w not in t.lower() for w in ('study', 'studies', 'survey', 'audit', 'according to', 'research', 'reports', 'data show', 'experts'))
 def screen(t, answers, need=2, sure=3):   # a question needs two readings, a repair three
     """-> new text, log of repairs, questions"""
     R = [r for r in map(read, answers) if r is not None]; S = split(t); G = []   # findings of different readings that touch the same sentence belong together
@@ -60,6 +64,9 @@ def screen(t, answers, need=2, sure=3):   # a question needs two readings, a rep
                 new, w = cut[0] if len(cut) * 2 > len(V) or not full else max(full, key=lambda v: sum(like(v[0], u[0]) for u in full))
                 if new != old: pick[s] = new; why[s] = '%s: %s' % (kind, w)
         elif A:
+            for e in A: e['suggestions'] = [z for z in e['suggestions'] if not made_up(z, t)]
+            A = [e for e in A if len(e['suggestions']) >= 2]
+            if not A: continue
             e = max(A, key=lambda e: sum(like(e['question'], z['question']) for z in A) + .2 * len(e['suggestions'])); Q.append(dict(kind=kind, readers=len(g['by']), of=len(R), place=[S[s - 1][0].strip() for s in sorted(set(e['s'])) if 0 < s <= len(S)], what=e['what'], question=e['question'], suggestions=e['suggestions'][:3]))
     new, log = apply(t, [dict(s=s, new=v, why=why[s]) for s, v in sorted(pick.items())]); return new, log, Q
 if __name__ == '__main__':
