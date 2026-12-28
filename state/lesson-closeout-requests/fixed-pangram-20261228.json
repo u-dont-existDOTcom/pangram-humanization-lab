@@ -1,11 +1,15 @@
 {
-  "schema_version": 1,
+  "disposition": "provisional",
+  "finding": "A single fixed Pangram 4.2 batch yielded 20/24 results. On four fully matched topics, mean human-classified share was 37.25% for archived selected Mistral and 0% for each of the three DeepSeek arms. All outputs were AI-generated. The independent source-quality conclusions remain separate.",
+  "ledger_entry_ids": [
+    "L-be94f63d70-01"
+  ],
+  "processed_at_utc": "2026-12-28T19:41:32.525019+00:00",
+  "reason": "Four insufficient-credit failures and an unexplained debit discrepancy; small fixed sample; classifier outputs do not establish true authorship or source fidelity. No generalization or detector-dependent recommendation.",
   "request_id": "fixed-pangram-20261228",
+  "schema_version": 1,
   "source_path": "state/generation/best64-source-checker-pilot-20261228/PANGRAM-RESULTS.md",
   "source_ref": "gpt/deepseek-writer-pilot-20261228",
   "source_sha256": "be94f63d706ea157ba4de829b1cb719daa1ba00e7ce147e2f5e3f413334d90b7",
-  "status": "pending",
-  "disposition": "provisional",
-  "finding": "A single fixed Pangram 4.2 batch yielded 20/24 results. On four fully matched topics, mean human-classified share was 37.25% for archived selected Mistral and 0% for each of the three DeepSeek arms. All outputs were AI-generated. The independent source-quality conclusions remain separate.",
-  "reason": "Four insufficient-credit failures and an unexplained debit discrepancy; small fixed sample; classifier outputs do not establish true authorship or source fidelity. No generalization or detector-dependent recommendation."
+  "status": "processed"
 }

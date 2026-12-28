@@ -2620,6 +2620,17 @@
       "source_path": "state/generation/best64-source-checker-pilot-20261228/RESULTS.md",
       "source_ref": "gpt/deepseek-writer-pilot-20261228",
       "source_sha256": "27fb06d6464af856e615dea79ce892e0fe4413f0607dd2a25b376be853f25fb8"
+    },
+    {
+      "disposition": "provisional",
+      "finding": "A single fixed Pangram 4.2 batch yielded 20/24 results. On four fully matched topics, mean human-classified share was 37.25% for archived selected Mistral and 0% for each of the three DeepSeek arms. All outputs were AI-generated. The independent source-quality conclusions remain separate.",
+      "id": "L-be94f63d70-01",
+      "promoted_to": [],
+      "reason": "Four insufficient-credit failures and an unexplained debit discrepancy; small fixed sample; classifier outputs do not establish true authorship or source fidelity. No generalization or detector-dependent recommendation.",
+      "recorded_at_utc": "2026-12-28T19:41:32.520148+00:00",
+      "source_path": "state/generation/best64-source-checker-pilot-20261228/PANGRAM-RESULTS.md",
+      "source_ref": "gpt/deepseek-writer-pilot-20261228",
+      "source_sha256": "be94f63d706ea157ba4de829b1cb719daa1ba00e7ce147e2f5e3f413334d90b7"
     }
   ],
   "schema_version": 1
