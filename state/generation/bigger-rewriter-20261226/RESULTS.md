@@ -1782,3 +1782,34 @@ With the best plan (long parts, `checks113.json`) it is 23% for advice against 3
 
 **5. Running now** (`job100/`): the writer learns advice by people. Sources that may be used: Stack Exchange answers on everyday things (cooking, money, parenting, travel, gardening, work, home; CC BY-SA, before November 2022, well liked, readable without the question), openly licensed blogs, United States federal sites and the NHS (public domain, Open Government Licence). The open model picks the clear ones and takes the notes. The test is the same 24 plans as last night, one reading each: 13 of 24 is the mark to beat.
 
+
+## 29 December, 13:50: with advice in its training the writer gets 15 of 24, but it writes less clearly
+
+Written by the RSI watcher from Pangram's history and the laptop's logs; the lane's own session has been quiet since 12:49. One reading a text throughout.
+
+**1. The 24 plans, writer n23** (`checks119.json`): **15 of 24 fully Human, 90% on average.** The mark was 13 and 87%. Two texts more is within chance. The hard ones stay: H06 electricity 17%, H07 54%, K10 Lisbon 54%, H10 77%, H09 83%.
+
+**2. Clearness goes down** (`rate122.py`, Haiku, 72 ratings each):
+
+| | clear (of 10) | senseless | invented | wrong |
+|---|---|---|---|---|
+| last night's writer (n22) | 6.9 | 0.9 | 2.0 | 0.5 |
+| n22 after the loop | **7.6** | **0.3** | **0.8** | **0.2** |
+| new writer (n23) | 5.6 | 2.0 | 2.3 | 0.8 |
+| n23, uneven plans | 4.9 | 2.7 | 2.8 | 1.2 |
+
+So the new writer isn't better as a whole: a little more often Human, clearly harder to read.
+
+**3. Five tip drafts, five ways** (`checks120.json`: H06, H07, H09, H10, K10), fully Human of 5 and average: the same plan again 0, 74%; 60 words a point 1, 77%; uneven plan **4, 86%**; light voice 2, 74%; all words allowed 1, 43%.
+
+**4. Uneven plans for all 24** (`checks121.json`): 14 of 24, 83%. The 4 of 5 did not repeat: the same five drafts now give 1 of 5, 61%. It was chance, and these texts are the least clear. Uneven plans are dropped.
+
+**5. Narrower word choice, the nine worst** (`checks122.json`; n23 as it was: 2 of 9, 75%): p85 2 of 9, 74%; m10 0 of 9, 43%. No gain.
+
+**6. The writer on people's points** (`checks123.json`): **22 of 22 texts 100% Human**, 13 with the notes as in training and 9 with one note for 18 words, as for AI drafts. The same writer on AI drafts: 15 of 24. The points or how they hang together make the difference, not the writer. (Subjects and lengths differ too: these average 640 words, the drafts about 1,300.)
+
+**7. The draft's points linked as a person links them** (`plan108.py`, `checks124.json`, read 13:44 to 13:46): **1 of 9 fully Human, 52%**, against 2 of 9 and 75% for the same nine unlinked. H06 [100%](https://www.pangram.com/history/b32b8962-dc78-4512-9392-ed123ebb8888), H07 [12%](https://www.pangram.com/history/92efa1f5-2e82-4f8f-b0b7-f4add2aadff8), H09 [66%](https://www.pangram.com/history/7eb440fc-c735-4031-91d5-ed202db6951e), H10 [64%](https://www.pangram.com/history/87a8474d-e38d-4b65-a632-de09bf2d1619), K04 [87%](https://www.pangram.com/history/a88c06e8-311d-4a3d-8813-5f918121ccdb), K07 [33%](https://www.pangram.com/history/eecd0bca-196a-4752-86df-bc15d96431cf), K09 [90%](https://www.pangram.com/history/b75f8d33-9332-4dd9-bb4b-e202a65fa77e), K10 [8%](https://www.pangram.com/history/a4e420b8-d83c-446d-bdbf-db1ff81dc1b5), K11 [12%](https://www.pangram.com/history/7310d691-1264-40cb-9667-e35ceb32a711). Letting a model link the points doesn't help. What people's points have isn't links that a model can add afterwards.
+
+**8. The loop on n23's 24 texts** (`loop3.log` on the laptop, 12:49), statements a text over all 24: new 10.9 before, 3.5 after three rounds; changed 12.0 before, 6.3 after. The reading of these texts is planned in [PLAN-LOOP-n23.md](PLAN-LOOP-n23.md).
+
+**Not settled:** the drafts' points are still partly cut before writing (4 to 28 a draft in the nine above). Joel's rule of 23 December, no fewer facts, isn't met by this.
