@@ -1,5 +1,7 @@
 # Is the direction right? The answers (26 December 2026)
 
+**Before planning a test: [what has been tried already](TRIED.md).**
+
 [Plan, written before the results](PLAN.md). Pangram 4.2, web app, one check each.
 
 ## 1. The rounds work: 14 of 61 passages Human before them, 26 of 61 after
@@ -1978,3 +1980,13 @@ Limits: some of his changes are about facts or meaning, which nobody can foresee
 **4. Machine:** given back at 19:40, $4.96 for `run110`.
 
 **5. Next.** More examples and a bigger model don't bring it. So the open model learns the move itself, on people's texts, by undoing it: take a paragraph a person wrote, let the open model take out the sentence that says why anybody should care, or pull the reason out of its claim and hang it on behind, or round the paragraph off with a last sentence; the target is what the person wrote. No notes in the prompt, so it has to find the place itself. The yardstick above says for free whether it finds the places Joel changes; Pangram only after that.
+
+## 29 December, 20:30: the training planned at 20:00 isn't started, because it failed on 27 December. An index of what has been tried
+
+Before renting a machine for point 5 of 20:00 (people's paragraphs with Joel's move undone, the writer learns the way back) this file was searched. The same idea was trained on 27 December (06:15 to 08:00): 1,058 pairs, 0 of 17 fully Human, mean 8 to 9%, and the model made things up, because it had learned to add what the other side lacked. Nothing in tonight's plan would have changed that reason. So it isn't run. [TRIED.md](TRIED.md) now lists what has been tried, by question.
+
+**Correction to 19:22.** That two changes were enough for the dream paragraph is the light end of what Joel does. In 130 of his recorded fixes the median share of his words that already stood in the draft (runs of three or more) is 44%; in the 48 where he says that the result reads human it is 21%, and his versions are a quarter longer. So an editor who touches only marked sentences can't be expected to do the same; most of the time he writes the place anew.
+
+**The remaining arms of the yardstick** (81 fixes, `bench137.py`): rules and eight fixes together 0.59 (GPT-6.2) and 0.62 (Claude Sonnet), the reader chain with Claude Sonnet 0.57. Still nobody above "the later the likelier" (0.66).
+
+**Next, when there are credits:** `checks131.json` (135), then the nine drafts of `checks119.json` that failed: only the marked sections written anew by n23, up to three tries a section, each read by itself, and the whole text once at the end (about 250 credits, a machine for about an hour, rented only then).
