@@ -1740,3 +1740,45 @@ The open editor objected to 71 of 872 paragraphs, GPT to 360 of 571, and nearly 
 4. An open editor that reads as well as GPT isn't needed for the product, but the rounds should become fewer: two readings in the first round.
 
 Machine: $7.66, given back at 04:30. No machine is rented. Pangram: 1,231 credits, 12 left. n22 is on the laptop's HDD (`claude-train/late29/n22`).
+
+## 29 December, 09:20: what Pangram marks is advice, and our writer had hardly ever seen any
+
+Joel loaded 3,000 credits at 08:32. Two tests (`checks117.json`, `checks118.json`), then a count.
+
+**1. Is it the place or the part?** The same words with the last part put first.
+
+| | before | last part first |
+|---|---|---|
+| H07 bakery's social media, part 3 first | 79% | [93%](https://www.pangram.com/history/15adb32a-857f-45e8-bd80-93b5ab1af343) |
+| K07 giving feedback, part 2 first | 83% | [85%](https://www.pangram.com/history/87d807ca-a3f4-49f1-9815-d9b4ff617780) |
+| K10 Lisbon, part 2 first | 49% | [39%](https://www.pangram.com/history/f7d933a9-6060-437e-be6c-6b4b6c644550) |
+| K11 tomatoes, part 2 first | 88% | [100%](https://www.pangram.com/history/0e98f681-e2ff-4939-9b15-3abc66c897ae) |
+| K12 credit scores, part 2 first | 72% | [71%](https://www.pangram.com/history/77b90d54-f7ae-4547-9c6b-2c555ce8c2bf) |
+| K09 friendship, harder cut, part 2 first | 53% | [46%](https://www.pangram.com/history/9c14fab7-377f-444d-8f3d-d549b2250162) |
+| K10 Lisbon, harder cut, part 3 first | 46% | [12%](https://www.pangram.com/history/6e09579d-1eb7-4c3a-a184-ed26c49ce0f9) |
+| K11 tomatoes, harder cut, part 3 first | 56% | [53%](https://www.pangram.com/history/70174a4e-508c-4ac9-a012-63d0acd4c5ec) |
+| H08 nature in cities (control) | 100% | [93%](https://www.pangram.com/history/b4da2071-b917-4aae-a4e2-787dac0843cf) |
+| H11 inflation (control) | 100% | [100%](https://www.pangram.com/history/b3caf138-abcd-4f73-a8a2-f69318adc760) |
+| H12 solar panels (control) | 100% | [100%](https://www.pangram.com/history/b4a49d1e-0609-4034-b797-f42beef7b503) |
+| K08 testing a vaccine (control) | 100% | [100%](https://www.pangram.com/history/738a7508-7e01-4e9c-a7bb-cc196ba1572d) |
+
+In six of the eight texts the mark goes along with the part; only the bakery's and one tomato part come out better in front. So the later parts are of another kind.
+
+**2. What kind?** Every paragraph of the 60 first writings read so far, sorted by Haiku (`kind99.py`):
+
+| what the paragraph does | words | marked as AI |
+|---|---|---|
+| explains how or why | 23,735 | 10% |
+| tells a story, history | 6,283 | 9% |
+| argues, weighs | 7,096 | 14% |
+| gives prices, places, options | 2,634 | 28% |
+| **tells the reader what to do** | **36,833** | **26%** |
+
+With the best plan (long parts, `checks113.json`) it is 23% for advice against 3% for explaining and 5% for arguing. And advice makes up a third of the beginning of a text and 60% of its end, which is why the ends look worse. The electricity bill is 92% advice and 65% marked.
+
+**3. Why?** Of the 6,045 articles the writer learned from, about 500 (8%) were advice. It was our own filter: `gather.py` only took running prose with long paragraphs, so everything with short paragraphs, headings and lists fell out, and that is how people write advice. More than half of what users ask for is advice.
+
+**4. Short parts are no help** (`checks117.json`: the corrected plan in parts of about 300 words, likelier words only): 9 of 24, 77%, against 13 of 24 and 87% in long parts. H01 [100%](https://www.pangram.com/history/dbd2690c-fa7c-486b-ae3f-8f4cb88efb24), H02 [81%](https://www.pangram.com/history/479fc118-c8d9-4cef-b3a9-98a9cf6cf79e), H03 [95%](https://www.pangram.com/history/95a9951c-c3ee-40d3-8a6b-4da10f7b4de5), H04 [74%](https://www.pangram.com/history/3f7c2d51-fa15-4de8-ae23-aeef5ad324ed), H05 [100%](https://www.pangram.com/history/f65bfe1d-4e29-4fa0-aa11-6b274e44be26), H06 [20%](https://www.pangram.com/history/38342a87-cf46-4951-9208-b6d0e8adce38), H07 [54%](https://www.pangram.com/history/5dcf2db3-acba-4b4a-9df8-82d511d91a94), H08 [100%](https://www.pangram.com/history/f645e204-8146-4747-8ea8-5c9eda0cad2d), H09 [39%](https://www.pangram.com/history/07d0e833-e09c-41f5-b8bb-d8a3730995c0), H10 [60%](https://www.pangram.com/history/3ca3e470-fdca-4b38-bc4a-b1ded9d5fca8), H11 [90%](https://www.pangram.com/history/1e6eda02-05ae-4b55-8c86-9bc3ae8dfbc6), H12 [100%](https://www.pangram.com/history/6f5bba39-edf0-4c42-9e11-a55ddd95c39e), K01 [100%](https://www.pangram.com/history/84a45581-9c2c-4a46-9094-420515603973), K02 [86%](https://www.pangram.com/history/e95c8ddd-eef3-4fb5-9734-267e3dceb0a6), K03 [100%](https://www.pangram.com/history/583676bb-5161-41d2-b394-488532ab7f5a), K04 [60%](https://www.pangram.com/history/04c81105-7950-41d1-8217-c286bb1971d8), K05 [100%](https://www.pangram.com/history/43214922-5848-44a1-be52-18ab544fbf6a), K06 [48%](https://www.pangram.com/history/e855de54-0c8f-4f47-976d-a7ef54b3b18b), K07 [84%](https://www.pangram.com/history/528888e0-b265-44cb-8b22-d1129c3e04a7), K08 [100%](https://www.pangram.com/history/ed34e0b3-879f-4f3f-b3d0-f0cd2139c410), K09 [61%](https://www.pangram.com/history/062ee5fe-ed6f-41e4-a524-721988f28fda), K10 [55%](https://www.pangram.com/history/4cb5112b-f9b9-4551-8a9a-a9804fe880e6), K11 [43%](https://www.pangram.com/history/fd6999ef-362f-409f-ac0b-5456d5d88e5c), K12 [100%](https://www.pangram.com/history/a084fa3c-8453-4ddd-b61b-b475b6ec2a4c). So of last night's step back, about 10 points come from the corrected plan and the short parts, and about 16 more from the free word choice and what followed. Long parts and the likelier words stay.
+
+**5. Running now** (`job100/`): the writer learns advice by people. Sources that may be used: Stack Exchange answers on everyday things (cooking, money, parenting, travel, gardening, work, home; CC BY-SA, before November 2022, well liked, readable without the question), openly licensed blogs, United States federal sites and the NHS (public domain, Open Government Licence). The open model picks the clear ones and takes the notes. The test is the same 24 plans as last night, one reading each: 13 of 24 is the mark to beat.
+
