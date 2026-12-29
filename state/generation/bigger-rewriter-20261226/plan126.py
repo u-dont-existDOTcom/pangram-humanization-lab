@@ -1,11 +1,14 @@
 # the crossing: the same 13 subjects, lengths and settings, once with a person's points (gen107, untouched), once with a model's own.   python3 plan126.py
-import json,sys,re,hashlib,concurrent.futures as cf
+import json,os,sys,re,hashlib,concurrent.futures as cf
 sys.path.insert(0,'job12'); sys.path.insert(0,'job13'); import ccheck as c, prep24 as p, coarse65 as z
 from notes7 import P,parse
-from fresh60 import GPT
+GPT='codex:gpt-6.2-sol'   # the model of the GPT half of H and K
 S='claude-sonnet-5-6'; G=json.load(open('job100/gen107.json')); H={x['id']:len(x['text'].split()) for x in json.load(open('human12.json'))}; K=sorted(k for k in G if k.startswith('hq|people|')); w=lambda t:len(t.split())
+OLD=json.load(open('drafts126.json')) if os.path.exists('drafts126.json') else {}   # what is done stays
 def one(a):
-    j,k=a; i=k.split('|')[2]; q=re.search(r'<request>\n(.*?)\n</request>',G[k],re.S)[1]; n=len(re.search(r'<notes>\n(.*?)\n</notes>',G[k],re.S)[1].split('\n')); by=GPT if j%2==0 else S; N=[]; L=[]
+    j,k=a
+    if OLD.get(k,{}).get('notes'): return k,OLD[k]
+    i=k.split('|')[2]; q=re.search(r'<request>\n(.*?)\n</request>',G[k],re.S)[1]; n=len(re.search(r'<notes>\n(.*?)\n</notes>',G[k],re.S)[1].split('\n')); by=GPT if j%2==0 else S; N=[]; L=[]
     for _ in range(4):
         t=c.ask(by,'%s About %d words. Reply with the article only.'%(q,H[i])).strip()
         if .75*H[i]<w(t)<1.35*H[i]: break
