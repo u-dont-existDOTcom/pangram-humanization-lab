@@ -1,7 +1,7 @@
 # editor and writer in a loop, now with a writer who has learned to revise from a note. The editor holds the text against the author's whole draft, screens for what is confusing, contradictory, under-, over- or badly explained, and asks the author only where his own draft leaves something open.
 #   python3 loop90.py askall UNITS FIELD OUT.json | choose UNITS FIELD ANSWERS.json OUTANSWERS.json      first: of several first writings of a section the one the editor finds least wrong with
 #   python3 loop90.py ask UNITS FIELD OUT.json | write UNITS FIELD ANSWERS.json OUT.json | check UNITS GEN.json OUT.json | put UNITS FIELD CHECKED.json NEWFIELD
-import json, re, sys, os, collections
+import json, re, sys, os, collections, statistics as st
 from source76 import M, F, cutof
 from screen72 import made_up
 sys.path.insert(0, 'job80')
@@ -93,8 +93,8 @@ if __name__ == '__main__':
             for x in v:
                 t = '\n\n'.join(par(x['t'])[:3])
                 if x['ended'] and t and .25 * w(s['old']) < w(t) < 2.2 * w(s['old']) + 25 and t not in T and norm(t) != norm(s['old']): T.append(t)
-            s['tries'] = T[:7]
-            if T: A[j] = K % ('\n'.join('- “%s”: %s' % (n['quote'], n['say']) for n in s['note']), F[j.split('|')[2]]['text'], s['before'][-1200:] or '(nothing)', s['old'], '\n\n'.join('REVISION %d\n%s' % (i, t) for i, t in enumerate(s['tries'], 1)))
+            s['tries'] = T[:7]; s['nr0'] = len(s['tries']) + 1   # the passage as it was stands among them, so that a revision has to be better than that, not perfect
+            if T: A[j] = K % ('\n'.join('- “%s”: %s' % (n['quote'], n['say']) for n in s['note']), F[j.split('|')[2]]['text'], s['before'][-1200:] or '(nothing)', s['old'], '\n\n'.join('REVISION %d\n%s' % (i, t) for i, t in enumerate(s['tries'] + [s['old']], 1)))
         json.dump(D, open(S0, 'w'), ensure_ascii=False, indent=1); json.dump(A, open(sys.argv[4], 'w'), ensure_ascii=False); print(len(A), 'passages', sum(len(s.get('tries', [])) for s in D['S'].values()), 'revisions')
     else:
         A = json.load(open(sys.argv[4])); D = json.load(open(S0)); new = sys.argv[5]; c = collections.Counter()
@@ -108,7 +108,8 @@ if __name__ == '__main__':
                     for i, z in (js(a, r'\{', r'\}') or {}).items():
                         if str(i).isdigit() and isinstance(z, list): f[int(i)].append(len(z))
                 good = sorted((sum(z) / len(z), i) for i, z in f.items() if len(z) >= 2 and 0 < i <= len(s.get('tries', []))); why = '; '.join('“%s”: %s' % (n['quote'], n['say']) for n in s['note'])
-                if good and good[0][0] < .67: t = s['tries'][good[0][1] - 1]; log.append(dict(old=X[p - 1], new=t, why=why)); X[p - 1] = t; c['revised'] += 1
+                first = st.mean(f[s['nr0']]) if f.get(s.get('nr0')) else 1.0
+                if good and (good[0][0] < .34 or good[0][0] < first - .3): t = s['tries'][good[0][1] - 1]; log.append(dict(old=X[p - 1], new=t, why=why)); X[p - 1] = t; c['revised'] += 1
                 else: left.append(dict(passage=X[p - 1], why=why, best=good[0][0] if good else None)); c['still open'] += 1
             v[0][new] = '\n\n'.join(X); v[0].setdefault('log_' + new, []).extend(log); v[0]['open_' + new] = left; v[0]['ask_' + new] = D['Q'].get(k, []); c['questions'] += len(D['Q'].get(k, []))
         json.dump(R, open(U, 'w'), ensure_ascii=False); print(dict(c), 'words', sum(w(v[0][sys.argv[3]]) for v in R.values()), '->', sum(w(v[0][new]) for v in R.values()))
