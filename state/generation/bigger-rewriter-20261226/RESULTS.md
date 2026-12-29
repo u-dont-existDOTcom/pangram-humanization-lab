@@ -1880,3 +1880,35 @@ So our writer writes like a person. What Pangram still finds is what comes over 
 
 **5. Running now** (`job110/`, n23 goes on as n24). In training the notes came from people's texts, in use they come from a machine's draft. That gap can be closed: the open model writes the article a user would bring, from the points of a person's article; the notes are taken from that draft; the target stays the person's text. So the writer learns to get from a machine's points back to a person's text. First, though, n23 writes the 13 pieces once more by way of a draft from GPT or Claude (`plan110.py`): if they still pass, it is the ideas; if not, it is the way of putting them.
 
+
+## 29 December, 16:36: the crossing. Same subjects, same lengths, same writer: 12 of 13 fully Human with a person's points, 4 of 13 with a model's
+
+Written by the RSI watcher, with Joel's yes to one rental. [Plan, frozen first](PLAN-CROSSING.md); texts in `checks126.json`; writer n22, chosen by length only; Pangram 4.2, one reading each.
+
+| subject | a person's points | a model's points |
+|---|---|---|
+| moving house | [100%](https://www.pangram.com/history/ba4d8f67-410c-4603-8b33-267073dfb811) | [54%](https://www.pangram.com/history/9ed314be-c333-4f50-8c3f-61b65d145743) |
+| stuffed meatballs | [100%](https://www.pangram.com/history/538a0849-2a87-488f-8b58-2269eff89d39) | [73%](https://www.pangram.com/history/8ee2a0e3-6f38-49c0-abc5-f780002d2735) |
+| tax papers | [100%](https://www.pangram.com/history/6384b94b-5cb7-4a3e-86be-0798ad1e303e) | [100%](https://www.pangram.com/history/cd48193a-7b0a-4161-81a2-b6769661f369) |
+| recycling at the office | [100%](https://www.pangram.com/history/e5ca85b2-1ffe-4b10-9aef-0ba91a3c9773) | [43%](https://www.pangram.com/history/e4d28786-38f6-4c22-8390-71a58baa8bd5) |
+| safe driving | [100%](https://www.pangram.com/history/20c44e9d-da2b-45f4-b06e-0572279851e0) | [84%](https://www.pangram.com/history/ffc2ea67-bd36-492a-ba06-010a3553f6bf) |
+| family reunion | [100%](https://www.pangram.com/history/e80b4227-8355-486c-8dbb-117546fcf123) | [0%](https://www.pangram.com/history/a6cfd9f9-2388-41ac-9126-567b47292f01) |
+| a sulking partner | [100%](https://www.pangram.com/history/e874d527-dd0c-4132-9e16-396c67bb4a20) | [95%](https://www.pangram.com/history/f1343273-0088-4191-b36f-41704f9a9247) |
+| who writes first | [92%](https://www.pangram.com/history/8cf803cc-53d6-4644-aabf-6f78658762e9) | [15%](https://www.pangram.com/history/b62b59c1-9bc1-4f63-8aaa-adc46310b078) |
+| teaching logic | [100%](https://www.pangram.com/history/4bd553f6-2159-4d75-8042-28b4c87dbc5d) | [100%](https://www.pangram.com/history/c93d5734-8065-49e0-8c6f-42bd98a92ca1) |
+| trouble with an assistant | [100%](https://www.pangram.com/history/4aaa9f55-226a-47b0-bd9c-7dbe613f790e) | [100%](https://www.pangram.com/history/e72057eb-0fa5-4f53-b2ea-1355bdb093a7) |
+| problem sets | [100%](https://www.pangram.com/history/59e51dab-4b00-404a-9ceb-807160ab732f) | [12%](https://www.pangram.com/history/30aaa720-36b3-422b-977a-9e11316f9154) |
+| the next class wants the room | [100%](https://www.pangram.com/history/dc897b91-8fc0-43ab-b231-905e3bd59a99) | [100%](https://www.pangram.com/history/b58cf51f-7b61-4d7b-ad9f-2d35e3a5564d) |
+| mosquitoes in the pool | [100%](https://www.pangram.com/history/b6917572-9964-41cb-87f0-1fa8e612e5f9) | [35%](https://www.pangram.com/history/dc3b71fb-a585-47e3-b34e-f681f5277dcb) |
+| **fully Human / average** | **12 of 13 / 99%** | **4 of 13 / 62%** |
+
+Pairs where only the person's side is fully Human: 8; only the model's: 0 (one-sided sign test p 0.004). **By the frozen rule the points decide.** Subject, length and writer are ruled out as the reason for the gap, and it shows with n22 as it did with n23.
+
+- **Order of reading:** the model's 13 were read first, because the account held 268 credits and not 405. With 11 or more of them fully Human the answer would have been settled without the rest. The rule itself is unchanged.
+- **What it doesn't show:** whether it is the ideas or the way a machine puts them. The `job110` test (a person's points by way of a machine's draft) asks exactly that; read the two together.
+- **Limits:** all 13 model drafts are Claude Sonnet's. Two model texts carry remains of the draft's title or sponsor line ("Title: staying cool as group", "Sponsored by [Company Name]"), which may have cost them. The model's texts are 10% longer (12,484 words against 11,308), have 12.7 figures in 1,000 words against 4.8, and "I", "my" or "me" 5.2 times against 12.5. These are leads, not causes. Facts weren't checked here.
+- **Cost:** one machine, about $0.40 (rented 16:08, back 16:26 UTC); 251 credits.
+
+**17 credits are left on this account. `job110`'s 13 texts need about 115,** so they wait until Joel switches to an account with credits.
+
+**Read twice by mistake:** the nine texts with linked points (`checks124.json`) were read by the watcher at 13:44 and again by the lane's session at 16:17 to 16:19 UTC, 137 credits. The nine readings were the same both times. Before sending, look at the newest commit on this branch.
