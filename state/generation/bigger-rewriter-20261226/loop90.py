@@ -73,7 +73,8 @@ if __name__ == '__main__':
                 for e in js(s, r'\[', r'\]') or []:
                     if not isinstance(e, dict) or not str(e.get('p', '')).isdigit() or not 0 < int(e['p']) <= len(X): continue
                     p, q = int(e['p']), str(e.get('quote', '')).strip(' "“”.…'); T = [norm(z) for z in sents(X[p - 1])]; i = next((i for i, z in enumerate(T) if norm(q) and norm(q) in z), None)
-                    if i is None or q.lower() not in X[p - 1].lower(): c['quote not there'] += 1; continue
+                    if not q or norm(q) not in norm(X[p - 1]): c['quote not there'] += 1; continue
+                    if i is None: i = next((i for i, z in enumerate(T) if ' '.join(norm(q).split()[:3]) in z), 0)   # the quote runs over two sentences
                     if e.get('ask'): askd[p, i].append((n, e))
                     elif e.get('say'): by[p, i].append((n, dict(quote=q, say=str(e['say']), kind=str(e.get('kind', '')))))
             for (p, i), L in askd.items():

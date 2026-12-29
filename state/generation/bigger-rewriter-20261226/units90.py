@@ -28,6 +28,10 @@ else:
             except Exception: pass
         return f, d, None, 0
     D = sorted({k.rsplit('|', 1)[0] for k in R})
-    with cf.ThreadPoolExecutor(8) as ex: X = list(ex.map(one, [(f, q) for f in sys.argv[3:] for q in D]))
+    J2 = [(f, q) for f in sys.argv[3:] for q in D]
+    with cf.ThreadPoolExecutor(8) as ex: X = list(ex.map(one, J2))
     json.dump(X, open('judge90-%s' % sys.argv[2], 'w'), ensure_ascii=False, indent=0)
-    for f in sys.argv[3:]: Z = [(x, n) for g, _, x, n in X if g == f and x]; W = sum(n for _, n in Z); print(f, len(Z), 'texts, per 1,000 words:', ' '.join('%s %.1f' % (z, sum(len(x[z]) for x, _ in Z) / W * 1000) for z in ('new', 'changed', 'missing')), '| a text: ' + ' '.join('%s %.1f' % (z, st.mean(len(x[z]) for x, _ in Z)) for z in ('new', 'changed', 'missing')), 'words %.0f' % (W / len(Z)))
+    for f in sys.argv[3:]:
+        for a in sorted({(q.split('|')[0], q.split('|')[2][0]) for q in D}):
+            Z = [(x, n) for (g, _, x, n), (_, q) in zip(X, J2) if g == f and x and (q.split('|')[0], q.split('|')[2][0]) == a]; W = sum(n for _, n in Z)
+            if Z: print(f, *a, len(Z), 'texts, per 1,000 words:', ' '.join('%s %.1f' % (z, sum(len(x[z]) for x, _ in Z) / W * 1000) for z in ('new', 'changed', 'missing')), '| a text: ' + ' '.join('%s %.1f' % (z, st.mean(len(x[z]) for x, _ in Z)) for z in ('new', 'changed', 'missing')), 'words %.0f' % (W / len(Z)), flush=True)
