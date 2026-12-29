@@ -1,6 +1,6 @@
 # Plan, frozen before writing and reading: Joel's rules as the editor's notes, our writer as the one who revises
 
-29 December 2026, 18:36 UTC. Joel asked at 18:25: "Is the editor loop not using my humanizing rules? When gpt uses them it usually passes pangram. And when it doesn't pass, and i teach it, it always learns the same rules that are already there which it forgot to use."
+29 December 2026, 18:32 UTC. Joel asked at 18:25: "Is the editor loop not using my humanizing rules? When gpt uses them it usually passes pangram. And when it doesn't pass, and i teach it, it always learns the same rules that are already there which it forgot to use."
 
 **It isn't.** The editor of `loop90.py`/`loop92.py` looks for six things: said differently, made up, confusing, contradictory, under- or overexplained, badly explained. None of the rules for passing (joel-articles, `rules/TREE.md` and `tools/humanization/clause_audit_brief.md`) are in it.
 
