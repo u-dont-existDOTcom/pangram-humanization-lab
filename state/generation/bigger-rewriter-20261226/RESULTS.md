@@ -1649,7 +1649,7 @@ The commonplaces of the draft are cut as before, each with its reason, and the w
 | solar panels (Claude, 1,175) | [100%](https://www.pangram.com/history/33799e3d-ddec-4f2f-99c3-867e2a1c9227) | [83%](https://www.pangram.com/history/35b654bb-cfde-4f9a-870f-34156ae85f52) | [100%](https://www.pangram.com/history/839400fe-90ce-4b28-b108-1e84a8360d2e) | [100%](https://www.pangram.com/history/71685ad8-fb5c-4969-8031-6a13bbd0f1de) |
 | **mean, fully Human** | 86%, 7 of 12 | 77%, 5 of 12 | 84%, 8 of 12 | 81%, 7 of 12 |
 
-Up to 800 words 5 of 6 pass in every version but one; long ones 2 to 3 of 6.
+Up to 800 words 5 of 6 pass in every version but one; long ones 1 to 3 of 6.
 
 **4. How well do they read, and are they right?** Strict comparison with the whole draft (Claude Sonnet), and a careful reader (Claude Haiku), for 1,130 to 1,280 words:
 
@@ -1670,3 +1670,15 @@ This is the weak side. The strict reader counts small things too, but about ten 
 **7. GPT's recommendations of 21:25** (`best64-source-checker-pilot-20261228/TRAINING-LANE-RECOMMENDATIONS.md`): taken over are the whole draft as the measure for the checker (`source76.py`), hard limits for training examples (no example with a wrong or invented claim or a missing condition counts as good; examples where nothing has to be changed), and quality judged apart from Pangram. Not taken over: GPT or Claude as teachers, their output stays out of training data. Its own trial shows the other side: whole texts repaired by GPT or Claude were rated 9 of 10, and all 12 read 0% Human.
 
 **Next:** teach the writer to revise. Pairs from human texts: an open model damages a passage in a known way (wrong figure, lost condition, invented detail, muddled reason, repetition), the editor's note says what is wrong, the target is the human passage as it was; about a third of the examples need no change. Then the same twelve drafts again.
+
+## 29 December, 01:30: a writer that learns to revise from an editor's note (running, no result yet)
+
+Joel's question of 28 December: why tiny repairs instead of a loop from editor to writer, as people do it? The writer so far (n16) never learned to revise. Now it does (training `job80/job.sh`, n16 goes on as n22):
+
+- 4,598 passages out of articles by people. The open model damaged each in one of nine known ways (a wrong fact, a lost condition, too certain, made up, muddled, a reason that isn't one, not explained, explained too much, contradictory) and wrote the editor's note. The right answer is always the person's own passage. 554 passages come with "nothing to change". 1,251 of 5,909 exercises were thrown out: the note gave the wording away, or the passage needed a figure or name the note doesn't have.
+- 4,096 whole articles with notes the open model held against the article once more: 2.4 notes put in and 1.3 put right per article.
+
+The loop is `chain90.sh` with `loop90.py`: four first writings of each section, the editor reads all, the best goes on, the writer revises, the editor checks, once more. Where the author's own draft leaves something open, the editor asks instead of deciding.
+
+Twelve more drafts of other kinds (K01 to K12: essays, history, health, travel, finance; `plan91.py`). **Planning them showed a mistake in our way so far:** the editor who takes out commonplaces also took out figures and names (Lisbon's daily budget, the drug agencies, the port of Mocha). New plan: only what everybody knows, repeats and mere announcements go. A side fact goes along in one clause with its neighbour, and the whole stays within 1.35 times the draft's length.
+
