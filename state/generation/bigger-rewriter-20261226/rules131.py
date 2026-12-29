@@ -40,7 +40,7 @@ what = sys.argv[1]
 if what == 'ask':
     json.dump({k: E % (RULES, max(2, round(len(par(T[k]['text'])) * .4)), len(par(T[k]['text'])), dr(k)['text'], num(par(T[k]['text']))) for k in K}, open(sys.argv[2], 'w'), ensure_ascii=False); print(len(K))
 elif what == 'write':
-    A = json.load(open(sys.argv[2])); S = {}; O = {}; c = collections.Counter()
+    LOG = sys.argv[4] if len(sys.argv) > 4 else 'c90/r131-notes.json'; A = json.load(open(sys.argv[2])); S = {}; O = {}; c = collections.Counter()
     for k in K:
         X = par(T[k]['text']); P = collections.defaultdict(list)
         for e in js(A[k][0]):
@@ -49,9 +49,9 @@ elif what == 'write':
             else: c['quote not there'] += 1
         for p, N in P.items():
             b = '\n\n'.join(X[:p - 1])[-1400:]; a = X[p][:500] if p < len(X) else ''; j = '%s#%d' % (k, p); S[j] = dict(note=N[:3], old=X[p - 1]); O[j] = revise(req(k), b, X[p - 1], a, N[:3])
-    json.dump(S, open('c90/r131-notes.json', 'w'), ensure_ascii=False, indent=1); json.dump(dict(O, _n=8), open(sys.argv[3], 'w'), ensure_ascii=False); print(len(O), 'of', sum(len(par(T[k]['text'])) for k in K), 'paragraphs go back, notes by rule', dict(c))
+    json.dump(S, open(LOG, 'w'), ensure_ascii=False, indent=1); json.dump(dict(O, _n=8), open(sys.argv[3], 'w'), ensure_ascii=False); print(len(O), 'of', sum(len(par(T[k]['text'])) for k in K), 'paragraphs go back, notes by rule', dict(c))
 elif what == 'pick':
-    O = json.load(open(sys.argv[2])); S = json.load(open('c90/r131-notes.json')); Q = {}
+    LOG = sys.argv[4] if len(sys.argv) > 4 else 'c90/r131-notes.json'; O = json.load(open(sys.argv[2])); S = json.load(open(LOG)); Q = {}
     for k in K:
         X = par(T[k]['text']); B = []
         for p in range(1, len(X) + 1):
@@ -64,9 +64,9 @@ elif what == 'pick':
             s['tries'] = L[:5]
             if L: B.append('[%d] your notes:\n%s\nversion 0: %s\n%s' % (p, '\n'.join('- “%s”: %s' % (q['quote'], q['say']) for q in s['note']), s['old'], '\n'.join('version %d: %s' % (i, t) for i, t in enumerate(s['tries'], 1))))
         Q[k] = PK % (dr(k)['text'], num(X), '\n\n'.join(B))
-    json.dump(S, open('c90/r131-notes.json', 'w'), ensure_ascii=False, indent=1); json.dump(Q, open(sys.argv[3], 'w'), ensure_ascii=False); print(len(Q))
-else:
-    A = json.load(open(sys.argv[2])); S = json.load(open('c90/r131-notes.json')); R = {}; c = collections.Counter(); LG = {}
+    json.dump(S, open(LOG, 'w'), ensure_ascii=False, indent=1); json.dump(Q, open(sys.argv[3], 'w'), ensure_ascii=False); print(len(Q))
+elif what == 'take':
+    LOG = sys.argv[4] if len(sys.argv) > 4 else 'c90/r131-notes.json'; A = json.load(open(sys.argv[2])); S = json.load(open(LOG)); R = {}; c = collections.Counter(); LG = {}
     for k in K:
         X = par(T[k]['text']); LG[k] = []
         for e in js(A[k][0]):
@@ -74,4 +74,4 @@ else:
             if s and 0 < n <= len(s.get('tries', [])): LG[k].append(dict(old=X[int(e['p']) - 1], new=s['tries'][n - 1], why=s['note'])); X[int(e['p']) - 1] = s['tries'][n - 1]; c['revised'] += 1
             else: c['stays'] += 1
         t = '\n\n'.join(X); R[k.replace('#raw', '#rules')] = dict(text=t, sha256=hashlib.sha256(t.encode()).hexdigest())
-    json.dump(R, open(sys.argv[3], 'w'), ensure_ascii=False, indent=0); json.dump(LG, open('c90/r131-log.json', 'w'), ensure_ascii=False, indent=1); print(dict(c), 'words', sum(w(T[k]['text']) for k in K), '->', sum(w(v['text']) for v in R.values()))
+    json.dump(R, open(sys.argv[3], 'w'), ensure_ascii=False, indent=0); json.dump(LG, open(LOG.replace('-notes', '-log'), 'w'), ensure_ascii=False, indent=1); print(dict(c), 'words', sum(w(T[k]['text']) for k in K), '->', sum(w(v['text']) for v in R.values()))

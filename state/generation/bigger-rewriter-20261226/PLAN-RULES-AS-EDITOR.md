@@ -22,3 +22,5 @@ There GPT wrote the sentences. **Never tried:** GPT holds the rules and only say
 - **9 or more of 13 fully Human:** the rules belong in the loop, before the check of the facts. **6 or fewer:** they don't help in this form. 7 or 8: undecided.
 - For comparison: three rounds with the fact editor took the 24 drafts from 15 to 11.
 - Limits: the reviser is n24, the first writing is n22's; small numbers; the rules were shortened to eleven lines.
+
+**Added at 19:21 UTC, before writing and reading:** a second set of notes for the same 13 texts (`chain131.py`): the editor first writes the reader's questions down sentence by sentence, with one of Joel's own fixes as the worked example; 89 paragraphs, 165 notes. Same writer (n24), same picking, same marks. It is read first; the set above only if credits are left. If either set is read, both results are reported.

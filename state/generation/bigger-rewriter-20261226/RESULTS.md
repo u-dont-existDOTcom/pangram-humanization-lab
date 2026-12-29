@@ -1912,3 +1912,30 @@ Pairs where only the person's side is fully Human: 8; only the model's: 0 (one-s
 **17 credits are left on this account. `job110`'s 13 texts need about 115,** so they wait until Joel switches to an account with credits.
 
 **Read twice by mistake:** the nine texts with linked points (`checks124.json`) were read by the watcher at 13:44 and again by the lane's session at 16:17 to 16:19 UTC, 137 credits. The nine readings were the same both times. Before sending, look at the newest commit on this branch.
+
+## 29 December, 19:22: Joel's rules pass 4.2 when they are carried out. Two of his changes take a GPT paragraph from 100% AI to Human
+
+Joel, 19:14: "My rules still pass pangram 4.2. gpt just forgot how to execute them." He sent a paragraph GPT had written with his rules and his own fix of it; GPT told him the fix held nothing but the rule of the curious reader, which it already had. Pangram 4.2, one reading each, 17 credits, 14 texts of 80 to 120 words (`checks135.json`, `checks136.json`, `chain135.py`).
+
+| the dream paragraph | Pangram |
+|---|---|
+| as GPT wrote it | [100% AI, nearly all High](https://www.pangram.com/history/b6ebd572-47bc-475d-a3bb-6429bf2ff0b5) |
+| with his opening sentence only | [100% AI, Low](https://www.pangram.com/history/fae22e94-cf64-4f9e-b005-ddf6f86b48f7) |
+| with his ending only | [100% AI, Low](https://www.pangram.com/history/d59ec00e-7e46-43d4-857d-1c43d62f1de8) |
+| **with both, the rest GPT's word for word** | [**100% Human**, four fifths High](https://www.pangram.com/history/d780d828-0caf-4e02-b338-703b287ff205) |
+| his fix without the opening sentence | [100% Human, Low](https://www.pangram.com/history/828fc35d-f775-4bab-b019-0f3376939533) |
+| **his fix** | [**100% Human, all High**](https://www.pangram.com/history/e2034c2e-a015-41d3-9016-7588b7d0e542) |
+| GPT-6.2 with the rules in front of it | [100% AI](https://www.pangram.com/history/59f09976-f2c6-45b0-bb7f-46c00ba9965d) |
+| GPT-6.2 with the rules carried out in writing first, two tries | [100% AI](https://www.pangram.com/history/183486c2-3ece-4e05-80d2-baea39172c38), [100% AI](https://www.pangram.com/history/356b5bb5-f86f-4d7f-87df-2501a793d4fa) |
+
+Four other paragraphs (from Claude's drafts) done by GPT in the same way, rules carried out in writing: all [100%](https://www.pangram.com/history/35d9f41e-c40a-41d9-b76c-0b4eb822c7ff) [AI](https://www.pangram.com/history/03957fab-c01d-43cf-a09c-c93d11b96b66) [by](https://www.pangram.com/history/d8bfad11-5441-449c-85ce-c97fe3de2c99) [Pangram](https://www.pangram.com/history/c935151a-cd6d-4318-a846-fb9c8f2f454c); one with the rules only: [100% AI](https://www.pangram.com/history/c8ec61d8-405d-4a10-b8b5-8951fd0368d1).
+
+**His two changes.** (1) A sentence in front that says why anybody asks this: "A question many people are curious about is synchronicities and how meaningful they really are." (2) The reason moves into the claim ("that type of uneventful result means you probably forgot most of those dreams"), and the last sentence, which had explained it afterwards, goes.
+
+**What GPT did instead.** Its written steps are in `checks135-log.json`. At exactly these two places it says all is well: "The opening already gives the reader a reason to care", "The last sentence earns its place". It does ask the right question once ("leaves out what makes those dreams so easy to forget"). Then it writes the whole paragraph anew in short sentences and leaves nothing standing of what was fine.
+
+**What this corrects.** [Wave 28](../writer-wave28-20261223/RESULTS.md) concluded that "sentences a general model writes don't pass, however good the brief", and I told Joel today that the rules no longer pass on 4.2. Both went too far: what failed every time is GPT rewriting a whole text by the rules. Here most of GPT's sentences stay as they were and the paragraph reads Human.
+
+**What it doesn't show:** one paragraph, one reading each; Joel made the changes. GPT-6.2 was called through Codex, not in his own chats.
+
+**What follows for the loop** (`chain131.py`): the editor writes the reader's questions down sentence by sentence, with this fix as the example, before he may send a paragraph back; notes at the two kinds of place he overlooks (why anyone should care; the reason that comes too late and the sentence after the end); everything else stays. 89 paragraphs, 165 notes, written by n24 next to the 89 of `rules131.py`. The set with the chain is read first (`PLAN-RULES-AS-EDITOR.md`, same marks: 9 of 13 or more works, 6 or fewer doesn't). After that the same directly on AI drafts, touching only the places named.
