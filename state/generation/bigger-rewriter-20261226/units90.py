@@ -19,12 +19,12 @@ elif what == 'whole':
     for q in sorted({k.rsplit('|', 1)[0] for k in R}): t = text(R, q, f); N['%s#%s' % (q, f)] = dict(text=t, sha256=h(t))
     json.dump(N, open(sys.argv[4], 'w'), ensure_ascii=False, indent=0); print(len(N), 'texts', sum(w(x['text']) for x in N.values()), 'words', {k.split('|', 2)[2]: w(x['text']) for k, x in N.items()})
 else:
-    import ccheck as cc; from source76 import J, F, cutof
+    import ccheck as cc; from source76 import J, F, cutof, src
     R = json.load(open(sys.argv[2]))
     def one(j):
         f, q = j; d = q.split('|')[2]; t = text(R, q, f)
         for _ in range(3):
-            try: x = json.loads(re.search(r'\{.*\}', cc.ask('claude-sonnet-5-6', J % (F[d]['text'], cutof(q), t)), re.S).group(0), strict=False); return f, d, {z: x.get(z) or [] for z in ('new', 'changed', 'missing')}, w(t)
+            try: x = json.loads(re.search(r'\{.*\}', cc.ask('claude-sonnet-5-6', J % (src(q), cutof(q), t)), re.S).group(0), strict=False); return f, d, {z: x.get(z) or [] for z in ('new', 'changed', 'missing')}, w(t)
             except Exception: pass
         return f, d, None, 0
     D = sorted({k.rsplit('|', 1)[0] for k in R})

@@ -1,7 +1,7 @@
 # the second half of the loop with an editor who sees the whole section: he chooses among the writer's revisions and says what is still wrong. The first half is loop90.py ask / write.
 #   python3 loop92.py pick UNITS FIELD GEN.json OUT.json | take UNITS FIELD ANSWERS.json NEWFIELD NEXTANSWERS.json
 import json, re, sys, random, collections
-sys.path.insert(0, 'job80'); from source76 import M, F, cutof
+sys.path.insert(0, 'job80'); from source76 import M, F, cutof, src
 from loop90 import par, w, norm, js
 PK = """You are the editor of an article. ORIGINAL is the author's draft. LEFT OUT are points that were taken out on purpose. ARTICLE was written anew from the draft by a writer, on purpose in other words and with more explanation; %s. Its paragraphs are numbered. You sent some of them back with notes, and the writer revised them. Under REVISIONS you find each of these paragraphs as it was (version 0) and his revisions.
 
@@ -35,7 +35,7 @@ if what == 'pick':
                 if x['ended'] and t and .2 * w(s['old']) < w(t) < 2.2 * w(s['old']) + 40 and norm(t) != norm(s['old']) and t not in T: T.append(t)
             s['tries'] = T[:5]; n += len(s['tries'])
             if T: B.append('[%d] your note:\n%s\nversion 0: %s\n%s' % (p, '\n'.join('- “%s”: %s' % (q['quote'], q['say']) for q in s['note']), s['old'], '\n'.join('version %d: %s' % (i, t) for i, t in enumerate(s['tries'], 1))))
-        if B: A[k] = PK % ('this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % Z[sec(k)[1] - 1]['heading'] if len(Z) > 1 else 'this is all of it', F[k.split('|')[2]]['text'], cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(X, 1)), '\n\n'.join(B))
+        if B: A[k] = PK % ('this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % Z[sec(k)[1] - 1]['heading'] if len(Z) > 1 else 'this is all of it', src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(X, 1)), '\n\n'.join(B))
     json.dump(D, open(S0, 'w'), ensure_ascii=False, indent=1); json.dump(A, open(sys.argv[4 + 1], 'w'), ensure_ascii=False); print(len(A), 'sections', n, 'revisions', max(map(len, A.values())))
 else:
     A = json.load(open(sys.argv[4])); new, nxt = sys.argv[5:7]; c = collections.Counter(); N = {}

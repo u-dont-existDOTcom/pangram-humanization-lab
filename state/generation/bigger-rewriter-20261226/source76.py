@@ -39,6 +39,8 @@ TEXT
 %s"""
 M = json.load(open('mix67.json')); F = json.load(open('fresh60.json')); H = json.load(open('mix63.json')); num = lambda t: '\n'.join('[%d] %s' % (i, s[0]) for i, s in enumerate(split(t), 1)); cut = lambda d: '\n'.join('- ' + c for c in H['h|fresh|' + d]['cut'])
 cutof = lambda q: '\n'.join('- ' + c for c in M[q]['cut']) if 'cut' in M[q] else cut(q.split('|')[2])   # what was left out of this plan
+def src(q):   # the author's draft, with the corrections the editor has made to it
+    x = M[q].get('fixed'); return F[q.split('|')[2]]['text'] + ('\n\nCORRECTIONS (made afterwards by the editor; they count as part of the original and replace what they correct)\n' + '\n'.join('- ' + z for z in x) if x else '')
 if __name__ == '__main__':
     what, arm = sys.argv[1:3]; U = 'units68-%s.json' % arm; R = json.load(open(U))
     if what == 'ask':

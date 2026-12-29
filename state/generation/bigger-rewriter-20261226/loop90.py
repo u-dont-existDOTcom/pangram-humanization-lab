@@ -2,7 +2,7 @@
 #   python3 loop90.py askall UNITS FIELD OUT.json | choose UNITS FIELD ANSWERS.json OUTANSWERS.json      first: of several first writings of a section the one the editor finds least wrong with
 #   python3 loop90.py ask UNITS FIELD OUT.json | write UNITS FIELD ANSWERS.json OUT.json | check UNITS GEN.json OUT.json | put UNITS FIELD CHECKED.json NEWFIELD
 import json, re, sys, os, collections, statistics as st
-from source76 import M, F, cutof
+from source76 import M, F, cutof, src
 from screen72 import made_up
 sys.path.insert(0, 'job80')
 E = """You are the editor of an article. ORIGINAL is the author's draft. LEFT OUT are points that were taken out on purpose. A writer has written the ARTICLE anew from the draft, on purpose in other words and with more explanation; %s. Its paragraphs are numbered. He writes well but is careless, and he revises himself: you quote the place and tell him in key words what is wrong and what has to be said there. You never write the sentence for him.
@@ -55,7 +55,7 @@ if __name__ == '__main__':
     if what in ('ask', 'askall'):
         A = {}
         for k, v, n in [(k, [x], n) for k, L in R.items() for n, x in enumerate(L) if what == 'askall' or n == 0]:
-            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it'; A[k + ('~%d' % n if what == 'askall' else '')] = E % (part, F[d(k)]['text'], cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1)))
+            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it'; A[k + ('~%d' % n if what == 'askall' else '')] = E % (part, src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1)))
         json.dump(A, open(sys.argv[4], 'w'), ensure_ascii=False); print(len(A), max(map(len, A.values())))
     elif what == 'choose':
         A = json.load(open(sys.argv[4])); B = {}; h = []; HARD = ('different', 'made', 'contradictory', 'confusing', 'badly')
@@ -78,8 +78,8 @@ if __name__ == '__main__':
                     if e.get('ask'): askd[p, i].append((n, e))
                     elif e.get('say'): by[p, i].append((n, dict(quote=q, say=str(e['say']), kind=str(e.get('kind', '')))))
             for (p, i), L in askd.items():
-                L2 = [e for _, e in L if len([z for z in e.get('suggestions') or [] if not made_up(str(z), F[d(k)]['text'])]) >= 2]
-                if len({n for n, _ in L}) >= 2 and L2: e = max(L2, key=lambda e: len(e['suggestions'])); Q.setdefault(k, []).append(dict(place=sents(X[p - 1])[i], kind=e.get('kind'), question=e['ask'], suggestions=[z for z in e['suggestions'] if not made_up(str(z), F[d(k)]['text'])][:3])); c['questions'] += 1
+                L2 = [e for _, e in L if len([z for z in e.get('suggestions') or [] if not made_up(str(z), src(sec(k)[0]))]) >= 2]
+                if len({n for n, _ in L}) >= 2 and L2: e = max(L2, key=lambda e: len(e['suggestions'])); Q.setdefault(k, []).append(dict(place=sents(X[p - 1])[i], kind=e.get('kind'), question=e['ask'], suggestions=[z for z in e['suggestions'] if not made_up(str(z), src(sec(k)[0]))][:3])); c['questions'] += 1
             P = collections.defaultdict(list)
             for (p, i), L in sorted(by.items()):
                 if len({n for n, _ in L}) >= need: e = max((e for _, e in L), key=lambda e: len(e['say'])); P[p].append(e); c[e['kind'].split()[0] if e['kind'] else '?'] += 1
@@ -94,7 +94,7 @@ if __name__ == '__main__':
                 t = '\n\n'.join(par(x['t'])[:3])
                 if x['ended'] and t and .25 * w(s['old']) < w(t) < 2.2 * w(s['old']) + 25 and t not in T and norm(t) != norm(s['old']): T.append(t)
             s['tries'] = T[:7]; s['nr0'] = len(s['tries']) + 1   # the passage as it was stands among them, so that a revision has to be better than that, not perfect
-            if T: A[j] = K % ('\n'.join('- “%s”: %s' % (n['quote'], n['say']) for n in s['note']), F[j.split('|')[2]]['text'], s['before'][-1200:] or '(nothing)', s['old'], '\n\n'.join('REVISION %d\n%s' % (i, t) for i, t in enumerate(s['tries'] + [s['old']], 1)))
+            if T: A[j] = K % ('\n'.join('- “%s”: %s' % (n['quote'], n['say']) for n in s['note']), src('|'.join(j.split('|')[:3])), s['before'][-1200:] or '(nothing)', s['old'], '\n\n'.join('REVISION %d\n%s' % (i, t) for i, t in enumerate(s['tries'] + [s['old']], 1)))
         json.dump(D, open(S0, 'w'), ensure_ascii=False, indent=1); json.dump(A, open(sys.argv[4], 'w'), ensure_ascii=False); print(len(A), 'passages', sum(len(s.get('tries', [])) for s in D['S'].values()), 'revisions')
     else:
         A = json.load(open(sys.argv[4])); D = json.load(open(S0)); new = sys.argv[5]; c = collections.Counter()
