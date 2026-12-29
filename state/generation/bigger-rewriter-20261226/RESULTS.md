@@ -1939,3 +1939,42 @@ Four other paragraphs (from Claude's drafts) done by GPT in the same way, rules 
 **What it doesn't show:** one paragraph, one reading each; Joel made the changes. GPT-6.2 was called through Codex, not in his own chats.
 
 **What follows for the loop** (`chain131.py`): the editor writes the reader's questions down sentence by sentence, with this fix as the example, before he may send a paragraph back; notes at the two kinds of place he overlooks (why anyone should care; the reason that comes too late and the sentence after the end); everything else stays. 89 paragraphs, 165 notes, written by n24 next to the 89 of `rules131.py`. The set with the chain is read first (`PLAN-RULES-AS-EDITOR.md`, same marks: 9 of 13 or more works, 6 or fewer doesn't). After that the same directly on AI drafts, touching only the places named.
+
+
+## 29 December, 20:00: an editor who doesn't see what Joel sees; a yardstick for that without credits; texts of n24 waiting
+
+**1. A yardstick that costs nothing** (`bench137.py`). 81 drafts of a model's that Joel went over himself (joel-articles, his fixes for four articles), where he left some sentences as they were and changed others: 695 sentences, 279 changed. An editor gets the draft alone and says which sentences Joel changes, the worst first. AUC is the chance that a sentence he changed is ranked above one he left; 0.50 is guessing.
+
+| the editor gets | GPT-6.2 | Claude Opus 5.6 | of the sentences marked, Joel changed |
+|---|---|---|---|
+| Joel's rules in eleven lines | 0.59 | | 41% |
+| the reader chain in writing, with his fix of the dream paragraph | 0.51 | | 42% |
+| eight of his other fixes, no rules | 0.64 | 0.66 | 48%, 51% |
+| thirty of his other fixes with what he said about them | | 0.62 | 46% |
+| marking everything | 0.50 | 0.50 | 40% |
+
+For comparison, without any reading: the later a sentence stands in the paragraph, the likelier he changes it: 0.66. He changes 59% of the last sentences and 37% of the others.
+
+So GPT with his rules marks most sentences and hits what he changes no better than chance; writing the reader's questions down first doesn't help it. Joel said it at 19:14 ("gpt just forgot how to execute them"), and it is more than forgetting: it carries the rules out and comes to other answers. His own fixes as examples help a little more than the rules do. That fits what he said early on: what helps is his rewrites, not the lessons drawn from them.
+
+Limits: some of his changes are about facts or meaning, which nobody can foresee from the draft, so 1.00 can't be reached; how much can is unknown. The drafts come from guides about bad trips, the inner child, neuro de-armoring and Inner Signal, not from everyday advice. "Changed" means less than nine tenths of a sentence's words stand in one of his.
+
+**2. Written and waiting for Pangram** (0 credits left; what each needs is about):
+
+| file | what | credits |
+|---|---|---|
+| `checks131.json` | 13 texts of the crossing after the editor with the reader chain (51 of 89 paragraphs revised by n24) | 135 |
+| `checks127.json` | a person's points by way of a machine's draft (n23) | 139 |
+| `checks128.json` | model's points under few matters (n23) | 143 |
+| `checks132.json` | model's points as they were (n24) | 147 |
+| `checks133.json` | model's points under few matters (n24) | 137 |
+| `checks134.json` | the 24 drafts, plan as before (n24) | 345 |
+| `checks139.json` | openings of 13 AI drafts with only the marked places changed, and the same openings as they were | 78 |
+
+`checks139.json` is weak already before the reading: of 43 paragraphs sent back the editor took only 16 revisions, and 95% of the words are still the draft's. The writer mostly changes too little for such notes, and sometimes writes something else altogether.
+
+**3. n24** (learned from machine drafts; `claude-train/late29/n24` on the HDD, checksum compared) reads as clear as n23 on the same 13 sets of points (6.1 and 6.2 of 10, Haiku, 39 ratings each) but makes up more (1.9 a text against 0.9), claims more experiences of its own (1.3 against 0.1) and leaves more out (2.7 against 0.5). Unless Pangram shows a big gain, n23 stays.
+
+**4. Machine:** given back at 19:40, $4.96 for `run110`.
+
+**5. Next.** More examples and a bigger model don't bring it. So the open model learns the move itself, on people's texts, by undoing it: take a paragraph a person wrote, let the open model take out the sentence that says why anybody should care, or pull the reason out of its claim and hang it on behind, or round the paragraph off with a last sentence; the target is what the person wrote. No notes in the prompt, so it has to find the place itself. The yardstick above says for free whether it finds the places Joel changes; Pangram only after that.
