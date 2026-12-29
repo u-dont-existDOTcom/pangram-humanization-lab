@@ -1981,7 +1981,7 @@ Limits: some of his changes are about facts or meaning, which nobody can foresee
 
 **5. Next.** More examples and a bigger model don't bring it. So the open model learns the move itself, on people's texts, by undoing it: take a paragraph a person wrote, let the open model take out the sentence that says why anybody should care, or pull the reason out of its claim and hang it on behind, or round the paragraph off with a last sentence; the target is what the person wrote. No notes in the prompt, so it has to find the place itself. The yardstick above says for free whether it finds the places Joel changes; Pangram only after that.
 
-## 29 December, 20:30: the training planned at 20:00 isn't started, because it failed on 27 December. An index of what has been tried
+## 29 December, 20:22: the training planned at 20:00 isn't started, because it failed on 27 December. An index of what has been tried
 
 Before renting a machine for point 5 of 20:00 (people's paragraphs with Joel's move undone, the writer learns the way back) this file was searched. The same idea was trained on 27 December (06:15 to 08:00): 1,058 pairs, 0 of 17 fully Human, mean 8 to 9%, and the model made things up, because it had learned to add what the other side lacked. Nothing in tonight's plan would have changed that reason. So it isn't run. [TRIED.md](TRIED.md) now lists what has been tried, by question.
 

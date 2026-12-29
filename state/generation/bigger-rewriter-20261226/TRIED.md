@@ -1,13 +1,13 @@
 # Already tried: look here before planning a test
 
-Made on 29 December 2026, 20:30 UTC, because it was needed: on that day both sessions of this lane planned tests that had been done on 27 December (the crossing: 04:20; Joel's habits backwards: 06:15 to 08:00). [RESULTS.md](RESULTS.md) has the details under the time given. Pangram 4.2 throughout, unless it says 4.1. A new test gets its row here **before** it starts; a test that repeats a row has to say what is different this time.
+Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both sessions of this lane planned tests that had been done on 27 December (the crossing: 04:20; Joel's habits backwards: 06:15 to 08:00). [RESULTS.md](RESULTS.md) has the details under the time given. Pangram 4.2 throughout, unless it says 4.1. A new test gets its row here **before** it starts; a test that repeats a row has to say what is different this time.
 
 ## Who writes, and from what
 
 | Question | What was done | What came out | Where |
 |---|---|---|---|
 | Does GPT pass by Joel's rules or by a method of ours? | 20 locked subjects on 4.1, the same texts on 4.2; ten AI drafts rewritten by GPT 6.3 Astra with his rules; five other ways, four GPT models | 17 of 20 on 4.1, 1 of 20 on 4.2; 0 of 10; 0 of 10 | [wave 21](../locked-test-wave21-20261223/RESULTS.md), [27](../emulate-wave27-20261223/RESULTS-C.md), [28](../writer-wave28-20261223/RESULTS.md) |
-| Can GPT's sentences pass at all? | one paragraph, two of Joel's changes, the rest word for word | yes, 100% Human; GPT rewriting it with the same rules, also carried out in writing: AI, 7 of 7 | 29 Dec 19:22 |
+| Can GPT's sentences pass at all? | one paragraph, two of Joel's changes, the rest word for word | yes, 100% Human; GPT rewriting it with the same rules, also carried out in writing, and four other paragraphs: AI, 8 of 8 | 29 Dec 19:22 |
 | Do the points decide? | the same subjects from a person's and from a model's points, same writer | 23 of 23 against 1 of 24; with the later writer 12 of 13 against 4 of 13 | 27 Dec 04:20; 29 Dec 16:36 |
 | Is it because old articles are known to Pangram? | articles by known writers from the last weeks | no | 27 Dec 05:20 |
 | Then nothing can be done with a model's points? | Joel rewrote such texts himself | wrong: his versions read 100% | 27 Dec 05:40, 07:15 |
