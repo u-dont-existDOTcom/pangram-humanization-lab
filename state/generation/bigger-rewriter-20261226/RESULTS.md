@@ -1649,7 +1649,7 @@ The commonplaces of the draft are cut as before, each with its reason, and the w
 | solar panels (Claude, 1,175) | [100%](https://www.pangram.com/history/33799e3d-ddec-4f2f-99c3-867e2a1c9227) | [83%](https://www.pangram.com/history/35b654bb-cfde-4f9a-870f-34156ae85f52) | [100%](https://www.pangram.com/history/839400fe-90ce-4b28-b108-1e84a8360d2e) | [100%](https://www.pangram.com/history/71685ad8-fb5c-4969-8031-6a13bbd0f1de) |
 | **mean, fully Human** | 86%, 7 of 12 | 77%, 5 of 12 | 84%, 8 of 12 | 81%, 7 of 12 |
 
-Up to 800 words 5 of 6 pass in every version but one; long ones 2 to 3 of 6.
+Up to 800 words 5 of 6 pass in every version but one; long ones 1 to 3 of 6.
 
 **4. How well do they read, and are they right?** Strict comparison with the whole draft (Claude Sonnet), and a careful reader (Claude Haiku), for 1,130 to 1,280 words:
 
@@ -1670,3 +1670,73 @@ This is the weak side. The strict reader counts small things too, but about ten 
 **7. GPT's recommendations of 21:25** (`best64-source-checker-pilot-20261228/TRAINING-LANE-RECOMMENDATIONS.md`): taken over are the whole draft as the measure for the checker (`source76.py`), hard limits for training examples (no example with a wrong or invented claim or a missing condition counts as good; examples where nothing has to be changed), and quality judged apart from Pangram. Not taken over: GPT or Claude as teachers, their output stays out of training data. Its own trial shows the other side: whole texts repaired by GPT or Claude were rated 9 of 10, and all 12 read 0% Human.
 
 **Next:** teach the writer to revise. Pairs from human texts: an open model damages a passage in a known way (wrong figure, lost condition, invented detail, muddled reason, repetition), the editor's note says what is wrong, the target is the human passage as it was; about a third of the examples need no change. Then the same twelve drafts again.
+
+## 29 December, 04:35: an editor and a writer who revises: made-up facts down by half, readings hold about level
+
+Joel's question of 28 December: why tiny repairs instead of a loop from editor to writer, as people do it? It works, and it needed two things: a writer who has learned to revise, and an editor who reads well.
+
+**1. The writer learned to revise** (`job80/`, n16 goes on as n22, 87 minutes). 4,598 passages out of articles by people; the open model damaged each in one of nine known ways (a wrong fact, a lost condition, too certain, made up, muddled, a reason that isn't one, not explained, explained too much, contradictory) and wrote the editor's note. The right answer is always the person's own passage. On 60 passages kept aside he gives back exactly the person's sentence in 63% of his tries and leaves the rest of the passage alone. The training also held 4,096 whole articles with better notes. He now leaves out less: 1.9 points for 1,000 words against 3.6, and made-up or changed statements fall from 9.5 each to 8.4 and 7.8.
+
+**2. The editor decides whether the loop is worth anything.** He holds the text against the author's whole draft, quotes the place and says in key words what is wrong and what has to be said. He never writes a sentence. The writer revises, the editor picks among his versions.
+
+| for each text of about 1,200 words (Sonnet against the whole draft) | not in the draft | says something else | missing |
+|---|---|---|---|
+| as first written | 8.8 | 9.5 | 2.2 |
+| open editor (gpt-oss-120b), two rounds | 8.9 | 9.7 | 2.2 |
+| **GPT-6.2 Sol as editor, one round** | 6.3 | 7.7 | 2.2 |
+| two rounds | 4.1 | 6.8 | 1.7 |
+| **three rounds** | **4.0** | **6.1** | **1.4** |
+
+The open editor objected to 71 of 872 paragraphs, GPT to 360 of 571, and nearly all of it is right. So reading is the bottleneck, not writing. For the product: an editor call a round for each article, of a few cents. None of what GPT writes goes into training.
+
+**3. Pangram, one reading of each text.** Before the loop: `checks113.json`; after three rounds: `checks114.json`; the plan that cuts harder: `checks115.json`; the last version: `checks116.json`.
+
+| draft | first writing | after three rounds | harder cut, first writing | corrected plan, short parts, free word choice, three rounds |
+|---|---|---|---|---|
+| H01 first 5K | [100%](https://www.pangram.com/history/91cc9cc0-3bbb-4fb9-b4c1-b713f5d2a4ea) | [100%](https://www.pangram.com/history/0198e9a2-43f8-4743-a4d2-411c757cb920) |  | [51%](https://www.pangram.com/history/afbe234f-8c20-4182-b265-edb5e069092f) |
+| H02 reading aloud | [100%](https://www.pangram.com/history/6cb68dbd-decc-4bb1-b22e-abba083e5800) | [100%](https://www.pangram.com/history/9743ff2e-4987-4d37-9480-3307b1a16fe2) |  | [46%](https://www.pangram.com/history/ffd6b14b-2670-4790-a8a2-004105c49a83) |
+| H03 salary | [100%](https://www.pangram.com/history/968096ea-a164-42f7-a7b4-4ae1d5f8eef2) | [100%](https://www.pangram.com/history/f16faa65-c178-44f8-9cc6-762c52a9cd67) |  | [47%](https://www.pangram.com/history/cfc8caf6-9da3-49b7-884f-d7e2fb7efc48) |
+| H04 renting or buying | [95%](https://www.pangram.com/history/2b5e0a5d-512f-40c6-942f-77c60af0fd59) | [100%](https://www.pangram.com/history/1f25a2b1-1f0a-407d-b287-462066676262) |  | [27%](https://www.pangram.com/history/8d269fb4-8b35-4e81-ad0f-fe6e53ecf205) |
+| H05 bicycle | [100%](https://www.pangram.com/history/a4e546c2-297e-4ab7-a990-114ab621d7f8) | [100%](https://www.pangram.com/history/511498bd-9201-43a7-9311-54be76d75765) |  | [100%](https://www.pangram.com/history/07e71a1a-ac48-42eb-ac7b-fb3af25e2cc7) |
+| H06 electricity bill | [53%](https://www.pangram.com/history/a0347e90-6e59-4c75-9d98-b25b95669603) | [12%](https://www.pangram.com/history/cf6f3a7b-1310-46e8-b2f6-76da23216e02) |  | [18%](https://www.pangram.com/history/5cbab73c-b61e-4290-bd3f-457c23aca000) |
+| H07 bakery's social media | [79%](https://www.pangram.com/history/e535ba87-79ac-432c-9f3f-fe0166dbd4f1) | [76%](https://www.pangram.com/history/dc49a6c2-e425-4a12-a452-d693724dfcc8) |  | [49%](https://www.pangram.com/history/37cfc833-65e5-4afa-b363-6545674ec79e) |
+| H08 nature in cities | [100%](https://www.pangram.com/history/e706a4cb-1d40-4eb2-97ce-614b9bf32fba) | [88%](https://www.pangram.com/history/a039dfd9-eb7f-429b-8757-1281af66e47e) |  | [58%](https://www.pangram.com/history/93f455fc-0b8b-4f79-ad16-e6ea7371c7fd) |
+| H09 cover letter | [70%](https://www.pangram.com/history/2ed2b7db-4cfc-40db-97f7-34c71ef31245) | [36%](https://www.pangram.com/history/fe06d77a-e655-42a3-aa0f-0ec93e6f2652) |  | [62%](https://www.pangram.com/history/7e0f9f65-33d6-4e05-901f-9fc304fb863c) |
+| H10 flying with a toddler | [100%](https://www.pangram.com/history/da988853-2e49-4e9e-93e9-ea3c8b80ea98) | [74%](https://www.pangram.com/history/71afa509-76cd-4da0-a7d1-e6e1346a87be) |  | [29%](https://www.pangram.com/history/38de92be-b799-4231-98a0-e00c3330c1d5) |
+| H11 inflation | [100%](https://www.pangram.com/history/ed5a525b-e936-466e-bbc6-4f04b0f5483e) | [100%](https://www.pangram.com/history/60012b51-be4c-450a-ac43-cd018f765645) |  | [86%](https://www.pangram.com/history/9c72d842-392c-433e-a7dd-b638de235804) |
+| H12 solar panels | [100%](https://www.pangram.com/history/af045f23-33da-4b1a-baae-efda5964bec5) | [100%](https://www.pangram.com/history/e34c54cc-e75f-477b-a979-a4c824363c5c) |  | [49%](https://www.pangram.com/history/e9e71e2d-695b-4b6b-ad12-7dc8d41d5957) |
+| K01 school uniforms | [89%](https://www.pangram.com/history/a299528c-e9d4-4b99-8d64-1e599330c1c1) | [80%](https://www.pangram.com/history/294e6a0d-e966-4d05-8efc-4dd5816e70b9) | [67%](https://www.pangram.com/history/b25ac21b-d617-4f5a-b17c-bda9585f50a9) | [77%](https://www.pangram.com/history/f383a37c-e04e-4e48-a0e0-e69728c056fa) |
+| K02 composting in a flat | [41%](https://www.pangram.com/history/94160b95-22bf-4e11-a318-ca69e5d3881d) | [59%](https://www.pangram.com/history/3d9c7378-e19c-4186-aa9f-8275f720d719) | [91%](https://www.pangram.com/history/bc535086-8d7a-4aa2-8ebe-a669f7ab9270) | [68%](https://www.pangram.com/history/f0c14d23-cf36-48f2-b22b-96e8ed993fa9) |
+| K03 history of coffee | [100%](https://www.pangram.com/history/72759634-00d2-40cb-a8be-3335831ad0e2) | [64%](https://www.pangram.com/history/25863878-204c-41ec-b1ba-cf1761bf03fe) | [100%](https://www.pangram.com/history/89387bf0-ded4-4d2f-85fa-15b68700be78) | [100%](https://www.pangram.com/history/26169f34-7787-45e5-b6ae-48402bced76d) |
+| K04 late payers | [60%](https://www.pangram.com/history/0523db82-c079-428d-b857-85194fdf569e) | [50%](https://www.pangram.com/history/ee55a675-9017-4055-aede-4f1ac4a4c715) | [100%](https://www.pangram.com/history/97bdf36f-c371-4eae-b421-0822ab690866) | [25%](https://www.pangram.com/history/f1d3c79b-93e8-44d3-9a28-7384e552bf00) |
+| K05 teenagers and sleep | [100%](https://www.pangram.com/history/5260715f-f805-4362-82f7-49de8e523d95) | [100%](https://www.pangram.com/history/b76bcbe7-045e-4425-aeda-5c6a4eb45a97) | [100%](https://www.pangram.com/history/da3ea613-ed9a-413b-9ae0-5dc53cc1b373) | [100%](https://www.pangram.com/history/0f332805-dc57-452c-b2da-aa4e3d56b887) |
+| K06 e-reader or book | [100%](https://www.pangram.com/history/87926a59-5965-4c4f-a44a-240779490596) | [100%](https://www.pangram.com/history/c8c3a99c-c5ff-4be9-93b3-c31b73887471) | [87%](https://www.pangram.com/history/f50eeb4d-c5a7-4802-9c8e-77fa0371e9fc) | [52%](https://www.pangram.com/history/5a8c35a5-5b2d-465d-9edc-33d593d146db) |
+| K07 giving feedback | [83%](https://www.pangram.com/history/d9ecc490-c4a5-4dc0-9b47-5d7083706fa7) | [62%](https://www.pangram.com/history/fa5d22a5-9e8a-41f1-b3bc-4b80bbfa1753) | [95%](https://www.pangram.com/history/413d9731-9847-4a4d-a7cb-726e5a9a9bc5) | [48%](https://www.pangram.com/history/0b7484e3-ecc8-4342-944d-91a82395e276) |
+| K08 testing a vaccine | [100%](https://www.pangram.com/history/564c2423-3bba-46dd-8a99-7b1619773628) | [100%](https://www.pangram.com/history/1d46d808-cf08-48b1-86eb-b312bd06adb7) | [100%](https://www.pangram.com/history/250b7344-b7e4-484d-99af-305fa9fa20fd) | [100%](https://www.pangram.com/history/7dffb6a7-928e-4ef1-8d1f-3807b9fc6c9e) |
+| K09 friendship online | [100%](https://www.pangram.com/history/163e5eee-2e71-4fa8-8175-dd8d6809e22d) | [100%](https://www.pangram.com/history/84931b2b-ea67-42f5-8cb3-913014412d05) | [53%](https://www.pangram.com/history/8c91341d-b413-4196-960b-722d091c25ad) | [45%](https://www.pangram.com/history/f43eb272-bb9e-41fb-bf06-3de3e1f31e01) |
+| K10 weekend in Lisbon | [49%](https://www.pangram.com/history/12d16f12-9876-43e9-9dda-4833a2884c9e) | [39%](https://www.pangram.com/history/555d995d-7f0e-498e-8dd7-5b6ebe64d7c2) | [46%](https://www.pangram.com/history/3e2bed61-e1cb-4674-afce-1d4e6847c1c1) | [53%](https://www.pangram.com/history/f376ef10-3d23-4821-b027-fb8ae8cbb5f7) |
+| K11 balcony tomatoes | [88%](https://www.pangram.com/history/cc52c77f-c188-4b0a-ab83-89217e99fcb9) | [78%](https://www.pangram.com/history/17b64b6b-bab0-465e-9e4d-3057ef5a46f8) | [56%](https://www.pangram.com/history/22f150da-e918-43f4-a604-fb99083e601c) | [64%](https://www.pangram.com/history/6c500d20-a272-439a-a2ee-f40d0be34e3f) |
+| K12 credit scores | [72%](https://www.pangram.com/history/8b43ddf7-f8d5-4507-830b-640ecca95e04) | [70%](https://www.pangram.com/history/2c19ac4a-2db8-43b9-beab-79d4129036ec) | [100%](https://www.pangram.com/history/4f8c3d59-731f-4e95-a848-cf360e1a69a7) | [100%](https://www.pangram.com/history/c36af1b9-dee3-4a33-b9a6-2e2eadf8eb2b) |
+| **fully Human** | **13 of 24** (87%) | **11 of 24** (79%) | 5 of 12 (83%) | 5 of 24 (61%) |
+
+- H01 to H12 against the writer before (n16, last night): 8 of 12 and 91% now, 7 of 12 and 86% then.
+- **The loop costs little** (one text up, three down) and halves what is made up. Paragraphs the writer revised aren't marked more often than those he left as they were (19% against 30%).
+- **Keeping the facts costs nothing.** The planner had also cut figures and names as commonplace (Lisbon's daily budget, the drug agencies). The new plan cuts only what every reader knows, repeats and announcements, and lets side facts go along with their neighbour in one clause: 5 of 12 and 82%, against 5 of 12 and 83% with twice as much cut, at the same length.
+- **The last version was a step back.** Three things were changed at once (the draft's mistakes put right first, parts of about 300 words, free word choice instead of the likelier words only). Pangram calls most of it "humanized". The first writings of short parts with and without free word choice are kept (`loop29/units95-n.json`, `units95-w.json`), so the culprit can be found with one reading each. Free word choice also makes more slips and odd words.
+- **The end of a text reads more like AI than its beginning, in every version:** 6% of the first fifth is marked and 28% of the last (after the loop 10% and 35%). Short parts, each written alone, don't change that. So it isn't the writer tiring; either the later points are of another kind (tips, warnings, prices) or Pangram judges what stands late differently. A cheap test: the same text with its parts in another order (`where97.py`).
+
+**4. Reading the draft first** (`draft93.py`, what Joel asked for on 28 December at 21:53). GPT read 36 drafts for what is contradictory, confusing, badly, under- or overexplained: 121 places that the draft itself or common knowledge settles, and **14 questions only the author can answer**, each with two or three suggestions and never a made-up fact in them. It finds real mistakes: the Lisbon draft promises 60 to 80 euros while its own table adds up to 85; the cover-letter guide asks for 250 words and its own example has 160. In `loop29/` and `draft-questions93.json`.
+
+**5. Moving paragraphs** (`order93.py`). The writer sees only the passage he revises, so the editor moves whole paragraphs himself, each move with its reason: 24 moves in 17 of 24 texts.
+
+**An example to read:** [renting or buying](example-renting-or-buying-2.md), with every note of the editor, what the writer made of it, and what is still wrong.
+
+**What is left of the errors.** Four statements a text aren't in the draft, but many are harmless ("the queue can be very long"). Six say something else, mostly in shades ("could take years" became "takes time").
+
+**Next**
+1. Find the culprit of the last version: one reading each of the two kept first writings.
+2. The end of the texts: the same text with its parts in another order.
+3. Spelling mistakes and odd words: the editor was told to leave tone alone and lets them pass.
+4. An open editor that reads as well as GPT isn't needed for the product, but the rounds should become fewer: two readings in the first round.
+
+Machine: $7.66, given back at 04:30. No machine is rented. Pangram: 1,231 credits, 12 left. n22 is on the laptop's HDD (`claude-train/late29/n22`).

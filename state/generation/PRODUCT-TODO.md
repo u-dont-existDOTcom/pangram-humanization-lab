@@ -2,6 +2,13 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 29 December 2026, what the night's tests mean for the product
+
+- **The loop is the product's core:** editor reads against the draft, writer revises, editor picks, two or three rounds. Every change has its reason in the log already ([example](bigger-rewriter-20261226/example-renting-or-buying-2.md)). A paragraph that is moved is a log entry too, and can be moved back.
+- **The draft is read first.** Mistakes in the author's own draft are shown to him as suggestions, not silently changed (Lisbon: 60 to 80 euros promised, 85 in the table). Questions with suggestions stay open without holding up the article.
+- **Facts are never cut as commonplace** if they hold a figure, a name or a quotation. The list of what was left out is shown, and each point can be put back.
+- To do: a last check for spelling and odd words.
+
 ## 28 December 2026, 21:53 to 22:16 UTC, from Joel
 
 **4. A first reader who asks.** The tool screens for what isn't explained well, overexplained, underexplained, confusing or contradictory. What can't obviously be fixed stays as a question for the author, with some suggestions. First version: `bigger-rewriter-20261226/job61/screen72.py`, [example](bigger-rewriter-20261226/job61/example-renting-or-buying.md).
