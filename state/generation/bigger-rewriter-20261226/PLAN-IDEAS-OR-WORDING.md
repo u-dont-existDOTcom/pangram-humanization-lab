@@ -26,3 +26,16 @@ SHA-256 of the prompt files (on Joel's laptop, `run3/job110/`):
 - `gen110.json` 4a062f407409d483c8f574c1f3364aeb5a5c2e1f896f9dc1600f086b9c893607
 - `gen111.json` 9671456c3873c494e53db22f1bd41faf82eb25e2e6545ba4574a85e843b61f3c
 - `gen127m.json` 999ca9efedf4fb8209f0217bbd536d8db0b9359afe87d6479e97acd489ee79b0
+
+**Added at 17:57 UTC, before anything was written or read:** the new plan also on the 13 sets of model points of the crossing, because there both a floor (4 of 13) and a ceiling (12 of 13 with a person's points) are known and it costs less than half (`plan114.py`; people's notes shown as examples are always on other subjects than the one in hand).
+
+| set | what | writer | texts | compared with | credits, about |
+|---|---|---|---|---|---|
+| `gen108e` | model's points of the crossing, gathered under few matters and developed; 21 points left out in 13 | n23 | 13 | 4 of 13, 62% | 120 |
+| `gen107m` | model's points of the crossing as they were | n23 | 13 | the same; read only if `gen108e` or `gen127m` gets 9 or more, to rule out n23 itself as the reason | 130 |
+
+Marks for `gen108e` as for `gen127m`: 9 or more of 13 works, 6 or fewer doesn't. New order: `gen110`, `gen108e`, `gen127m`, then the two sets of 24, the one whose set of 13 did better first.
+
+What reading the 26 texts of the crossing side by side suggests (an impression, not a result): the person's piece argues one thing and comes back to it ("maybe you can let it go, because..."), the model's hands out one step after another, and its turns of phrase come through the notes word for word ("silent surrender", "waiting for a guilt-driven breakthrough").
+- `gen108e.json` 7319a8d0b1025e3b251acda5899973d322a566a1661a3d049a9cd5d23bbaeb88
+- `gen107m.json` 999ca9efedf4fb8209f0217bbd536d8db0b9359afe87d6479e97acd489ee79b0
