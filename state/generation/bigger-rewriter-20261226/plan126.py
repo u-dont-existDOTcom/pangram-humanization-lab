@@ -2,13 +2,12 @@
 import json,os,sys,re,hashlib,concurrent.futures as cf
 sys.path.insert(0,'job12'); sys.path.insert(0,'job13'); import ccheck as c, prep24 as p, coarse65 as z
 from notes7 import P,parse
-GPT='codex:gpt-6.2-sol'   # the model of the GPT half of H and K
 S='claude-sonnet-5-6'; G=json.load(open('job100/gen107.json')); H={x['id']:len(x['text'].split()) for x in json.load(open('human12.json'))}; K=sorted(k for k in G if k.startswith('hq|people|')); w=lambda t:len(t.split())
 OLD=json.load(open('drafts126.json')) if os.path.exists('drafts126.json') else {}   # what is done stays
 def one(a):
     j,k=a
-    if OLD.get(k,{}).get('notes'): return k,OLD[k]
-    i=k.split('|')[2]; q=re.search(r'<request>\n(.*?)\n</request>',G[k],re.S)[1]; n=len(re.search(r'<notes>\n(.*?)\n</notes>',G[k],re.S)[1].split('\n')); by=GPT if j%2==0 else S; N=[]; L=[]
+    if OLD.get(k,{}).get('notes') and OLD[k]['by']==S: return k,OLD[k]
+    i=k.split('|')[2]; q=re.search(r'<request>\n(.*?)\n</request>',G[k],re.S)[1]; n=len(re.search(r'<notes>\n(.*?)\n</notes>',G[k],re.S)[1].split('\n')); by=S; N=[]; L=[]
     for _ in range(4):
         t=c.ask(by,'%s About %d words. Reply with the article only.'%(q,H[i])).strip()
         if .75*H[i]<w(t)<1.35*H[i]: break
