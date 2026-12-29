@@ -55,7 +55,7 @@ if __name__ == '__main__':
     if what in ('ask', 'askall'):
         A = {}
         for k, v, n in [(k, [x], n) for k, L in R.items() for n, x in enumerate(L) if what == 'askall' or n == 0]:
-            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it'; A[k + ('~%d' % n if what == 'askall' else '')] = E % (part, src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1)))
+            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it' + (', put together from parts he wrote separately. So look also for what is said twice, for places where the text jumps or starts as if nothing had come before, for a heading that doesn\'t fit, and whether the opening lets a reader know what the article is about' if 'parts' in M[sec(k)[0]] else ''); A[k + ('~%d' % n if what == 'askall' else '')] = E % (part, src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1)))
         json.dump(A, open(sys.argv[4], 'w'), ensure_ascii=False); print(len(A), max(map(len, A.values())))
     elif what == 'choose':
         A = json.load(open(sys.argv[4])); B = {}; h = []; HARD = ('different', 'made', 'contradictory', 'confusing', 'badly')
