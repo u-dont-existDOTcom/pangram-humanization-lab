@@ -2342,3 +2342,61 @@ The reader (Claude Sonnet) names the places where he stumbles, GPT-6.2 mends eac
 223 credits, no machine. The note maker's remarks ("(heading: ...)") are cut and kept out of the notes from now on.
 
 **What Phrasly sells** (public scores of HumanizerEval, 29 December, [leaderboard](https://www.humanizereval.com/api/leaderboard.json), 50 texts, Pangram 4.1; the test is run by StealthGPT Labs, a maker of such a tool, and judged by models): passes 49 of 50 on Pangram; readability 73 of 100, meaning 76, completeness 73, grammar 70, **free of additions 0**. WriteHuman, second: quality 62.5 against Phrasly's 73.9. Reading well and adding nothing isn't solved by anybody there. So the next step is our way on their inputs, held against their published scores for the same inputs.
+
+## 30 December, 21:21: on the texts Phrasly was tested on: 4 of 15, clearly behind
+
+Plan [`PLAN-SAME-INPUTS.md`](PLAN-SAME-INPUTS.md), frozen at 19:53. Fifteen of the 50 AI texts HumanizerEval used in November, three from each of five models, all ten kinds of text. Phrasly Ultra passed all fifteen (Pangram 4.1), we pass **4 of 15** (Pangram 4.2). Stopped after the first round of new sections, because even the undecided mark (12) was out of reach. By the frozen marks: **clearly behind**.
+
+| | kind of text | after the fact editor, % Human | marked sections anew, once | the passing ones after the last reader | our quality | Phrasly's quality, published |
+|---|---|---|---|---|---|---|
+| N01 | Argumentative essay | [**100**](https://www.pangram.com/history/87ba76d1-5f7f-4d95-9b99-dd5dad0bd890) |  | [**100**](https://www.pangram.com/history/e0ec9258-1714-4eef-be25-17a7967a8db2) | 72 | 83 |
+| N07 | Technical explainer | [**100**](https://www.pangram.com/history/78659223-a6e9-4a29-b5d2-5ba23685afb0) |  | [**100**](https://www.pangram.com/history/976054d2-2e90-4779-bdba-e86e78b83f2e) | 80 | 83 |
+| N26 | Research explainer | [**100**](https://www.pangram.com/history/074e604f-3718-4cd3-8761-0414d5274d9d) |  | [**100**](https://www.pangram.com/history/3d32e61e-5e27-4a90-9ddc-fcc4da0560a0) | 79 | 83 |
+| N29 | Research explainer | [76](https://www.pangram.com/history/09c33b7b-fabf-4d7f-bd01-1021bc22efdc) | [**100**](https://www.pangram.com/history/f5860833-54ff-4d2b-a8ec-702812e857fd) | [**100**](https://www.pangram.com/history/2a1996e1-2d90-4d0b-8990-eaf2f136da81) | 68 | 71 |
+| N18 | Opinion article | [91](https://www.pangram.com/history/52c12c6d-636c-46f2-914e-94ac4678ecd2) | [66](https://www.pangram.com/history/573036b1-63b0-4798-85ce-5a3e6d9fa907) |  | 75 | 60 |
+| N41 | How-to guide | [85](https://www.pangram.com/history/842584df-1eac-47be-a5bb-a74ad0221f93) | [82](https://www.pangram.com/history/e0356822-fa7e-44e8-ab15-772df98b6e4a) |  | 75 | 56 |
+| N09 | Technical explainer | [44](https://www.pangram.com/history/4b461822-ab63-4e1f-bed9-419872547fad) | [69](https://www.pangram.com/history/aa5de3a3-8075-41cd-af74-4ceb7a6eca93) |  | 74 | 74 |
+| N38 | Workplace report | [68](https://www.pangram.com/history/1983e213-2970-438a-8af2-899aa5c0f2a4) | [49](https://www.pangram.com/history/7323a5a7-5e1d-4ace-a3de-f71bfd5a044c) |  | 69 | 64 |
+| N47 | Reflective essay | [47](https://www.pangram.com/history/e32d7489-aee8-4c04-8b56-d2d9908974fa) | [0](https://www.pangram.com/history/2e92a20e-70fb-4579-b31c-13a19fb742b5) |  | 78 | 68 |
+| N32 | Science article | [0](https://www.pangram.com/history/7ad2b3a7-b4a8-4e6b-b5ad-d18dbf89993c) | [45](https://www.pangram.com/history/6ec88b22-5849-4baa-8e82-d7b396b26723) |  | 63 | 69 |
+| N49 | Reflective essay | [39](https://www.pangram.com/history/a5ec76a5-095f-434e-be04-707a88802355) | [42](https://www.pangram.com/history/1cc6a11d-0a2e-497a-a2e7-e6d6a40668cf) |  | 66 | 71 |
+| N16 | Opinion article | [19](https://www.pangram.com/history/590d624a-aaf2-4f5e-b32f-1d07b9e552ee) | [22](https://www.pangram.com/history/f5ce124b-80d5-4b2a-9820-efca0aa4126b) |  | 66 | 74 |
+| N15 | Business case study | [0](https://www.pangram.com/history/15fa746f-78e5-404f-aa06-f2b78912eabd) | [10](https://www.pangram.com/history/86f85420-08e6-457d-82c3-e1f9578b4e2a) |  | 86 | 74 |
+| N24 | Personal statement | [0](https://www.pangram.com/history/43dc608f-3125-4a73-a8b5-245fa4537e53) | [0](https://www.pangram.com/history/72e6cb79-2ed8-46eb-9b76-a79221820e94) |  | 82 | 71 |
+| N40 | Workplace report | [0](https://www.pangram.com/history/e0249b9b-be79-437d-a6da-9dc7a852e7db) | [0](https://www.pangram.com/history/aba0c6ce-ebfd-4e62-b121-72af44e1f1ca) |  | 82 | 74 |
+
+Mean of the best version of each: 59%. The four that pass stay at 100% after the last reader's changes.
+
+**The kind of text decides:** the argument and three of the four explainers pass. The guide (85%) and one of the two opinion pieces (91%) come near. The personal statement, the case study, both workplace reports, both reflective essays and the science article don't. On our own drafts M01 to M12 (guides, explainers, essays) the same way got 10 of 12. **So that figure holds for such texts, not for everything a user may bring.**
+
+**Quality is level.** By HumanizerEval's public judging prompt, two of their three judges, 15 texts: ours **74.3 of 100** after the last reader (65.5 before him), Phrasly's published average for the same 15 is 71.7. Under 10 points isn't a difference by our plan. On the four that pass: ours 74.6, Phrasly 80.0. The eleven that don't pass weren't read again after the last reader.
+
+| average of 15 | readable | meaning | structure | facts right | complete | grammar | nothing added | stance |
+|---|---|---|---|---|---|---|---|---|
+| ours, before the last reader | 65 | 73 | 66 | 57 | 66 | 87 | 10 | 65 |
+| ours, after him | 74 | 76 | 71 | 93 | 67 | 97 | 13 | 71 |
+| Phrasly, published | 61 | 64 | 73 | 80 | 100 | 87 | 20 | 97 |
+
+**Are our judges stricter or milder than theirs?** Checked on the 20 rewrites by Emulate and WriteHuman that we have had since 26 December and whose marks they have published (`calib190.py`): Emulate 60.0 by our judges, 55.9 by theirs; WriteHuman 62.6 and 63.9. The totals agree within about four points; the single marks don't (facts 25 to 35 by ours, 60 to 80 by theirs; grammar 70 to 85 by ours, 20 by theirs). So totals can be compared, single columns can't.
+
+Our own strict fact check before the last reader: made up 2.3, different 4.5, missing 1.3 a text. Stumbles of a first reader: 9.8 a text before, 3.3 after two rounds.
+
+**Two ideas about the cause, both refuted** (frozen marks: 30 points or three texts more). The eight that fail worst, first writing only, no editor:
+
+| | kind | as written | voice "own" or "light" | a blog post asked for instead |
+|---|---|---|---|---|
+| N15 | Business case study | [0](https://www.pangram.com/history/25e3ac80-1b8c-4819-9617-708dbb37b756) | [0](https://www.pangram.com/history/8b6312ea-56eb-41b7-a92f-a317ddf310e1) | [24](https://www.pangram.com/history/b4dea999-3678-4e0a-91f4-db83da3d2d30) |
+| N16 | Opinion article | [0](https://www.pangram.com/history/2f09c64f-19c5-4ade-bfe3-19d3260d71aa) | [31](https://www.pangram.com/history/54ad470f-dab3-4e38-95c5-7f37ab564305) | [19](https://www.pangram.com/history/b72ca6d2-33f1-48ee-bdb6-7c0494737f49) |
+| N24 | Personal statement | [31](https://www.pangram.com/history/4bee3a7a-5bfa-4331-8f3e-6dba5ece3a30) | [0](https://www.pangram.com/history/d2d714dc-ba6b-462e-9793-4083697e6d0e) | [89](https://www.pangram.com/history/a5e88062-751d-4909-947c-ef0d15231f0a) |
+| N32 | Science article | [**100**](https://www.pangram.com/history/d4dc2dc0-145a-423e-84ba-a664cc889e72) | [**100**](https://www.pangram.com/history/114c6109-1880-4b8b-aed8-058af0d54282) | [26](https://www.pangram.com/history/0f48160f-df6e-497e-8afb-2c9ffe6e854d) |
+| N38 | Workplace report | [59](https://www.pangram.com/history/ef659230-6206-4e77-b0e3-eb8155b1108f) | [0](https://www.pangram.com/history/c3100096-34cf-4f8c-b4d2-8dc46db6b64e) | [0](https://www.pangram.com/history/a7d2ac72-5cc3-47e5-8506-f5ef4ca3ed58) |
+| N40 | Workplace report | [0](https://www.pangram.com/history/297f126e-8bea-4c3b-93bc-8c6ced70087d) | [0](https://www.pangram.com/history/1b886fbb-11a8-4f82-8412-3e3ce7d4812e) | [0](https://www.pangram.com/history/06d0fe44-80d0-43dd-9fc3-0f517db51da6) |
+| N47 | Reflective essay | [0](https://www.pangram.com/history/ca6a422d-d370-4c5b-bb4a-4f1e60d1acb1) | [28](https://www.pangram.com/history/4f531605-4640-485d-ba4d-02aba3e45c38) | [0](https://www.pangram.com/history/3a5e8e11-61c9-4c32-b9a8-66f36621a614) |
+| N49 | Reflective essay | [50](https://www.pangram.com/history/b98fe707-2eee-4a71-9718-85226a5f2b88) | [15](https://www.pangram.com/history/e47a2450-0711-4f35-977b-a46ff8af2c9c) | [23](https://www.pangram.com/history/97ed1688-b268-4d27-b58e-2a22479a81df) |
+| mean | | 30 | 22 | 23 |
+
+Neither the voice setting nor the formal request is it. The editor isn't it either (30% before him, 22% after), but he cost N32: 100% as written, 0% after his changes.
+
+**A correction.** I had counted that only 3% of the writer's 6,045 training articles are reports, case studies, statements or reflective pieces. That counts the wording of the requests. By the sorting done when the articles were gathered, 686 are about business or work and 553 are personal stories, of 4,299 that were sorted. It has seen such subjects; it has seldom been *asked* for a report or a statement. So "train it on more of them" isn't an obvious answer, and is tested first (`PLAN-KINDS.md`).
+
+540 credits, 411 left. Machine $1.80, given back at 21:06. `best190.json`, `state190.json` (every change with its reason), `judge190.json`, `eval190.json`, `calib190.json`, checks up to `checks196.json`. Pangram's version differs between the two columns: theirs is a 4.1 figure. On 4.2 only StealthGPT Super has a published figure, 47 of 50 on other texts.
