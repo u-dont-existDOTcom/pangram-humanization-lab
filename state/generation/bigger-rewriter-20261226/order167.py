@@ -48,3 +48,34 @@ if sys.argv[1] == 'build':
     for x in O: print(x, [(o['breaks'], o['why'][:150]) for o in O[x]])
 if sys.argv[1] == 'check':
     json.dump({k: CHECK % v['text'] for f in ('checks167.json', 'checks168.json') for k, v in json.load(open(f)).items()}, open(sys.argv[2], 'w'), ensure_ascii=False)
+MEND = '''You are the editor of an article. Its paragraphs are numbered in the author's order. You gave another order. A reader who saw the article only in your order names places where something doesn't follow. Mend the order by moving paragraphs only; no word changes. If the problem lies inside a paragraph and is there in the author's order too, leave it. Keep the idea of your order if you can; if it can't work, take another one that reads at least as well as the author's.
+
+Rules: every paragraph once; a heading stays above what belongs to it; a paragraph that points back needs what it points to right before it; nothing is mentioned as known before it has been introduced; steps keep their order.
+
+YOUR REASON: %s
+YOUR ORDER: %s
+WHAT THE READER SAYS:
+%s
+
+Answer with JSON only: {"why": "one sentence for the author", "order": [all paragraph numbers, each once]}
+
+ARTICLE IN THE AUTHOR'S ORDER
+
+%s'''
+#   python3 order167.py mend CHECKANSWERS.json OUT.json        prompts for those with problems
+#   python3 order167.py put MENDANSWERS.json                   writes the mended orders into order167.json, checks167.json, checks168.json; prints what changed
+js = lambda s: json.loads(s[s.index('{'):s.rindex('}') + 1])
+if sys.argv[1] == 'mend':
+    C = json.load(open(sys.argv[2])); O = json.load(open('order167.json')); Q = {}
+    for k, v in C.items():
+        p = js(v[0])['problems']; i, x = int(k[3]) - 1, k.split('|')[1]
+        if p: Q[k] = MEND % (O[x][i]['why'], O[x][i]['order'], '\n'.join('- "%s": %s' % (a['quote'], a['what']) for a in p), num(T[x]))
+    json.dump(Q, open(sys.argv[3], 'w'), ensure_ascii=False); print(len(Q), list(Q))
+if sys.argv[1] == 'put':
+    M = json.load(open(sys.argv[2])); O = json.load(open('order167.json')); F = ['checks167.json', 'checks168.json']; R = [json.load(open(f)) for f in F]
+    for k, v in M.items():
+        i, x = int(k[3]) - 1, k.split('|')[1]; P = par(T[x]); m = js(v[0]); L = [int(j) for j in m['order']]
+        if sorted(L) != list(range(1, len(P) + 1)): print('not every paragraph once', k); continue
+        y = '\n\n'.join(P[j - 1] for j in L); same = L == list(range(1, len(P) + 1)); O[x][i] = dict(why=m['why'], order=L, breaks=sum(1 for a, b in zip(L, L[1:]) if b != a + 1), before=O[x][i]['order'])
+        R[i][k] = dict(text=y, sha256=hashlib.sha256(y.encode()).hexdigest()); print(k, O[x][i]['breaks'], 'THE AUTHOR\'S ORDER' if same else '', m['why'][:140])
+    json.dump(O, open('order167.json', 'w'), ensure_ascii=False, indent=0); [json.dump(r, open(f, 'w'), ensure_ascii=False, indent=0) for r, f in zip(R, F)]
