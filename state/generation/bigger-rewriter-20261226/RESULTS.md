@@ -2030,7 +2030,7 @@ Plan: `PLAN-PASS-AND-TRUE.md`; the last step `PLAN-SMALL-CHANGES.md`. All 24 dra
 |---|---|---|---|---|---|
 | first writing (`checks119.json`) | 15 | 90% | 10.9 | 12.0 | 3.1 |
 | after the fact editor (`checks125.json`) | 11 | 79% | 3.4 | 6.3 | 1.2 |
-| marked sections anew, each through the fact editor, round 1 (`checks144.json`) | 15 | 86% | | | |
+| marked sections anew, each through the fact editor, round 1 (`checks144.json`) | 15 | 85% | | | |
 | round 2 (`checks145.json`) | 18 | 89% | | | |
 | round 3 (`checks146.json`) | 18 | 94% | **3.1** | **6.1** | **1.3** |
 | small changes in the six that were left (`checks149.json`) | **19** | **97%** | not judged again | | |
