@@ -76,6 +76,7 @@ DRAFT
             for _ in range(3):
                 R = p.js(z.P % (n, p.num(L))); R = [str(r) for r in R] if isinstance(R, list) else []
                 if .7 * n < len(R) < 1.25 * n: L = R; break
+        L = [z for z in (re.sub(r'\s*\(heading:[^)]*\)', '', re.sub(r'^\(heading\)\s*', '', t, flags=re.I), flags=re.I).strip() for t in L) if z]   # our own remarks stay out of the notes
         ok = lambda i: 0 < i <= len(L)
         # ho: cut hard, as for H01-H12, but never a figure, a name or a quotation
         # hb: only what everybody knows, repeats and frames go; what else is too much for 1.35 times the draft's length goes along with its neighbour

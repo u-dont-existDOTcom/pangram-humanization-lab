@@ -2,6 +2,11 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 30 December 2026, 19:33 UTC, the last reader
+
+- **Works as a last step:** reader names, editor mends with the smallest change, twice; then the whole text is read again. Where it turns, only the changes in the marked paragraphs go back. Every change is a log entry with its reason already (`state180.json` has the form).
+- If a place turns in which nothing was changed, look at the changes before it.
+
 ## 30 December 2026, 19:00 UTC, what the second twelve new drafts mean for the product
 
 - **A last reader before the user sees the text.** Ours passes and is true, but a first reader stumbles 12 times a text. Every place he names is mended with one small change in the log, or shown to the author as a question.
