@@ -2,6 +2,13 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 30 December 2026, 19:00 UTC, what the second twelve new drafts mean for the product
+
+- **A last reader before the user sees the text.** Ours passes and is true, but a first reader stumbles 12 times a text. Every place he names is mended with one small change in the log, or shown to the author as a question.
+- **Nothing of our own notes may reach the text** ("(heading: familiar dinner)"); a simple check, not a question of taste.
+- **Always go on from the best version**, never from the last.
+- Price a text now: about 45 credits, 22 cents of machine, about two hours for twelve together.
+
 ## 30 December 2026, 16:40 UTC, what the swap and order tests mean for the product
 
 - **Moving a paragraph is a log entry of its own** ("you name heating as the biggest consumer and begin with light bulbs"), with its reason, to be undone alone. It can bring a text through without changing a word, but only near the end, when one place is still marked.
