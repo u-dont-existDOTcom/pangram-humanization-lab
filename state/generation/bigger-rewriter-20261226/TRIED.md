@@ -57,6 +57,8 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Editor and writer in a loop, facts and clearness | three rounds, GPT-6.2 | made-up facts down by half or more; 13 to 11 and 15 to 11 of 24 | 29 Dec 04:35, 13:47 |
 | Does an editor see what Joel changes? | 81 of his fixes, no credits needed (`bench137.py`) | rules 0.59, rules and examples 0.59 and 0.62, reader chain 0.51 and 0.57, eight of his fixes 0.64 and 0.66; "the later the likelier" alone 0.66 | 29 Dec 20:00 |
 | The reader chain (his rules, one of his fixes) as the editor's notes, our writer revises | 13 texts | nothing: 4 of 13, 62% before and after | 30 Dec 01:00 |
+| GPT or Claude sees four of Joel's fixes with his reasons and does the fifth | 5 passages, two tries each, read alone | 1 of 10 and 3 of 10 fully Human; 13 of 16 passages that were Human before got AI marks | 30 Dec 03:10 |
+| Joel's own fixes (Human alone) put back into the whole text | 3 texts | all three stay AI, his passages too; the surroundings decide | 30 Dec 03:10 |
 
 ## What stands
 

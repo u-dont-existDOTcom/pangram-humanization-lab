@@ -2047,3 +2047,31 @@ So the two don't pull against each other when only the marked parts are written 
 What is left: K10 77%, K02 74%, H09 87%, H07 96%, H06 84%. Readings: [H10 100%](https://www.pangram.com/history/bf99d245-3ad8-41f3-9cb7-31b85b23ffa2), [K10](https://www.pangram.com/history/f46faf05-8a90-48b3-959e-b50c99d6e735), [K02](https://www.pangram.com/history/f1bb19d7-6275-4512-8960-76764a2387b7), [H09](https://www.pangram.com/history/21f44235-210e-479f-bc74-fda2d617b171), [H07](https://www.pangram.com/history/455e803c-6ea8-40e3-b311-ddfc6d604113), [H06](https://www.pangram.com/history/477030f8-6856-4fab-b791-8501eca79885).
 
 **Next:** the same way from beginning to end on drafts nobody has seen (twelve new ones), to get an honest rate, the number of readings and the price; the small changes read inside the text from the start.
+
+## 30 December, 03:10: Joel's five fixes: Human alone, AI inside our texts
+
+He sent back all five passages of `five-passages-to-fix.docx` with reasons and links (`joel-five-30.json`). All five read 100% Human alone (checked in the history). 133 credits for what follows; 706 left.
+
+**My mistake first.** I chose the five by their marks inside the whole texts and never read them alone. Four of the five read Human alone **before** he touched them (`checks150.json`, `checks151.json`); only the toddler passage was AI. So his five fixes show one passage turned from AI to Human, not five.
+
+| passage | ours, alone | his, alone | words, ours to his | his words in runs of 3 or more from ours |
+|---|---|---|---|---|
+| Renting or buying | Human | Human, High | 292 to 216 | 69% |
+| Toddler | **AI, High** | Human, High | 237 to 256 | 44% |
+| Lisbon | Human, High | Human, High | 202 to 195 | 92% |
+| Bakery | Human, Low | Human, High (first sentence Medium) | 220 to 242 | 45% |
+| Electricity | Human | Human, High (tiny Low places) | 231 to 221 | 67% |
+
+**1. Put back into their texts his versions read AI too** (`checks152.json`; the texts after the fact editor, everything else word for word).
+
+| text | whole text before | with his passage | his passage in there |
+|---|---|---|---|
+| H04 (renting) | AI, High from beginning to end | AI, nearly all High | AI, High |
+| H10 (toddler) | AI Low, Human Low, AI Low | AI at first, Human in the middle, AI at the end | AI, High |
+| H06 (electricity) | Human Low, then AI Low | Human Low, then AI, much of it High | AI, Low to High |
+
+Three texts, one reading each. But it is his own hand, High alone, and it still goes with its surroundings. So a reading of a passage alone says little about the passage in its text, in both directions. What a passage needs can't be found by mending it alone. H04 became 100% Human, High, in round 1 when the marked rest was written anew (`checks144.json`).
+
+**2. A general model that sees four of his fixes with his reasons and does the fifth** (`five150.py`, `checks150.json`; two tries each, alone): GPT-6.2 1 of 10 fully Human, Claude Opus 5.6 3 of 10. Of the 16 tries on passages that read Human before, 13 came out with AI marks. On the toddler passage 1 of 4. They write 43 to 71% in runs from ours, he 44 to 92%, so the share kept isn't the difference. Not adopted: general models name and plan, our writer writes.
+
+**What follows for the loop:** every reading is of the whole text; nothing is chosen because it reads Human alone; for a stubborn place its neighbours are up for change as well. If Joel is asked again he gets a whole text, not a passage out of one.

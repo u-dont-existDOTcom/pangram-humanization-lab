@@ -19,3 +19,12 @@ From his Pangram history (account "jim"), the passages are those of `five-passag
 1. **Such passages stand on the edge.** Two words can take 210 words from all AI to all Human. So for a passage near the edge many small changes are worth more than a new version.
 2. **His changes aren't random, though.** Nearly all say what something is good for, tie it to what stood before, keep to the same reader, or take out an announcement.
 3. He works on 70 to 250 words at a time and puts them together at the end, where the beginning turned once more.
+
+## His finished versions, with his reasons (02:53 UTC)
+
+All five are in `joel-five-30.json` (ours, his, why, link), all 100% Human alone: [renting](https://www.pangram.com/history/7a5418d6-85fd-4ab6-a8c7-63420cc714fd), [toddler](https://www.pangram.com/history/f7aa16e2-cf56-4669-bddf-bda4f143b044), [Lisbon](https://www.pangram.com/history/aabe2e3d-cd85-4fd8-93b3-31c94131eccd), [bakery](https://www.pangram.com/history/d790e96e-09ea-45d4-87af-fa65a9de9394), [electricity](https://www.pangram.com/history/199b5014-1d72-4024-9458-98de847d92e9).
+
+What he names, by passage: the same form again and again (renting); redundancy (renting, toddler, electricity); disjoint or no connection (toddler, bakery, electricity); overcompletion (renting, toddler, Lisbon); disorganized (renting); no curious reader chain (toddler); unclear, such as announcing advice and then giving none (toddler), or "interesting" without saying what for (Lisbon).
+
+**Correction to point 1 above:** four of the five read Human alone before he began, and put back into their texts his versions read AI like the rest (RESULTS, 03:10). As fixes of the writing his reasons stand. As a way to turn a text, a passage alone is the wrong size.
+
