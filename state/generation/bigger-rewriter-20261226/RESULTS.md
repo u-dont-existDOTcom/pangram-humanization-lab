@@ -2166,3 +2166,42 @@ Plan: `PLAN-SMALL-ROUNDS.md`. GPT-6.2 names three places a marked passage and ch
 **Where the whole way stands with this step:** the twelve new drafts 9 of 12 fully Human, 96% on average (the frozen count without it stays 8 of 12, 90%); the 24 known ones 21 of 24, 98%.
 
 **Next:** for steps in a row another form, not other sentences: fewer orders, the reason first, two or three steps told together (the hint of 04:38). H06, H09 and L03, and the first writing of new advice texts.
+
+## 30 December, 16:17: orders told in another form make it worse; what the surroundings do; H06 passes with the same words in another order
+
+**1. The new form (`PLAN-ORDERS-IN-A-ROW.md`, `checks164.json`, 18 texts, about 260 credits).** The marked places of six texts, whole texts read. Share read as Human:
+
+| | best so far | oa: new form, our writer | ob: notes as they were, our writer | oc: new form, GPT writes |
+|---|---|---|---|---|
+| L03 language | 61 | [37](https://www.pangram.com/history/89419940-e70e-42a6-b79d-21125b8bcecd) | [67](https://www.pangram.com/history/f443a0fa-0b7c-429b-bc80-9d069746b3a3) | [53](https://www.pangram.com/history/3fa15797-ce37-45e8-a3ae-89a2e6947770) |
+| H06 electricity | 84 | [80](https://www.pangram.com/history/9e0a2dd3-d9fe-4ef2-908f-87df0ea75f20) | [75](https://www.pangram.com/history/1df8d40c-4230-4019-b51d-ad6a5deb7c69) | [81](https://www.pangram.com/history/440ac579-e88d-482a-bf72-9b3d0936d59c) |
+| H09 cover letter | 87 | [79](https://www.pangram.com/history/bbe6f86f-b44f-45d6-bab0-4f3188695363) | [66](https://www.pangram.com/history/2327266e-a59c-4e85-ae51-7ecb96c42d7d) | [87](https://www.pangram.com/history/a48d688d-7030-4f22-8afa-f3026c25977f) |
+| L02 dog | 94 | [92](https://www.pangram.com/history/4f997b17-a730-4de9-9db4-f8cdd9136077) | **[100](https://www.pangram.com/history/88dff3f3-ba52-4e28-9af3-a6296b8b5374)** | [92](https://www.pangram.com/history/979a20c3-0f62-45ad-8da6-00b6d1f8c914) |
+| L10 parent | 94 | [94](https://www.pangram.com/history/b83d2cb3-05aa-4537-b4b9-d8a470465add) | **[100](https://www.pangram.com/history/de178922-d9d3-4669-af94-481134babb4f)** | [87](https://www.pangram.com/history/d9ab0620-83c7-4f80-9638-62de1930cde8) |
+| K10 Lisbon | 92 | [97](https://www.pangram.com/history/c260c60c-861d-435f-b373-16ee543ced5e) | [97](https://www.pangram.com/history/37da6074-7b6d-4f41-bcf5-89a985125a8a) | [92](https://www.pangram.com/history/d8fef739-534e-4846-9ea9-bedde78ebcc4) |
+
+By the frozen marks: the new form is higher in 1 of 6, the control in 4 of 6. **The form isn't it; the rule is not taken.** It also writes badly: half sentences without a verb ("Same waste of heat in the kitchen — a whole oven for one small meal"), "Which leaves" at every turn, "I" where the text says "you".
+
+The control, a new writing of the small marked place alone, brought L02 and L10 to the end. L02 keeps every question, nothing made up. L10 and K10 said things twice that stand elsewhere in the text (house keys, who goes first in an emergency, the picnic). **Cause:** the fact editor holds a place against the whole draft without knowing what the rest of the text already says, and orders the "missing" point. With the repeats cut (nothing added): L10 [100](https://www.pangram.com/history/18820614-dc49-4e06-8349-102de416493f), K10 [97](https://www.pangram.com/history/93ff5f6f-ae41-4009-97e8-517bceea8d9f).
+
+**2. What the surroundings do (`PLAN-WHERE-IT-SITS.md`, `checks165.json`, about 280 credits).** In H06, H09 and L03 all three writings are marked in the same place, and in H06 the tips before and after it, orders too, read Human High.
+
+| | H06 | H09 | L03, last place |
+|---|---|---|---|
+| the text as it was | 84 | 87 | 61 |
+| without the place | [100](https://www.pangram.com/history/3eaa35fc-de43-4dde-811e-33ac2528aa7e) | [100](https://www.pangram.com/history/4cbc7b8a-8af7-4f30-b593-9b15582c2087) | [72](https://www.pangram.com/history/290c7bb6-faed-4c55-8892-70b8f85bdd4f) (its beginning is marked) |
+| two paragraphs before it out | [65](https://www.pangram.com/history/9f9c04c0-2ffe-452d-b5a7-f651ac5e9ad6) | [93](https://www.pangram.com/history/50fe5bbc-524f-44f7-b441-721d85ca55af) | [60](https://www.pangram.com/history/8e67763c-80ae-44fb-a513-4612eb00e5d5) |
+| two after it out | [83](https://www.pangram.com/history/d2a9bd75-2153-4777-bd78-0045a4dac310) | | |
+| only what is near | [84](https://www.pangram.com/history/aa68aedf-2e0b-4a60-9d54-92656c43ca61) | [59](https://www.pangram.com/history/b9c79c0a-92b7-4fc7-aa7d-7fa321ed2136) | [49](https://www.pangram.com/history/560da18c-8fc3-41c9-b2b7-60e531e041a4) |
+| **the place in the dog text** | **[Human](https://www.pangram.com/history/e1dce694-9e87-4bc9-a06c-af2943057754)** | [a third marked, Low](https://www.pangram.com/history/c073e52b-a5ec-4125-86c8-6ed654b1de2a) | [AI, most of it](https://www.pangram.com/history/8c4e4709-0d90-48e3-9179-e0585b389da6) |
+| **the place in the transport text** | **[Human](https://www.pangram.com/history/5aa7fe58-f963-4cc0-81c0-14ee552afbaa)** | [half marked, Low](https://www.pangram.com/history/99879e8b-ee7a-4955-9636-845f3d796843) | [AI](https://www.pangram.com/history/6cb8b509-f3a3-487c-93a7-cba0a5893d88) |
+| a dog passage in its place | [100](https://www.pangram.com/history/48e6d2b2-6cce-4a89-a9ab-2f1aa7c18c5a) | [100](https://www.pangram.com/history/1a274615-65aa-4216-8a8e-0bc96623f820) | [Human there](https://www.pangram.com/history/ad4d6669-8549-4903-ab90-7bcb4c1f295c) |
+| a transport passage in its place | [88, marked](https://www.pangram.com/history/46ea1115-08ce-4fe3-ba35-44dcc48e6af4) | [92, marked](https://www.pangram.com/history/d525261e-9339-48b1-92ef-89ef7a72ee67) | [AI](https://www.pangram.com/history/ca2c8555-ab23-46dc-b3d9-d7843ac1f74a) |
+
+By the frozen rules this is mixed, so no rule for all three. Text by text it is a diagnosis: **H06: the words are fine, only together with the rest of its own text do they read AI. L03: the words of the place. H09: between the two.** And the same transport passage reads Human at home and is marked in all three strange texts.
+
+**3. H06 in another order (`checks166.json`, five orders, no word changed, 40 credits):** [the biggest consumers first](https://www.pangram.com/history/dc159611-29e4-445b-87ed-a1f0e2857188) **100**, [spread by room](https://www.pangram.com/history/2f665efc-e550-4410-b0d1-0febcc68892f) **100**, [the bulbs after the place](https://www.pangram.com/history/9658a920-49ee-47c7-9037-0bd72302e74d) **100**, [the place after the fridge](https://www.pangram.com/history/0624f15b-5d8f-4d3b-8070-41ddddbb36b0) 30, [the place just before the end](https://www.pangram.com/history/d0f04eb4-94f2-47ee-8c80-61015cca35bb) 64. The old text names heating as the biggest consumer and begins with light bulbs; the first order keeps what it announces and reads better too. **The same 774 words read anywhere from 30 to 100% by their order alone.** Three of five, so by the rule added beforehand the order becomes a step to test before any rewriting. H06 had been read at least eight times in other wordings without getting there. Only one text so far.
+
+**Where the 36 stand:** new drafts 11 of 12 (L03 is left), the 24 known ones 22 (K10 97%, H09 87%). These are best versions after many tries, not a rate.
+
+**Machine:** about $2.30 for the writing (the run that did the work cost $0.70). It took eight rentals: one never answered, three loaded at 7, 19 and 44 MB/s, one stood still in the download after 14 GB, one twice couldn't read the Python package list. `drive.py` now tests both downloads first, asks for a fresh list of offers and doesn't take a failed machine again.
