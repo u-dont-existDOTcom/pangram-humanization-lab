@@ -17,3 +17,5 @@
 **Limits:** three texts; the foreign stretches are about something else, which can itself change a reading.
 
 The other two texts: L10 and K10 as written in `checks164.json`, with what they now say twice cut (house keys and who goes first in an emergency; the picnic). Nothing added.
+
+**Added 16:15 UTC, after the readings of H06, before those below** (`order166.py`, `checks166.json`, five texts, about 40 credits). H06's place reads 100% Human in both other texts and the rest of H06 reads 100% Human without it, so the words of both are fine. Then the same words in another order can be enough: the place moved, spread, or the text put in the order it announces itself (the biggest consumers first; now it names heating and begins with light bulbs). No word is changed. **If two or more of five are fully Human,** the diagnosis is right for this kind and the order goes into the recipe as a step before any rewriting; one is chance; none means that it is the sum of the points in one text, whatever the order.
