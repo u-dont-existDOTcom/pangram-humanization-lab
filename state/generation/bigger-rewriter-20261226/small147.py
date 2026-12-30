@@ -35,7 +35,8 @@ PASSAGE
 %s"""
 par = lambda t: [x for x in re.split(r'\n\s*\n', t.strip()) if x.strip()]; num = lambda X: '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(X, 1)); h = lambda t: dict(text=t, sha256=hashlib.sha256(t.encode()).hexdigest())
 what = sys.argv[1]
-if what == 'ask':
+if what == 'none': pass
+elif what == 'ask':
     C = json.load(open(sys.argv[2])); W = json.load(open(sys.argv[3])); S = {}; Q = {}
     for d, win in W.items():
         if 'A' not in re.sub(r'[^HA]', '', re.sub(r'(\d+)([HA])\w*', r'\2', win)): continue
