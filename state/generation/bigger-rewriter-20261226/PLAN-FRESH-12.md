@@ -1,11 +1,11 @@
 # Plan, frozen before anything is written: twelve drafts nobody has seen, the whole way
 
-30 December 2026, 03:08 UTC. On the 24 drafts the way of `PLAN-PASS-AND-TRUE.md` and `PLAN-SMALL-CHANGES.md` ended at 19 fully Human, 97% on average, 3 made-up statements a text. Those drafts had been used for days. This asks what it does on new ones.
+30 December 2026, 03:07 UTC. On the 24 drafts the way of `PLAN-PASS-AND-TRUE.md` and `PLAN-SMALL-CHANGES.md` ended at 19 fully Human, 97% on average, 3 made-up statements a text. Those drafts had been used for days. This asks what it does on new ones.
 
 **Drafts** (`plan150.py`, ids L01 to L12, test inputs only): six by GPT-6.2, six by Claude Sonnet, six of about 650 to 700 words, six of about 1,200. Subjects that neither the 24 nor the crossing had:
 L01 first steps in cooking, L02 a dog from the shelter, L03 a language with half an hour a day, L04 should tipping go, L05 how the refrigerator changed eating, L06 gas or induction, L07 speaking in public, L08 how weather forecasts are made, L09 free public transport, L10 a parent who lives alone far away, L11 what high altitude does to hikers, L12 freelancers and their prices.
 
-**The way, as on the 24, with one difference** (noted 03:10, before anything was written or read: there the first writing of a section was taken by its length alone, and the editor chose only in the later rounds; here he chooses from the start):
+**The way, as on the 24, with one difference** (noted 03:08, before anything was written or read: there the first writing of a section was taken by its length alone, and the editor chose only in the later rounds; here he chooses from the start):
 1. Notes and cut as in plan hb: a note for 18 words, 36 words of room each, sections of 10 to 24 notes, settings many, many, none.
 2. Writer n23, eight tries a section; the editor (GPT-6.2) takes the one with the fewest faults; three rounds of editor and writer.
 3. Pangram on the whole text. The first writings aren't read (that costs 140 credits and answers another question).
