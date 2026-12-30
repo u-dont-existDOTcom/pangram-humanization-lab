@@ -34,6 +34,8 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | **Only the marked sections anew** | 21 sections that had failed twice | **20 of 21 get through in further tries when read by themselves**; side by side some turn again | 28 Dec 19:40 |
 | Keep the Human beginning, go on from there | 13 stubborn drafts | 6 of 13; with everything 23 of 28 have a fully Human version (several readings each, no pass rate) | 27 Dec 23:55 |
 | **Pangram in the loop, only marked sections anew, whole text read each time** | the nine of n23's 24 that failed | 15, 19, 20, 20 of 24 after no, one, two, three rounds; the texts are first writings with 12 made-up statements | 30 Dec 01:00 |
+| **The same, but every new part goes through the fact editor first** | all 24 drafts, three rounds, then small changes | **19 of 24, 97%, 3.1 made-up a text**; the best so far on both counts | 30 Dec 02:55 |
+| One small change at a time, after Joel's steps, made by GPT | ten marked passages | 2 of the 3 that read AI alone turned; seven were Human alone and marked only inside the text | 30 Dec 02:55 |
 | Word choice | 0.85, 0.95, free, rare words cut | 0.95; free and cut are worse | 29 Dec 16:45 |
 | Our own detectors as judges of tries, or as teachers | several rounds, 64 tries a draft | don't lead to passes on fresh drafts | 27 Dec 12:20 to 28 Dec 13:00 |
 
@@ -58,4 +60,4 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 
 ## What stands
 
-The best honest rate on drafts nothing was tuned on: **15 of 24 fully Human at the first try, 90% on average** (n23, 36 words a note, sections). Next in line, and not a repeat: the nine that failed, only their marked sections anew, a few tries each, read whole at the end.
+The best honest rate on drafts nothing was tuned on: **15 of 24 fully Human at the first try, 90% on average** (n23, 36 words a note, sections). With Pangram in the loop and every new part checked for facts: 19 of 24, 97%, on the same 24. Next: that way from beginning to end on new drafts.

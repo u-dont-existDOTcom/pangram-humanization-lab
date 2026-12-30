@@ -2021,3 +2021,29 @@ What is left after round 3 (`win142.json`): H07 65%, H09 96%, K07 98%, K10 62%. 
 **This isn't good enough by itself.** These are first writings: 11.6 statements a text that aren't in the draft, 13.8 that say something else, 4.7 missing (nine texts, Claude Sonnet).
 
 **4. Not read on purpose:** `checks127.json` (a person's points by way of a machine's draft): 26 December, 21:25 has the answer, 14 of 14 fully Human when a machine wrote a person's points up first. `checks132.json` to `checks134.json` (n24): the writer makes more up. `checks139.json` (only marked places in AI drafts changed): 95% of the words are the draft's.
+
+## 30 December, 02:55: pass and be true at the same time: 19 of 24 fully Human, 97% on average, with 3 made-up statements a text in place of 11
+
+Plan: `PLAN-PASS-AND-TRUE.md`; the last step `PLAN-SMALL-CHANGES.md`. All 24 drafts, writer n23, editor GPT-6.2, about 740 credits, machine $2.3.
+
+| | fully Human of 24 | mean | made up | different | missing (a text) |
+|---|---|---|---|---|---|
+| first writing (`checks119.json`) | 15 | 90% | 10.9 | 12.0 | 3.1 |
+| after the fact editor (`checks125.json`) | 11 | 79% | 3.4 | 6.3 | 1.2 |
+| marked sections anew, each through the fact editor, round 1 (`checks144.json`) | 15 | 86% | | | |
+| round 2 (`checks145.json`) | 18 | 89% | | | |
+| round 3 (`checks146.json`) | 18 | 94% | **3.1** | **6.1** | **1.3** |
+| small changes in the six that were left (`checks149.json`) | **19** | **97%** | not judged again | | |
+
+So the two don't pull against each other when only the marked parts are written anew. By the frozen marks (20 or more with at most 5 made-up) the count after three rounds, 18, is **undecided**; the facts are well inside. The small changes weren't part of that plan and add one text. This is a count after four to six readings a stubborn text, with Pangram choosing, on drafts used since yesterday. It isn't a rate for new drafts.
+
+**The last step, one small change at a time** (`small147.py`, `small148.py`, `checks148.json`, 137 credits). [What Joel did tonight](joel-steps-30.md) with four of our passages: one change, look, the next; most words stay. GPT names three places in a marked passage after three of his fixes; then the one sentence is changed.
+- **Of the ten passages marked inside their texts seven read 100% Human alone.** The mark comes from what stands around them. So a marked part has to be read inside its text.
+- Of the three that read AI alone two got a fully Human version from GPT's changes (three changes together: 0 to 100% twice; single ones: one of six), the third only from our writer's. By the frozen rule (half or more) it is kept, but three is a small number.
+- Small changes can also turn a Human passage: the three together did it in two of seven.
+- Put back into the six texts: all six went up (53 to 77, 69 to 74, 86 to 100, 87 to 87, 94 to 96, 81 to 84%), one is fully Human.
+- GPT's notes and changes look like Joel's ("Start with the ones you use the most, since the longer you leave a light on, the more electricity you'll save"). Our writer hardly carries such notes out ("Do the ones that are used the most first!").
+
+What is left: K10 77%, K02 74%, H09 87%, H07 96%, H06 84%. Readings: [H10 100%](https://www.pangram.com/history/bf99d245-3ad8-41f3-9cb7-31b85b23ffa2), [K10](https://www.pangram.com/history/f46faf05-8a90-48b3-959e-b50c99d6e735), [K02](https://www.pangram.com/history/f1bb19d7-6275-4512-8960-76764a2387b7), [H09](https://www.pangram.com/history/21f44235-210e-479f-bc74-fda2d617b171), [H07](https://www.pangram.com/history/455e803c-6ea8-40e3-b311-ddfc6d604113), [H06](https://www.pangram.com/history/477030f8-6856-4fab-b791-8501eca79885).
+
+**Next:** the same way from beginning to end on drafts nobody has seen (twelve new ones), to get an honest rate, the number of readings and the price; the small changes read inside the text from the start.
