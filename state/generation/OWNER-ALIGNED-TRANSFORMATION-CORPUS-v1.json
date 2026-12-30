@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-12-22",
+  "updated_utc": "2026-12-30",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -662,6 +662,74 @@
         "interpretation": "Prospective transfer evidence following owner examples, not controlled causal isolation of Norwick specifically: other teaching example, real-source familiarity and editorial differences confound. P2 writer only facts and native policy job; not Norwick demo-conditioned. First pass includes unpaid preflight corrections, not raw first draft.",
         "new_pangram_calls": 6
       }
+    },
+    {
+      "id": "nibbana-stream-entry-owner-20261230",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "Explaining two stream-entry assurances to a reader who may die before realization",
+      "source_family": "nibbana-owner-correction-stream-entry",
+      "model_before": "And what if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\n\nSN 25.1 gives an even stronger guarantee. If you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, you’re irreversibly on your way to stream entry by the time you die. And you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "model_before_sha256_no_terminal_newline": "a7c37afffd968ad7f5ada309fc3f8de13a1b6ef825e24013336ac6558762acf3",
+      "owner_reauthored_after": "And what if you die having only understood the theory of nibbana and no self? Well, there's some hope... according to sutta AN 4.191, a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. Granted, it might take him a while to remember the Dhamma up there, but once he does, he can get to ‘the destination’ (stream entry) pretty quickly.\n\nAnd there's even more hope in SN 25.1, which says that if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, you’ll definitely attain stream entry by the time you die. Not that karma ceases to matter, but rather you become incapable of doing anything so evil that you'd get you reborn in a lower realm.",
+      "owner_after_sha256_no_terminal_newline": "40093571aea3724f4b826193b326c3ae3bbc6f9f76837820d1caba5585bdd6c2",
+      "owner_explanation": "note i intro'd it more clearly there, not sure if that's required base don the prior para, but alone  it is required to get high conf human",
+      "immediate_preceding_context": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too.",
+      "immediate_following_context": "I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group.",
+      "last_failed_model_variant": "Can you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly.\nBut if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm.",
+      "last_failed_model_result": {
+        "id": "c04fde9a-a947-4926-a325-d95195f1cc29",
+        "classification": "AI Assisted",
+        "human": 0,
+        "ai": 0,
+        "assisted": 100,
+        "provider_words": 276,
+        "credit_quote": 3,
+        "balance_before": 8,
+        "balance_after": 2,
+        "exact": true,
+        "windows": [
+          {
+            "confidence": "Low",
+            "classification": "- generic: \"Low confidence · AI 0% · AI-assisted 100% · Human 0%:\"",
+            "text": "Two of the fetters that AN 3.87 says you’ve gotten rid of at stream entry we’ve already talked about: identity view and doubt about the path. The third one is clinging to habits or practices on the assumption that just doing them will get you enlightened. Having lost those three fetters, you’re now safe from the states of woe and certain to reach awakening. As you go through the later stages, passion, aversion and delusion keep getting weaker till the rest of the fetters are gone too. Can you still get to stream entry if you die having only understood the theory? In AN 4.191 a monk in that situation can get reborn among heavenly beings even if he wasn’t mindful when he died. It might take him a while to remember the Dhamma up there, but once he does he can get to “the destination” (stream entry) pretty quickly. But if you’ve fully accepted the Dhamma, whether on faith or because you’ve thought it through, SN 25.1 says you’re bound to get to stream entry before you can die. And even before you get there you’re incapable of doing anything so evil it would get you reborn in a lower realm. I know a few people who seem to have had several genuine openings into nibbāna and kept going back and forth afterward between interpreting it as Advaita-style Unity and Buddhist Untying. One of them, Jackson Peterson, who’s something of a guru himself, would swing back and forth like a ridiculous pendulum practically every day in public on the AtR Facebook group."
+          }
+        ]
+      },
+      "provenance": {
+        "author_of_before": "Assistant working draft (existing mixed provenance article) as exact p250–251 of Draft 17",
+        "author_of_after": "Literal Joel direct owner response 2026-12-30; not an independent benchmark or inferred authorship",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "383ad628e2a899fc79b934cd000602574f9e431e",
+        "before_path": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-17-PROPOSED.txt",
+        "case_commit": "589e32b9988db907de628d99c8fa35196e8e8f0f",
+        "case_path": "articles/nibbana/humanize/fix-20261229-control8/OWNER-STREAM-ENTRY-19.json",
+        "after_boundary": "Literal supplied paragraphs separated by two newlines, no terminal newline; typo retained in teaching artifact."
+      },
+      "semantic_alignment": {
+        "class": "Same two-sutta progression and reader problem, but explicit new material and timing clarification. Not a clean same-thought detector minimal pair.",
+        "substantive_changes": [
+          "Names theory as nibbana and no self; preserves general theory/actual acceptance distinction.",
+          "States guarantee of actually attaining stream entry before death, rather than ambiguous 'irreversibly on your way ... by the time you die'.",
+          "Adds explicit caveat that karma still matters; explains moral incapacity as the protection, not a suspension of karma."
+        ]
+      },
+      "historical_detector": {
+        "before": "Draft16 full scan Human 100%, target Medium/Low; separate last four-paragraph assistant variant AI-assisted 100%",
+        "after": "Owner standalone scan High across entire supplied pair, headline Possibly human (short text), 140 words, Pangram 4.2",
+        "after_link": "https://www.pangram.com/history/208fec0a-6213-47e0-94fa-9eb1dadce3aa",
+        "context_after": "Four paragraphs, typo-only correction; Human 100%, 293 words, target Medium/Low/High; not an all-High pass",
+        "context_link": "https://www.pangram.com/history/76d288f4-c87c-4501-810e-9de72d874943"
+      },
+      "generative_delta_hypothesis": "Before drafting a doctrinal comparison, identify the reader’s live concern (here: if I die before achieving this, is there hope?), name what the first condition means, answer the concern with source and caveat, increase commitment in the second case, state the stronger consequence plainly, and resolve the actual practical objection rather than append information as if comparing reference entries. Do not copy 'hope', 'Granted' or the construction; transfer the communicative job only when present.",
+      "counterrules": [
+        "The old full article target was Human with only Medium/Low; a failed assistant four-paragraph check was AI-assisted 100%. Owner's standalone exact supplied pair was one Human High window; with two adjacent paragraphs and single duplicated-word correction it became Human 100% but was mostly Medium and a short Low phrase. Therefore context matters and no causal claim is justified for the introductory phrase, typo, hope language, or karma sentence.",
+        "The introduction is worth keeping for relevance after the fetter paragraph. Do not claim it is detector-required in context without a controlled comparison; do not remove it solely for detector optimization.",
+        "Owner’s version conveys greater doctrinal precision and an objection not explicit before. Preserve exact authority; generation-learning transfer not demonstrated. Do not apply further paraphrasing to this owner-final text purely for shading."
+      ],
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Owner reauthoring with aligned rhetorical purpose but added content and precision; calibration for authorial cognition, not style-only few-shot transfer.",
+      "learning_stage": "OWNER_REAUTHORING_CAPTURED; transfer not attempted",
+      "new_pangram_calls": 1
     }
   ],
   "capture_requirement": {
