@@ -30,6 +30,8 @@ LEFT OUT
 
 ARTICLE
 %s"""
+if os.environ.get('MISSING'): E = E.replace('- confusing: a reader', """- missing: a point, step, reason or example of the ORIGINAL that the ARTICLE doesn't say anywhere and that isn't under LEFT OUT. Quote the end of the paragraph where it belongs and tell him the point, with its figures, names and conditions
+- confusing: a reader""", 1); assert 'missing: a point' in E
 K = """ORIGINAL is an author's draft. A passage of an article made from it was revised, because the editor had written:
 %s
 FIRST is the passage as it was. Below are the writer's revisions. For each list its faults: a statement that says something else than the ORIGINAL; a fact that is neither in the ORIGINAL nor common knowledge; something the editor asked for that wasn't done; something that makes no sense, or contradicts or repeats BEFORE; something right in FIRST that got lost. Plain explanations, everyday examples and informal wording are no faults.
@@ -50,12 +52,28 @@ def js(s, a, b):
     try: return json.loads(re.search(a + r'.*' + b, s, re.S).group(0), strict=False)
     except Exception: return None
 def sents(t): return re.split(r'(?<=[.!?:;])["”’)]*\s+', t)
+
+REST = """REST OF THE ARTICLE (it stands and stays. What is said there isn't missing here: never ask for it. If the ARTICLE below says again what the REST says, that is a fault: said again, it has to go, unless it is only taken up in a few words)
+%s"""
+def rest(R, k, f, M):
+    q, n = k.rsplit('|', 1); Z = M[q]['sections']; r = R[k][0].get('rest') or {}
+    if 'around' in r: return r['around']
+    L = []; some = False
+    for i, z in enumerate(Z, 1):
+        if str(i) == n: L.append('[HERE STANDS THE SECTION BELOW]'); continue
+        t = (((R.get('%s|%d' % (q, i)) or [{}])[0].get(f)) if f != 'raw' else None) or r.get(str(i))
+        if t: L.append((z['heading'] + '\n\n' if i > 1 and z['heading'] else '') + t); some = True
+    return '\n\n'.join(L) if some else ''
+def withrest(s, R, k, f, M):
+    t = rest(R, k, f, M); return s.replace('\n\nARTICLE\n[1] ', '\n\n' + REST % t + '\n\nARTICLE\n[1] ', 1) if t else s
+def partof(R, k, M):
+    if 'around' in (R[k][0].get('rest') or {}): return 'this is one place in it, written anew, so what the REST says or what belongs elsewhere isn\'t missing'
 if __name__ == '__main__':
     what, U = sys.argv[1:3]; R = json.load(open(U)); S0 = U.replace('.json', '.loop.json'); sec = lambda k: (k.rsplit('|', 1)[0], int(k.rsplit('|', 1)[1])); d = lambda k: k.split('|')[2]; zone = lambda k: M[sec(k)[0]]['sections'][sec(k)[1] - 1]
     if what in ('ask', 'askall'):
         A = {}
         for k, v, n in [(k, [x], n) for k, L in R.items() for n, x in enumerate(L) if what == 'askall' or n == 0]:
-            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it' + (', put together from parts he wrote separately. So look also for what is said twice, for places where the text jumps or starts as if nothing had come before, for a heading that doesn\'t fit, and whether the opening lets a reader know what the article is about' if 'parts' in M[sec(k)[0]] else ''); A[k + ('~%d' % n if what == 'askall' else '')] = E % (part, src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1)))
+            Z = M[sec(k)[0]]['sections']; part = 'this is one section of it, called "%s", so what belongs to other sections isn\'t missing' % zone(k)['heading'] if len(Z) > 1 else 'this is all of it' + (', put together from parts he wrote separately. So look also for what is said twice, for places where the text jumps or starts as if nothing had come before, for a heading that doesn\'t fit, and whether the opening lets a reader know what the article is about' if 'parts' in M[sec(k)[0]] else ''); A[k + ('~%d' % n if what == 'askall' else '')] = withrest(E % (partof(R, k, M) or part, src(sec(k)[0]), cutof(sec(k)[0]), '\n\n'.join('[%d] %s' % (i, x) for i, x in enumerate(par(v[0][sys.argv[3]]), 1))), R, k, sys.argv[3], M)
         json.dump(A, open(sys.argv[4], 'w'), ensure_ascii=False); print(len(A), max(map(len, A.values())))
     elif what == 'choose':
         A = json.load(open(sys.argv[4])); B = {}; h = []; HARD = ('different', 'made', 'contradictory', 'confusing', 'badly')

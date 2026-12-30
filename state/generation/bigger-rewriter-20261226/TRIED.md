@@ -78,6 +78,9 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | The whole way on the texts Phrasly was tested on | 15 AI texts of HumanizerEval by five models, all kinds, `PLAN-SAME-INPUTS.md` | **4 of 15** (Phrasly 15 of 15 on 4.1): explainers and arguments pass, reports, case study, statement, reflective and opinion pieces don't. Quality level: 74 against 72 | 30 Dec 21:21 |
 | Is it the voice setting, or the formal kind that is asked for? | the eight worst of them, first writings | **no**: 30% as written, 22% with a voice, 23% with a blog post asked for | 30 Dec 21:21 |
 | Are our two judges as strict as HumanizerEval's? | 20 rewrites they have marked | totals within about 4 points, single marks far apart | 30 Dec 21:21 |
+| Can the writer write reports, statements, reflective pieces at all? | eight people's texts of these kinds, unseen, same steps, first writing | **yes, 8 of 8 fully Human**; the machine's points of the same kinds: 1 of 8. No training on kinds needed | 30 Dec 22:06 |
+| One finished human example in front of the prompt; "fictional" taken out of the notes | the eight that fail | 43 and 12% against 30 and 20%: no | 30 Dec 22:06 |
+| n24 (from machine notes to people's texts) as the first writer | the same eight | **6 of 8 fully Human, 90%**, but 13.6 points missing and 15 made up a text; its most faithful tries 4 of 5 | 30 Dec 22:06 |
 
 ## What stands
 

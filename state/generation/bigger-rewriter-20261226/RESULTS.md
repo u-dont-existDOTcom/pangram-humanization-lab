@@ -2400,3 +2400,42 @@ Neither the voice setting nor the formal request is it. The editor isn't it eith
 **A correction.** I had counted that only 3% of the writer's 6,045 training articles are reports, case studies, statements or reflective pieces. That counts the wording of the requests. By the sorting done when the articles were gathered, 686 are about business or work and 553 are personal stories, of 4,299 that were sorted. It has seen such subjects; it has seldom been *asked* for a report or a statement. So "train it on more of them" isn't an obvious answer, and is tested first (`PLAN-KINDS.md`).
 
 540 credits, 411 left. Machine $1.80, given back at 21:06. `best190.json`, `state190.json` (every change with its reason), `judge190.json`, `eval190.json`, `calib190.json`, checks up to `checks196.json`. Pangram's version differs between the two columns: theirs is a 4.1 figure. On 4.2 only StealthGPT Super has a published figure, 47 of 50 on other texts.
+
+## 30 December, 22:06: the points decide again, and a writer who gets the machine's points through, but not yet honestly
+
+Plan [`PLAN-KINDS.md`](PLAN-KINDS.md), frozen at 21:23. Eight texts of HumanizerEval that fail with us, first writings, one reading each, no editor. % Human on Pangram 4.2.
+
+| | kind | as written (n23) | *people*: a person's points | *example* in front | *clean* notes | *n24* writes | n24's most faithful try |
+|---|---|---|---|---|---|---|---|
+| N15 | case study | [0](https://www.pangram.com/history/25e3ac80-1b8c-4819-9617-708dbb37b756) | [**100**](https://www.pangram.com/history/88e54199-669f-4edc-b563-4a48783e5a8e) | [21](https://www.pangram.com/history/b07f3360-4c0b-4555-a211-6de0ef87b53b) | [9](https://www.pangram.com/history/2869a8be-31ee-436d-904b-81ae32d06010) | [47](https://www.pangram.com/history/c56370d8-fd14-4aaf-8e15-24dd0715675c) |  |
+| N16 | opinion piece | [0](https://www.pangram.com/history/2f09c64f-19c5-4ade-bfe3-19d3260d71aa) | [**100**](https://www.pangram.com/history/9be363d7-1644-485d-9a2f-0383274c5ee6) | [43](https://www.pangram.com/history/f6ddf0be-7309-4faa-ad68-112859121a5d) | [32](https://www.pangram.com/history/ccb4aa97-94c3-40d4-9fc6-112dbe5fae53) | [**100**](https://www.pangram.com/history/8e0c2fa5-8bda-489c-8f5d-71e7656b3710) | [**100**](https://www.pangram.com/history/f14cc835-2d27-4d2a-9120-02957d9ce588) |
+| N24 | personal statement | [31](https://www.pangram.com/history/4bee3a7a-5bfa-4331-8f3e-6dba5ece3a30) | [**100**](https://www.pangram.com/history/384e2fa8-b463-43a5-91a7-8e1a73067b71) | [8](https://www.pangram.com/history/17bcb102-7b8a-4242-9b20-c76adf7a9beb) | [0](https://www.pangram.com/history/fd792101-2597-403f-8b29-63f8f96c7882) | [**100**](https://www.pangram.com/history/e396c1a4-4609-41cd-8d60-f25b01d910cd) | [**100**](https://www.pangram.com/history/45c0bad6-2216-4ffe-8d5e-e2077b5498ba) |
+| N32 | science article | [**100**](https://www.pangram.com/history/d4dc2dc0-145a-423e-84ba-a664cc889e72) | [**100**](https://www.pangram.com/history/d5eac3ba-e91f-4a56-8bca-aaa60ee17dd5) | [**100**](https://www.pangram.com/history/81a127c7-8b85-4a07-963c-bf8869afe930) |  | [**100**](https://www.pangram.com/history/7e41ffc8-76b4-4db2-9553-43487bb0fe19) | [**100**](https://www.pangram.com/history/2c0b5c82-aa4c-44fb-a11d-c550c233e697) |
+| N38 | workplace report | [59](https://www.pangram.com/history/ef659230-6206-4e77-b0e3-eb8155b1108f) | [**100**](https://www.pangram.com/history/38a4ee45-41e0-47e5-875b-2b10aa66c9ce) | [76](https://www.pangram.com/history/a5314b3b-6607-4b34-a785-a653ed4bceda) | [17](https://www.pangram.com/history/50ef4270-b038-4770-84db-cc28f9851718) | [75](https://www.pangram.com/history/88fe3183-24c6-4862-83fc-568db032e484) |  |
+| N40 | workplace report | [0](https://www.pangram.com/history/297f126e-8bea-4c3b-93bc-8c6ced70087d) | [**100**](https://www.pangram.com/history/1007ff7a-6584-4e1d-9b44-dbdb1a941e31) | [14](https://www.pangram.com/history/b6f8ca2a-635f-4103-82eb-750019d53b07) | [0](https://www.pangram.com/history/583b0124-b361-4a34-9f5f-f2a3a20a7fc1) | [**100**](https://www.pangram.com/history/60ded911-d55d-4fa1-bbf3-342a231219f6) | [45](https://www.pangram.com/history/cdd622e9-02f4-4d8b-b21a-cf27f1fe5567) |
+| N47 | reflective essay | [0](https://www.pangram.com/history/ca6a422d-d370-4c5b-bb4a-4f1e60d1acb1) | [**100**](https://www.pangram.com/history/553fe49d-5567-46be-a846-0a7786dc5b4a) | [85](https://www.pangram.com/history/cbc37c95-789d-4999-b33d-af6d64135bba) | [0](https://www.pangram.com/history/cceb1d7b-cb0b-4972-acd6-c7d0ab2ea523) | [**100**](https://www.pangram.com/history/a77ed00b-0d82-4bd8-b797-e92732e53286) | [**100**](https://www.pangram.com/history/01e8500c-092f-4ee8-8b38-ce4c37f2f728) |
+| N49 | reflective essay | [50](https://www.pangram.com/history/b98fe707-2eee-4a71-9718-85226a5f2b88) | [**100**](https://www.pangram.com/history/66ef65fa-88f4-4901-9b3d-1b51101c6e1e) | [0](https://www.pangram.com/history/ccdb3c79-4ab3-463e-8bd9-b8cc9f2c17ae) | [25](https://www.pangram.com/history/b3db5bbf-ed89-4814-8f75-5b48231a30e7) | [**100**](https://www.pangram.com/history/52fef6f9-2d76-46a2-8cff-e4b77ae857e3) |  |
+| | mean | 30 | 100 | 43 | 12 | 90 | 89 |
+| | fully Human | 1 of 8 | 8 of 8 | 1 of 8 | 0 of 7 | 6 of 8 | 4 of 5 |
+
+**1. The writer can write reports, statements and reflective pieces.** Given the points of a person's text of the same kind, all eight read 100% Human, without an editor. So more training on such kinds isn't needed. What fails are the machine's points in these kinds. (The same as on 27 December: 23 of 23 against 1 of 24.)
+
+**2. An example in front doesn't help enough** (43 against 30%, the mark was 30 points), **taking out "fictional" doesn't help at all** (the same seven texts: 12% against 20%).
+
+**3. n24 gets the machine's points through: 6 of 8, 90%.** n24 is n23 trained on from notes of machine drafts to people's texts (29 December, never read until today).
+
+**But it departs from the draft.** The strict check, a text of about 1,000 words, first writings:
+
+| | made up | different | missing |
+|---|---|---|---|
+| n23, as written | 6.9 | 11.9 | 2.6 |
+| n24, the tries that were read | 15.0 | 10.5 | **13.6** |
+| n23 from people's points | 12.8 | 6.9 | 2.1 |
+
+By HumanizerEval's prompt its texts get 46 of 100 (most faithful tries: 53); Phrasly's published average is 72, WriteHuman's 48. That is what the weaker tools sell: passed, but not the author's text any more. For us it's no way as it is.
+
+**Does it pass because it departs?** Frozen before reading: of eight tries the most faithful one, for the five texts where that one has fewer than 29 faults. **4 of 5 fully Human**, by the frozen mark: faithful tries pass too. N16 with 15 faults and N47 with 19 are about as true to the draft as n23's versions (24 and 17), which read 0.
+
+**Next,** [`PLAN-WALK.md`](PLAN-WALK.md): n24 writes in steps of 200 words, sixteen continuations a step, and a reader keeps the most faithful one; then the editor, who now also asks for missing points. First counted, then read.
+
+355 credits, 56 left. Machine $0.51. `checks200.json` to `checks202.json`, `facts200.json`, `facts201.json`, `people200.json` (ids and hashes of the people's texts).
