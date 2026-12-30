@@ -2101,7 +2101,9 @@ An empty cell: already fully Human, not touched again. On the 24 the same steps 
 
 **Facts** (Claude Sonnet, as before; a text): first writing 7.8 made up, 10.2 different, 1.7 missing; after the editor 2.7, 5.5, 0.9; after round 2 (`judge150-r2.json`) **3.2, 5.5, 0.7**. Inside the mark of 5.
 
-**What it costs:** 283 credits up to here, 24 a text on average, drafts of 970 words on average. Machine and time are in the plan's last count.
+**What it costs:** 283 credits up to here, 24 a text on average, drafts of 970 words on average. The machine cost $2.26 for 98 minutes (18 of them until the writer was ready), 19 cents a text; given back at 04:50. From the prompts to the whole texts it took 27 minutes, a round 10 to 15; the editor's reading of all tries (`codex`, eight at a time) takes most of it.
+
+**Ready for going on without a machine:** the next version of every section of L02, L03, L09, L10 and L12 is written and through the fact editor (`run150/keep/units150-r3.json` on the HDD), not put in and not read. About 52 credits for the three unread texts, then round 3 and the small changes: 150 to 200 together.
 
 **Seen on the way**
 - L06 went 0, 0, 100%: every section new each time. So a text at 0% isn't lost, and a round can also lose something: L02 went from 59 to 22%. The product should keep the best version read so far; this test goes on as frozen.
