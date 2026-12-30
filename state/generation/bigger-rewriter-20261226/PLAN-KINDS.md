@@ -18,3 +18,8 @@
 **Watched besides:** in *example*, whether words of the example turn up in the text (eight words in a row).
 
 **Limits:** eight texts an arm, one reading each. The same eight read 30, 22 and 23% in three versions, single texts jump by up to 100. About 230 of 411 credits, one machine for about 40 minutes. The people's texts aren't put into the repository (ids and hashes only).
+
+**Added at 22:01 UTC, after the four arms were read and before anything more is read** (`facts200.py`, `checks202.json`). n24 reads 100, 100, 100, 100, 75, 47, 100, 100, but by our strict check it leaves out 13.6 points a text (n23: 2.6) and makes up 15.0 (n23: 6.9). So: does it pass *because* it departs from the draft? Of its eight tries for each text the most faithful one is taken (fewest made up, different and missing together); those with fewer than 29 are read: N16 (15), N47 (19), N32 (27), N24 (28), N40 (28).
+- 4 or 5 of 5 fully Human: faithful tries pass too, and n24 with an editor who picks and sends back is worth the next step.
+- 2 or fewer: the pass is bought with lost and invented content, and n24 is no way for us.
+- 3: undecided, the two most faithful (N16, N47) decide.
