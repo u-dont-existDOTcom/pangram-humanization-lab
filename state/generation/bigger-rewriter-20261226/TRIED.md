@@ -81,6 +81,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Can the writer write reports, statements, reflective pieces at all? | eight people's texts of these kinds, unseen, same steps, first writing | **yes, 8 of 8 fully Human**; the machine's points of the same kinds: 1 of 8. No training on kinds needed | 30 Dec 22:06 |
 | One finished human example in front of the prompt; "fictional" taken out of the notes | the eight that fail | 43 and 12% against 30 and 20%: no | 30 Dec 22:06 |
 | n24 (from machine notes to people's texts) as the first writer | the same eight | **6 of 8 fully Human, 90%**, but 13.6 points missing and 15 made up a text; its most faithful tries 4 of 5 | 30 Dec 22:06 |
+| Can n24 be held to the draft? | steps of 200 words, the most faithful of sixteen kept, then the editor who also asks for missing points; `PLAN-WALK.md` | made up 15 to 4.2, missing 13.6 to 4.3 a text, quality 65; **the five hardest texts 74% against n23's 23%**, one fully Human. Ten still to be read | 30 Dec 23:03 |
 
 ## What stands
 

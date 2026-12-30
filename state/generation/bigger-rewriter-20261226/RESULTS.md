@@ -2439,3 +2439,36 @@ By HumanizerEval's prompt its texts get 46 of 100 (most faithful tries: 53); Phr
 **Next,** [`PLAN-WALK.md`](PLAN-WALK.md): n24 writes in steps of 200 words, sixteen continuations a step, and a reader keeps the most faithful one; then the editor, who now also asks for missing points. First counted, then read.
 
 355 credits, 56 left. Machine $0.51. `checks200.json` to `checks202.json`, `facts200.json`, `facts201.json`, `people200.json` (ids and hashes of the people's texts).
+
+## 30 December, 23:03: n24 held to the draft: the five hardest texts from 23 to 74%, one of five through; the credits are used up
+
+Plan [`PLAN-WALK.md`](PLAN-WALK.md), frozen at 22:05. n24 wrote all fifteen inputs in steps of 200 words, sixteen continuations a step, the most faithful one kept; then three rounds of editor and writer, the editor also asking for missing points.
+
+**What costs no credits**, 15 texts, same strict judge, a text:
+
+| | made up | different | missing | quality (HumanizerEval's prompt, two judges) |
+|---|---|---|---|---|
+| n24, a whole text at once (8 texts) | 15.0 | 10.5 | 13.6 | 46 |
+| n24, the walk | 9.8 | 8.8 | 9.1 | 61 |
+| **n24, the walk and the editor** | **4.2** | **6.1** | **4.3** | **65** |
+| n23 with the editor, before the last reader | 2.3 | 4.5 | 1.3 | 65.5 |
+| Phrasly, published | | | | 72 |
+
+By the frozen marks (4 or fewer made up and missing: read; above 7: don't) that is just in between, so the reading decides. Seven of the fifteen have at most three missing points; N15, N16, N40 and N49 have eight or more.
+
+**The five that were chosen beforehand to be read first**, % Human, at the same place in the way (after the fact editor):
+
+| | kind | n23 | n24 with the walk | n24: made up, different, missing |
+|---|---|---|---|---|
+| N15 | case study | [0](https://www.pangram.com/history/15fa746f-78e5-404f-aa06-f2b78912eabd) | [70](https://www.pangram.com/history/9b3c2335-2833-4733-9c60-c7dba2b0da48) | 5, 9, 11 |
+| N24 | personal statement | [0](https://www.pangram.com/history/43dc608f-3125-4a73-a8b5-245fa4537e53) | [65](https://www.pangram.com/history/696b9d07-e255-48c7-9b2b-8d607aa1c155) | 3, 3, 5 |
+| N38 | workplace report | [68](https://www.pangram.com/history/1983e213-2970-438a-8af2-899aa5c0f2a4) | [**100**](https://www.pangram.com/history/a2363685-6c4d-45ef-8ff1-4b82b07c8f3d) | 7, 7, 5 |
+| N40 | workplace report | [0](https://www.pangram.com/history/e0249b9b-be79-437d-a6da-9dc7a852e7db) | [56](https://www.pangram.com/history/077eaa56-26f3-462b-aca0-baf70625caf3) | 6, 7, 10 |
+| N47 | reflective essay | [47](https://www.pangram.com/history/e32d7489-aee8-4c04-8b56-d2d9908974fa) | [77](https://www.pangram.com/history/bd2e1ea7-8638-4a5b-b8e7-9969a35db705) | 4, 4, 0 |
+| mean | | 23 | **74** | |
+
+**One of five fully Human, no text at 0 any more.** What is marked now are places, not whole texts: the moral at the end of N47, the last third of N40, the solutions and the discussion questions of N15, the two scenes in the warehouse of N24. That is the state from which M01 to M12 went from 5 to 10 of 12 with new places and small changes. The frozen marks speak of all fifteen (10 or more: it becomes the way; 6 or fewer: it doesn't help), so **nothing is decided yet**.
+
+**Open:** the other ten (`checks212.json`, 114 credits), then a round of small changes in the four that are marked (`checks213.json`, about 45). Credits left: 3. Not known yet either whether n24 or the walk did it; n23 hasn't walked.
+
+53 credits. Machine $1.21, given back at 22:54.
