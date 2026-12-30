@@ -2,6 +2,13 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 30 December 2026, 21:21 UTC, what the texts of HumanizerEval mean for the product
+
+- **Not ready to be sold for every kind of text.** Guides, explainers and arguments get through; reports, case studies, personal statements, reflective and opinion pieces mostly don't. Either this is solved, or the tool says beforehand which kinds it can do.
+- **Test on all kinds from now on**, not on guides and explainers alone. The 35 inputs of November that we haven't used are kept for the final test.
+- **The last reader belongs in every text**: quality 65 to 74 by the public judging prompt, and the passing texts stay Human.
+- If the first writing passes and the edited one doesn't, go on from the first writing and mend its facts one by one.
+
 ## 30 December 2026, 19:33 UTC, the last reader
 
 - **Works as a last step:** reader names, editor mends with the smallest change, twice; then the whole text is read again. Where it turns, only the changes in the marked paragraphs go back. Every change is a log entry with its reason already (`state180.json` has the form).

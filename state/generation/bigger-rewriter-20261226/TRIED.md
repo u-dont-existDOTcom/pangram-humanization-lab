@@ -75,7 +75,12 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Does the editor stop ordering what stands elsewhere if he sees the rest? | L10 and K10, three readings each, then all of M | yes | 30 Dec 19:00 |
 | How does it read? | a first reader names every place where he stumbles | **10.2 per 1,000 words, people's articles 10.5, the AI drafts 0.9**; ours are more often unclear, jump or odd | 30 Dec 19:00 |
 | Mend what a first reader stumbles over: does it stay Human? | the ten passing M texts, two rounds, GPT, smallest changes | **9 of 10 stay fully Human, stumbles 10.7 to 5.1 a text** (people's articles 10.1); undecided by the marks, because 55% of the unclear places are left | 30 Dec 19:33 |
+| The whole way on the texts Phrasly was tested on | 15 AI texts of HumanizerEval by five models, all kinds, `PLAN-SAME-INPUTS.md` | **4 of 15** (Phrasly 15 of 15 on 4.1): explainers and arguments pass, reports, case study, statement, reflective and opinion pieces don't. Quality level: 74 against 72 | 30 Dec 21:21 |
+| Is it the voice setting, or the formal kind that is asked for? | the eight worst of them, first writings | **no**: 30% as written, 22% with a voice, 23% with a blog post asked for | 30 Dec 21:21 |
+| Are our two judges as strict as HumanizerEval's? | 20 rewrites they have marked | totals within about 4 points, single marks far apart | 30 Dec 21:21 |
 
 ## What stands
+
+**On guides, explainers and essays only.** On AI texts of all kinds, those Phrasly was tested on, the same way gets 4 of 15 (30 December, 21:21).
 
 **The best honest rate on drafts nobody had seen, with facts kept: 10 of 12 fully Human, 98% on average, 2.3 made-up statements a text** (30 December, 19:00: writer n23, editor who sees the rest, marked sections anew, marked places anew, small changes, always from the best version; 45 credits and 22 cents of machine a text). Before, with the shorter way: 8 of 12, 90%, 2.4. True rate with twelve texts: anywhere between about 52 and 98%. **How it reads:** a first reader stumbles 9 to 10 times in 1,000 words; after two rounds of mending 4.3 times (people's articles 10.5), and 9 of the 10 stay fully Human.
