@@ -26,5 +26,5 @@ All five are in `joel-five-30.json` (ours, his, why, link), all 100% Human alone
 
 What he names, by passage: the same form again and again (renting); redundancy (renting, toddler, electricity); disjoint or no connection (toddler, bakery, electricity); overcompletion (renting, toddler, Lisbon); disorganized (renting); no curious reader chain (toddler); unclear, such as announcing advice and then giving none (toddler), or "interesting" without saying what for (Lisbon).
 
-**Correction to point 1 above:** four of the five read Human alone before he began, and put back into their texts his versions read AI like the rest (RESULTS, 03:10). As fixes of the writing his reasons stand. As a way to turn a text, a passage alone is the wrong size.
+**Correction to point 1 above:** four of the five read Human alone before he began, and put back into their texts his versions read AI like the rest (RESULTS, 03:03). As fixes of the writing his reasons stand. As a way to turn a text, a passage alone is the wrong size.
 

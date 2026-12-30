@@ -2048,7 +2048,7 @@ What is left: K10 77%, K02 74%, H09 87%, H07 96%, H06 84%. Readings: [H10 100%](
 
 **Next:** the same way from beginning to end on drafts nobody has seen (twelve new ones), to get an honest rate, the number of readings and the price; the small changes read inside the text from the start.
 
-## 30 December, 03:10: Joel's five fixes: Human alone, AI inside our texts
+## 30 December, 03:03: Joel's five fixes: Human alone, AI inside our texts
 
 He sent back all five passages of `five-passages-to-fix.docx` with reasons and links (`joel-five-30.json`). All five read 100% Human alone (checked in the history). 133 credits for what follows; 706 left.
 
