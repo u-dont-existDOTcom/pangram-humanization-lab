@@ -1,0 +1,73 @@
+# Already tried: look here before planning a test
+
+Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both sessions of this lane planned tests that had been done on 27 December (the crossing: 04:20; Joel's habits backwards: 06:15 to 08:00). [RESULTS.md](RESULTS.md) has the details under the time given. Pangram 4.2 throughout, unless it says 4.1. A new test gets its row here **before** it starts; a test that repeats a row has to say what is different this time.
+
+## Who writes, and from what
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Does GPT pass by Joel's rules or by a method of ours? | 20 locked subjects on 4.1, the same texts on 4.2; ten AI drafts rewritten by GPT 6.3 Astra with his rules; five other ways, four GPT models | 17 of 20 on 4.1, 1 of 20 on 4.2; 0 of 10; 0 of 10 | [wave 21](../locked-test-wave21-20261223/RESULTS.md), [27](../emulate-wave27-20261223/RESULTS-C.md), [28](../writer-wave28-20261223/RESULTS.md) |
+| Can GPT's sentences pass at all? | one paragraph, two of Joel's changes, the rest word for word | yes, 100% Human; GPT rewriting it with the same rules, also carried out in writing, and four other paragraphs: AI, 8 of 8 | 29 Dec 19:22 |
+| Do the points decide? | the same subjects from a person's and from a model's points, same writer | 23 of 23 against 1 of 24; with the later writer 12 of 13 against 4 of 13 | 27 Dec 04:20; 29 Dec 16:36 |
+| Is it because old articles are known to Pangram? | articles by known writers from the last weeks | no | 27 Dec 05:20 |
+| Then nothing can be done with a model's points? | Joel rewrote such texts himself | wrong: his versions read 100% | 27 Dec 05:40, 07:15 |
+| Small model or big one? | 4B, 14B, 24B | the 24B writes better, doesn't pass more often by itself | 28 Dec 06:00, 06:32 |
+
+## What is done to the draft before it is written anew
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Joel's habits as an instruction to Claude | his counted habits, all points kept | 1 of 28, mean 18% | 27 Dec 06:15 |
+| Leave out what anybody could have guessed; choose two to four points and say them fully | two arms | 0 of 7; 0 of 6 | 27 Dec 06:15 |
+| Take the model's skeleton out, every point once, other order, mended joins | several small tests | no gain by themselves; 3 of 16 with every point once | 26 Dec 21:25 to 22:51 |
+| Points from people's articles put into the draft | as many as the draft has; one for every three | they helped because they brought room; not needed | 28 Dec 14:35 to 23:00 |
+| **Room for each point** | 20, 27, 36, 60 words a note | **36 is best: 90% on 18 drafts, 81 to 86% on twelve new ones**; 60 brings nothing more | 28 Dec 23:00; 29 Dec 13:47 |
+| Uneven plan, linked notes, harder cut | nine and 24 drafts | no gain; linked notes 52% against 75% | 29 Dec 13:47, 16:45 |
+| Few matters, each developed | the 24 drafts, same writer | worse: 10 of 24, 85% against 15 of 24, 90% | 30 Dec 01:00 |
+
+## How it is written
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Rewrite the draft or write from notes? | the 14B both ways | a rewriter gives the draft back nearly unchanged; writing from notes is the way since then | 27 Dec 08:00, 09:45 |
+| Long drafts whole or in sections? | six and twelve drafts | in sections (77% against 65%); up to 800 words whole | 28 Dec 19:40, 23:00 |
+| **Only the marked sections anew** | 21 sections that had failed twice | **20 of 21 get through in further tries when read by themselves**; side by side some turn again | 28 Dec 19:40 |
+| Keep the Human beginning, go on from there | 13 stubborn drafts | 6 of 13; with everything 23 of 28 have a fully Human version (several readings each, no pass rate) | 27 Dec 23:55 |
+| **Pangram in the loop, only marked sections anew, whole text read each time** | the nine of n23's 24 that failed | 15, 19, 20, 20 of 24 after no, one, two, three rounds; the texts are first writings with 12 made-up statements | 30 Dec 01:00 |
+| **The same, but every new part goes through the fact editor first** | all 24 drafts, three rounds, then small changes | **19 of 24, 97%, 3.1 made-up a text**; the best so far on both counts | 30 Dec 02:55 |
+| One small change at a time, after Joel's steps, made by GPT | ten marked passages | 2 of the 3 that read AI alone turned; seven were Human alone and marked only inside the text | 30 Dec 02:55 |
+| Word choice | 0.85, 0.95, free, rare words cut | 0.95; free and cut are worse | 29 Dec 16:45 |
+| Our own detectors as judges of tries, or as teachers | several rounds, 64 tries a draft | don't lead to passes on fresh drafts | 27 Dec 12:20 to 28 Dec 13:00 |
+
+## What the writer was trained on
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Joel's finished texts as the person's side | 77 of them, a short round | nothing | 27 Dec 02:55, 05:40 |
+| **Joel's habits undone in people's articles** (what I had planned again for tonight) | 1,058 pairs, the 14B | **0 of 17, mean 8 to 9%, and it invents** (8.2 claims different) | 27 Dec 06:15, 08:00 |
+| Learning to take an editor's note | n22 | the loop halves what is made up; readings hold about level | 29 Dec 04:35 |
+| Advice by people | n23 | 15 of 24 against 13 of 24; less clear | 29 Dec 13:47 |
+| From a machine's draft to the person's text | n24 | makes up more and leaves out more; not read yet | 29 Dec 20:00 |
+
+## The editor
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Small repairs by GPT, Claude, gpt-oss | several | better texts; readings fall a little; whole texts repaired by GPT or Claude read 0% | 28 Dec 23:00 |
+| Editor and writer in a loop, facts and clearness | three rounds, GPT-6.2 | made-up facts down by half or more; 13 to 11 and 15 to 11 of 24 | 29 Dec 04:35, 13:47 |
+| Does an editor see what Joel changes? | 81 of his fixes, no credits needed (`bench137.py`) | rules 0.59, rules and examples 0.59 and 0.62, reader chain 0.51 and 0.57, eight of his fixes 0.64 and 0.66; "the later the likelier" alone 0.66 | 29 Dec 20:00 |
+| The reader chain (his rules, one of his fixes) as the editor's notes, our writer revises | 13 texts | nothing: 4 of 13, 62% before and after | 30 Dec 01:00 |
+| GPT or Claude sees four of Joel's fixes with his reasons and does the fifth | 5 passages, two tries each, read alone | 1 of 10 and 3 of 10 fully Human; 13 of 16 passages that were Human before got AI marks | 30 Dec 03:03 |
+| Joel's own fixes (Human alone) put back into the whole text | 3 texts | all three stay AI, his passages too; the surroundings decide | 30 Dec 03:03 |
+
+## The whole way
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | **8 of 12 fully Human, 90% on average, 2.4 made up a text**; undecided by the marks (10 holds, 7 doesn't). By step 4, 6, 7, 8, 8. Lower than the 24 at every step | 30 Dec 07:29 |
+| Small changes put straight into the whole text (GPT, three places a marked passage) | the four that were left of the twelve | all four higher (0 to 59, 53 to 61, 89 to 93, 67 to 72), none fully; 86 to 97% of the words stay; no machine | 30 Dec 07:29 |
+| Small changes in rounds, always from the best version read | the nine that are left, `PLAN-SMALL-ROUNDS.md` | first round written, not read (credits) | 30 Dec |
+
+## What stands
+
+**The best honest rate on drafts nobody had seen, with facts kept: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text** (the whole way: writer n23, editor, marked sections anew, small changes; 39 credits and 19 cents of machine a text). On the 24 that had been used before: 19 of 24, 97%. At the first try without the fact editor: 15 of 24, 90%, but 11 made-up statements a text. Next: start from the best version, small changes in rounds.

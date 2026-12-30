@@ -33,3 +33,5 @@ Two inputs, one text for each arm and input, one maker's models, medium effort. 
 ## Predictions
 
 Ten of ten called AI. I gave the talk arm a 12% chance and expected about 85% AI; it read 100%.
+
+**Narrowed on 29 December 2026:** a paragraph of GPT's passed 4.2 with two of Joel's changes and the rest left word for word ([record](../bigger-rewriter-20261226/RESULTS.md), 19:22). What this wave shows is that a general model writing the whole text by the rules doesn't pass; it doesn't show that its sentences can't.

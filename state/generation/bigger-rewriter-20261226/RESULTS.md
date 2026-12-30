@@ -1,5 +1,7 @@
 # Is the direction right? The answers (26 December 2026)
 
+**Before planning a test: [what has been tried already](TRIED.md).**
+
 [Plan, written before the results](PLAN.md). Pangram 4.2, web app, one check each.
 
 ## 1. The rounds work: 14 of 61 passages Human before them, 26 of 61 after
@@ -1740,3 +1742,401 @@ The open editor objected to 71 of 872 paragraphs, GPT to 360 of 571, and nearly 
 4. An open editor that reads as well as GPT isn't needed for the product, but the rounds should become fewer: two readings in the first round.
 
 Machine: $7.66, given back at 04:30. No machine is rented. Pangram: 1,231 credits, 12 left. n22 is on the laptop's HDD (`claude-train/late29/n22`).
+
+## 29 December, 09:20: what Pangram marks is advice, and our writer had hardly ever seen any
+
+Joel loaded 3,000 credits at 08:32. Two tests (`checks117.json`, `checks118.json`), then a count.
+
+**1. Is it the place or the part?** The same words with the last part put first.
+
+| | before | last part first |
+|---|---|---|
+| H07 bakery's social media, part 3 first | 79% | [93%](https://www.pangram.com/history/15adb32a-857f-45e8-bd80-93b5ab1af343) |
+| K07 giving feedback, part 2 first | 83% | [85%](https://www.pangram.com/history/87d807ca-a3f4-49f1-9815-d9b4ff617780) |
+| K10 Lisbon, part 2 first | 49% | [39%](https://www.pangram.com/history/f7d933a9-6060-437e-be6c-6b4b6c644550) |
+| K11 tomatoes, part 2 first | 88% | [100%](https://www.pangram.com/history/0e98f681-e2ff-4939-9b15-3abc66c897ae) |
+| K12 credit scores, part 2 first | 72% | [71%](https://www.pangram.com/history/77b90d54-f7ae-4547-9c6b-2c555ce8c2bf) |
+| K09 friendship, harder cut, part 2 first | 53% | [46%](https://www.pangram.com/history/9c14fab7-377f-444d-8f3d-d549b2250162) |
+| K10 Lisbon, harder cut, part 3 first | 46% | [12%](https://www.pangram.com/history/6e09579d-1eb7-4c3a-a184-ed26c49ce0f9) |
+| K11 tomatoes, harder cut, part 3 first | 56% | [53%](https://www.pangram.com/history/70174a4e-508c-4ac9-a012-63d0acd4c5ec) |
+| H08 nature in cities (control) | 100% | [93%](https://www.pangram.com/history/b4da2071-b917-4aae-a4e2-787dac0843cf) |
+| H11 inflation (control) | 100% | [100%](https://www.pangram.com/history/b3caf138-abcd-4f73-a8a2-f69318adc760) |
+| H12 solar panels (control) | 100% | [100%](https://www.pangram.com/history/b4a49d1e-0609-4034-b797-f42beef7b503) |
+| K08 testing a vaccine (control) | 100% | [100%](https://www.pangram.com/history/738a7508-7e01-4e9c-a7bb-cc196ba1572d) |
+
+In six of the eight texts the mark goes along with the part; only the bakery's and one tomato part come out better in front. So the later parts are of another kind.
+
+**2. What kind?** Every paragraph of the 60 first writings read so far, sorted by Haiku (`kind99.py`):
+
+| what the paragraph does | words | marked as AI |
+|---|---|---|
+| explains how or why | 23,735 | 10% |
+| tells a story, history | 6,283 | 9% |
+| argues, weighs | 7,096 | 14% |
+| gives prices, places, options | 2,634 | 28% |
+| **tells the reader what to do** | **36,833** | **26%** |
+
+With the best plan (long parts, `checks113.json`) it is 23% for advice against 3% for explaining and 5% for arguing. And advice makes up a third of the beginning of a text and 60% of its end, which is why the ends look worse. The electricity bill is 92% advice and 65% marked.
+
+**3. Why?** Of the 6,045 articles the writer learned from, about 500 (8%) were advice. It was our own filter: `gather.py` only took running prose with long paragraphs, so everything with short paragraphs, headings and lists fell out, and that is how people write advice. More than half of what users ask for is advice.
+
+**4. Short parts are no help** (`checks117.json`: the corrected plan in parts of about 300 words, likelier words only): 9 of 24, 77%, against 13 of 24 and 87% in long parts. H01 [100%](https://www.pangram.com/history/dbd2690c-fa7c-486b-ae3f-8f4cb88efb24), H02 [81%](https://www.pangram.com/history/479fc118-c8d9-4cef-b3a9-98a9cf6cf79e), H03 [95%](https://www.pangram.com/history/95a9951c-c3ee-40d3-8a6b-4da10f7b4de5), H04 [74%](https://www.pangram.com/history/3f7c2d51-fa15-4de8-ae23-aeef5ad324ed), H05 [100%](https://www.pangram.com/history/f65bfe1d-4e29-4fa0-aa11-6b274e44be26), H06 [20%](https://www.pangram.com/history/38342a87-cf46-4951-9208-b6d0e8adce38), H07 [54%](https://www.pangram.com/history/5dcf2db3-acba-4b4a-9df8-82d511d91a94), H08 [100%](https://www.pangram.com/history/f645e204-8146-4747-8ea8-5c9eda0cad2d), H09 [39%](https://www.pangram.com/history/07d0e833-e09c-41f5-b8bb-d8a3730995c0), H10 [60%](https://www.pangram.com/history/3ca3e470-fdca-4b38-bc4a-b1ded9d5fca8), H11 [90%](https://www.pangram.com/history/1e6eda02-05ae-4b55-8c86-9bc3ae8dfbc6), H12 [100%](https://www.pangram.com/history/6f5bba39-edf0-4c42-9e11-a55ddd95c39e), K01 [100%](https://www.pangram.com/history/84a45581-9c2c-4a46-9094-420515603973), K02 [86%](https://www.pangram.com/history/e95c8ddd-eef3-4fb5-9734-267e3dceb0a6), K03 [100%](https://www.pangram.com/history/583676bb-5161-41d2-b394-488532ab7f5a), K04 [60%](https://www.pangram.com/history/04c81105-7950-41d1-8217-c286bb1971d8), K05 [100%](https://www.pangram.com/history/43214922-5848-44a1-be52-18ab544fbf6a), K06 [48%](https://www.pangram.com/history/e855de54-0c8f-4f47-976d-a7ef54b3b18b), K07 [84%](https://www.pangram.com/history/528888e0-b265-44cb-8b22-d1129c3e04a7), K08 [100%](https://www.pangram.com/history/ed34e0b3-879f-4f3f-b3d0-f0cd2139c410), K09 [61%](https://www.pangram.com/history/062ee5fe-ed6f-41e4-a524-721988f28fda), K10 [55%](https://www.pangram.com/history/4cb5112b-f9b9-4551-8a9a-a9804fe880e6), K11 [43%](https://www.pangram.com/history/fd6999ef-362f-409f-ac0b-5456d5d88e5c), K12 [100%](https://www.pangram.com/history/a084fa3c-8453-4ddd-b61b-b475b6ec2a4c). So of last night's step back, about 10 points come from the corrected plan and the short parts, and about 16 more from the free word choice and what followed. Long parts and the likelier words stay.
+
+**5. Running now** (`job100/`): the writer learns advice by people. Sources that may be used: Stack Exchange answers on everyday things (cooking, money, parenting, travel, gardening, work, home; CC BY-SA, before November 2022, well liked, readable without the question), openly licensed blogs, United States federal sites and the NHS (public domain, Open Government Licence). The open model picks the clear ones and takes the notes. The test is the same 24 plans as last night, one reading each: 13 of 24 is the mark to beat.
+
+
+## 29 December, 13:47: with advice in its training the writer gets 15 of 24, but it writes less clearly
+
+Written by the RSI watcher from Pangram's history and the laptop's logs; the lane's own session has been quiet since 12:49. One reading a text throughout.
+
+**1. The 24 plans, writer n23** (`checks119.json`): **15 of 24 fully Human, 90% on average.** The mark was 13 and 87%. Two texts more is within chance. The hard ones stay: H06 electricity 17%, H07 54%, K10 Lisbon 54%, H10 77%, H09 83%.
+
+**2. Clearness goes down** (`rate122.py`, Haiku, 72 ratings each):
+
+| | clear (of 10) | senseless | invented | wrong |
+|---|---|---|---|---|
+| last night's writer (n22) | 6.9 | 0.9 | 2.0 | 0.5 |
+| n22 after the loop | **7.6** | **0.3** | **0.8** | **0.2** |
+| new writer (n23) | 5.6 | 2.0 | 2.3 | 0.8 |
+| n23, uneven plans | 4.9 | 2.7 | 2.8 | 1.2 |
+
+So the new writer isn't better as a whole: a little more often Human, clearly harder to read.
+
+**3. Five tip drafts, five ways** (`checks120.json`: H06, H07, H09, H10, K10), fully Human of 5 and average: the same plan again 0, 74%; 60 words a point 1, 77%; uneven plan **4, 86%**; light voice 2, 74%; all words allowed 1, 43%.
+
+**4. Uneven plans for all 24** (`checks121.json`): 14 of 24, 83%. The 4 of 5 did not repeat: the same five drafts now give 1 of 5, 61%. It was chance, and these texts are the least clear. Uneven plans are dropped.
+
+**5. Narrower word choice, the nine worst** (`checks122.json`; n23 as it was: 2 of 9, 75%): p85 2 of 9, 74%; m10 0 of 9, 43%. No gain.
+
+**6. The writer on people's points** (`checks123.json`): **22 of 22 texts 100% Human**, 13 with the notes as in training and 9 with one note for 18 words, as for AI drafts. The same writer on AI drafts: 15 of 24. The points or how they hang together make the difference, not the writer. (Subjects and lengths differ too: these average 640 words, the drafts about 1,300.)
+
+**7. The draft's points linked as a person links them** (`plan108.py`, `checks124.json`, read 13:44 to 13:46): **1 of 9 fully Human, 52%**, against 2 of 9 and 75% for the same nine unlinked. H06 [100%](https://www.pangram.com/history/b32b8962-dc78-4512-9392-ed123ebb8888), H07 [12%](https://www.pangram.com/history/92efa1f5-2e82-4f8f-b0b7-f4add2aadff8), H09 [66%](https://www.pangram.com/history/7eb440fc-c735-4031-91d5-ed202db6951e), H10 [64%](https://www.pangram.com/history/87a8474d-e38d-4b65-a632-de09bf2d1619), K04 [87%](https://www.pangram.com/history/a88c06e8-311d-4a3d-8813-5f918121ccdb), K07 [33%](https://www.pangram.com/history/eecd0bca-196a-4752-86df-bc15d96431cf), K09 [90%](https://www.pangram.com/history/b75f8d33-9332-4dd9-bb4b-e202a65fa77e), K10 [8%](https://www.pangram.com/history/a4e420b8-d83c-446d-bdbf-db1ff81dc1b5), K11 [12%](https://www.pangram.com/history/7310d691-1264-40cb-9667-e35ceb32a711). Letting a model link the points doesn't help. What people's points have isn't links that a model can add afterwards.
+
+**8. The loop on n23's 24 texts** (`loop3.log` on the laptop, 12:49), statements a text over all 24: new 10.9 before, 3.5 after three rounds; changed 12.0 before, 6.3 after. The reading of these texts is planned in [PLAN-LOOP-n23.md](PLAN-LOOP-n23.md).
+
+**Not settled:** the drafts' points are still partly cut before writing (4 to 28 a draft in the nine above). Joel's rule of 23 December, no fewer facts, isn't met by this.
+
+**9. The loop's texts read (13:47 to 13:54, `checks125.json`, plan frozen first): 11 of 24 fully Human, 79% on average**, against 15 and 90% before the loop. By the plan (10 to 12) that is undecided: a cost like last night's (13 to 11). So the new writer ends where the old one did after the loop. H01 [100%](https://www.pangram.com/history/7e9f2a40-8128-463f-994e-a76c7ec01778), H02 [100%](https://www.pangram.com/history/4f66331a-2022-416c-a1c4-a5f947e9014c), H03 [100%](https://www.pangram.com/history/1a0c76a4-f5c0-43b7-9846-8a2985174e22), H04 [0%](https://www.pangram.com/history/2536ad5e-562b-4934-a1b7-481f51a57e53), H05 [100%](https://www.pangram.com/history/160abafc-f447-4cef-8dc0-22ab01942dfd), H06 [30%](https://www.pangram.com/history/3e2a9d42-eaff-46b8-9a06-807fce435ad4), H07 [71%](https://www.pangram.com/history/0be045dd-c6ea-4924-aad2-029e4c1c967e), H08 [100%](https://www.pangram.com/history/30124150-479a-4481-a813-f872a3611d68), H09 [51%](https://www.pangram.com/history/b1370ef0-6b3c-4d15-95d1-cdfd8f64ef2f), H10 [45%](https://www.pangram.com/history/382ea4d0-54a9-428c-acb0-1aec0979ceb7), H11 [100%](https://www.pangram.com/history/ac2fbb9d-0ed4-44e7-a8c7-4b15c5f0a56f), H12 [100%](https://www.pangram.com/history/5908d810-1177-441c-b9e3-313e19bc91eb), K01 [93%](https://www.pangram.com/history/c0f120dc-be98-4982-b6ad-cb96ab98080f), K02 [50%](https://www.pangram.com/history/957a8e9b-c374-4caf-b00b-ad8c5f784c98), K03 [81%](https://www.pangram.com/history/2c203ac5-9551-43a9-ac18-f0899f518749), K04 [100%](https://www.pangram.com/history/83361e6e-9c91-43d0-8c44-aed6e4a5b6ee), K05 [93%](https://www.pangram.com/history/85a33266-68e6-4cad-bd77-9b9382fdd15e), K06 [100%](https://www.pangram.com/history/e6e64682-15c9-4638-9137-e3e5ca5937af), K07 [88%](https://www.pangram.com/history/114b60da-6fb8-4937-a9fe-b439d7b6c1db), K08 [100%](https://www.pangram.com/history/de3991fc-da4a-4af9-8d9c-0963423ff91b), K09 [64%](https://www.pangram.com/history/c616136a-6656-40eb-a955-1585f99cadab), K10 [38%](https://www.pangram.com/history/7f09a664-5a03-49f9-bdcd-af43dd5f9c47), K11 [88%](https://www.pangram.com/history/5b44b8be-3a71-41c4-b262-0f6e7900ee44), K12 [100%](https://www.pangram.com/history/991366f3-c423-43bc-a49b-4f4ae2f68a50).
+
+24 checks, 299 credits; 405 left on this account.
+
+**State at 13:55 UTC, for whoever goes on:** the machine of `run100` is still rented ($1.43 an hour, $7.18 at 13:47) and waits with n23 loaded; it gives itself back at about 22:26 UTC. n23 is on the HDD (`claude-train/late29/n23`); the watcher didn't compare its checksum with the machine's. Nothing is running or being read.
+
+**Proposed next (not started):** the 22 of 22 say the points decide, and linking them afterwards fails. The cheapest clean test is the crossing: the same subject and the same length, once with a person's points and once with a model's, both written by n22, the clearer writer. Item 6 compared different subjects and lengths, so it doesn't settle this yet.
+
+**State at 14:58 UTC, 29 Dec (RSI watcher), replaces the two paragraphs above:** the machine of `run100` is gone: its guard gave it back at 14:13 UTC after 90 idle minutes, about $7.79 in all. n22 and n23 are home on the HDD (`claude-train/late29/`). **The crossing is ready to write:** [plan, frozen](PLAN-CROSSING.md), prepared by `plan126.py`. The 26 prompts are in `run3/job100/gen126.json` on Joel's laptop (SHA-256 `ece188cddebae503c832b9f77681c62192629af947fe76143f58d8b45c34f015`), not here because some of the people's articles carry no licence. Checked: arm P is letter for letter `gen107.json`; request, settings and words asked are the same in both arms; the model's texts are 0 to 14% longer than the people's, the notes within a quarter. Nothing is written or read yet. **Next:** a rented machine with n22 merged writes them (8 tries each), `near94.py` chooses by length, then at most 26 checks. It waits for a yes to the rental, or for this lane's own session.
+
+**Found on the way:** Codex loads Joel's `~/.codex/AGENTS.md` even in the scripts' plain calls (five of the seven GPT articles made today began with a date stamp). GPT texts made through `ccheck.py` are therefore not plain model texts. The default model in `fresh60.py`, `gpt-6.3`, is refused on his plan.
+
+## 29 December, 16:45: the writer passes everything when the points are a person's; the AI draft's points are what gets caught
+
+**1. The writer who has learned advice (n23) is better, a little.** 2,407 pieces of advice were good enough (`job100/`). The same 24 plans as last night, one reading each: 15 of 24 fully Human and 90% on average, against 13 of 24 and 87% before (`checks119.json`). What explains is marked at 1% now (3% before), advice at 18% (23% before).
+
+**2. The loop holds the facts here too.** Three rounds with GPT as editor: 3.4 statements a text that aren't in the draft (10.9 before), 6.3 that say something else (12.0), 1.2 missing (3.1). These finished texts (`checks125.json`) haven't been read by Pangram yet.
+
+**3. Nine drafts of advice keep failing with every writer.** What we tried on them:
+
+| draft | n23, plan as before | uneven plan | likelier words only (0.85) | rare words cut (min 0.1) | linked points |
+|---|---|---|---|---|---|
+| H01 | [100%](https://www.pangram.com/history/7f9aa5d1-e892-45a8-b27c-47214593f61b) | [100%](https://www.pangram.com/history/1a6f608b-8bbe-4abe-b62c-25f036edc604) |  |  |  |
+| H02 | [100%](https://www.pangram.com/history/8f798f62-a27e-4d87-b97e-e271d126ae55) | [100%](https://www.pangram.com/history/ff822c56-7bad-4c44-a1cd-911c1f5fc626) |  |  |  |
+| H03 | [100%](https://www.pangram.com/history/ab7cf739-a1b9-480d-9811-ef6417e32c7d) | [73%](https://www.pangram.com/history/03d4acb5-25d2-4bab-a236-92652019ea8d) |  |  |  |
+| H04 | [94%](https://www.pangram.com/history/b000eca3-e3fe-4232-9fac-fb14719d04dd) | [100%](https://www.pangram.com/history/69b354b3-8aac-4cb8-b65c-f21e049735b6) |  |  |  |
+| H05 | [100%](https://www.pangram.com/history/a9e41e92-a03a-44d0-a80f-8343f462c067) | [100%](https://www.pangram.com/history/99e3995d-0d28-49d6-b30a-e19949085fcf) |  |  |  |
+| H06 | [17%](https://www.pangram.com/history/9d740dea-266e-476e-b4fb-de90666ef789) | [100%](https://www.pangram.com/history/e59591cf-0e16-4000-bf12-5dd87b0b4e28) | [50%](https://www.pangram.com/history/25649e97-b0b8-4575-9cd9-53b6527fb9d4) | [0%](https://www.pangram.com/history/7c6c8679-3e7b-462f-ae69-aa6f051e3cb6) | [100%](https://www.pangram.com/history/f61a8f63-9414-45be-b9bb-51d14995e988) |
+| H07 | [54%](https://www.pangram.com/history/aaab3eda-2a71-4640-8ed5-70edf18b2f1c) | [64%](https://www.pangram.com/history/ad0d2ad5-7c1d-44b7-9c1c-f14b800895b5) | [92%](https://www.pangram.com/history/61490c89-9947-4be6-bb13-da2ad4df122b) | [46%](https://www.pangram.com/history/6cc32c06-d5d5-483e-9250-0caed88213a3) | [12%](https://www.pangram.com/history/c57e9bb0-12cf-4348-a349-6f31fcbfb38e) |
+| H08 | [100%](https://www.pangram.com/history/54b0a9c2-6fbc-457a-8b25-5068f0ef61c4) | [100%](https://www.pangram.com/history/8534a67f-a7e3-453f-a9c7-b9420e34ca80) |  |  |  |
+| H09 | [83%](https://www.pangram.com/history/f881cfa8-e302-4550-ada8-78f3457cc85e) | [64%](https://www.pangram.com/history/1c25ee39-d37d-4bed-b308-f80d478cc096) | [90%](https://www.pangram.com/history/79ae084e-b1e2-4e47-83c2-2dad484738b0) | [9%](https://www.pangram.com/history/7491fc7e-cd85-4208-a35f-2e96834a6f6d) | [66%](https://www.pangram.com/history/ff07ba9d-5dfc-42b5-bca5-2c81f85745c7) |
+| H10 | [77%](https://www.pangram.com/history/8b52d80c-ca06-4ba6-8f57-97d541521144) | [62%](https://www.pangram.com/history/45a17838-7991-410f-a6b4-e66c438f4b44) | [100%](https://www.pangram.com/history/eed315b6-100b-4669-8810-46e7b77d0cda) | [59%](https://www.pangram.com/history/83f4bf2f-2e1b-4c7a-a383-8168eb2f7be3) | [64%](https://www.pangram.com/history/5cf3133e-08bb-404f-936f-f8d1cae8980e) |
+| H11 | [100%](https://www.pangram.com/history/9a5ee776-e2b4-404d-b23c-ef9f6cc606b9) | [100%](https://www.pangram.com/history/843e64d1-975e-4587-a672-d5bf2efde2de) |  |  |  |
+| H12 | [100%](https://www.pangram.com/history/a306fa6a-1707-4b46-9179-e305ad57a0ae) | [100%](https://www.pangram.com/history/949a8ed3-5158-42c4-89c8-da932d4c26c1) |  |  |  |
+| K01 | [100%](https://www.pangram.com/history/ee35658f-7391-4a42-92db-addb00e64470) | [100%](https://www.pangram.com/history/ad7baee9-28f6-4856-a9ff-65af1335136d) |  |  |  |
+| K02 | [100%](https://www.pangram.com/history/030aa55b-df23-4b28-b0b8-61b6a20e1e3b) | [100%](https://www.pangram.com/history/4a7abad1-8a5a-4a8a-afe7-e21c93979c58) |  |  |  |
+| K03 | [88%](https://www.pangram.com/history/b76e086f-b139-4492-9ae3-de49ed1df27e) | [100%](https://www.pangram.com/history/b422a43a-45d2-4ff5-b1e2-66c29a322bb3) |  |  |  |
+| K04 | [100%](https://www.pangram.com/history/ffed3f79-c564-4435-9ad0-86cd3f62ad0d) | [26%](https://www.pangram.com/history/d53858dd-f40e-4665-896f-5542d1000f89) | [100%](https://www.pangram.com/history/5f9da72d-2cc2-47b6-902d-75ca8d9723df) | [87%](https://www.pangram.com/history/364f0ac3-c0d6-4284-baf6-0567e65a778d) | [87%](https://www.pangram.com/history/99aa36c9-e68f-4028-8817-3c4c6e7fd903) |
+| K05 | [100%](https://www.pangram.com/history/5c25d9cf-6e28-4194-9dc7-c2ef03d945a0) | [100%](https://www.pangram.com/history/e2ae7ef4-3f42-4741-bf63-06f016e15da9) |  |  |  |
+| K06 | [100%](https://www.pangram.com/history/6f920a23-b873-44d9-939a-f0683c1cca4d) | [100%](https://www.pangram.com/history/0b27d28e-bd1a-4d95-a345-b24cabddd8d1) |  |  |  |
+| K07 | [88%](https://www.pangram.com/history/4162b6bf-4574-494d-b9b9-a519e936d93a) | [92%](https://www.pangram.com/history/1e883809-911e-4c37-aee4-a2098c761da1) | [65%](https://www.pangram.com/history/6d573431-566c-44f1-9301-8538579aed45) | [37%](https://www.pangram.com/history/5b84b4e5-fb37-4e69-8298-1e1218dc1ba5) | [33%](https://www.pangram.com/history/96e5e013-5c3a-4a5a-a524-364d6a615df0) |
+| K08 | [100%](https://www.pangram.com/history/a20ef592-0c7b-40ec-856f-d6d0cb47fe04) | [100%](https://www.pangram.com/history/a09ea52a-b439-4c0e-a014-fd59d2a885b7) |  |  |  |
+| K09 | [98%](https://www.pangram.com/history/557045fb-5c14-46a1-b18a-b74037233416) | [64%](https://www.pangram.com/history/c98b21ce-e841-48ae-a6f0-3cce924e4f81) | [43%](https://www.pangram.com/history/165ec0d5-71e5-4f08-b8fb-77deed2213bc) | [61%](https://www.pangram.com/history/5e8e72e1-2945-4960-868d-2e45d971a82e) | [90%](https://www.pangram.com/history/1e9f547b-1e32-4c10-ba98-465a63277d74) |
+| K10 | [54%](https://www.pangram.com/history/fcb1b7fa-0ddf-4f5c-9bbf-b687c7a8027a) | [15%](https://www.pangram.com/history/5cbf1080-4890-49b1-8953-30d5e1af7ecd) | [26%](https://www.pangram.com/history/72170175-11d6-497e-b5a6-fd3b7ff1c220) | [14%](https://www.pangram.com/history/6b41cb98-83d6-453f-ad82-260f7d11c41b) | [8%](https://www.pangram.com/history/8e027d24-d7e9-4cc1-a6a7-b614cccf1c8e) |
+| K11 | [100%](https://www.pangram.com/history/ecb365ca-2b57-4824-bc9a-5531f3f8e89e) | [38%](https://www.pangram.com/history/a6d6c2ff-37f2-4018-999c-eae59f139e80) | [99%](https://www.pangram.com/history/d705ef62-0f63-4f68-a79e-5ecc5fee05e2) | [70%](https://www.pangram.com/history/cc9ad908-fb65-4d72-96a6-2718c45b4774) | [12%](https://www.pangram.com/history/8729f069-7971-4f9f-b0b4-552e5fbb57b2) |
+| K12 | [100%](https://www.pangram.com/history/f214f120-f3b1-4fd2-914e-e45d5df81829) | [90%](https://www.pangram.com/history/23af4dc1-c4e1-44e2-95a9-0092ce096eeb) |  |  |  |
+| average of the nine | 75% | 58% | 74% | 43% | 52% |
+
+- **The uneven plan** (what matters gets room, the rest goes along in groups) looked like the answer on five drafts (4 of 5, `checks120.json`). On all 24 it isn't: 14 of 24, 83% (`checks121.json`). Five texts are too few to conclude anything from.
+- Word choice: 0.85 reads like 0.95, everything else is worse. Free word choice brought 43% on the five.
+- **Linked points**: Claude turned the bare points into notes that hang together the way a person's do. The article on the electricity bill became far better to read and 100% Human; on average the readings fell.
+
+**4. The test that shows where it comes from** (`checks123.json`). The same writer wrote 13 pieces of advice from the notes of people's articles he has never seen, on just as ordinary subjects: moving house, tax papers, recycling at the office, safe driving.
+
+| | fully Human |
+|---|---|
+| people's points, as in training | **13 of 13** |
+| people's points, put into the form we use for AI drafts (one note for 18 words, 36 words of room each) | **9 of 9** |
+| AI drafts' points, all 24 | 15 of 24 |
+
+moving house [100%](https://www.pangram.com/history/95596335-260f-4161-aa4f-64db83714296), stuffed meatballs [100%](https://www.pangram.com/history/20a7dfc2-800b-4ed4-a76b-6fe75d84c868), tax papers [100%](https://www.pangram.com/history/1ba16225-f6ae-4226-b9ad-8c9a17ad50d5), recycling at the office [100%](https://www.pangram.com/history/bbff3e1c-a109-4c9e-99b0-b8fb32277a16), safe driving [100%](https://www.pangram.com/history/7de0735c-811f-4f8f-ae6a-a6678b447b25), family reunion [100%](https://www.pangram.com/history/661d8417-c837-43a4-bf70-1b84309069a7), a sulking partner [100%](https://www.pangram.com/history/300118b1-92b0-4d59-b938-dd6eff5cf47f), who writes first [100%](https://www.pangram.com/history/ace36762-e5c2-430b-b904-baade731e614), teaching logic [100%](https://www.pangram.com/history/e9b94920-a1b4-4d16-bd8e-91b3a2be0014), trouble with an assistant [100%](https://www.pangram.com/history/82a3332d-0b77-40f5-bedc-cf4256d5fda5), problem sets [100%](https://www.pangram.com/history/230c6e5c-08a5-44ab-aa5f-8967f24ad36d), the next class wants the room [100%](https://www.pangram.com/history/631f163d-6528-4f1a-ba1d-8d583167f3bc), mosquitoes in the pool [100%](https://www.pangram.com/history/05059c04-a565-415a-8ad7-a8b9b9d935c4). In the form for AI drafts: stuffed meatballs [100%](https://www.pangram.com/history/45c2ecc8-b46e-4595-9c39-16317814a583), tax papers [100%](https://www.pangram.com/history/a2f2b89e-78e9-4d79-9a0c-556f9d254517), recycling at the office [100%](https://www.pangram.com/history/4235d266-3499-4ad5-85ec-002f275d9473), family reunion [100%](https://www.pangram.com/history/3c35e2c9-d1f9-4fac-8949-eaf5d4dba440), who writes first [100%](https://www.pangram.com/history/23650cc4-a206-4679-930f-73981c4bc399), teaching logic [100%](https://www.pangram.com/history/ff3c9aaf-1569-4890-8822-45fae4acdfa8), problem sets [100%](https://www.pangram.com/history/4ff66bc0-e6b1-4b10-aa34-03534769edfd), the next class wants the room [100%](https://www.pangram.com/history/e612eb4e-a4ba-42af-a68c-e9f1b66c033c), mosquitoes in the pool [100%](https://www.pangram.com/history/8c472653-67fe-4d88-b236-879b36e0cb28).
+
+So our writer writes like a person. What Pangram still finds is what comes over from the draft with its points: either the ideas themselves or the way a machine puts them (complete, even, one neat piece of information after another). The linked notes speak for the second: the more of the machine's wording is in the notes, the worse the reading.
+
+**5. Running now** (`job110/`, n23 goes on as n24). In training the notes came from people's texts, in use they come from a machine's draft. That gap can be closed: the open model writes the article a user would bring, from the points of a person's article; the notes are taken from that draft; the target stays the person's text. So the writer learns to get from a machine's points back to a person's text. First, though, n23 writes the 13 pieces once more by way of a draft from GPT or Claude (`plan110.py`): if they still pass, it is the ideas; if not, it is the way of putting them.
+
+
+## 29 December, 16:36: the crossing. Same subjects, same lengths, same writer: 12 of 13 fully Human with a person's points, 4 of 13 with a model's
+
+Written by the RSI watcher, with Joel's yes to one rental. [Plan, frozen first](PLAN-CROSSING.md); texts in `checks126.json`; writer n22, chosen by length only; Pangram 4.2, one reading each.
+
+| subject | a person's points | a model's points |
+|---|---|---|
+| moving house | [100%](https://www.pangram.com/history/ba4d8f67-410c-4603-8b33-267073dfb811) | [54%](https://www.pangram.com/history/9ed314be-c333-4f50-8c3f-61b65d145743) |
+| stuffed meatballs | [100%](https://www.pangram.com/history/538a0849-2a87-488f-8b58-2269eff89d39) | [73%](https://www.pangram.com/history/8ee2a0e3-6f38-49c0-abc5-f780002d2735) |
+| tax papers | [100%](https://www.pangram.com/history/6384b94b-5cb7-4a3e-86be-0798ad1e303e) | [100%](https://www.pangram.com/history/cd48193a-7b0a-4161-81a2-b6769661f369) |
+| recycling at the office | [100%](https://www.pangram.com/history/e5ca85b2-1ffe-4b10-9aef-0ba91a3c9773) | [43%](https://www.pangram.com/history/e4d28786-38f6-4c22-8390-71a58baa8bd5) |
+| safe driving | [100%](https://www.pangram.com/history/20c44e9d-da2b-45f4-b06e-0572279851e0) | [84%](https://www.pangram.com/history/ffc2ea67-bd36-492a-ba06-010a3553f6bf) |
+| family reunion | [100%](https://www.pangram.com/history/e80b4227-8355-486c-8dbb-117546fcf123) | [0%](https://www.pangram.com/history/a6cfd9f9-2388-41ac-9126-567b47292f01) |
+| a sulking partner | [100%](https://www.pangram.com/history/e874d527-dd0c-4132-9e16-396c67bb4a20) | [95%](https://www.pangram.com/history/f1343273-0088-4191-b36f-41704f9a9247) |
+| who writes first | [92%](https://www.pangram.com/history/8cf803cc-53d6-4644-aabf-6f78658762e9) | [15%](https://www.pangram.com/history/b62b59c1-9bc1-4f63-8aaa-adc46310b078) |
+| teaching logic | [100%](https://www.pangram.com/history/4bd553f6-2159-4d75-8042-28b4c87dbc5d) | [100%](https://www.pangram.com/history/c93d5734-8065-49e0-8c6f-42bd98a92ca1) |
+| trouble with an assistant | [100%](https://www.pangram.com/history/4aaa9f55-226a-47b0-bd9c-7dbe613f790e) | [100%](https://www.pangram.com/history/e72057eb-0fa5-4f53-b2ea-1355bdb093a7) |
+| problem sets | [100%](https://www.pangram.com/history/59e51dab-4b00-404a-9ceb-807160ab732f) | [12%](https://www.pangram.com/history/30aaa720-36b3-422b-977a-9e11316f9154) |
+| the next class wants the room | [100%](https://www.pangram.com/history/dc897b91-8fc0-43ab-b231-905e3bd59a99) | [100%](https://www.pangram.com/history/b58cf51f-7b61-4d7b-ad9f-2d35e3a5564d) |
+| mosquitoes in the pool | [100%](https://www.pangram.com/history/b6917572-9964-41cb-87f0-1fa8e612e5f9) | [35%](https://www.pangram.com/history/dc3b71fb-a585-47e3-b34e-f681f5277dcb) |
+| **fully Human / average** | **12 of 13 / 99%** | **4 of 13 / 62%** |
+
+Pairs where only the person's side is fully Human: 8; only the model's: 0 (one-sided sign test p 0.004). **By the frozen rule the points decide.** Subject, length and writer are ruled out as the reason for the gap, and it shows with n22 as it did with n23.
+
+- **Order of reading:** the model's 13 were read first, because the account held 268 credits and not 405. With 11 or more of them fully Human the answer would have been settled without the rest. The rule itself is unchanged.
+- **What it doesn't show:** whether it is the ideas or the way a machine puts them. The `job110` test (a person's points by way of a machine's draft) asks exactly that; read the two together.
+- **Limits:** all 13 model drafts are Claude Sonnet's. Two model texts carry remains of the draft's title or sponsor line ("Title: staying cool as group", "Sponsored by [Company Name]"), which may have cost them. The model's texts are 10% longer (12,484 words against 11,308), have 12.7 figures in 1,000 words against 4.8, and "I", "my" or "me" 5.2 times against 12.5. These are leads, not causes. Facts weren't checked here.
+- **Cost:** one machine, about $0.40 (rented 16:08, back 16:26 UTC); 251 credits.
+
+**17 credits are left on this account. `job110`'s 13 texts need about 115,** so they wait until Joel switches to an account with credits.
+
+**Read twice by mistake:** the nine texts with linked points (`checks124.json`) were read by the watcher at 13:44 and again by the lane's session at 16:17 to 16:19 UTC, 137 credits. The nine readings were the same both times. Before sending, look at the newest commit on this branch.
+
+## 29 December, 19:22: Joel's rules pass 4.2 when they are carried out. Two of his changes take a GPT paragraph from 100% AI to Human
+
+Joel, 19:14: "My rules still pass pangram 4.2. gpt just forgot how to execute them." He sent a paragraph GPT had written with his rules and his own fix of it; GPT told him the fix held nothing but the rule of the curious reader, which it already had. Pangram 4.2, one reading each, 17 credits, 14 texts of 80 to 120 words (`checks135.json`, `checks136.json`, `chain135.py`).
+
+| the dream paragraph | Pangram |
+|---|---|
+| as GPT wrote it | [100% AI, nearly all High](https://www.pangram.com/history/b6ebd572-47bc-475d-a3bb-6429bf2ff0b5) |
+| with his opening sentence only | [100% AI, Low](https://www.pangram.com/history/fae22e94-cf64-4f9e-b005-ddf6f86b48f7) |
+| with his ending only | [100% AI, Low](https://www.pangram.com/history/d59ec00e-7e46-43d4-857d-1c43d62f1de8) |
+| **with both, the rest GPT's word for word** | [**100% Human**, four fifths High](https://www.pangram.com/history/d780d828-0caf-4e02-b338-703b287ff205) |
+| his fix without the opening sentence | [100% Human, Low](https://www.pangram.com/history/828fc35d-f775-4bab-b019-0f3376939533) |
+| **his fix** | [**100% Human, all High**](https://www.pangram.com/history/e2034c2e-a015-41d3-9016-7588b7d0e542) |
+| GPT-6.2 with the rules in front of it | [100% AI](https://www.pangram.com/history/59f09976-f2c6-45b0-bb7f-46c00ba9965d) |
+| GPT-6.2 with the rules carried out in writing first, two tries | [100% AI](https://www.pangram.com/history/183486c2-3ece-4e05-80d2-baea39172c38), [100% AI](https://www.pangram.com/history/356b5bb5-f86f-4d7f-87df-2501a793d4fa) |
+
+Four other paragraphs (from Claude's drafts) done by GPT in the same way, rules carried out in writing: all [100%](https://www.pangram.com/history/35d9f41e-c40a-41d9-b76c-0b4eb822c7ff) [AI](https://www.pangram.com/history/03957fab-c01d-43cf-a09c-c93d11b96b66) [by](https://www.pangram.com/history/d8bfad11-5441-449c-85ce-c97fe3de2c99) [Pangram](https://www.pangram.com/history/c935151a-cd6d-4318-a846-fb9c8f2f454c); one with the rules only: [100% AI](https://www.pangram.com/history/c8ec61d8-405d-4a10-b8b5-8951fd0368d1).
+
+**His two changes.** (1) A sentence in front that says why anybody asks this: "A question many people are curious about is synchronicities and how meaningful they really are." (2) The reason moves into the claim ("that type of uneventful result means you probably forgot most of those dreams"), and the last sentence, which had explained it afterwards, goes.
+
+**What GPT did instead.** Its written steps are in `checks135-log.json`. At exactly these two places it says all is well: "The opening already gives the reader a reason to care", "The last sentence earns its place". It does ask the right question once ("leaves out what makes those dreams so easy to forget"). Then it writes the whole paragraph anew in short sentences and leaves nothing standing of what was fine.
+
+**What this corrects.** [Wave 28](../writer-wave28-20261223/RESULTS.md) concluded that "sentences a general model writes don't pass, however good the brief", and I told Joel today that the rules no longer pass on 4.2. Both went too far: what failed every time is GPT rewriting a whole text by the rules. Here most of GPT's sentences stay as they were and the paragraph reads Human.
+
+**What it doesn't show:** one paragraph, one reading each; Joel made the changes. GPT-6.2 was called through Codex, not in his own chats.
+
+**What follows for the loop** (`chain131.py`): the editor writes the reader's questions down sentence by sentence, with this fix as the example, before he may send a paragraph back; notes at the two kinds of place he overlooks (why anyone should care; the reason that comes too late and the sentence after the end); everything else stays. 89 paragraphs, 165 notes, written by n24 next to the 89 of `rules131.py`. The set with the chain is read first (`PLAN-RULES-AS-EDITOR.md`, same marks: 9 of 13 or more works, 6 or fewer doesn't). After that the same directly on AI drafts, touching only the places named.
+
+
+## 29 December, 20:00: an editor who doesn't see what Joel sees; a yardstick for that without credits; texts of n24 waiting
+
+**1. A yardstick that costs nothing** (`bench137.py`). 81 drafts of a model's that Joel went over himself (joel-articles, his fixes for four articles), where he left some sentences as they were and changed others: 695 sentences, 279 changed. An editor gets the draft alone and says which sentences Joel changes, the worst first. AUC is the chance that a sentence he changed is ranked above one he left; 0.50 is guessing.
+
+| the editor gets | GPT-6.2 | Claude Opus 5.6 | of the sentences marked, Joel changed |
+|---|---|---|---|
+| Joel's rules in eleven lines | 0.59 | | 41% |
+| the reader chain in writing, with his fix of the dream paragraph | 0.51 | | 42% |
+| eight of his other fixes, no rules | 0.64 | 0.66 | 48%, 51% |
+| thirty of his other fixes with what he said about them | | 0.62 | 46% |
+| marking everything | 0.50 | 0.50 | 40% |
+
+For comparison, without any reading: the later a sentence stands in the paragraph, the likelier he changes it: 0.66. He changes 59% of the last sentences and 37% of the others.
+
+So GPT with his rules marks most sentences and hits what he changes no better than chance; writing the reader's questions down first doesn't help it. Joel said it at 19:14 ("gpt just forgot how to execute them"), and it is more than forgetting: it carries the rules out and comes to other answers. His own fixes as examples help a little more than the rules do. That fits what he said early on: what helps is his rewrites, not the lessons drawn from them.
+
+Limits: some of his changes are about facts or meaning, which nobody can foresee from the draft, so 1.00 can't be reached; how much can is unknown. The drafts come from guides about bad trips, the inner child, neuro de-armoring and Inner Signal, not from everyday advice. "Changed" means less than nine tenths of a sentence's words stand in one of his.
+
+**2. Written and waiting for Pangram** (0 credits left; what each needs is about):
+
+| file | what | credits |
+|---|---|---|
+| `checks131.json` | 13 texts of the crossing after the editor with the reader chain (51 of 89 paragraphs revised by n24) | 135 |
+| `checks127.json` | a person's points by way of a machine's draft (n23) | 139 |
+| `checks128.json` | model's points under few matters (n23) | 143 |
+| `checks132.json` | model's points as they were (n24) | 147 |
+| `checks133.json` | model's points under few matters (n24) | 137 |
+| `checks134.json` | the 24 drafts, plan as before (n24) | 345 |
+| `checks139.json` | openings of 13 AI drafts with only the marked places changed, and the same openings as they were | 78 |
+
+`checks139.json` is weak already before the reading: of 43 paragraphs sent back the editor took only 16 revisions, and 95% of the words are still the draft's. The writer mostly changes too little for such notes, and sometimes writes something else altogether.
+
+**3. n24** (learned from machine drafts; `claude-train/late29/n24` on the HDD, checksum compared) reads as clear as n23 on the same 13 sets of points (6.1 and 6.2 of 10, Haiku, 39 ratings each) but makes up more (1.9 a text against 0.9), claims more experiences of its own (1.3 against 0.1) and leaves more out (2.7 against 0.5). Unless Pangram shows a big gain, n23 stays.
+
+**4. Machine:** given back at 19:40, $4.96 for `run110`.
+
+**5. Next.** More examples and a bigger model don't bring it. So the open model learns the move itself, on people's texts, by undoing it: take a paragraph a person wrote, let the open model take out the sentence that says why anybody should care, or pull the reason out of its claim and hang it on behind, or round the paragraph off with a last sentence; the target is what the person wrote. No notes in the prompt, so it has to find the place itself. The yardstick above says for free whether it finds the places Joel changes; Pangram only after that.
+
+## 29 December, 20:22: the training planned at 20:00 isn't started, because it failed on 27 December. An index of what has been tried
+
+Before renting a machine for point 5 of 20:00 (people's paragraphs with Joel's move undone, the writer learns the way back) this file was searched. The same idea was trained on 27 December (06:15 to 08:00): 1,058 pairs, 0 of 17 fully Human, mean 8 to 9%, and the model made things up, because it had learned to add what the other side lacked. Nothing in tonight's plan would have changed that reason. So it isn't run. [TRIED.md](TRIED.md) now lists what has been tried, by question.
+
+**Correction to 19:22.** That two changes were enough for the dream paragraph is the light end of what Joel does. In 130 of his recorded fixes the median share of his words that already stood in the draft (runs of three or more) is 44%; in the 48 where he says that the result reads human it is 21%, and his versions are a quarter longer. So an editor who touches only marked sentences can't be expected to do the same; most of the time he writes the place anew.
+
+**The remaining arms of the yardstick** (81 fixes, `bench137.py`): rules and eight fixes together 0.59 (GPT-6.2) and 0.62 (Claude Sonnet), the reader chain with Claude Sonnet 0.57. Still nobody above "the later the likelier" (0.66).
+
+**Next, when there are credits:** `checks131.json` (135), then the nine drafts of `checks119.json` that failed: only the marked sections written anew by n23, up to three tries a section, each read by itself, and the whole text once at the end (about 250 credits, a machine for about an hour, rented only then).
+
+
+## 30 December, 01:00: Joel's rules as the editor change nothing in the count, the new plan is worse, writing only the marked places anew takes 15 of 24 to 20
+
+Joel loaded 3,000 credits at 00:37 (a fresh account). Read so far: 1,048 credits.
+
+**1. The reader chain as the editor's notes, our writer revises** (`checks131.json`, plan of 29 December, 18:32 and 19:21): before 4 of 13 fully Human, 62% on average; after **4 of 13, 62%**. By the frozen mark (6 or fewer) it doesn't help in this form. One text went from 84 to 100%, one from 100 to 89%, the rest stayed within ten points or fell by 15. That fits the free yardstick: the editor doesn't mark the places Joel would. The second set of notes (rules without the chain) isn't read: the same writer, the same editor, less chance.
+
+**2. Few matters, each developed** (`plan113.py`, `plan114.py`, writer n23)
+
+| texts | plan as before | few matters, developed |
+|---|---|---|
+| the 13 sets of model points of the crossing (`checks128.json`; before: n22) | 4 of 13, 62% | 6 of 13, 81% |
+| the 24 drafts (`checks129.json`; before: n23) | **15 of 24, 90%** | **10 of 24, 85%** |
+
+On the 24, where the writer is the same, it is worse. By the frozen marks no gain in either. Not adopted. The gain on the 13 may come from n23 alone; that isn't worth 138 credits any more.
+
+**3. Pangram in the loop** (`swap137.py`): the nine of n23's 24 texts that weren't fully Human. Only the marked section is replaced by the next of the writer's other tries, or a marked end is cut; the rest stays word for word; one reading of the whole text a round.
+
+| | fully Human of 24 | mean of all 24 | credits |
+|---|---|---|---|
+| first writing | 15 | 90% | |
+| round 1 (`checks140.json`) | 19 | 94% | 137 |
+| round 2 (`checks141.json`) | 20 | 97% | 88 |
+| round 3 (`checks142.json`) | 20 | 97% | 74 |
+
+What is left after round 3 (`win142.json`): H07 65%, H09 96%, K07 98%, K10 62%. So a third to a half of the stubborn ones get through a round at first, then it stops: the parts that stay marked stay marked whatever the try.
+
+**This isn't good enough by itself.** These are first writings: 11.6 statements a text that aren't in the draft, 13.8 that say something else, 4.7 missing (nine texts, Claude Sonnet).
+
+**4. Not read on purpose:** `checks127.json` (a person's points by way of a machine's draft): 26 December, 21:25 has the answer, 14 of 14 fully Human when a machine wrote a person's points up first. `checks132.json` to `checks134.json` (n24): the writer makes more up. `checks139.json` (only marked places in AI drafts changed): 95% of the words are the draft's.
+
+## 30 December, 02:55: pass and be true at the same time: 19 of 24 fully Human, 97% on average, with 3 made-up statements a text in place of 11
+
+Plan: `PLAN-PASS-AND-TRUE.md`; the last step `PLAN-SMALL-CHANGES.md`. All 24 drafts, writer n23, editor GPT-6.2, about 740 credits, machine $2.3.
+
+| | fully Human of 24 | mean | made up | different | missing (a text) |
+|---|---|---|---|---|---|
+| first writing (`checks119.json`) | 15 | 90% | 10.9 | 12.0 | 3.1 |
+| after the fact editor (`checks125.json`) | 11 | 79% | 3.4 | 6.3 | 1.2 |
+| marked sections anew, each through the fact editor, round 1 (`checks144.json`) | 15 | 85% | | | |
+| round 2 (`checks145.json`) | 18 | 89% | | | |
+| round 3 (`checks146.json`) | 18 | 94% | **3.1** | **6.1** | **1.3** |
+| small changes in the six that were left (`checks149.json`) | **19** | **97%** | not judged again | | |
+
+So the two don't pull against each other when only the marked parts are written anew. By the frozen marks (20 or more with at most 5 made-up) the count after three rounds, 18, is **undecided**; the facts are well inside. The small changes weren't part of that plan and add one text. This is a count after four to six readings a stubborn text, with Pangram choosing, on drafts used since yesterday. It isn't a rate for new drafts.
+
+**The last step, one small change at a time** (`small147.py`, `small148.py`, `checks148.json`, 137 credits). [What Joel did tonight](joel-steps-30.md) with four of our passages: one change, look, the next; most words stay. GPT names three places in a marked passage after three of his fixes; then the one sentence is changed.
+- **Of the ten passages marked inside their texts seven read 100% Human alone.** The mark comes from what stands around them. So a marked part has to be read inside its text.
+- Of the three that read AI alone two got a fully Human version from GPT's changes (three changes together: 0 to 100% twice; single ones: one of six), the third only from our writer's. By the frozen rule (half or more) it is kept, but three is a small number.
+- Small changes can also turn a Human passage: the three together did it in two of seven.
+- Put back into the six texts: all six went up (53 to 77, 69 to 74, 86 to 100, 87 to 87, 94 to 96, 81 to 84%), one is fully Human.
+- GPT's notes and changes look like Joel's ("Start with the ones you use the most, since the longer you leave a light on, the more electricity you'll save"). Our writer hardly carries such notes out ("Do the ones that are used the most first!").
+
+What is left: K10 77%, K02 74%, H09 87%, H07 96%, H06 84%. Readings: [H10 100%](https://www.pangram.com/history/bf99d245-3ad8-41f3-9cb7-31b85b23ffa2), [K10](https://www.pangram.com/history/f46faf05-8a90-48b3-959e-b50c99d6e735), [K02](https://www.pangram.com/history/f1bb19d7-6275-4512-8960-76764a2387b7), [H09](https://www.pangram.com/history/21f44235-210e-479f-bc74-fda2d617b171), [H07](https://www.pangram.com/history/455e803c-6ea8-40e3-b311-ddfc6d604113), [H06](https://www.pangram.com/history/477030f8-6856-4fab-b791-8501eca79885).
+
+**Next:** the same way from beginning to end on drafts nobody has seen (twelve new ones), to get an honest rate, the number of readings and the price; the small changes read inside the text from the start.
+
+## 30 December, 03:03: Joel's five fixes: Human alone, AI inside our texts
+
+He sent back all five passages of `five-passages-to-fix.docx` with reasons and links (`joel-five-30.json`). All five read 100% Human alone (checked in the history). 133 credits for what follows; 706 left.
+
+**My mistake first.** I chose the five by their marks inside the whole texts and never read them alone. Four of the five read Human alone **before** he touched them (`checks150.json`, `checks151.json`); only the toddler passage was AI. So his five fixes show one passage turned from AI to Human, not five.
+
+| passage | ours, alone | his, alone | words, ours to his | his words in runs of 3 or more from ours |
+|---|---|---|---|---|
+| Renting or buying | Human | Human, High | 292 to 216 | 69% |
+| Toddler | **AI, High** | Human, High | 237 to 256 | 44% |
+| Lisbon | Human, High | Human, High | 202 to 195 | 92% |
+| Bakery | Human, Low | Human, High (first sentence Medium) | 220 to 242 | 45% |
+| Electricity | Human | Human, High (tiny Low places) | 231 to 221 | 67% |
+
+**1. Put back into their texts his versions read AI too** (`checks152.json`; the texts after the fact editor, everything else word for word).
+
+| text | whole text before | with his passage | his passage in there |
+|---|---|---|---|
+| H04 (renting) | AI, High from beginning to end | AI, nearly all High | AI, High |
+| H10 (toddler) | AI Low, Human Low, AI Low | AI at first, Human in the middle, AI at the end | AI, High |
+| H06 (electricity) | Human Low, then AI Low | Human Low, then AI, much of it High | AI, Low to High |
+
+Three texts, one reading each. But it is his own hand, High alone, and it still goes with its surroundings. So a reading of a passage alone says little about the passage in its text, in both directions. What a passage needs can't be found by mending it alone. H04 became 100% Human, High, in round 1 when the marked rest was written anew (`checks144.json`).
+
+**2. A general model that sees four of his fixes with his reasons and does the fifth** (`five150.py`, `checks150.json`; two tries each, alone): GPT-6.2 1 of 10 fully Human, Claude Opus 5.6 3 of 10. Of the 16 tries on passages that read Human before, 13 came out with AI marks. On the toddler passage 1 of 4. They write 43 to 71% in runs from ours, he 44 to 92%, so the share kept isn't the difference. Not adopted: general models name and plan, our writer writes.
+
+**What follows for the loop:** every reading is of the whole text; nothing is chosen because it reads Human alone; for a stubborn place its neighbours are up for change as well. If Joel is asked again he gets a whole text, not a passage out of one.
+
+## 30 December, 04:38: twelve drafts nobody has seen: 7 of 12 so far, not finished
+
+Plan: `PLAN-FRESH-12.md`. The way of the 24 on new drafts. **Stopped in the middle at 257 credits** (the frozen limit is 250): three texts of round 2 aren't read, round 3 and the small changes are still to come. So no verdict by the marks yet.
+
+| draft | after the fact editor (`checks153.json`) | round 1 (`checks154.json`) | round 2 (`checks155.json`) |
+|---|---|---|---|
+| L01 first steps in cooking | [100%](https://www.pangram.com/history/c97d13ed-c070-4669-828d-2ae8a6e36b10) |  |  |
+| L02 a dog from the shelter | [59%](https://www.pangram.com/history/e2c1b632-748b-4182-8d1c-9a005c886703) | [59%](https://www.pangram.com/history/64825fbd-ce1a-4764-86fb-77e7068ec385) | [22%](https://www.pangram.com/history/22075624-9b3c-4c07-a048-d3d08caf733e) |
+| L03 a language with half an hour a day | [0%](https://www.pangram.com/history/0a347ffb-f76e-41fe-b213-447660e3af4e) | [0%](https://www.pangram.com/history/37cd0efb-af14-4b85-ac51-c66248b36e0e) | [18%](https://www.pangram.com/history/c0b25728-f1ad-42af-90bb-e395cd4bd0cc) |
+| L04 should tipping go | [100%](https://www.pangram.com/history/48a36efc-117a-4f3d-ba81-4a97e88c98ed) |  |  |
+| L05 how the refrigerator changed eating | [33%](https://www.pangram.com/history/d257b157-7cbf-4926-a01b-a529d6b25e73) | [100%](https://www.pangram.com/history/ff2d38d3-e836-4d0d-a168-e317d607b6a0) |  |
+| L06 gas or induction | [0%](https://www.pangram.com/history/c7579150-4425-42fe-9056-7e362a671b76) | [0%](https://www.pangram.com/history/94c5aa5a-17ae-47ad-b16a-3c50d76d74b7) | [100%](https://www.pangram.com/history/14700574-f9cc-4cd5-ac5f-5790182bc79a) |
+| L07 speaking in public | [90%](https://www.pangram.com/history/6b7d3c05-3b53-432a-81c9-d1c5d61c27f4) | [100%](https://www.pangram.com/history/7b3c7942-289c-461e-add4-f6eb3b200024) |  |
+| L08 how weather forecasts are made | [100%](https://www.pangram.com/history/ec959f5c-bccc-46b4-a090-86251e9de0e0) |  |  |
+| L09 free public transport | [73%](https://www.pangram.com/history/1c865c94-3e79-45a1-ab94-0b2d950d2b70) | [82%](https://www.pangram.com/history/f81e0abe-34c1-48a6-b537-160dfb548855) | not read |
+| L10 a parent who lives alone far away | [35%](https://www.pangram.com/history/3d5bd65b-aee8-45b2-af59-fd37de5dbbf1) | [77%](https://www.pangram.com/history/f5eed367-8150-48be-b842-c60c7a3af8a6) | not read |
+| L11 high altitude and hikers | [100%](https://www.pangram.com/history/a1e97bce-4905-4e53-811b-b1ff35deab96) |  |  |
+| L12 freelancers and their prices | [57%](https://www.pangram.com/history/cc950768-080e-427e-b2e4-b73446f7c2a1) | [72%](https://www.pangram.com/history/6700b4a0-fdaa-44ff-abe6-83931c49f61b) | not read |
+| **fully Human** | **4 of 12** | **6 of 12** | **7 of 12, three not read** |
+| **mean** | 62% | 74% | 81% (the three with their last reading) |
+
+An empty cell: already fully Human, not touched again. On the 24 the same steps gave 11, 15 and 18 (79, 85 and 89%). In shares: 46, 63 and 75% there, 33, 50 and 58% or more here. **So new drafts do come out lower at the same step.** With twelve texts that can still be chance.
+
+**Facts** (Claude Sonnet, as before; a text): first writing 7.8 made up, 10.2 different, 1.7 missing; after the editor 2.7, 5.5, 0.9; after round 2 (`judge150-r2.json`) **3.2, 5.5, 0.7**. Inside the mark of 5.
+
+**What it costs:** 283 credits up to here, 24 a text on average, drafts of 970 words on average. The machine cost $2.26 for 98 minutes (18 of them until the writer was ready), 19 cents a text; given back at 04:50. From the prompts to the whole texts it took 27 minutes, a round 10 to 15; the editor's reading of all tries (`codex`, eight at a time) takes most of it.
+
+**Ready for going on without a machine:** the next version of every section of L02, L03, L09, L10 and L12 is written and through the fact editor (`run150/keep/units150-r3.json` on the HDD), not put in and not read. About 52 credits for the three unread texts, then round 3 and the small changes: 150 to 200 together.
+
+**Seen on the way**
+- L06 went 0, 0, 100%: every section new each time. So a text at 0% isn't lost, and a round can also lose something: L02 went from 59 to 22%. The product should keep the best version read so far; this test goes on as frozen.
+- A look over all 36 texts after the editor (these 12 and the 24), eleven simple features against the share read as Human: texts with fewer sentences that give an order do better (14% of the sentences in those that pass, 22% in the others; rank correlation -0.39), likewise fewer beginnings such as "Next", "Another", "However" (6 and 9%; -0.29). Sentence length, its spread, paragraph length, brackets, figures: nothing. One of eleven can come out by chance, so it is a question for the next test, not a finding. It agrees with what Joel said about the renting passage (the same form again and again).
+
+## 30 December, 07:29: the twelve new drafts finished: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text
+
+Joel said yes at 07:19 to going below 250 credits. By the frozen marks (`PLAN-FRESH-12.md`: 10 or more holds, 7 or fewer doesn't) **8 is undecided**. With twelve texts the true rate can lie anywhere between about 35 and 90%.
+
+| step | fully Human of 12 | mean | made up, different, missing (a text) | the 24 at the same step |
+|---|---|---|---|---|
+| after the fact editor (`checks153.json`) | 4 | 62% | 2.7, 5.5, 0.9 | 11 of 24, 79% |
+| round 1 (`checks154.json`) | 6 | 74% | | 15, 85% |
+| round 2 (`checks155.json`) | 7 | 78% | 3.2, 5.5, 0.7 | 18, 89% |
+| round 3 (`checks156.json`) | 8 | 84% | 2.3, 5.9, 1.3 | 18, 94% |
+| small changes inside the text, once (`checks157.json`) | **8** | **90%** | about **2.4** made up | 19, 97% |
+
+The plan allowed a second reading after small changes; the credits (62 left) didn't. That is the only step left out.
+
+| | after the editor | round 1 | round 2 | round 3 | small changes |
+|---|---|---|---|---|---|
+| L02 dog | 59 | 59 | 22 | [0](https://www.pangram.com/history/d2188309-0ff2-4087-a069-02643b565c0e) | [59](https://www.pangram.com/history/95e3c940-90ac-4b64-bff3-ce01928b70f8) |
+| L03 language | 0 | 0 | 18 | [53](https://www.pangram.com/history/561e54f5-da99-4930-ba32-20412906c92d) | [61](https://www.pangram.com/history/7fd5a411-4f2a-4d6c-9df8-4ee631edcc62) |
+| L09 transport | 73 | 82 | [85](https://www.pangram.com/history/47f0303d-5018-430b-9fba-4c8f4a3209d6) | [89](https://www.pangram.com/history/680d7fc0-b263-4269-9a30-330a200671a1) | [93](https://www.pangram.com/history/74d189fa-0d4f-48f1-b1cd-b4be0e60aff8) |
+| L10 parent | 35 | 77 | [65](https://www.pangram.com/history/aa7fdce4-980a-421d-aaeb-2f936f5a2904) | [67](https://www.pangram.com/history/63e00e94-f095-4dca-ad95-01d29c648402) | [72](https://www.pangram.com/history/75d583b5-ec37-45bc-8c13-306f029158e0) |
+| L12 prices | 57 | 72 | [46](https://www.pangram.com/history/4b182172-9c7b-4aba-9a27-79ccfc9fb37f) | [100](https://www.pangram.com/history/3af6f976-f0f5-4a80-b99d-d632afda4bc2) | |
+
+**What this shows**
+1. **It is a real way to pass and stay true, not yet a sure one.** The first reading passes 4 of 12, the whole way 8. New drafts came out lower than the 24 at every step.
+2. **Small changes did best for their price.** They raised all four texts (0 to 59, 53 to 61, 89 to 93, 67 to 72) and, last night, five of six, the sixth stayed. Between 86 and 97% of the words stay, made-up statements go from 13 to 14 over the four texts, and no machine is needed (GPT makes them on the plan). Only four texts, one reading each.
+3. **Writing a section anew can also lose:** of 19 readings after a rewriting 4 came out fully Human, 8 higher without getting there, 3 the same, 4 lower.
+4. Three of the four that are left are advice (dog, language, parent).
+
+**Price of the whole way:** 467 credits, 39 a text (35 readings, about 3 a text), machine $2.26 (19 cents a text).
+
+**Next** (needs about 250 credits): start from the best version read so far, never from the last; small changes in rounds, each time only in what is still marked; a section is written anew only when a round of small changes no longer raises it. On L02, L03, L09, L10 and the five that were left of the 24. Second question, by itself: fewer orders ("Next, spend ten minutes ...").
