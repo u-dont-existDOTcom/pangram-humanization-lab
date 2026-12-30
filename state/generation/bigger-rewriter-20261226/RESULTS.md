@@ -2301,3 +2301,44 @@ Our writer is as careless as the people he learned from, but in another way: peo
 One reading by one judge; he counts strictly ("whether there's unresolved safety recalls" is a place too).
 
 **Next:** mend what the reader stumbles over with the smallest change, look whether the texts stay Human, and count again. That decides whether the way can be sold.
+
+## 30 December, 19:33: a last reader: 9 of 10 stay fully Human, and he stumbles half as often
+
+Plan `PLAN-LAST-READER.md`, frozen at 19:16. `mend180.py`; every change with its reason and what was taken back in `state180.json`. The ten texts of the M drafts that pass, and the two that don't.
+
+The reader (Claude Sonnet) names the places where he stumbles, GPT-6.2 mends each with the smallest change, twice in a row.
+
+| the ten that pass | places a text | unclear, jumps, odd, said twice | broken sentences | per 1,000 words |
+|---|---|---|---|---|
+| before | 10.7 | 7.7 | 3.0 | 8.9 |
+| after one round | 6.5 | 5.6 | 0.9 | 5.5 |
+| after two rounds | 5.3 | 4.3 | 1.1 | 4.5 |
+| final, after changes were taken back | **5.1** | **4.2** | 0.8 | **4.3** |
+| articles by people (19:00, one reading) | 10.1 | | | 10.5 |
+
+| | before, % Human | after two rounds | marked changes taken back | changes, taken back | stumbles before | final |
+|---|---|---|---|---|---|---|
+| M01 | 85 | [67](https://www.pangram.com/history/1c5ae63f-e9f2-4076-a10d-61d27953f397) |  | 22, 0 | 9.5 | 3.8 |
+| M02 | 100 | [**100**](https://www.pangram.com/history/5ed49ca9-b556-4657-8d0f-56dccbb4bd01) |  | 15, 0 | 11.0 | 2.8 |
+| M03 | 100 | [**100**](https://www.pangram.com/history/8e09919c-0a4a-49f3-9fb8-fa2c5b5490e0) |  | 5, 0 | 2.5 | 0.2 |
+| M04 | 100 | [**100**](https://www.pangram.com/history/ac8611af-beba-4ee7-be0e-d36a557bceb8) |  | 14, 0 | 10.0 | 3.0 |
+| M05 | 100 | [54](https://www.pangram.com/history/d401c814-e728-483e-8ad8-0a0f33d27453) | [**100**](https://www.pangram.com/history/bfde5058-6d07-4f97-86f9-048d395b480b) | 14, 8 | 11.5 | 4.5 |
+| M06 | 100 | [**100**](https://www.pangram.com/history/a27d2ef9-830b-4f36-83de-52170faa7c4f) |  | 16, 0 | 9.0 | 5.8 |
+| M07 | 100 | [**100**](https://www.pangram.com/history/f468eec0-25f4-4ea9-8566-b72caa77c7f0) |  | 34, 0 | 18.5 | 6.0 |
+| M08 | 100 | [**100**](https://www.pangram.com/history/9ba10fe8-9c5c-4759-8d64-f9786211b883) |  | 13, 0 | 6.0 | 5.5 |
+| M09 | 100 | [52](https://www.pangram.com/history/1d90ac0b-9d39-4738-88eb-fe375fa6b59c) | [**100**](https://www.pangram.com/history/fa832423-6253-4e9d-ab45-36e7c908912a) | 32, 18 | 12.5 | 13.0 |
+| M10 | 100 | [87](https://www.pangram.com/history/ceabfa2f-cf05-4139-aaa6-b71ec38249c8) | [87](https://www.pangram.com/history/6b26cff4-f566-4189-9e97-d97261249445) | 32, 4 | 16.5 | 5.0 |
+| M11 | 100 | [**100**](https://www.pangram.com/history/b5e4b180-cf6a-49f5-86ca-de0d4040777d) |  | 20, 0 | 9.0 | 5.2 |
+| M12 | 97 | [91](https://www.pangram.com/history/95c7c406-a299-4ba3-9ed8-d902655b4bf1) |  | 37, 0 | 18.0 | 6.2 |
+
+**By the frozen marks: undecided.** Of the two conditions one holds, 9 of 10 stay fully Human (8 needed; 7 of 10 at once, two more after changes in the marked paragraphs were taken back). The other doesn't: 55% of the unclear, jumping, odd and repeated places are left, at most a third was the mark. The reader finds new places in every version, also in people's articles, so a third may have been too much to ask of this judge; but it was the mark.
+
+**Facts after two rounds** (same judge): made up 2.7, different 3.8, missing 0.8 a text, before 2.3, 4.7, 0.8. Between 84 and 97% of the words stay.
+
+**M10 turned in a place in which nothing had been changed.** With the changes *before* it taken back it reads [96](https://www.pangram.com/history/8ee2c9e8-7b75-41e7-b9c8-eb026c2e4127), with those *after* it [88](https://www.pangram.com/history/ac151c43-a296-48a7-bda0-9ea316aacdf8). So what stands before a place counts more than what follows. One text; outside the count.
+
+**M09** has 13 places again after 18 of its 32 changes were taken back: it is Human or easy to read, not yet both.
+
+223 credits, no machine. The note maker's remarks ("(heading: ...)") are cut and kept out of the notes from now on.
+
+**What Phrasly sells** (public scores of HumanizerEval, 29 December, [leaderboard](https://www.humanizereval.com/api/leaderboard.json), 50 texts, Pangram 4.1; the test is run by StealthGPT Labs, a maker of such a tool, and judged by models): passes 49 of 50 on Pangram; readability 73 of 100, meaning 76, completeness 73, grammar 70, **free of additions 0**. WriteHuman, second: quality 62.5 against Phrasly's 73.9. Reading well and adding nothing isn't solved by anybody there. So the next step is our way on their inputs, held against their published scores for the same inputs.

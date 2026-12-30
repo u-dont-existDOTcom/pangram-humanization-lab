@@ -1,8 +1,8 @@
-# the best versions so far held against their drafts by the same judge as before (Claude Sonnet; new, changed, missing).   python3 judge170.py OUT.json
+# the best versions so far held against their drafts by the same judge as before (Claude Sonnet; new, changed, missing).   python3 judge170.py OUT.json [state180.json]
 import concurrent.futures as cf, json, re, statistics as st, sys
 import ccheck as cc
 from source76 import J, cutof, src
-A = json.load(open('best170.json')); w = lambda t: len(t.split())
+A = json.load(open('best170.json')) if len(sys.argv) < 3 else {d: dict(text=x['v'][-1]['text'], step='mended', pct=x['pct']) for d, x in json.load(open(sys.argv[2])).items()}; w = lambda t: len(t.split())
 def one(d):
     q = 'hb|fresh|' + d
     for _ in range(4):
