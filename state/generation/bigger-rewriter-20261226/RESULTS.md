@@ -2243,3 +2243,61 @@ A second reader (Claude Sonnet) stumbled over 10 of the 21 first orders (a thing
 **The end of the way now, as a recipe to test:** when one or two places stay marked, put the place into a text that passes (about 12 credits). Human there: its words are fine; two or three sensible orders of the text's paragraphs. AI there: the place is written anew from its notes, by the writer, and the editor sees the rest of the text, so that he doesn't order what already stands elsewhere.
 
 **Next:** build that in (the editor sees the rest) and measure the whole way on twelve new drafts nobody has seen, against 8 of 12.
+
+## 30 December, 19:00: twelve more unseen drafts: 10 of 12 fully Human, 98% on average, 2.3 made-up statements a text; but a reader stumbles as often as over people's careless writing
+
+Plan `PLAN-FRESH-M.md`, frozen at 17:00 before anything was written. Drafts `fresh-M.json`, best versions with their history `best170.json`.
+
+**By the frozen marks (10 or more of 12, at most 5 made-up statements a text) the whole way holds on new drafts.** With twelve texts the true rate can still lie anywhere between about 52 and 98%. Together with L01 to L12 (8 of 12 with the shorter way) nothing can be added up, the ways differ.
+
+| step | fully Human of 12 | mean of the best versions | L01 to L12 at the same step |
+|---|---|---|---|
+| after the fact editor (`checks170.json`) | 5 | 77% | 4, 62% |
+| marked sections anew, round 1 (`checks171.json`) | 7 | 85% | 6, 74% |
+| round 2 (`checks172.json`) | 8 | 86% | 7, 78% |
+| round 3 (`checks173.json`) | 9 | 92% | 8, 84% |
+| **new:** the marked place alone, round 1 (`checks174.json`) | 9 | 94% | |
+| round 2 (`checks175.json`) | **10** | 97% | |
+| small changes, three rounds (`checks176.json` to `checks178.json`) | 10 | 98% | 8, 90% (once) |
+| the end: the two places in the dog text (`checks179.json`) | 10 | 98% | |
+
+| | editor | sections 1 | 2 | 3 | place 1 | place 2 | small changes | made up, different, missing | reader stumbles |
+|---|---|---|---|---|---|---|---|---|---|
+| M01 houseplants | [46](https://www.pangram.com/history/2c9d0cbf-0699-4b31-9289-7bcf2ab943f9) | [45](https://www.pangram.com/history/cd43deea-b88a-4c5c-80d8-4b238a729b97) | [52](https://www.pangram.com/history/24632ac0-4540-4cce-9e10-012e9f9f85c7) | [66](https://www.pangram.com/history/f83bd608-2aea-4f2c-8c57-df2a96f57a5c) | [53](https://www.pangram.com/history/f969ea4c-f71a-40fe-b1c0-babb368de382) | [52](https://www.pangram.com/history/0167bce6-d458-464d-b550-aaf7335b1b71) | [77](https://www.pangram.com/history/529e92b1-e036-444b-9628-12130551bc02) [85](https://www.pangram.com/history/40d3920f-66ca-4561-8c25-f11e8353a4cb) [71](https://www.pangram.com/history/69fa9d6a-eb1c-4bb8-9550-cc91703c1d52) | 2, 5, 2 | 8 |
+| M02 used car | [45](https://www.pangram.com/history/65946394-64d1-43d7-af2d-069f874e974c) | [22](https://www.pangram.com/history/03eb6078-4f94-486e-a2d0-6dd4d0d76709) | [43](https://www.pangram.com/history/63c72f56-3095-4418-9fa9-9e7ab0b1730a) | [**100**](https://www.pangram.com/history/ff07459d-2b5c-4aac-b17f-ddd811b593e7) |  |  |  | 2, 2, 0 | 13 |
+| M03 names | [**100**](https://www.pangram.com/history/4cd52083-29e0-4ccb-a793-b68c51a81100) |  |  |  |  |  |  | 2, 2, 0 | 4 |
+| M04 homework | [**100**](https://www.pangram.com/history/9a8e73c6-8b21-4823-b731-271c17b15c70) |  |  |  |  |  |  | 4, 6, 0 | 10 |
+| M05 elevator | [**100**](https://www.pangram.com/history/c8c22488-c9bc-4a7a-83ff-596ced39f63a) |  |  |  |  |  |  | 1, 1, 0 | 13 |
+| M06 cargo bike | [74](https://www.pangram.com/history/61160065-2879-4eab-a486-bc153a532d43) | [**100**](https://www.pangram.com/history/ba934741-f85f-4c1b-80bc-54c26dadca62) |  |  |  |  |  | 1, 5, 0 | 9 |
+| M07 camping | [**100**](https://www.pangram.com/history/1bb74d14-1d1f-440b-b70c-d26fd677a970) |  |  |  |  |  |  | 3, 6, 1 | 25 |
+| M08 earthquakes | [**100**](https://www.pangram.com/history/053c97ec-4c5e-4aba-b0b2-e9e85aa12145) |  |  |  |  |  |  | 2, 4, 1 | 5 |
+| M09 museums | [96](https://www.pangram.com/history/70ccc495-0bd6-4f1f-97c9-4624b72f34e9) | [**100**](https://www.pangram.com/history/860ee586-f7b2-430c-8f4a-00c6fd20644c) |  |  |  |  |  | 0, 7, 0 | 13 |
+| M10 learning to drive | [59](https://www.pangram.com/history/f102c78f-3223-4ce1-a6cd-8876303252b3) | [96](https://www.pangram.com/history/91ee9cff-1021-4d16-9beb-029ab7312f40) | [**100**](https://www.pangram.com/history/eaefd399-4dce-4928-9521-90ecbf0d3382) |  |  |  |  | 5, 7, 2 | 19 |
+| M11 fever | [29](https://www.pangram.com/history/a4e7c2b6-f84a-41f4-85d9-2a5a54abaaf6) | [53](https://www.pangram.com/history/1c63925f-1fe2-4225-9d3b-cce251985656) | [65](https://www.pangram.com/history/f1cf4a5f-d299-442e-9051-e7da4c344d95) | [61](https://www.pangram.com/history/132e1e58-44ce-4385-8582-050f23746e88) | [73](https://www.pangram.com/history/e0ea304e-8ec8-4d98-8ca7-9eb167d2b357) | [**100**](https://www.pangram.com/history/80b6be15-5e7b-43fe-8ded-6cf87e25be2b) |  | 6, 5, 1 | 9 |
+| M12 bad reviews | [75](https://www.pangram.com/history/b512d0b3-ffa5-4eca-bd82-748b45a3ec7f) | [61](https://www.pangram.com/history/8b170541-368c-4781-bee8-87d8210bd864) | [70](https://www.pangram.com/history/37a2dd8f-8d11-40c0-977e-7339070b8281) | [61](https://www.pangram.com/history/d73a3399-f020-43b0-8699-7ab49eb4a6b3) | [92](https://www.pangram.com/history/a8077820-3f45-423e-b28d-f0a716c60454) | [90](https://www.pangram.com/history/e0f2c1ec-b0fa-48f3-8722-39899194ea5e) | [84](https://www.pangram.com/history/fdc53b74-6674-4f13-b484-cdea5c5759c6) [97](https://www.pangram.com/history/715eaea4-1307-4300-a648-74733b00effa) [94](https://www.pangram.com/history/c79de495-c5b6-4160-b6e8-93639c9b5cfc) | 0, 6, 3 | 21 |
+
+M01 and M12 are what is left (best 85 and 97%). Both places are marked in the dog text too ([M12](https://www.pangram.com/history/ec9b8787-a72b-469f-bb5d-ff1ccad699c1), [M01](https://www.pangram.com/history/8c124815-e28c-4271-bb97-3ea927e25e3b)), so there the words decide; by the plan another order wasn't tried, and no machine was up for a third writing of the place.
+
+**What the new steps gave:** the place alone brought M11 from 65 to 100 and M12 from 75 to 92, and did nothing for M01. Small changes brought M01 from 66 to 85 and M12 from 92 to 97, neither through. Starting from the best version instead of the last mattered three times (M02 went 45, 22, 43, 100; M12 75, 61, 70, 61).
+
+**The editor sees the rest of the article** (`patchrest.py`). Tried first on L10 and K10 without Pangram: in place of "decide who has a spare key" he now writes "cut the paragraph, the emergency section already covers the key", and in place of "restore the picnic" he has the second one cut. The cause of the repeats was that he had been told "this is all of it" about a single place.
+
+**Facts** (Claude Sonnet, as before): made up 2.3, different 4.7, missing 0.8 a text (after the sections 2.4, 4.6, 0.8), so the later steps cost nothing. L had 2.4, 5.9, 1.3.
+
+**Price:** 544 credits, 45 a text; machine $2.70, 22 cents a text.
+
+### How it reads
+
+Nobody had asked that. Reading M01, its last two lines turned out not to be sentences. So a first reader (Claude Sonnet, `reader170.py`) named every place where he stumbles, in the twelve texts, in the untouched drafts, and in twelve articles written by people from our pool of training targets; he wasn't told which is which.
+
+| | places a text | per 1,000 words | broken grammar | unclear | jumps | said twice | odd |
+|---|---|---|---|---|---|---|---|
+| the AI drafts | 0.8 | 0.9 | 0 | 4 | 4 | 0 | 2 |
+| **our texts** | **12.4** | **10.2** | 42 | 48 | 26 | 17 | 16 |
+| articles by people | 10.1 | 10.5 | 66 | 33 | 11 | 10 | 1 |
+
+Our writer is as careless as the people he learned from, but in another way: people make slips of grammar; he more often leaves a reader not knowing what is meant, jumps, or says odd things ("Take the radio off", "the one you just discovered you had down the hall"). M07 (25 places) also has the note maker's own remarks in it, "(heading: familiar dinner)"; that is a fault of our program. **A customer would send such a text back. Passing and true isn't yet good.**
+
+One reading by one judge; he counts strictly ("whether there's unresolved safety recalls" is a place too).
+
+**Next:** mend what the reader stumbles over with the smallest change, look whether the texts stay Human, and count again. That decides whether the way can be sold.
