@@ -1,6 +1,6 @@
 # Plan, frozen before anything is read: small changes in rounds, always from the best version
 
-30 December 2026, 07:32 UTC. In two tests one round of small changes raised nine of ten texts that were left over (`checks149.json`, `checks157.json`), but turned only one fully Human. Writing sections anew loses as well as wins. Not tried yet (`TRIED.md`): the small changes again and again, as Joel does it, and starting each time from the best version read, not the last.
+30 December 2026, 07:30 UTC. In two tests one round of small changes raised nine of ten texts that were left over (`checks149.json`, `checks157.json`), but turned only one fully Human. Writing sections anew loses as well as wins. Not tried yet (`TRIED.md`): the small changes again and again, as Joel does it, and starting each time from the best version read, not the last.
 
 **Texts:** the nine that aren't fully Human: L02, L03, L09 from `checks157.json`, L10 from `checks154.json` (77% there, 72% later), H06, H07, H09, K02, K10 from `checks149.json`. Start: 59, 61, 93, 77, 84, 96, 87, 74, 77%.
 
