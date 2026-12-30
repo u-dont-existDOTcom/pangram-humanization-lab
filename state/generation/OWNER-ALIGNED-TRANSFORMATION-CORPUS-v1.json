@@ -730,6 +730,70 @@
       "eligibility_scope": "Owner reauthoring with aligned rhetorical purpose but added content and precision; calibration for authorial cognition, not style-only few-shot transfer.",
       "learning_stage": "OWNER_REAUTHORING_CAPTURED; transfer not attempted",
       "new_pangram_calls": 1
+    },
+    {
+      "id": "nibbana-room-experience-owner-20261230",
+      "alignment_class": "ALIGNED_SAME_THOUGHT",
+      "topic": "Reporting an unusual room experience while removing redundant explanation across a natural section",
+      "source_family": "nibbana-room-event-owner-correction",
+      "model_before": "Awareness as one thing was gone. I was gone. What remained were the room’s flows of colored light, all experiencing themselves in indescribable perfection. Though disjoint, they were not isolated; the flows ran into and through each other, and they were connected everywhere. The colors didn’t add up to one experience, one scene with somebody watching it. There was no cosmic knower behind them congratulating himself on his achievement. There was no black void either. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.",
+      "model_before_sha256_no_terminal_newline": "b151d893e897a2598259b09d6e2962c6813330e2a7b9c98e1e009568a78f8b71",
+      "owner_aligned_after": "Awareness as one thing (and me myself) was gone, poof. What remained was the visual reality of the room, but as flows of colored light, all experiencing themselves in indescribable perfection. They were disjoint, but not truly isolated. It's like they ran into and through each other, and they were connected everywhere. Those flows were infinitely more intimate, beautiful and alive than anything I ordinarily perceive, and none of them belonged to anybody.",
+      "owner_after_sha256_no_terminal_newline": "c5571d66248431c4ea5e7e5a9290dfb215e8e9e76ad7cb0673198ecc314698e3",
+      "owner_explanation": "well that was mainly just redundant and lacked a bit of connection and natural expression.",
+      "immediate_preceding_context": "This time, my awareness dispersed, or popped like a balloon! 🎈",
+      "immediate_following_context": "I call this body-uncontained nibbāna now. It was a full unweaving because unified consciousness and the functioning body-world were gone, but unlike the fingers event I’ll tell you about below, which stayed inside the body’s sensations, its scope wasn’t limited to the body anymore. Even saying I saw the room from everywhere would leave an “I” in there seeing it. There was no “I,” or any one place the room was seen from.",
+      "further_following_context": [
+        "The light flows were each presenting every other flow from every corner and angle, with no overall background experience containing them. What appeared may still have been conditioned by the room my body had just perceived. I’m hardly claiming all of reality everywhere was on display, nor did it need to be.",
+        "The closest comparison that’s worth mentioning is the out-of-body perception in some near-death experiences (which, btw, are even more interesting than reading “trip reports.”). You’ll see reports where people are seeing things from impossible angles, and some of these were actually verified by others in the room (for more detail on that, see this systematic analysis of near-death reports, the AWARE-II cardiac-arrest study, and a recent veridical-NDE evidence scale). Unlike those reports, though, I wasn’t floating around noticing specific details. They might still help explain what I mean by an experience that wasn’t limited by the body’s vantage point anymore.",
+        "I had already gone thru the formless absorption of nothingness before the room event, and I had also experienced being everything as cosmic consciousness. Neither one liberated me the way nibbāna did. Even if you’ve never been in either of those states, I think you can imagine them: take everything away and you’ve got nothing, or expand the one experience you’re having now till it includes the whole universe."
+      ],
+      "provenance": {
+        "author_of_before": "Mixed-provenance article, assistant working Draft19 p92 (not independently human/AI certified)",
+        "author_of_after": "Joel's direct owner correction, exact text independently read from his shared Pangram result; owner authority, not independent benchmark",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "3577fe4e2e5f66f5c1970f2f1da4c1f95838a775",
+        "before_path": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-19-PROPOSED.txt",
+        "case_commit": "fe4d6217e320d4d9deca0d9dbac0725d8e41eb71",
+        "case_path": "articles/nibbana/humanize/fix-20261229-control8/OWNER-ROOM-21.json",
+        "after_boundary": "Single paragraph, exact UI text, no terminal newline"
+      },
+      "semantic_alignment": {
+        "class": "Owner-authorized contextual same-thought realization, not an exact standalone minimal pair. The core experiential observations are already present: loss of unified awareness and self, colored flows experiencing themselves, disjoint yet interconnected, intimate/alive/beautiful and belonging to nobody. Explicit sentences denying a single observer, cosmic knower, and black void are removed. The absence of observer is explicit in unchanged following p93–94, distinct from formless nothingness and cosmic consciousness in p96. Black void is not verbatim preserved in the target; owner expressly calls previous wording redundant and supplies final replacement. No general deletion authority.",
+        "exact_fact_identity": false,
+        "scope": "In full section only, with owner authorization. Not a clean isolated same-claims minimal pair."
+      },
+      "historical_detector": {
+        "before": {
+          "source": "Draft16 full scan, unchanged p92 in Draft19",
+          "link": "https://www.pangram.com/feed/3c96dee1-3972-4ee2-b418-a5b5cb2fd972",
+          "human_entire_article": "100% Human",
+          "whitespace_words_by_confidence": {
+            "High": 40,
+            "Medium": 38,
+            "Low": 18
+          }
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/e6cb2c4c-24a7-4242-a1ec-c7cc778c478f",
+          "provider_words": 74,
+          "model": "Pangram 4.2",
+          "shading": "High confidence · AI 0% · AI-assisted 0% · Human 100%",
+          "overview": "Possibly human; short-text uncertainty",
+          "scope": "standalone owner paragraph, not matching full-article scope or context-certificate"
+        }
+      },
+      "generative_delta_hypothesis": "If a passage already contains distinctive genuine observations, read the adjoining thought and identify what each sentence actually contributes. Keep the observation and its relations clear; don't add further personal material to compensate for repetitive explanation, weak joins or awkward expression. The natural section—not equal sentence count—is the unit of understanding. The intervention changed several variables and test scopes; do not infer that any lexical feature caused higher confidence.",
+      "counterrules": [
+        "No mandatory anecdotes, points of view, opinions, or invented human detail in dry or factual genres. Source-only human-rated genre controls exist (Norwick episode and transfer cases M, H, P2, T2). Genuine substance and appropriate human verbal realization are different axes.",
+        "Do not remove independent content on your own just because a similar idea occurs nearby. Here the owner specifically authorizes the deletion and preserved context accounts for the observer distinction and contrast with nothingness and cosmic consciousness.",
+        "Don't reproduce 'poof', contractions, parentheticals, or any other surface pattern as a score recipe. Keep exact owner wording in article.",
+        "Before scope was full article; after was one short paragraph. All before text was Human on full scan, but p92 had Medium/Low shading. No same-context or independent causal experiment; no transfer tested."
+      ],
+      "generation_demo_eligible": true,
+      "eligibility_scope": "Contextual same-thought lesson with exact surrounding paragraphs and owner-approved deletions; not standalone fidelity or causal test.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; transfer not attempted",
+      "new_pangram_calls": 0
     }
   ],
   "capture_requirement": {
