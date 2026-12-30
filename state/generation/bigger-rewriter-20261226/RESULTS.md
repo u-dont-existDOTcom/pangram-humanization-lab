@@ -2075,3 +2075,34 @@ Three texts, one reading each. But it is his own hand, High alone, and it still 
 **2. A general model that sees four of his fixes with his reasons and does the fifth** (`five150.py`, `checks150.json`; two tries each, alone): GPT-6.2 1 of 10 fully Human, Claude Opus 5.6 3 of 10. Of the 16 tries on passages that read Human before, 13 came out with AI marks. On the toddler passage 1 of 4. They write 43 to 71% in runs from ours, he 44 to 92%, so the share kept isn't the difference. Not adopted: general models name and plan, our writer writes.
 
 **What follows for the loop:** every reading is of the whole text; nothing is chosen because it reads Human alone; for a stubborn place its neighbours are up for change as well. If Joel is asked again he gets a whole text, not a passage out of one.
+
+## 30 December, 04:38: twelve drafts nobody has seen: 7 of 12 so far, not finished
+
+Plan: `PLAN-FRESH-12.md`. The way of the 24 on new drafts. **Stopped in the middle at 257 credits** (the frozen limit is 250): three texts of round 2 aren't read, round 3 and the small changes are still to come. So no verdict by the marks yet.
+
+| draft | after the fact editor (`checks153.json`) | round 1 (`checks154.json`) | round 2 (`checks155.json`) |
+|---|---|---|---|
+| L01 first steps in cooking | [100%](https://www.pangram.com/history/c97d13ed-c070-4669-828d-2ae8a6e36b10) |  |  |
+| L02 a dog from the shelter | [59%](https://www.pangram.com/history/e2c1b632-748b-4182-8d1c-9a005c886703) | [59%](https://www.pangram.com/history/64825fbd-ce1a-4764-86fb-77e7068ec385) | [22%](https://www.pangram.com/history/22075624-9b3c-4c07-a048-d3d08caf733e) |
+| L03 a language with half an hour a day | [0%](https://www.pangram.com/history/0a347ffb-f76e-41fe-b213-447660e3af4e) | [0%](https://www.pangram.com/history/37cd0efb-af14-4b85-ac51-c66248b36e0e) | [18%](https://www.pangram.com/history/c0b25728-f1ad-42af-90bb-e395cd4bd0cc) |
+| L04 should tipping go | [100%](https://www.pangram.com/history/48a36efc-117a-4f3d-ba81-4a97e88c98ed) |  |  |
+| L05 how the refrigerator changed eating | [33%](https://www.pangram.com/history/d257b157-7cbf-4926-a01b-a529d6b25e73) | [100%](https://www.pangram.com/history/ff2d38d3-e836-4d0d-a168-e317d607b6a0) |  |
+| L06 gas or induction | [0%](https://www.pangram.com/history/c7579150-4425-42fe-9056-7e362a671b76) | [0%](https://www.pangram.com/history/94c5aa5a-17ae-47ad-b16a-3c50d76d74b7) | [100%](https://www.pangram.com/history/14700574-f9cc-4cd5-ac5f-5790182bc79a) |
+| L07 speaking in public | [90%](https://www.pangram.com/history/6b7d3c05-3b53-432a-81c9-d1c5d61c27f4) | [100%](https://www.pangram.com/history/7b3c7942-289c-461e-add4-f6eb3b200024) |  |
+| L08 how weather forecasts are made | [100%](https://www.pangram.com/history/ec959f5c-bccc-46b4-a090-86251e9de0e0) |  |  |
+| L09 free public transport | [73%](https://www.pangram.com/history/1c865c94-3e79-45a1-ab94-0b2d950d2b70) | [82%](https://www.pangram.com/history/f81e0abe-34c1-48a6-b537-160dfb548855) | not read |
+| L10 a parent who lives alone far away | [35%](https://www.pangram.com/history/3d5bd65b-aee8-45b2-af59-fd37de5dbbf1) | [77%](https://www.pangram.com/history/f5eed367-8150-48be-b842-c60c7a3af8a6) | not read |
+| L11 high altitude and hikers | [100%](https://www.pangram.com/history/a1e97bce-4905-4e53-811b-b1ff35deab96) |  |  |
+| L12 freelancers and their prices | [57%](https://www.pangram.com/history/cc950768-080e-427e-b2e4-b73446f7c2a1) | [72%](https://www.pangram.com/history/6700b4a0-fdaa-44ff-abe6-83931c49f61b) | not read |
+| **fully Human** | **4 of 12** | **6 of 12** | **7 of 12, three not read** |
+| **mean** | 62% | 74% | 81% (the three with their last reading) |
+
+An empty cell: already fully Human, not touched again. On the 24 the same steps gave 11, 15 and 18 (79, 85 and 89%). In shares: 46, 63 and 75% there, 33, 50 and 58% or more here. **So new drafts do come out lower at the same step.** With twelve texts that can still be chance.
+
+**Facts** (Claude Sonnet, as before; a text): first writing 7.8 made up, 10.2 different, 1.7 missing; after the editor 2.7, 5.5, 0.9; after round 2 (`judge150-r2.json`) **3.2, 5.5, 0.7**. Inside the mark of 5.
+
+**What it costs:** 283 credits up to here, 24 a text on average, drafts of 970 words on average. Machine and time are in the plan's last count.
+
+**Seen on the way**
+- L06 went 0, 0, 100%: every section new each time. So a text at 0% isn't lost, and a round can also lose something: L02 went from 59 to 22%. The product should keep the best version read so far; this test goes on as frozen.
+- A look over all 36 texts after the editor (these 12 and the 24), eleven simple features against the share read as Human: texts with fewer sentences that give an order do better (14% of the sentences in those that pass, 22% in the others; rank correlation -0.39), likewise fewer beginnings such as "Next", "Another", "However" (6 and 9%; -0.29). Sentence length, its spread, paragraph length, brackets, figures: nothing. One of eleven can come out by chance, so it is a question for the next test, not a finding. It agrees with what Joel said about the renting passage (the same form again and again).

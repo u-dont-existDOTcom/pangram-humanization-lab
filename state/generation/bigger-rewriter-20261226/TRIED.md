@@ -64,7 +64,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 
 | Question | What was done | What came out | Where |
 |---|---|---|---|
-| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | running | 30 Dec |
+| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | not finished: 4, 6, then 7 of 12 with three unread (credits); 62, 74, 81%; 3.2 made up a text. Lower than the 24 at the same steps | 30 Dec 04:38 |
 
 ## What stands
 
