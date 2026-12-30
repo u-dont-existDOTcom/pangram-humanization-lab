@@ -2140,3 +2140,29 @@ The plan allowed a second reading after small changes; the credits (62 left) did
 **Price of the whole way:** 467 credits, 39 a text (35 readings, about 3 a text), machine $2.26 (19 cents a text).
 
 **Next** (needs about 250 credits): start from the best version read so far, never from the last; small changes in rounds, each time only in what is still marked; a section is written anew only when a round of small changes no longer raises it. On L02, L03, L09, L10 and the five that were left of the 24. Second question, by itself: fewer orders ("Next, spend ten minutes ...").
+
+## 30 December, 13:47: small changes in rounds: 3 of the 9 stubborn texts through, the nine from 79 to 90%
+
+Plan: `PLAN-SMALL-ROUNDS.md`. GPT-6.2 names three places a marked passage and changes each by a sentence at most; the whole text is read; the best version stays the base; places that didn't help aren't named again. No machine. 329 credits (planned: 300 at most).
+
+| text | start | round 1 (`checks158.json`) | round 2 (`checks159.json`) | round 3 (`checks160.json`) | best |
+|---|---|---|---|---|---|
+| L09 transport | 93 | [100](https://www.pangram.com/history/7fe96ddd-5873-4db5-8951-58f0d7c00a79) | | | **100** |
+| K02 compost | 74 | [64](https://www.pangram.com/history/e7ec9948-6ab4-4aab-a21d-12f910cde964) | [100](https://www.pangram.com/history/66d72f68-81bb-4ace-a0cf-9e26f181dd2f) | | **100** |
+| H07 bakery | 96 | [89](https://www.pangram.com/history/22c8bd9c-4425-4e3b-9ab3-2281e1e7d77a) | [95](https://www.pangram.com/history/e3b6c70d-c57b-42db-a9db-cd4b57f509a0) | [100](https://www.pangram.com/history/f17191ff-a719-4ae9-aa55-03c52ab22488) | **100** |
+| L02 dog | 59 | [94](https://www.pangram.com/history/0139d890-0a28-4715-b290-c039e6d93f68) | [90](https://www.pangram.com/history/93871a89-9cda-408f-8ad8-12026c779e14) | [92](https://www.pangram.com/history/79c0499b-ba0f-4777-9459-073a6289600c) | 94 |
+| L10 parent | 77 | [79](https://www.pangram.com/history/28c3d627-f703-45d0-b0b9-297881a4792f) | [94](https://www.pangram.com/history/06959d9b-ef42-482b-98dd-6e1f09b9da7c) | [94](https://www.pangram.com/history/b66e9cb6-53ea-42a7-b9ec-8a6d148cd2eb) | 94 |
+| K10 Lisbon | 77 | [83](https://www.pangram.com/history/45c8e4ff-3b3d-4c89-a790-22e5fea15a16) | [88](https://www.pangram.com/history/8af8de44-3674-4678-9289-ad8e49ac75c9) | [92](https://www.pangram.com/history/5a93e31c-9995-4ec3-b1bc-528a572dfdfe) | 92 |
+| H09 cover letter | 87 | [87](https://www.pangram.com/history/afb5e5fa-fb4a-4e0c-999a-42b37bd5c0f5) | [85](https://www.pangram.com/history/4bc2afa0-f7ec-49f5-bac0-40385d15c577) | [84](https://www.pangram.com/history/7786ba07-098a-41ec-bf77-ec4be1257e8b) | 87 |
+| H06 electricity | 84 | [82](https://www.pangram.com/history/c139c8ee-36e8-4016-8577-69f8cede95b8) | [80](https://www.pangram.com/history/727f78df-5dde-4bf9-8da8-b6e33257669b) | [68](https://www.pangram.com/history/1e473d6f-20e3-4a30-a2ec-9c8cf43d0b9e) | 84 |
+| L03 language | 61 | [61](https://www.pangram.com/history/fca6f3ef-7099-4c4d-87ff-4028ec18c460) | [44](https://www.pangram.com/history/e529fae0-d8ca-4b9e-a85c-145b77e14e8f) | [43](https://www.pangram.com/history/e5a46004-02cd-40be-a429-66ce4f2c45fe) | 61 |
+
+**By the frozen marks 3 of 9 is undecided** (5 or more: the standard step; 2 or fewer: no).
+
+1. **It works on some and not at all on others.** Six rose (three to the end), three never moved in three tries: H06, H09, L03. All three are steps in a row ("Next, spend ten minutes ...", numbered tips). Other sentences don't help there, so what is left to change is the order and the form.
+2. **91 to 98% of the words stay.**
+3. **Facts:** the judge counts 15 made-up statements in the six risen texts before and 26 after. Held against the changes themselves that is mostly the judge: H07 went from 3 to 6 though its only changes are two orders turned into questions. K02 got one real addition (a little water if the bedding is too dry). A judge's count of one run is off by about three a text; whoever compares two versions has to look at the changes, not at two counts.
+
+**Where the whole way stands with this step:** the twelve new drafts 9 of 12 fully Human, 96% on average (the frozen count without it stays 8 of 12, 90%); the 24 known ones 21 of 24, 98%.
+
+**Next:** for steps in a row another form, not other sentences: fewer orders, the reason first, two or three steps told together (the hint of 04:38). H06, H09 and L03, and the first writing of new advice texts.

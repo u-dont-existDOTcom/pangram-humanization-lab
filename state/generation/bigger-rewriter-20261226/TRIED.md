@@ -66,8 +66,8 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 |---|---|---|---|
 | Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | **8 of 12 fully Human, 90% on average, 2.4 made up a text**; undecided by the marks (10 holds, 7 doesn't). By step 4, 6, 7, 8, 8. Lower than the 24 at every step | 30 Dec 07:29 |
 | Small changes put straight into the whole text (GPT, three places a marked passage) | the four that were left of the twelve | all four higher (0 to 59, 53 to 61, 89 to 93, 67 to 72), none fully; 86 to 97% of the words stay; no machine | 30 Dec 07:29 |
-| Small changes in rounds, always from the best version read | the nine that are left, `PLAN-SMALL-ROUNDS.md` | first round written, not read (credits) | 30 Dec |
+| Small changes in rounds, always from the best version read | the nine that are left, `PLAN-SMALL-ROUNDS.md` | **3 of 9 fully Human, the nine from 79 to 90%**; undecided. Three texts of steps in a row never moved | 30 Dec 13:47 |
 
 ## What stands
 
-**The best honest rate on drafts nobody had seen, with facts kept: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text** (the whole way: writer n23, editor, marked sections anew, small changes; 39 credits and 19 cents of machine a text). On the 24 that had been used before: 19 of 24, 97%. At the first try without the fact editor: 15 of 24, 90%, but 11 made-up statements a text. Next: start from the best version, small changes in rounds.
+**The best honest rate on drafts nobody had seen, with facts kept: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text** (the whole way: writer n23, editor, marked sections anew, small changes; 39 credits and 19 cents of machine a text). On the 24 that had been used before: 19 of 24, 97%. At the first try without the fact editor: 15 of 24, 90%, but 11 made-up statements a text. With small changes in rounds on what was left: 9 of 12, 96%; the 24 known ones 21, 98%. Next: another form for steps in a row.
