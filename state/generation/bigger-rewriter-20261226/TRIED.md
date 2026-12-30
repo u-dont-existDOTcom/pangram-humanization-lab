@@ -23,7 +23,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Points from people's articles put into the draft | as many as the draft has; one for every three | they helped because they brought room; not needed | 28 Dec 14:35 to 23:00 |
 | **Room for each point** | 20, 27, 36, 60 words a note | **36 is best: 90% on 18 drafts, 81 to 86% on twelve new ones**; 60 brings nothing more | 28 Dec 23:00; 29 Dec 13:47 |
 | Uneven plan, linked notes, harder cut | nine and 24 drafts | no gain; linked notes 52% against 75% | 29 Dec 13:47, 16:45 |
-| Few matters, each developed | `checks128.json`, `checks133.json` | written, not read | 29 Dec 20:00 |
+| Few matters, each developed | the 24 drafts, same writer | worse: 10 of 24, 85% against 15 of 24, 90% | 30 Dec 01:00 |
 
 ## How it is written
 
@@ -33,6 +33,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Long drafts whole or in sections? | six and twelve drafts | in sections (77% against 65%); up to 800 words whole | 28 Dec 19:40, 23:00 |
 | **Only the marked sections anew** | 21 sections that had failed twice | **20 of 21 get through in further tries when read by themselves**; side by side some turn again | 28 Dec 19:40 |
 | Keep the Human beginning, go on from there | 13 stubborn drafts | 6 of 13; with everything 23 of 28 have a fully Human version (several readings each, no pass rate) | 27 Dec 23:55 |
+| **Pangram in the loop, only marked sections anew, whole text read each time** | the nine of n23's 24 that failed | 15, 19, 20, 20 of 24 after no, one, two, three rounds; the texts are first writings with 12 made-up statements | 30 Dec 01:00 |
 | Word choice | 0.85, 0.95, free, rare words cut | 0.95; free and cut are worse | 29 Dec 16:45 |
 | Our own detectors as judges of tries, or as teachers | several rounds, 64 tries a draft | don't lead to passes on fresh drafts | 27 Dec 12:20 to 28 Dec 13:00 |
 
@@ -53,7 +54,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Small repairs by GPT, Claude, gpt-oss | several | better texts; readings fall a little; whole texts repaired by GPT or Claude read 0% | 28 Dec 23:00 |
 | Editor and writer in a loop, facts and clearness | three rounds, GPT-6.2 | made-up facts down by half or more; 13 to 11 and 15 to 11 of 24 | 29 Dec 04:35, 13:47 |
 | Does an editor see what Joel changes? | 81 of his fixes, no credits needed (`bench137.py`) | rules 0.59, rules and examples 0.59 and 0.62, reader chain 0.51 and 0.57, eight of his fixes 0.64 and 0.66; "the later the likelier" alone 0.66 | 29 Dec 20:00 |
-| His rules or the reader chain as the editor's notes, our writer revises | `checks131.json` | written, not read | 29 Dec 20:00 |
+| The reader chain (his rules, one of his fixes) as the editor's notes, our writer revises | 13 texts | nothing: 4 of 13, 62% before and after | 30 Dec 01:00 |
 
 ## What stands
 

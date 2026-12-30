@@ -1990,3 +1990,34 @@ Before renting a machine for point 5 of 20:00 (people's paragraphs with Joel's m
 **The remaining arms of the yardstick** (81 fixes, `bench137.py`): rules and eight fixes together 0.59 (GPT-6.2) and 0.62 (Claude Sonnet), the reader chain with Claude Sonnet 0.57. Still nobody above "the later the likelier" (0.66).
 
 **Next, when there are credits:** `checks131.json` (135), then the nine drafts of `checks119.json` that failed: only the marked sections written anew by n23, up to three tries a section, each read by itself, and the whole text once at the end (about 250 credits, a machine for about an hour, rented only then).
+
+
+## 30 December, 01:00: Joel's rules as the editor change nothing in the count, the new plan is worse, writing only the marked places anew takes 15 of 24 to 20
+
+Joel loaded 3,000 credits at 00:37 (a fresh account). Read so far: 1,048 credits.
+
+**1. The reader chain as the editor's notes, our writer revises** (`checks131.json`, plan of 29 December, 18:32 and 19:21): before 4 of 13 fully Human, 62% on average; after **4 of 13, 62%**. By the frozen mark (6 or fewer) it doesn't help in this form. One text went from 84 to 100%, one from 100 to 89%, the rest stayed within ten points or fell by 15. That fits the free yardstick: the editor doesn't mark the places Joel would. The second set of notes (rules without the chain) isn't read: the same writer, the same editor, less chance.
+
+**2. Few matters, each developed** (`plan113.py`, `plan114.py`, writer n23)
+
+| texts | plan as before | few matters, developed |
+|---|---|---|
+| the 13 sets of model points of the crossing (`checks128.json`; before: n22) | 4 of 13, 62% | 6 of 13, 81% |
+| the 24 drafts (`checks129.json`; before: n23) | **15 of 24, 90%** | **10 of 24, 85%** |
+
+On the 24, where the writer is the same, it is worse. By the frozen marks no gain in either. Not adopted. The gain on the 13 may come from n23 alone; that isn't worth 138 credits any more.
+
+**3. Pangram in the loop** (`swap137.py`): the nine of n23's 24 texts that weren't fully Human. Only the marked section is replaced by the next of the writer's other tries, or a marked end is cut; the rest stays word for word; one reading of the whole text a round.
+
+| | fully Human of 24 | mean of all 24 | credits |
+|---|---|---|---|
+| first writing | 15 | 90% | |
+| round 1 (`checks140.json`) | 19 | 94% | 137 |
+| round 2 (`checks141.json`) | 20 | 97% | 88 |
+| round 3 (`checks142.json`) | 20 | 97% | 74 |
+
+What is left after round 3 (`win142.json`): H07 65%, H09 96%, K07 98%, K10 62%. So a third to a half of the stubborn ones get through a round at first, then it stops: the parts that stay marked stay marked whatever the try.
+
+**This isn't good enough by itself.** These are first writings: 11.6 statements a text that aren't in the draft, 13.8 that say something else, 4.7 missing (nine texts, Claude Sonnet).
+
+**4. Not read on purpose:** `checks127.json` (a person's points by way of a machine's draft): 26 December, 21:25 has the answer, 14 of 14 fully Human when a machine wrote a person's points up first. `checks132.json` to `checks134.json` (n24): the writer makes more up. `checks139.json` (only marked places in AI drafts changed): 95% of the words are the draft's.
