@@ -1,0 +1,14 @@
+# PLAN-KINDS.md: one machine, two writers one after the other (n23 for people/example/clean, n24 for the same prompts), then it is given back.   bash setup200.sh   (needs job144/gen200.json, gen201.json)
+cd ~/claude-work/hip-test/run3 || exit 1; rm -rf job200; mkdir -p job200/q job200/hold job200/n16 job200/n17; cp job144/desk.py job144/merge.py job200/; cp /mnt/hdd/home/joel/claude-train/late29/n23/adapter_config.json job200/n16/; cp /mnt/hdd/home/joel/claude-train/late29/n24/adapter_config.json job200/n17/
+cp job144/gen200.json job200/q/; cp job144/gen201.json job200/hold/
+python3 - <<'P'
+s = open('job144/job.sh').read(); i = s.index('until [ -s n16/adapter_model'); s = s[:i] + r'''until [ -s n16/adapter_model.safetensors ]; do sleep 3; done; sleep 2; MERGE_BASE=$(tail -1 l1) python merge.py n16 /root/mn16 2>&1 | grep ^MERGED || bad merge; until [ -s vready ]; do sleep 3; done; say "WRITER n23 READY"
+(until [ -e q/gen200.done ]; do sleep 2; done; touch q/STOP) & $V desk.py /root/mn16 >> desk.log 2>&1; [ -e q/gen200.done ] || bad "desk n23: $(tail -1 desk.log | cut -c1-200)"; say "n23 has written"
+until [ -s n17/adapter_model.safetensors ]; do sleep 3; done; sleep 2; rm -rf /root/mn16 q/STOP; MERGE_BASE=$(tail -1 l1) python merge.py n17 /root/mn17 2>&1 | grep ^MERGED || bad merge n24; mv hold/gen201.json q/; say "WRITER n24 READY"
+$V desk.py /root/mn17 >> desk.log 2>&1
+'''; open('job200/job.sh', 'w').write(s)
+g = open('go190.sh').read().replace('190', '200').replace('PLAN-SAME-INPUTS.md', 'PLAN-KINDS.md').replace('job144', 'job200').replace('late29/n23/adapter_model.safetensors /root/job/n16/adapter_model.safetensors 12 > up200.log 2>&1', 'late29/n23/adapter_model.safetensors /root/job/n16/adapter_model.safetensors 12 > up200.log 2>&1; python3 upmany.py run200 $T/late29/n24/adapter_model.safetensors /root/job/n17/adapter_model.safetensors 12 >> up200.log 2>&1').replace('MAX_USD=8 MAX_HOURS=5', 'MAX_USD=4 MAX_HOURS=2.5'); assert 'n24' in g; open('go200.sh', 'w').write(g)
+h = open('guard190.sh').read().replace('190', '200').replace("  [ -e $R/STOP ] && exit\n", "  [ -e $R/STOP ] && exit\n  [ -s $R/out/texts/gen200.json ] && [ -s $R/out/texts/gen201.json ] && { echo \"$(date -u +%T) both sets are home, giving back\"; touch $R/STOP; exit; }\n"); assert 'both sets' in h; open('guard200.sh', 'w').write(h)
+P
+: "${VAST_KEY_FILE:?set it first}"; export XDG_RUNTIME_DIR=/run/user/$(id -u); systemctl --user reset-failed go200 2>/dev/null
+systemd-run --user --unit=go200 --setenv=VAST_KEY_FILE="$VAST_KEY_FILE" --setenv=HOME=$HOME --setenv=PATH="$PATH" -p MemoryMax=3G bash -c "cd ~/claude-work/hip-test/run3 && bash go200.sh" 2>&1 | head -1; sleep 20; cut -c1-160 drive-200.log; ls -la job200 job200/q | cut -c30-; tail -5 job200/job.sh | cut -c1-260; grep upmany go200.sh | cut -c1-400; date -u +%T
