@@ -82,6 +82,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | One finished human example in front of the prompt; "fictional" taken out of the notes | the eight that fail | 43 and 12% against 30 and 20%: no | 30 Dec 22:06 |
 | n24 (from machine notes to people's texts) as the first writer | the same eight | **6 of 8 fully Human, 90%**, but 13.6 points missing and 15 made up a text; its most faithful tries 4 of 5 | 30 Dec 22:06 |
 | Can n24 be held to the draft? | steps of 200 words, the most faithful of sixteen kept, then the editor who also asks for missing points; `PLAN-WALK.md` | made up 15 to 4.2, missing 13.6 to 4.3 a text, quality 65; **the five hardest texts 74% against n23's 23%**, one fully Human. Ten still to be read | 30 Dec 23:03 |
+| Are the small changes true to the draft? | 18 changed places held against the draft one by one | **10 of 18 wrong or a point lost**; taken back, made anew with the objection, 10 of 10 right | 30 Dec 23:10 |
 
 ## What stands
 

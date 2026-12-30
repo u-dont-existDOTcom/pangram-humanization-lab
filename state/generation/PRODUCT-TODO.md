@@ -5,6 +5,7 @@ Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewri
 ## 30 December 2026, 23:03 UTC, the walk
 
 - **Write in steps and keep the most faithful of many tries** before anything is edited. It costs machine time and a reader, no credits, and halves the faults before the editor starts.
+- **Every small change is checked against the draft before it stays**, and a refused one is made anew with the objection. Without that, 10 of 18 were wrong.
 - **The editor has to ask for missing points**, not only object to wrong ones; the list of what is still missing goes to the user.
 
 ## 30 December 2026, 22:07 UTC, whose points they are

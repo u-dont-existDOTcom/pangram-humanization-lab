@@ -2469,6 +2469,8 @@ By the frozen marks (4 or fewer made up and missing: read; above 7: don't) that 
 
 **One of five fully Human, no text at 0 any more.** What is marked now are places, not whole texts: the moral at the end of N47, the last third of N40, the solutions and the discussion questions of N15, the two scenes in the warehouse of N24. That is the state from which M01 to M12 went from 5 to 10 of 12 with new places and small changes. The frozen marks speak of all fifteen (10 or more: it becomes the way; 6 or fewer: it doesn't help), so **nothing is decided yet**.
 
-**Open:** the other ten (`checks212.json`, 114 credits), then a round of small changes in the four that are marked (`checks213.json`, about 45). Credits left: 3. Not known yet either whether n24 or the walk did it; n23 hasn't walked.
+**Open:** the other ten (`checks212.json`, 114 credits), then a round of small changes in the four that are marked (`checks215.json`, about 45; not `checks213.json`, see below). Credits left: 3. Not known yet either whether n24 or the walk did it; n23 hasn't walked.
 
 53 credits. Machine $1.21, given back at 22:54.
+
+**Added at 23:10: the small changes themselves have to be checked.** Before they were read, each of the 18 changed places in the four texts was held against the author's draft (`smallcheck.py`). **10 of 18 said something wrong or lost a point**; one made the tester the designer of the dashboard. They were taken back. An editor who sees the draft, the refused change and the objection then made another one for each of the ten (`smallagain.py`); all ten passed the same check at the first try (`small215-log.json`). From now on no small change goes in without this check. The twelve drafts M went through small changes without it; their made-up statements were counted afterwards as a whole (2.3 a text), so their figure stands.

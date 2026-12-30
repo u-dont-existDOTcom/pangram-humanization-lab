@@ -1,0 +1,122 @@
+[
+ {
+  "text": "N15",
+  "old": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? When might that be the better financial choice? How should that decision be made? What would change if one of Harvest Table’s competitors decided to pay workers more during the winter?",
+  "new": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? How should Harvest Table decide when it would come out ahead financially by turning down a booking? How might Harvest Table change its approach if one of its competitors offered workers higher pay over the winter?",
+  "tried": [
+   {
+    "new": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? How should Harvest Table decide when it would come out ahead financially by turning down a booking? How might Harvest Table change its approach if one of its competitors offered workers higher pay over the winter?",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N15",
+  "old": "1. How should Harvest Table determine whether or not the new winter product is worth pursuing? What measures should it look at beyond a direct profit from the prepared meals?",
+  "new": "1. How should Harvest Table decide whether the winter prepared meals are worth pursuing? Besides the profit on the meals themselves, what else should the firm measure?",
+  "tried": [
+   {
+    "new": "1. How should Harvest Table decide whether the winter prepared meals are worth pursuing? Besides the profit on the meals themselves, what else should the firm measure?",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N15",
+  "old": "In the end, Marisol decided to pursue a number of options to reduce the impact of the seasonal demand. She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising. She also would make sure that she always booked just enough work for the peak weeks so that she had plenty of experienced workers on staff.",
+  "new": "In the end, Marisol decided to try several ways to smooth out the seasonal ups and downs. She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising. For the peak weeks, she would take bookings only up to the point where she still had plenty of experienced staff to cover the work.",
+  "tried": [
+   {
+    "new": "In the end, Marisol decided to try several ways to smooth out the seasonal ups and downs. She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising. For the peak weeks, she would take bookings only up to the point where she still had plenty of experienced staff to cover the work.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N24",
+  "old": "The design for consumer applications usually gets a lot of attention, and I want to focus on developing interfaces for special-purpose systems which often do not get the same care. This results in many fictional warehouse coordinators, medical technicians, and dispatchers being forced to adapt to poorly designed specialized software which they use every day. I am particularly interested in designing applications for industrial contexts, such as the dispatch dashboard I described above.",
+  "new": "The design for consumer applications usually gets a lot of attention, and I want to focus on developing interfaces for special-purpose systems which often do not get the same care. That often leaves the fictional warehouse coordinators, medical technicians, and dispatchers having to adapt to poorly designed software they depend on every day. I’m particularly interested in designing interfaces for industrial settings, like the dispatch dashboard I tested at Meridian.",
+  "tried": [
+   {
+    "new": "The design for consumer applications usually gets a lot of attention, and I want to focus on developing interfaces for special-purpose systems which often do not get the same care. That often leaves the fictional warehouse coordinators, medical technicians, and dispatchers having to adapt to poorly designed software they depend on every day. I’m particularly interested in designing interfaces for industrial settings, like the dispatch dashboard I tested at Meridian.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N24",
+  "old": "I decided to leave my test desk and spend the following two days shadowing the coordinators on the warehouse floor to see what had gone wrong. What I saw during those two days made me realize that the dashboard we had built had a long way to go before it could really help the people working in the warehouses.",
+  "new": "I decided to leave my test desk and spend the following two days shadowing the coordinators on the warehouse floor to see what had gone wrong. Watching them work under pressure, I realized how far off we’d been about what they needed the dashboard to do for them.",
+  "tried": [
+   {
+    "new": "I decided to leave my test desk and spend the following two days shadowing the coordinators on the warehouse floor to see what had gone wrong. Watching them work under pressure, I realized how far off we’d been about what they needed the dashboard to do for them.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N40",
+  "old": "Make sure that you have enough information about the issue before you escalate it, such as the steps required to reproduce it, as well as the expected and actual results, timestamps, user account identifiers, environment details, and anything else that could potentially be useful. These reviews should be handled weekly by the support leads and engineering managers.",
+  "new": "Make sure that you have enough information about the issue before you escalate it, such as the steps required to reproduce it, as well as the expected and actual results, timestamps, user account identifiers, environment details, and anything else that could potentially be useful. Support leads and engineering managers should meet briefly each week to look at technical issues that keep coming up, see what’s missing from the internal documentation and work out how to improve the handoff.",
+  "tried": [
+   {
+    "new": "Make sure that you have enough information about the issue before you escalate it, such as the steps required to reproduce it, as well as the expected and actual results, timestamps, user account identifiers, environment details, and anything else that could potentially be useful. Support leads and engineering managers should meet briefly each week to look at technical issues that keep coming up, see what’s missing from the internal documentation and work out how to improve the handoff.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N40",
+  "old": "It may be beneficial to make it a requirement that the escalation template is completed by the customer service representative before transferring the issue to the engineering team.",
+  "new": "Support agents must fill out the escalation template before they pass a ticket on to engineering.",
+  "tried": [
+   {
+    "new": "Support agents must fill out the escalation template before they pass a ticket on to engineering.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N40",
+  "old": "The issues that are occurring between customer service and engineering seem to be caused by a difference in both the information and the priority scales that each team is using. It is recommended that mandatory intake and triage are created, that the issue tracking software and the CRM software are combined, that the teams agree upon a scale of severity, and that a new position is created to serve as the interface between customer service and engineering, or that senior support people rotate into this position for a time.",
+  "new": "Support often sends engineering too little information to diagnose a problem, and the two teams sometimes disagree about how urgent it is. We recommend requiring support agents to fill in the diagnostic details on an escalation form before sending a ticket to engineering, having a new Technical Support Engineer or senior support specialists taking turns check that they can reproduce the bug before it reaches developers, linking the CRM and the issue tracker so updates in either appear in both, and agreeing on a severity scale across the two teams.",
+  "tried": [
+   {
+    "new": "Support often sends engineering too little information to diagnose a problem, and the two teams sometimes disagree about how urgent it is. We recommend requiring support agents to fill in the diagnostic details on an escalation form before sending a ticket to engineering, having a new Technical Support Engineer or senior support specialists taking turns check that they can reproduce the bug before it reaches developers, linking the CRM and the issue tracker so updates in either appear in both, and agreeing on a severity scale across the two teams.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N47",
+  "old": "My modest takeaway for this story is that admitting your error is not so much about being virtuous but about being economical. We can waste a lot of time and effort trying to avoid admitting we were wrong. But what looks like competence is how you act in the minutes after you realize you were wrong.",
+  "new": "I think the best reason to own up to a mistake early is the time and trouble it saves. We can waste a lot of time and effort trying to avoid admitting we were wrong. If you want to see how competent someone is, I’d say you learn the most in the first few minutes after they realize they were wrong.",
+  "tried": [
+   {
+    "new": "I think the best reason to own up to a mistake early is the time and trouble it saves. We can waste a lot of time and effort trying to avoid admitting we were wrong. If you want to see how competent someone is, I’d say you learn the most in the first few minutes after they realize they were wrong.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N47",
+  "old": "And notice she also fixed the system as well as the two mistakes. Checking the leave calendar first to mark possible problems then putting together the schedule and checking against the leave calendar again seems like a better process. That was a useful thing to add to her checklist for making the schedule.",
+  "new": "And notice she also fixed the system as well as the two mistakes. She added a step to her checklist: open the leave calendar and mark any conflicts before putting the schedule together, then check it against the calendar again before sending it out. That way, if she misses something the first time, she gets another look at it while the schedule is still a draft.",
+  "tried": [
+   {
+    "new": "And notice she also fixed the system as well as the two mistakes. She added a step to her checklist: open the leave calendar and mark any conflicts before putting the schedule together, then check it against the calendar again before sending it out. That way, if she misses something the first time, she gets another look at it while the schedule is still a draft.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ }
+]
