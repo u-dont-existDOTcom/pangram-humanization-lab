@@ -7,11 +7,13 @@
 - **B (control for the form):** the same place, the notes as they are, n23 writes eight tries again, everything else the same.
 - **C (GPT writes the place itself in the form of A).** It costs no machine; so far whole passages by GPT read AI.
 
-**Texts:** the marked places of L03 (two), H06, H09, and, so that it isn't three texts only, the marked places of L02, L10, K10 (best versions so far). Seven texts, one version an arm, read whole: about 280 credits.
+**Texts:** the marked places of L03 (two), H06, H09, and, so that it isn't three texts only, the marked places of L02, L10, K10 (best versions so far). Six texts, seven or eight places, one version an arm, read whole: about 250 credits.
 
 **What counts:** texts higher than their best version; fully Human; facts by looking at the changed place (points missing, statements added).
-- **A higher in 5 or more of 7, and in more than B:** the plan step gets this rule for every place that gives instructions, and is tested on new advice drafts.
+- **A higher in 4 or more of 6, and in more than B:** the plan step gets this rule for every place that gives instructions, and is tested on new advice drafts.
 - **A no better than B:** the form isn't it.
 - C is only read as a comparison.
 
-**Limits:** seven texts that have been read many times.
+**Limits:** six texts that have been read many times.
+
+Corrected at 14:14 UTC, before anything was written or read: the first version counted seven texts (5 of 7).
