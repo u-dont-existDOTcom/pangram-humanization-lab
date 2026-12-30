@@ -60,6 +60,12 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | GPT or Claude sees four of Joel's fixes with his reasons and does the fifth | 5 passages, two tries each, read alone | 1 of 10 and 3 of 10 fully Human; 13 of 16 passages that were Human before got AI marks | 30 Dec 03:10 |
 | Joel's own fixes (Human alone) put back into the whole text | 3 texts | all three stay AI, his passages too; the surroundings decide | 30 Dec 03:10 |
 
+## The whole way
+
+| Question | What was done | What came out | Where |
+|---|---|---|---|
+| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | running | 30 Dec |
+
 ## What stands
 
 The best honest rate on drafts nothing was tuned on: **15 of 24 fully Human at the first try, 90% on average** (n23, 36 words a note, sections). With Pangram in the loop and every new part checked for facts: 19 of 24, 97%, on the same 24. Next: that way from beginning to end on new drafts.
