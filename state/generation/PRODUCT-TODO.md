@@ -2,6 +2,12 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 30 December 2026, 16:40 UTC, what the swap and order tests mean for the product
+
+- **Moving a paragraph is a log entry of its own** ("you name heating as the biggest consumer and begin with light bulbs"), with its reason, to be undone alone. It can bring a text through without changing a word, but only near the end, when one place is still marked.
+- **The fact editor has to see the rest of the text.** Otherwise he asks for points that already stand elsewhere, and the text says them twice.
+- **A reader checks every new order** before the user sees it: half of the first proposals had a place that no longer followed.
+
 ## 30 December 2026, what the twelve new drafts mean for the product
 
 - **Always keep the best version read so far.** A section written anew can lose what was won (59 to 22 to 0%, then back to 59 with small changes). The user can go back to any version.

@@ -2205,3 +2205,41 @@ By the frozen rules this is mixed, so no rule for all three. Text by text it is 
 **Where the 36 stand:** new drafts 11 of 12 (L03 is left), the 24 known ones 22 (K10 97%, H09 87%). These are best versions after many tries, not a rate.
 
 **Machine:** about $2.30 for the writing (the run that did the work cost $0.70). It took eight rentals: one never answered, three loaded at 7, 19 and 44 MB/s, one stood still in the download after 14 GB, one twice couldn't read the Python package list. `drive.py` now tests both downloads first, asks for a fresh list of offers and doesn't take a failed machine again.
+
+## 30 December, 16:40: the order alone isn't the first step: 2 of 21
+
+Plan `PLAN-ORDER-FIRST.md`, `order167.py`, orders with their reasons in `order167.json`, texts `checks167.json`. The 21 texts that were marked after the fact editor, in an order GPT-6.2 could defend as an editor, no word changed. About 235 credits, no machine.
+
+A second reader (Claude Sonnet) stumbled over 10 of the 21 first orders (a thing used before it is introduced, a list torn from its introduction); after mending, two were left, both back in the author's own order. For H04, K01 and K03 the author's order was the best one; they count as not passed.
+
+**2 of 21 fully Human** (K02, K05), the mean from 54 to 61%; 9 higher, 4 lower. In the same place of the way, writing the marked sections anew brought 6 of 21 through, mean 69%. By the frozen marks (3 or fewer) the order **isn't the first step**. The second orders were not read.
+
+| | after the fact editor | another order | marked sections anew (known) |
+|---|---|---|---|
+| H04 | 0 | no better order found | 100 |
+| H06 | 30 | [24](https://www.pangram.com/history/911ceb94-6ff4-4a48-bc3a-d697bf224687) | 0 |
+| H07 | 71 | [72](https://www.pangram.com/history/28284517-af29-4c61-b136-ec674b3786d3) | 74 |
+| H09 | 51 | [67](https://www.pangram.com/history/b5d17b7d-6431-47e9-9e0b-8271aab22bf9) | 50 |
+| H10 | 45 | [36](https://www.pangram.com/history/4847823e-5e2f-456e-bdeb-98d42110953f) | 82 |
+| K01 | 93 | no better order found | 100 |
+| K02 | 50 | [**100**](https://www.pangram.com/history/6559215b-45bc-483a-aea9-5af738511aba) | 66 |
+| K03 | 81 | no better order found | 86 |
+| K05 | 93 | [**100**](https://www.pangram.com/history/5a6f7520-8f5e-451b-b80c-5971c88d1e08) | 100 |
+| K07 | 88 | [83](https://www.pangram.com/history/3d563d02-e1be-493e-8ad0-477f12dda92d) | 95 |
+| K09 | 64 | [69](https://www.pangram.com/history/e8e72bc3-eaea-4442-a9b5-51cc1b774556) | 100 |
+| K10 | 38 | [38](https://www.pangram.com/history/aa64168b-f8c6-4475-bc41-2b2ab520b22c) | 36 |
+| K11 | 88 | [78](https://www.pangram.com/history/693db05c-30fd-44e9-b7b4-1922369427ed) | 60 |
+| L02 | 59 | [79](https://www.pangram.com/history/8094c835-ec62-4080-86a3-e2892c4f6447) | 59 |
+| L03 | 0 | [0](https://www.pangram.com/history/87efb897-74a6-40cc-bcbb-2326b16f7728) | 0 |
+| L05 | 33 | [33](https://www.pangram.com/history/e598ebff-0558-42ef-a3c1-c4a43b136826) | 100 |
+| L06 | 0 | [34](https://www.pangram.com/history/23660abd-dc82-4041-b82b-4622c92a8478) | 0 |
+| L07 | 90 | [90](https://www.pangram.com/history/def53bbb-99c6-4b64-8235-2fd3965e897c) | 100 |
+| L09 | 73 | [73](https://www.pangram.com/history/ca78b1c0-e236-4ca1-8ac9-ac4342f9afea) | 82 |
+| L10 | 35 | [54](https://www.pangram.com/history/cae710b2-dcd5-416e-bcba-413ebdad59ca) | 77 |
+| L12 | 57 | [72](https://www.pangram.com/history/b269b90f-24b5-4d9b-a133-fc84d470ecbc) | 72 |
+
+**What this says about H06:** in its earlier wording another order did nothing (30 to 24). It did everything in the version where small changes had left one single marked place that reads Human elsewhere. So the order is a tool for the end of the way, not for the beginning.
+
+**The end of the way now, as a recipe to test:** when one or two places stay marked, put the place into a text that passes (about 12 credits). Human there: its words are fine; two or three sensible orders of the text's paragraphs. AI there: the place is written anew from its notes, by the writer, and the editor sees the rest of the text, so that he doesn't order what already stands elsewhere.
+
+**Next:** build that in (the editor sees the rest) and measure the whole way on twelve new drafts nobody has seen, against 8 of 12.
