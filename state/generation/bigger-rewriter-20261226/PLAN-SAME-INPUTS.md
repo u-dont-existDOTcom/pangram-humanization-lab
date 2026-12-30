@@ -17,3 +17,12 @@
 **What counts, quality:** the public judging prompt of HumanizerEval (`docs/community-judge.txt`, eight marks, their weights), judged by GPT-6.2 Sol and Claude Opus 5.5, two of their three judges, each apart, the average reported with both. Their November scores come from an unpublished prompt, so the two can't be put side by side to the point. **Only a difference of 10 points or more is called one**, until our judges have been checked against texts they scored. Told besides: our own reader (places a text), made-up statements, credits, machine, length.
 
 **Limits:** 15 texts; other detectors aren't looked at (for now only Pangram counts); at most 700 of the 951 credits.
+
+**Stopped after round 1 of step 2, 20:58 UTC** (4 of 15 fully Human, 696 credits left): 12 can't be reached with any likelihood, 14 not at all. It counts as *clearly behind* on these texts. Quality is still judged on the best versions.
+
+**Why do they fail? Frozen before the readings** (`voice195.py`, `checks195.json`). Explainers and essays get through, the personal statement, both reports, the case study and the reflective essays don't. All 15 were written with `voice: none`, also those told by an "I", and the note maker turns the subject into the most formal request there is ("Write a statement of purpose for a grad school application ..."). Neither has ever been varied. Eight failing texts (N15, N16, N24, N32, N38, N40, N47, N49), the first writing only, no editor, the first try of the right length:
+- *raw*: as they were written tonight
+- *voice*: the same request and notes, voice *own* for those with an "I" (N24, N47, N49), *light* for the others
+- *blog*: the same with a blog post asked for in place of the formal kind
+
+An arm helps if its mean is 30 points or more above *raw*, or three or more texts more are fully Human. If *raw* is already far above the readings after the editor (0, 19, 0, 0, 68, 0, 47, 39), the editor takes it away, and that is the thing to change. About 200 credits.
