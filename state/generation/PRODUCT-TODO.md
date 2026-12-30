@@ -2,6 +2,13 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 30 December 2026, what the twelve new drafts mean for the product
+
+- **Always keep the best version read so far.** A section written anew can lose what was won (59 to 22 to 0%, then back to 59 with small changes). The user can go back to any version.
+- **Small changes come first, new sections second.** They keep about nine words of ten, cost no machine and fit the log: each is one sentence with one reason, to be undone alone.
+- **Judge the whole text, never a passage alone.** Passages that read Human alone read AI inside a text, Joel's own included.
+- About three readings a text have to be in the price.
+
 ## 29 December 2026, what the night's tests mean for the product
 
 - **The loop is the product's core:** editor reads against the draft, writer revises, editor picks, two or three rounds. Every change has its reason in the log already ([example](bigger-rewriter-20261226/example-renting-or-buying-2.md)). A paragraph that is moved is a log entry too, and can be moved back.

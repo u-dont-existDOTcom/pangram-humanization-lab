@@ -64,8 +64,10 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 
 | Question | What was done | What came out | Where |
 |---|---|---|---|
-| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | not finished: 4, 6, then 7 of 12 with three unread (credits); 62, 74, 81%; 3.2 made up a text. Lower than the 24 at the same steps | 30 Dec 04:38 |
+| Does the whole way hold on drafts nobody has seen? | twelve new ones, `PLAN-FRESH-12.md` | **8 of 12 fully Human, 90% on average, 2.4 made up a text**; undecided by the marks (10 holds, 7 doesn't). By step 4, 6, 7, 8, 8. Lower than the 24 at every step | 30 Dec 07:29 |
+| Small changes put straight into the whole text (GPT, three places a marked passage) | the four that were left of the twelve | all four higher (0 to 59, 53 to 61, 89 to 93, 67 to 72), none fully; 86 to 97% of the words stay; no machine | 30 Dec 07:29 |
+| Small changes in rounds, always from the best version read | the nine that are left, `PLAN-SMALL-ROUNDS.md` | first round written, not read (credits) | 30 Dec |
 
 ## What stands
 
-The best honest rate on drafts nothing was tuned on: **15 of 24 fully Human at the first try, 90% on average** (n23, 36 words a note, sections). With Pangram in the loop and every new part checked for facts: 19 of 24, 97%, on the same 24. Next: that way from beginning to end on new drafts.
+**The best honest rate on drafts nobody had seen, with facts kept: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text** (the whole way: writer n23, editor, marked sections anew, small changes; 39 credits and 19 cents of machine a text). On the 24 that had been used before: 19 of 24, 97%. At the first try without the fact editor: 15 of 24, 90%, but 11 made-up statements a text. Next: start from the best version, small changes in rounds.

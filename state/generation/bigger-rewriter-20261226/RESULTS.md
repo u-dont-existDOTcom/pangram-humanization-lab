@@ -2108,3 +2108,35 @@ An empty cell: already fully Human, not touched again. On the 24 the same steps 
 **Seen on the way**
 - L06 went 0, 0, 100%: every section new each time. So a text at 0% isn't lost, and a round can also lose something: L02 went from 59 to 22%. The product should keep the best version read so far; this test goes on as frozen.
 - A look over all 36 texts after the editor (these 12 and the 24), eleven simple features against the share read as Human: texts with fewer sentences that give an order do better (14% of the sentences in those that pass, 22% in the others; rank correlation -0.39), likewise fewer beginnings such as "Next", "Another", "However" (6 and 9%; -0.29). Sentence length, its spread, paragraph length, brackets, figures: nothing. One of eleven can come out by chance, so it is a question for the next test, not a finding. It agrees with what Joel said about the renting passage (the same form again and again).
+
+## 30 December, 07:29: the twelve new drafts finished: 8 of 12 fully Human, 90% on average, 2.4 made-up statements a text
+
+Joel said yes at 07:19 to going below 250 credits. By the frozen marks (`PLAN-FRESH-12.md`: 10 or more holds, 7 or fewer doesn't) **8 is undecided**. With twelve texts the true rate can lie anywhere between about 35 and 90%.
+
+| step | fully Human of 12 | mean | made up, different, missing (a text) | the 24 at the same step |
+|---|---|---|---|---|
+| after the fact editor (`checks153.json`) | 4 | 62% | 2.7, 5.5, 0.9 | 11 of 24, 79% |
+| round 1 (`checks154.json`) | 6 | 74% | | 15, 85% |
+| round 2 (`checks155.json`) | 7 | 78% | 3.2, 5.5, 0.7 | 18, 89% |
+| round 3 (`checks156.json`) | 8 | 84% | 2.3, 5.9, 1.3 | 18, 94% |
+| small changes inside the text, once (`checks157.json`) | **8** | **90%** | about **2.4** made up | 19, 97% |
+
+The plan allowed a second reading after small changes; the credits (62 left) didn't. That is the only step left out.
+
+| | after the editor | round 1 | round 2 | round 3 | small changes |
+|---|---|---|---|---|---|
+| L02 dog | 59 | 59 | 22 | [0](https://www.pangram.com/history/d2188309-0ff2-4087-a069-02643b565c0e) | [59](https://www.pangram.com/history/95e3c940-90ac-4b64-bff3-ce01928b70f8) |
+| L03 language | 0 | 0 | 18 | [53](https://www.pangram.com/history/561e54f5-da99-4930-ba32-20412906c92d) | [61](https://www.pangram.com/history/7fd5a411-4f2a-4d6c-9df8-4ee631edcc62) |
+| L09 transport | 73 | 82 | [85](https://www.pangram.com/history/47f0303d-5018-430b-9fba-4c8f4a3209d6) | [89](https://www.pangram.com/history/680d7fc0-b263-4269-9a30-330a200671a1) | [93](https://www.pangram.com/history/74d189fa-0d4f-48f1-b1cd-b4be0e60aff8) |
+| L10 parent | 35 | 77 | [65](https://www.pangram.com/history/aa7fdce4-980a-421d-aaeb-2f936f5a2904) | [67](https://www.pangram.com/history/63e00e94-f095-4dca-ad95-01d29c648402) | [72](https://www.pangram.com/history/75d583b5-ec37-45bc-8c13-306f029158e0) |
+| L12 prices | 57 | 72 | [46](https://www.pangram.com/history/4b182172-9c7b-4aba-9a27-79ccfc9fb37f) | [100](https://www.pangram.com/history/3af6f976-f0f5-4a80-b99d-d632afda4bc2) | |
+
+**What this shows**
+1. **It is a real way to pass and stay true, not yet a sure one.** The first reading passes 4 of 12, the whole way 8. New drafts came out lower than the 24 at every step.
+2. **Small changes did best for their price.** They raised all four texts (0 to 59, 53 to 61, 89 to 93, 67 to 72) and, last night, five of six, the sixth stayed. Between 86 and 97% of the words stay, made-up statements go from 13 to 14 over the four texts, and no machine is needed (GPT makes them on the plan). Only four texts, one reading each.
+3. **Writing a section anew can also lose:** of 19 readings after a rewriting 4 came out fully Human, 8 higher without getting there, 3 the same, 4 lower.
+4. Three of the four that are left are advice (dog, language, parent).
+
+**Price of the whole way:** 467 credits, 39 a text (35 readings, about 3 a text), machine $2.26 (19 cents a text).
+
+**Next** (needs about 250 credits): start from the best version read so far, never from the last; small changes in rounds, each time only in what is still marked; a section is written anew only when a round of small changes no longer raises it. On L02, L03, L09, L10 and the five that were left of the 24. Second question, by itself: fewer orders ("Next, spend ten minutes ...").
