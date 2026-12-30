@@ -1,0 +1,3 @@
+# PLAN-WALK.md: a round of small changes in the marked places of the best versions (no machine).   bash small210.sh CC
+cd ~/claude-work/hip-test/run3; C=$1; A="python3 askplan.py"; GPT=codex:gpt-6.2-sol
+python3 pt210.py export base$C.json basewin$C.json && python3 small147.py ask base$C.json basewin$C.json c90/f$C-ask.json && $A c90/f$C-ask.json c90/f$C-ans.json $GPT 1 8 && python3 small147.py write c90/f$C-ans.json c90/f$C-gen.json && python3 small148.py none ask c90/f$C-ask2.json && $A c90/f$C-ask2.json c90/f$C-ans2.json $GPT 1 8 && python3 small148.py none take c90/f$C-ans2.json c90/f$C-alone.json && cp c90/small148-state.json c90/small-state-$C.json && python3 small150.py base$C.json checks$C.json && cp checks$C.json base$C.json share/ && echo "READY $(date -u +%T)"
