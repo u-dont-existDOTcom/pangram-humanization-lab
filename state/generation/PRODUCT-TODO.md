@@ -2,9 +2,16 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 31 December 2026, 01:47 UTC, what the fifteen mean for the product
+
+- **Repairs go in one by one and only stay if the text still passes.** The user sees which of his points couldn't be brought back, and can choose: the point or the pass.
+- **After every edit by the user the text is read again.** One word can turn it ("phoned" to "contacted": 100 to 78).
+- **Cost has to come down:** 110 credits a text. Ideas: repair the facts before the first reading; read halves only for texts that turn; stop at a text's third failed repair.
+
 ## 30 December 2026, 23:03 UTC, the walk
 
 - **Write in steps and keep the most faithful of many tries** before anything is edited. It costs machine time and a reader, no credits, and halves the faults before the editor starts.
+- **Every small change is checked against the draft before it stays**, and a refused one is made anew with the objection. Without that, 10 of 18 were wrong.
 - **The editor has to ask for missing points**, not only object to wrong ones; the list of what is still missing goes to the user.
 
 ## 30 December 2026, 22:07 UTC, whose points they are

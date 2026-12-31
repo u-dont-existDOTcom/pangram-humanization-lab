@@ -82,9 +82,14 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | One finished human example in front of the prompt; "fictional" taken out of the notes | the eight that fail | 43 and 12% against 30 and 20%: no | 30 Dec 22:06 |
 | n24 (from machine notes to people's texts) as the first writer | the same eight | **6 of 8 fully Human, 90%**, but 13.6 points missing and 15 made up a text; its most faithful tries 4 of 5 | 30 Dec 22:06 |
 | Can n24 be held to the draft? | steps of 200 words, the most faithful of sixteen kept, then the editor who also asks for missing points; `PLAN-WALK.md` | made up 15 to 4.2, missing 13.6 to 4.3 a text, quality 65; **the five hardest texts 74% against n23's 23%**, one fully Human. Ten still to be read | 30 Dec 23:03 |
+| Are the small changes true to the draft? | 18 changed places held against the draft one by one | **10 of 18 wrong or a point lost**; taken back, made anew with the objection, 10 of 10 right | 30 Dec 23:10 |
+| **The whole way with n24 on the texts Phrasly was tested on** | walk, editor, marked places anew, the author's points repaired, repairs one by one | **15 of 15 fully Human on 4.2**, quality 71 against 72; 2.4 made up, 1.7 missing a text; 110 credits a text; steps added on the way, so it has to be confirmed on unseen inputs | 31 Dec 01:47 |
+| Who should bring the author's points home, GPT or our writer? | the same eight texts | GPT with smallest repairs, each checked (2.4, 3.0, 1.2); the writer himself hardly gets better (3.0, 4.4, 3.6). GPT's repairs turn more than half of the texts, so they go in one by one | 31 Dec 01:47 |
 
 ## What stands
 
-**On guides, explainers and essays only.** On AI texts of all kinds, those Phrasly was tested on, the same way gets 4 of 15 (30 December, 21:21).
+**On all kinds of AI text (31 December, 01:47): n24 with the walk, 15 of 15 of the inputs Phrasly was tested on, quality level.** Not confirmed on unseen inputs yet, four of the fifteen still leave out or make up too much, 110 credits a text.
+
+**The older way with n23, on guides, explainers and essays only** (on the fifteen above it got 4):
 
 **The best honest rate on drafts nobody had seen, with facts kept: 10 of 12 fully Human, 98% on average, 2.3 made-up statements a text** (30 December, 19:00: writer n23, editor who sees the rest, marked sections anew, marked places anew, small changes, always from the best version; 45 credits and 22 cents of machine a text). Before, with the shorter way: 8 of 12, 90%, 2.4. True rate with twelve texts: anywhere between about 52 and 98%. **How it reads:** a first reader stumbles 9 to 10 times in 1,000 words; after two rounds of mending 4.3 times (people's articles 10.5), and 9 of the 10 stay fully Human.

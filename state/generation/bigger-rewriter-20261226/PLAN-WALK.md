@@ -16,3 +16,9 @@ All fifteen inputs of [PLAN-SAME-INPUTS.md](PLAN-SAME-INPUTS.md). Same notes, sa
 - With the credits there are now (56) five are read first, chosen before any is written: the hardest kinds N15, N24, N38, N40, N47 (n23 at the same place: 0, 0, 68, 0, 47). They are part of the fifteen.
 
 **Limits:** the reader of the walk and the strict judge are the same model with different questions. If it passes, it isn't known whether n24 or the walk did it, until n23 has walked too.
+
+**Added 31 December, 00:36 UTC, before the next texts are written or read.** The fifteen first readings: 8 of 15 fully Human, 85% on average (n23 at the same place: 3 of 15, 51%). By the marks above undecided, so it goes on with the marked places:
+1. The seven that are marked: the marked places anew by n24 (`place220.sh`), then small changes, each checked against the draft (`smallcheck.py`, `smallagain.py`), up to three rounds, always from the best version read.
+2. All that pass: `factmend.py` brings the author's points home (made up out, different put right, missing put in, smallest change, each one checked), two rounds; then the last reader; then they are read again. Where a text turns, the changes in the marked paragraphs go back, twice at most, as before.
+
+**What counts at the end** are the marks of [PLAN-SAME-INPUTS.md](PLAN-SAME-INPUTS.md), for the versions that would be delivered: 14 or 15 of 15 level with the best, 11 or fewer clearly behind, 12 or 13 undecided; and at most 2 made up and 2 missing a text by the strict judge, otherwise the pass isn't honest.

@@ -1,0 +1,1376 @@
+{
+ "N07": {
+  "log": [],
+  "counts": [
+   {
+    "new": 0,
+    "changed": 0,
+    "missing": 0
+   },
+   {
+    "new": 2,
+    "changed": 1,
+    "missing": 0
+   }
+  ]
+ },
+ "N09": {
+  "log": [
+   {
+    "round": 1,
+    "old": "When she does, she's usually unlocking an encryption key stored locally on her device, and she'll still need her master password to set up the password manager on a new device.",
+    "new": "When she does, she's usually unlocking an encryption key stored locally on her device.",
+    "items": [
+     [
+      "new",
+      "Maya still needs her master password to set up the password manager on a new device."
+     ]
+    ],
+    "stays": false,
+    "why": "Biometric unlock does not replace the master password everywhere. OLD said Maya still needs her master password to set up the password manager on a new device, and NEW drops this, leaving no sign that the master password is still required."
+   },
+   {
+    "round": 1,
+    "old": "Or if she gets tricked into approving a login on a fake (phishing) website, the attacker running the phishing site could steal her password.",
+    "new": "Or if she gets tricked into approving a login on a fake (phishing) website, the attacker could still get into her account.",
+    "items": [
+     [
+      "changed",
+      "Phishing: ORIGINAL says a tricked login approval can succeed; TEXT says the attacker could steal her password."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Maya should still take care to protect her devices and avoid downloading and running untrusted programs from untrusted websites, keep her software up to date, and in particular follow the advice of security experts to use a long unique master password and multi-factor authentication wherever possible.",
+    "new": "Maya should still take care to protect her devices and avoid downloading and running untrusted programs from untrusted websites, keep her software up to date, and in particular follow the advice of security experts to use a long unique master password and multi-factor authentication.",
+    "items": [
+     [
+      "changed",
+      "MFA advice: ORIGINAL recommends multi-factor authentication; TEXT says experts advise it \"wherever possible\"."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "This saves Maya a lot of time, and reduces the risk of malicious software recording what she types or people nearby watching her type, because she doesn't have to type as much.",
+    "new": "This reduces the risk of malicious software recording what she types or people nearby watching her type, because she doesn't have to type as much.",
+    "items": [
+     [
+      "changed",
+      "Autofill: ORIGINAL says it saves typing; TEXT says it saves Maya \"a lot of time\"."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "If Maya uses a badly secured provider, or if she gets a compromised software update, then Maya could lose her passwords, or have them stolen by an attacker.",
+    "new": "If Maya uses a badly secured provider, or if she gets a compromised software update, then Maya could lose her passwords, or have them stolen by an attacker. She's also taking a risk if her master password is easy to guess.",
+    "items": [
+     [
+      "missing",
+      "Warning that a weak master password is dangerous."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "When she does, she's usually unlocking an encryption key stored locally on her device, and she'll still need her master password to set up the password manager on a new device.",
+    "new": "When she does, she's usually unlocking an encryption key stored locally on her device.",
+    "items": [
+     [
+      "new",
+      "Maya will still need her master password to set up the password manager on a new device."
+     ]
+    ],
+    "stays": false,
+    "why": "Biometric unlock does not replace the master password everywhere: OLD said Maya still needs it to set up the password manager on a new device, and NEW drops this."
+   },
+   {
+    "round": 2,
+    "old": "Maya should still take care to protect her devices and avoid downloading and running untrusted programs from untrusted websites, keep her software up to date, and in particular follow the advice of security experts to use a long unique master password and multi-factor authentication.",
+    "new": "Security experts recommend that Maya take care to protect her devices and avoid downloading and running untrusted programs from untrusted websites, keep her software up to date, and use a long unique master password and multi-factor authentication.",
+    "items": [
+     [
+      "changed",
+      "Security experts' advice now covers only master password and multi-factor authentication, not updates or installation caution."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   }
+  ],
+  "counts": [
+   {
+    "new": 1,
+    "changed": 3,
+    "missing": 1
+   },
+   {
+    "new": 1,
+    "changed": 1,
+    "missing": 0
+   },
+   {
+    "new": 3,
+    "changed": 0,
+    "missing": 0
+   }
+  ]
+ },
+ "N16": {
+  "log": [
+   {
+    "round": 1,
+    "old": "You realize that the end of a local paper means you are now statistically likely to know less about the life of your community and the serious choices facing it, whether that’s a tax rate, a school staffing plan, a new flood map or how the police choose to spend their time.",
+    "new": "You realize that the end of a local paper means you now know less about the politics of your own street, whether that’s a tax rate, a school staffing plan, a new flood map or how the police choose to spend their time.",
+    "items": [
+     [
+      "new",
+      "Residents are now \"statistically likely\" to know less about community life and the choices facing it."
+     ]
+    ],
+    "stays": false,
+    "why": "\"you now know less\" states as certain fact that each reader knows less, where OLD said only that you are statistically likely to. ORIGINAL speaks of people in general (\"fewer people know\", \"People ... become less informed\"), not of every individual."
+   },
+   {
+    "round": 1,
+    "old": "Those choices are still being debated and still will be a few years from now, but most of what’s said and written on the subject is now going to appear in less accessible places, on social media and in group chat apps, in campaign mailers and the Facebook feeds of candidates.",
+    "new": "The argument over those choices now moves to social media and group chat apps, to campaign mailers and the Facebook feeds of candidates.",
+    "items": [
+     [
+      "new",
+      "The town's current choices will still be under debate a few years from now."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "As people share news stories and ideas that reinforce their politics, they click past stories that annoy them, and they no longer have the unifying experience of reading the same paper in the morning and seeing the same local headlines on their commutes.",
+    "new": "As people share news stories and ideas that reinforce their politics, they click past stories that annoy them.",
+    "items": [
+     [
+      "new",
+      "Residents no longer share the experience of reading the same morning paper and seeing headlines commuting."
+     ]
+    ],
+    "stays": false,
+    "why": "Because people click past stories that annoy them, they no longer share the unifying experience of a common local paper and headlines, which gave neighbors a common set of facts to argue from."
+   },
+   {
+    "round": 1,
+    "old": "You didn’t have to love everything about the Millford Weekly or have many nice things to say about its former staff or ownership to understand that a town is worse off when it is gone, even if you didn’t read it much.",
+    "new": "You didn’t have to love everything about the Millford Weekly or have many nice things to say about its former staff or ownership to understand that a town is worse off when it is gone.",
+    "items": [
+     [
+      "new",
+      "Town is worse off without the Weekly even for someone who didn't read it much."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "And you — as a reader and user of that local paper — shared in that service, and in the responsibility that came with it. It wasn’t just about subscribing; it was about showing up and paying attention to what the paper was telling you, and it was about thinking through its stories and its bigger projects and what they might mean for your life and your community. You could attend public meetings too, to understand the bigger picture in your town, but you could generally rely on the local paper to help you know what you were missing.",
+    "new": "And you, as a reader and user of that local paper, share in that service, and in the responsibility that comes with it. It isn’t just about subscribing; it’s about showing up and paying attention to what the paper is telling you, and it’s about thinking through its stories and its bigger projects and what they might mean for your life and your community. You can attend public meetings too, to understand the bigger picture in your town.",
+    "items": [
+     [
+      "new",
+      "Readers could generally rely on the local paper to help them know what they were missing."
+     ],
+     [
+      "changed",
+      "Reader participation is ongoing in ORIGINAL; TEXT largely casts it as past, tied to the lost paper."
+     ]
+    ],
+    "stays": false,
+    "why": "NEW drops that readers could generally rely on the local paper to tell them what they were missing. This is ORIGINAL's point that most residents can't attend every hearing, so the paper lowers the cost of paying attention. NEW keeps only that you can attend public meetings to understand the bigger picture."
+   },
+   {
+    "round": 1,
+    "old": "The routine questions, the people in the back asking follow-ups, the copies of the meeting minutes that get made publicly available for anyone who might be curious.",
+    "new": "The routine questions, the people in the back asking follow-ups.",
+    "items": [
+     [
+      "new",
+      "Meeting minute copies are made publicly available, presented as part of reporters' accountability work."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "You can still find out those things.",
+    "new": "",
+    "items": [
+     [
+      "changed",
+      "ORIGINAL says facts stopped traveling; TEXT also asserts residents can still find those things out."
+     ]
+    ],
+    "stays": false,
+    "why": "The facts did not vanish when the weekly closed: they still exist and can be found, even though they no longer travel to most residents."
+   },
+   {
+    "round": 1,
+    "old": "But only a local paper has the job of constantly translating what happens at the meeting into what it means for the town’s day-to-day life, the agendas into the practical effects, and of doing it in a place where the town is likely to see it.",
+    "new": "But a local paper that does its job well is constantly translating what happens at the meeting into what it means for the town’s day-to-day life, the agendas into the practical effects, and doing it in a place where the town is likely to see it.",
+    "items": [
+     [
+      "changed",
+      "ORIGINAL says competent local reports translate decisions; TEXT says only a local paper has that job."
+     ]
+    ],
+    "stays": false,
+    "why": "NEW no longer says that this translating work falls to the local paper alone. OLD's \"only a local paper has the job\" carried ORIGINAL's point that national outlets will not do this work for a town like Millford, and NEW only says what a good local paper does."
+   },
+   {
+    "round": 1,
+    "old": "Reporters don’t have to be like prosecutors to do that work; they just have to be there, be skeptical and be willing to run potentially dull material if it matters.",
+    "new": "Reporters don’t have to be like prosecutors to do that work; they just have to be there, be skeptical and be willing to run the dull stuff.",
+    "items": [
+     [
+      "changed",
+      "ORIGINAL urges printing boring parts; TEXT says run potentially dull material \"if it matters\"."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "You didn’t have to agree with its biases to play a part in that ecosystem of accountability. You could see why you might have your doubts.",
+    "new": "You don’t have to agree with its biases to play a part in that ecosystem of accountability. You can see why you might have your doubts.",
+    "items": [
+     [
+      "changed",
+      "Reader participation is ongoing in ORIGINAL; TEXT largely casts it as past, tied to the lost paper."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Subscribing to a paper, going to public meetings and, most of all, writing carefully reasoned (not mocking or dismissive) letters to the editor arguing a point: All of that stuff mattered.",
+    "new": "Subscribing to a paper, going to public meetings and writing carefully reasoned (not mocking or dismissive) letters to the editor arguing a point: All of that stuff matters.",
+    "items": [
+     [
+      "changed",
+      "Reader participation is ongoing in ORIGINAL; TEXT largely casts it as past, tied to the lost paper."
+     ],
+     [
+      "changed",
+      "TEXT ranks letter-writing \"most of all\" among reader actions; ORIGINAL gives no ranking."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "And as a reader of a local paper you had to learn to distinguish between a reported account and a post from a commenter (or anyone else) intended mainly to flatter you for being on their side.",
+    "new": "And as a reader of a local paper you have to learn to distinguish between a reported account and a post from a commenter (or anyone else) intended mainly to flatter you for being on their side.",
+    "items": [
+     [
+      "changed",
+      "Reader participation is ongoing in ORIGINAL; TEXT largely casts it as past, tied to the lost paper."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "What gives those laws their power is somebody using them week in and week out.",
+    "new": "What gives those laws their power is somebody using them week in and week out. Reporters are some of the few people who get paid, even if it’s very little, to do that every week.",
+    "items": [
+     [
+      "missing",
+      "Reporters are among the few people paid, however modestly, to use open-meeting and sunshine laws weekly."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "And this isn’t a point about the economic viability of old newspaper business models, much less an argument that local news organizations were blameless in their own decline.",
+    "new": "And the old newspaper business model doesn’t work anymore, and this is hardly an argument that local news organizations were blameless in their own decline.",
+    "items": [
+     [
+      "missing",
+      "Legacy newspaper business model no longer works; TEXT only says its viability isn't the point."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "What I’m arguing for is the civic service a local paper did when it did it well, whatever the paper looked like. It required some reporters who lived close enough to see what was missing from the official account.",
+    "new": "What I’m arguing for is the civic service a local paper does when it does it well, whatever the paper looks like. You can change what the paper looks like, but you still need reporters doing their own reporting on public bodies and living close enough to see what’s missing from the official account.",
+    "items": [
+     [
+      "missing",
+      "The form of local news can change, but its function, original reporting on public bodies, cannot."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "A parent used to be able to read in the Weekly why the bus went a different way.",
+    "new": "For all that, the Weekly gave everybody in town the same record to go by. A parent used to be able to read in the Weekly why the bus went a different way.",
+    "items": [
+     [
+      "missing",
+      "Despite its flaws, the weekly created a shared record."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "You realize that the end of a local paper means you are now statistically likely to know less about the life of your community and the serious choices facing it, whether that’s a tax rate, a school staffing plan, a new flood map or how the police choose to spend their time.",
+    "new": "You realize that the end of a local paper means fewer people now know about the life of your community and the serious choices facing it, whether that’s a tax rate, a school staffing plan, a new flood map or how the police choose to spend their time.",
+    "items": [
+     [
+      "new",
+      "Residents are now \"statistically likely\" to know less about community life."
+     ],
+     [
+      "changed",
+      "Fewer people knowing institutions' decisions is stated as statistical likelihood, not plain fact."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "The argument over those choices now moves to social media and group chat apps, to campaign mailers and the Facebook feeds of candidates.",
+    "new": "The argument over those choices now moves to social media and group chat apps, to campaign mailers.",
+    "items": [
+     [
+      "new",
+      "Arguments move to candidates' Facebook feeds."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "But only a local paper has the job of constantly translating what happens at the meeting into what it means for the town’s day-to-day life, the agendas into the practical effects, and of doing it in a place where the town is likely to see it.",
+    "new": "But a local paper that does its job well is constantly translating what happens at the meeting into what it means for the town’s day-to-day life, the agendas into the practical effects, and doing it in a place where the town is likely to see it.",
+    "items": [
+     [
+      "changed",
+      "Original says a competent local report translates agendas; TEXT says only a local paper has that job."
+     ]
+    ],
+    "stays": false,
+    "why": "The local paper's distinctive role: OLD says only a local paper has the job of translating meetings and agendas into practical local effects, reflecting ORIGINAL's point that national outlets will not do this work for the town. NEW says only that a good local paper does it, and no longer says others won't."
+   },
+   {
+    "round": 2,
+    "old": "As people share news stories and ideas that reinforce their politics, they click past stories that annoy them, and they no longer have the unifying experience of reading the same paper in the morning and seeing the same local headlines on their commutes.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Readers lose the unifying experience of same morning paper and same headlines on commutes."
+     ],
+     [
+      "new",
+      "People share politically reinforcing stories and click past ones that annoy them."
+     ]
+    ],
+    "stays": false,
+    "why": "Local papers give neighbors a common set of facts and a shared reading experience (OLD: the unifying experience of reading the same paper and seeing the same local headlines). Without it, people's information arrives sorted by their politics, as they share what reinforces their views and skip what annoys them."
+   },
+   {
+    "round": 2,
+    "old": "It is the news of local government and the sort of basic reporting on public bodies that reporters use sunshine laws and open-meeting laws to do.",
+    "new": "Reporters use sunshine laws and open-meeting laws to do the sort of basic reporting on public bodies that holds officials to account.",
+    "items": [
+     [
+      "changed",
+      "Record passage now equates the narrative record with routine reporting using sunshine and open-meeting laws."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "You could call it holding officials to account, but that sounds like antagonism; the goal isn’t really to unearth scandal but to do the work of keeping information in the system.",
+    "new": "You can hold officials to account without getting antagonistic about it.",
+    "items": [
+     [
+      "changed",
+      "Accountability's \"not hostility\" point becomes: the goal isn't really to unearth scandal."
+     ]
+    ],
+    "stays": false,
+    "why": "The aim of accountability is not prosecution or scandal but being present and keeping information flowing, including the routine, boring parts. OLD said this; NEW only says officials can be held to account without antagonism."
+   },
+   {
+    "round": 2,
+    "old": "And the old newspaper business model doesn’t work anymore, and this is hardly an argument that local news organizations were blameless in their own decline.",
+    "new": "And the old newspaper business model doesn’t work anymore, and this is hardly an argument that local news organizations were blameless.",
+    "items": [
+     [
+      "new",
+      "Local news organizations were not blameless in their own decline."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "And you — as a reader and user of that local paper — shared in that service, and in the responsibility that came with it. It wasn’t just about subscribing; it was about showing up and paying attention to what the paper was telling you, and it was about thinking through its stories and its bigger projects and what they might mean for your life and your community. You could attend public meetings too, to understand the bigger picture in your town, but you could generally rely on the local paper to help you know what you were missing.",
+    "new": "And you, as a reader and user of that local paper, share in that service, and in the responsibility that comes with it. It isn’t just about subscribing; it’s about showing up and paying attention to what the paper is telling you, and it’s about thinking through its stories and its bigger projects and what they might mean for your life and your community. You can attend public meetings too, to understand the bigger picture in your town.",
+    "items": [
+     [
+      "new",
+      "Readers could generally rely on the paper to learn what they were missing."
+     ],
+     [
+      "changed",
+      "Readers' part is cast largely in the past tense, as something shared while the paper existed."
+     ]
+    ],
+    "stays": false,
+    "why": "Residents who can't attend every meeting can rely on the local paper to tell them what they are missing. OLD said this (\"you could generally rely on the local paper to help you know what you were missing\"), and NEW drops it, keeping only that you can attend public meetings."
+   },
+   {
+    "round": 2,
+    "old": "Even if there’s no bringing back the Millford Weekly, the people of Millford can help preserve the ground it once covered. They can show up, attend meetings, read the documents libraries and clerks make public, pay attention to what happens in court, and understand that news is a process of gathering and vetting information — and someone has to be paid to do it, and enough people have to decide it’s worth paying for.",
+    "new": "Missing the Millford Weekly won’t bring it back. For a real town to hang on to what it knows about how it’s run, someone has to be paid to gather that information, and enough people have to decide it’s worth paying for.",
+    "items": [
+     [
+      "changed",
+      "Weekly \"will not return because anyone mourns it\" becomes a conditional \"even if there's no bringing back\"."
+     ],
+     [
+      "changed",
+      "\"A real town\" keeps civic knowledge only if paid for; TEXT instead says Millford residents can help preserve it."
+     ],
+     [
+      "missing",
+      "Mourning alone will not bring the weekly back."
+     ]
+    ],
+    "stays": false,
+    "why": "Readers can take part in keeping civic knowledge by showing up, for example by attending meetings. OLD said this, but NEW drops it and keeps only that someone must be paid to gather the information and enough people must decide it is worth paying for."
+   }
+  ],
+  "counts": [
+   {
+    "new": 6,
+    "changed": 5,
+    "missing": 3
+   },
+   {
+    "new": 6,
+    "changed": 7,
+    "missing": 2
+   },
+   {
+    "new": 2,
+    "changed": 7,
+    "missing": 0
+   }
+  ]
+ },
+ "N18": {
+  "log": [
+   {
+    "round": 1,
+    "old": "Accessibility for people with disabilities isn't just about making services work with screen readers and other adaptive devices, or providing clear layouts.",
+    "new": "Making services work with screen readers and other adaptive devices and providing clear layouts are both essential. There's more to accessibility than that.",
+    "items": [
+     [
+      "changed",
+      "Screen-reader point is narrowed to disability accessibility; ORIGINAL's claim that screen readers and layouts are essential is gone."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "But it means that users, their families, local libraries, community organisations and other public bodies may have to pick up burdens that are greater than the amount that has been 'saved'.",
+    "new": "But it means that users, their families, local libraries, community organisations and other public bodies may have to take on a greater burden.",
+    "items": [
+     [
+      "changed",
+      "TEXT says shifted burdens may exceed the savings; ORIGINAL says only that greater burdens shift elsewhere."
+     ]
+    ],
+    "stays": false,
+    "why": "The burden shifted onto users, families, libraries, community organisations and other public bodies may be greater than what the organisation saves. NEW says only \"a greater burden\" and no longer says what it is greater than, so the comparison with the saving is gone unless the surrounding text makes it clear."
+   },
+   {
+    "round": 1,
+    "old": "A flat battery may be an inconvenience, but it does not leave everyone else unable to get served, the way a network outage or a website crash can.",
+    "new": "",
+    "items": [
+     [
+      "changed",
+      "TEXT adds that a flat battery, unlike outages or crashes, doesn't stop others being served."
+     ]
+    ],
+    "stays": false,
+    "why": "A technical failure such as a network outage or website crash can leave everyone unable to get served (ORIGINAL: with every other channel removed, a single technical failure becomes a service failure for everyone)."
+   },
+   {
+    "round": 1,
+    "old": "This matters less if a service is a private one, selling something that people can do without. But services that people need cannot afford to have any single point of failure.",
+    "new": "Services that people need cannot afford to have any single point of failure.",
+    "items": [
+     [
+      "changed",
+      "TEXT adds that single-failure risk matters less for private, non-essential services; ORIGINAL makes no such qualification there."
+     ]
+    ],
+    "stays": false,
+    "why": "Safeguards depend on how important the service is, and non-essential services call for less. ORIGINAL says a routine retail promotion does not demand the same safeguards as healthcare, housing, banking or benefits. OLD said this matters less for private services selling things people can do without. NEW drops that sentence, and its remaining reference to 'services that people need' only implies the contrast."
+   },
+   {
+    "round": 1,
+    "old": "That means providing access to a phone at an affordable cost for calls to the service, training people to answer questions and deal with problems, and offering paper forms for people who cannot or will not transact electronically.",
+    "new": "That means providing access to a phone at an affordable cost for calls to the service, training people to answer questions and deal with problems, and offering clear paper forms for people who cannot or will not transact electronically.",
+    "items": [
+     [
+      "missing",
+      "Paper forms should be clear."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "This matters less if a service is a private one, selling something that people can do without.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Single points of failure matter less for private services selling things people can do without."
+     ]
+    ],
+    "stays": false,
+    "why": "Safeguards should match how important a service is: non-essential offerings (such as a routine retail promotion) do not demand the same offline protection as essential ones like healthcare, housing, banking or public benefits."
+   },
+   {
+    "round": 2,
+    "old": "If there are no other ways to access a service, then the whole thing is shut down as soon as there is a technical fault. A flat battery may be an inconvenience, but it does not leave everyone else unable to get served, the way a network outage or a website crash can.",
+    "new": "If there are no other ways to access a service, then a single technical fault can shut the whole thing down for everyone.",
+    "items": [
+     [
+      "changed",
+      "Original counts flat devices among failures justifying offline channels; TEXT says flat batteries don't affect everyone else."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   }
+  ],
+  "counts": [
+   {
+    "new": 0,
+    "changed": 4,
+    "missing": 1
+   },
+   {
+    "new": 1,
+    "changed": 1,
+    "missing": 0
+   },
+   {
+    "new": 1,
+    "changed": 1,
+    "missing": 0
+   }
+  ]
+ },
+ "N26": {
+  "log": [
+   {
+    "round": 1,
+    "old": "The values of a community, a region, or a nation can change over time, so it’s worth remembering that the values reflected in a monument are those of the people who built it, not necessarily those of the event or person being commemorated.",
+    "new": "The values of a community, a region, or a nation can change over time, so historians often say that a monument tells us as much about the time when it went up as it does about the event it commemorates. A statue put up decades after a war might tell us more about what the people who commissioned it were worried about or hoping to accomplish than it does about the war.",
+    "items": [
+     [
+      "changed",
+      "Historians' view that monuments reveal as much about their creation era became builders' values, \"not necessarily\" the event's."
+     ],
+     [
+      "missing",
+      "A statue erected decades after a conflict may reveal more about commissioners' anxieties, ambitions, or political struggles."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Over the years, people in Alderford have repeated stories about the town’s foundation and how their merchant ancestors built the town and made it prosperous.",
+    "new": "Over the years, people in Alderford have repeated stories about how enterprising the merchants were and how the town prospered.",
+    "items": [
+     [
+      "new",
+      "Alderford's storytellers describe the merchants as their own ancestors who built the town."
+     ]
+    ],
+    "stays": false,
+    "why": "NEW no longer says that the town's story was about its founding, with the merchants as founders. ORIGINAL says the merchants founded the market, and OLD said the stories told how they built the town. NEW only says they were enterprising and the town prospered."
+   },
+   {
+    "round": 1,
+    "old": "There is a debate about whether the merchants’ obelisk should be taken down, and the group advocates putting up a second monument telling a different story. That story would explain what happened to the families of the dockworkers and argue that those workers made it possible for Alderford to become a market town by building and maintaining the docks. In this hypothetical example, the council ends up deciding not to remove the obelisk, but to put up a second monument to tell the story of the workers and to insist on their importance to the history of Alderford.",
+    "new": "The council debates whether the merchants’ obelisk should be taken down. In this hypothetical example, after a series of public meetings, the council ends up deciding to keep the obelisk and put up a second monument naming the workers and describing what it was like to work on the wharves.",
+    "items": [
+     [
+      "new",
+      "Local researchers and descendants themselves advocate putting up a second monument."
+     ],
+     [
+      "new",
+      "The second monument's story would explain what happened to the dockworkers' families."
+     ],
+     [
+      "new",
+      "Workers made the market town possible by maintaining the docks, not only building them."
+     ],
+     [
+      "missing",
+      "Alderford's council decides only after holding public meetings."
+     ],
+     [
+      "missing",
+      "Alderford's second installation names the laborers and describes their conditions."
+     ]
+    ],
+    "stays": false,
+    "why": "Some people challenged the existing story and pushed for the laborers to be recognised (in OLD, a group advocating a second monument). NEW goes straight from the council debating removal to its decision, so nobody is shown raising the objection.; The laborers' work building the wharves (OLD: building and maintaining the docks) is what made the market, and Alderford as a market town, possible. NEW drops this reason for honoring them and never says who \"the workers\" are or why they matter."
+   },
+   {
+    "round": 2,
+    "old": "Over the years, people in Alderford have repeated stories about the town’s foundation and how their merchant ancestors built the town and made it prosperous.",
+    "new": "Over the years, people in Alderford have repeated stories about the town’s foundation and how the merchants built the town and made it prosperous.",
+    "items": [
+     [
+      "new",
+      "Alderford's townspeople are described as descendants of the merchants (\"their merchant ancestors\")."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "There is a debate about whether the merchants’ obelisk should be taken down, and the group advocates putting up a second monument telling a different story.",
+    "new": "There is a debate about whether the merchants’ obelisk should be taken down.",
+    "items": [
+     [
+      "new",
+      "Alderford group advocates putting up a second monument; ORIGINAL only has them arguing the story omits laborers."
+     ]
+    ],
+    "stays": false,
+    "why": "NEW drops the second monument telling a different story, which matches ORIGINAL's second installation naming the laborers, added alongside the obelisk. NEW now mentions only the debate about taking the obelisk down."
+   },
+   {
+    "round": 2,
+    "old": "They are often best seen as products of a process called collective memory rather than as neutral reflections of things that really happened.",
+    "new": "They are better seen as products of a process called collective memory rather than as neutral reflections of things that really happened.",
+    "items": [
+     [
+      "changed",
+      "Monuments \"are often best seen\" as memory products; ORIGINAL says they are better understood so, without \"often\"."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "That story would explain what happened to the families of the dockworkers and argue that those workers made it possible for Alderford to become a market town by building and maintaining the docks. In this hypothetical example, the council ends up deciding not to remove the obelisk, but to put up a second monument to tell the story of the workers and to insist on their importance to the history of Alderford.",
+    "new": "In this hypothetical example, after a series of public meetings, the council ends up deciding to keep the obelisk and put up a second monument giving the names of the people who built the wharves and describing what it was like to work there.",
+    "items": [
+     [
+      "changed",
+      "Second Alderford monument explains what happened to dockworkers' families; ORIGINAL's describes the laborers and their conditions."
+     ],
+     [
+      "missing",
+      "The Alderford council decides only after holding public meetings."
+     ]
+    ],
+    "stays": false,
+    "why": "The case for recognising the laborers, that their work building the wharves (\"docks\" in OLD) made Alderford's market possible and so matters to the town's history, is no longer stated. NEW only says the second monument names the builders and describes their work."
+   },
+   {
+    "round": 2,
+    "old": "So, when new memories enter public life because the balance of social power has shifted, there are sometimes calls to remove, change, move, or give more information about a memorial.",
+    "new": "So, when new memories enter public life because the balance of social power has shifted, there are often calls to remove, change, move, or give more information about a memorial.",
+    "items": [
+     [
+      "changed",
+      "Demands to remove or alter monuments \"sometimes\" arise; ORIGINAL says they often follow shifts in social power."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "The values of a community, a region, or a nation can change over time, so historians often say that a monument tells us as much about the time when it went up as it does about the event it commemorates.",
+    "new": "That’s why historians often say that a monument tells us as much about the time when it went up as it does about the event it commemorates.",
+    "items": [
+     [
+      "changed",
+      "Changing community values are given as why historians say monuments reflect their creation time."
+     ]
+    ],
+    "stays": false,
+    "why": "The values of a community, region or nation can change over time, given as the reason a monument reflects the time it was put up (ORIGINAL: the shift in monument form tracks a shift in what communities felt needed saying). NEW replaces this with \"That's why\", which points back to text outside the place shown, so the point is lost unless the preceding text states it."
+   }
+  ],
+  "counts": [
+   {
+    "new": 4,
+    "changed": 1,
+    "missing": 3
+   },
+   {
+    "new": 2,
+    "changed": 4,
+    "missing": 1
+   },
+   {
+    "new": 5,
+    "changed": 1,
+    "missing": 3
+   }
+  ]
+ },
+ "N29": {
+  "log": [
+   {
+    "round": 1,
+    "old": "It might also help to find someone that the gardeners trust to vouch for your innovation.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Advises finding someone the gardeners trust to vouch for your innovation."
+     ]
+    ],
+    "stays": false,
+    "why": "The advice to find a messenger the gardeners trust to vouch for the idea is cut. This reflects ORIGINAL's point that a recommendation from a trusted peer carries weight and that spreading an idea means finding trusted messengers."
+   },
+   {
+    "round": 2,
+    "old": "It might also help to find someone that the gardeners trust to vouch for your innovation.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Advice: it might help to find someone the gardeners trust to vouch for your innovation."
+     ]
+    ],
+    "stays": false,
+    "why": "The practical advice to use a trusted messenger: find someone the gardeners trust to vouch for the new idea (ORIGINAL: a recommendation from a trusted peer often carries more weight, and ask which trusted messengers can carry the idea across boundaries)."
+   },
+   {
+    "round": 2,
+    "old": "For example, strong ties can convince you to take a risk you otherwise might not have considered.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Claim: strong ties can convince you to take a risk you otherwise might not have considered."
+     ]
+    ],
+    "stays": false,
+    "why": "Strong ties are especially good at persuasion. The cut sentence illustrated this by saying they can convince you to take a risk you might not otherwise have considered."
+   },
+   {
+    "round": 2,
+    "old": "The broker might even be more important to the diffusion of new information than a community leader who knows everyone on the street, but doesn’t have ties with many people outside this group.",
+    "new": "The broker might be crucial to the diffusion of new information even if hardly anyone knows who they are or they don’t have all that many connections.",
+    "items": [
+     [
+      "changed",
+      "Broker \"might even be more important\" than a well-known community leader; ORIGINAL says only brokers can be crucial."
+     ]
+    ],
+    "stays": false,
+    "why": "Position can matter more than local popularity: a broker who bridges groups might be even more important for spreading new information than a community leader who knows everyone on the street but has few ties outside it. NEW drops this comparison and the contrast between ties inside and outside a group."
+   },
+   {
+    "round": 2,
+    "old": "But even a friend you trust can only convince you of so much.",
+    "new": "But even social networks can only do so much.",
+    "items": [
+     [
+      "changed",
+      "\"Networks are not all-powerful\" became a limit on how much a trusted friend can convince you."
+     ]
+    ],
+    "stays": false,
+    "why": "A single trusted friend's persuasion has limits. ORIGINAL says that adopting some ideas, such as costly, controversial or identity-laden ones, can require reinforcement from several trusted contacts. NEW replaces this with a general remark about the limits of social networks."
+   }
+  ],
+  "counts": [
+   {
+    "new": 1,
+    "changed": 0,
+    "missing": 0
+   },
+   {
+    "new": 2,
+    "changed": 2,
+    "missing": 0
+   },
+   {
+    "new": 1,
+    "changed": 3,
+    "missing": 0
+   }
+  ]
+ },
+ "N38": {
+  "log": [
+   {
+    "round": 1,
+    "old": "That said, the assessment did think it would get useful information about any important benefits or disadvantages of the approach.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "The assessment expected to get useful information about important benefits or disadvantages."
+     ]
+    ],
+    "stays": false,
+    "why": "The pilot's limitations (two teams, limited period, possibly motivated volunteers) do not invalidate the exercise, which can still give useful information. OLD said this and the cut removes it."
+   },
+   {
+    "round": 1,
+    "old": "Brookfield wanted to know if there were any disadvantages to those who did not work on a flexible hours basis, and whether allowing volunteers to take part had any effect on the findings, for example, because the volunteers may have been particularly motivated to make the arrangement work.",
+    "new": "One thing that may have affected the findings was that the volunteers may have been particularly motivated to make the arrangement work.",
+    "items": [
+     [
+      "new",
+      "Brookfield wanted to know whether non-flexible workers experienced disadvantages."
+     ],
+     [
+      "new",
+      "Brookfield wanted to know whether volunteer participation had affected the findings."
+     ]
+    ],
+    "stays": false,
+    "why": "The pilot's concern with whether flexible hours would disadvantage or unfairly burden colleagues not working flexibly. OLD says Brookfield wanted to know this, and NEW drops it."
+   },
+   {
+    "round": 1,
+    "old": "As an example, team leaders thought that any effect on response times and quality was small. They also highlighted that staff working later in the day were able to help deal with queries from customers, who often contacted Brookfield in the afternoon, while those starting earlier were able to deal with some incoming work before the busiest period of the day.",
+    "new": "As an example, response times and the quality of work were much the same as usual. Staff working later in the day were able to help deal with queries from customers in the afternoon, while those starting earlier were able to deal with some incoming work before the busiest period of the day. For this to work, staff had to share a rota.",
+    "items": [
+     [
+      "new",
+      "Customers often contacted Brookfield in the afternoon."
+     ],
+     [
+      "changed",
+      "Response times and quality \"broadly consistent with usual performance\" became team leaders' opinion that effects were small."
+     ],
+     [
+      "missing",
+      "The benefits of staggered start and finish times depended on a shared rota."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "For example, team leaders reported that some members of staff requested to finish at a similar time. When this happened, they needed to negotiate to avoid leaving a gap in cover.",
+    "new": "For example, some members of staff requested to finish at a similar time. When this happened, managers needed to negotiate to avoid leaving a gap in cover.",
+    "items": [
+     [
+      "changed",
+      "Managers' extra coordination and negotiating of cover is attributed to team leaders."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "For instance, team leaders initially spent longer organising their teams.",
+    "new": "For instance, managers initially spent longer organising their teams’ hours.",
+    "items": [
+     [
+      "changed",
+      "Managers' extra coordination and negotiating of cover is attributed to team leaders."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Some staff thought that one disadvantage of flexible working hours was that they had to be more accessible when out of the office. For example, it was suggested that there could be an expectation that staff would respond to messages while they were away from the office.",
+    "new": "One risk with flexible working hours was that staff could end up working longer by answering messages outside the hours they’d chosen. Teams should agree when staff are expected to reply, when they can take a break without being disturbed and what to do if something urgent comes up.",
+    "items": [
+     [
+      "changed",
+      "Risk of employees answering messages out of hours became something some staff actually thought a disadvantage."
+     ],
+     [
+      "missing",
+      "Teams should agree response expectations, protected breaks and procedures for urgent issues."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "For example, in a team, some staff may have more opportunities to work flexibly than others, such as where certain types of work need to be carried out at fixed times.",
+    "new": "For example, staff who had to deal with customers at fixed times didn’t always have as much choice over their hours as those who could get on with their work on their own.",
+    "items": [
+     [
+      "changed",
+      "Fixed-contact employees \"could not always\" choose equally; TEXT says some staff \"may\" have fewer opportunities."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Brookfield may wish to make the trial wider.",
+    "new": "Brookfield should make it clear how it will decide which requests for flexible hours to approve. It should regularly check on the quality of service, how much work staff have to do and who gets to work the hours they want.",
+    "items": [
+     [
+      "changed",
+      "Firm recommendation of a broader trial is weakened at the end to \"may wish to\" widen it."
+     ],
+     [
+      "missing",
+      "The next trial stage should have transparent approval criteria."
+     ],
+     [
+      "missing",
+      "The next stage needs regular checks on service quality, workload and access to preferred schedules."
+     ]
+    ],
+    "stays": false,
+    "why": "NEW no longer says that the trial should be made wider. OLD said Brookfield may wish to widen it, and ORIGINAL recommends continuing the arrangement through a broader trial."
+   },
+   {
+    "round": 2,
+    "old": "Brookfield wanted to know if there were any disadvantages to those who did not work on a flexible hours basis, and whether allowing volunteers to take part had any effect on the findings, for example, because the volunteers may have been particularly motivated to make the arrangement work.",
+    "new": "One thing to bear in mind about the findings is that the volunteers may have been particularly keen to make the arrangement work.",
+    "items": [
+     [
+      "new",
+      "Brookfield wanted to know whether non-participants in flexible working experienced disadvantages."
+     ],
+     [
+      "changed",
+      "Volunteers' possible extra motivation, a stated limitation, became something Brookfield set out to investigate."
+     ]
+    ],
+    "stays": false,
+    "why": "The concern about whether flexible working disadvantaged or unfairly burdened colleagues, including those not on flexible hours (ORIGINAL: the pilot tested for an unfair burden on colleagues). NEW keeps only the point about volunteers."
+   },
+   {
+    "round": 2,
+    "old": "It should cover different types of jobs.",
+    "new": "It should cover different types of jobs. Brookfield should make clear what it goes by when deciding whose requests to approve. It should also check regularly how the service is doing, how much work staff have and whether they can get the hours they’d like.",
+    "items": [
+     [
+      "missing",
+      "The broader trial should use transparent approval criteria."
+     ],
+     [
+      "missing",
+      "The broader trial needs regular checks on service quality, workload and access to preferred schedules."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "It does not have to mean an automatic roll-out of the new approach. Brookfield may wish to make the trial wider.",
+    "new": "Brookfield should hold off making the new approach permanent until it’s tried it out with more staff.",
+    "items": [
+     [
+      "changed",
+      "Firm recommendation against immediate permanence is weakened: extension \"does not have to mean\" automatic roll-out."
+     ],
+     [
+      "changed",
+      "Recommended broader trial is also presented as optional: Brookfield \"may wish\" to widen it."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   }
+  ],
+  "counts": [
+   {
+    "new": 5,
+    "changed": 5,
+    "missing": 4
+   },
+   {
+    "new": 2,
+    "changed": 3,
+    "missing": 2
+   },
+   {
+    "new": 1,
+    "changed": 2,
+    "missing": 0
+   }
+  ]
+ },
+ "N49": {
+  "log": [
+   {
+    "round": 1,
+    "old": "The pantry is made up; any resemblance to places or persons living or dead is entirely coincidental.",
+    "new": "The pantry is made up, and so are the people.",
+    "items": [
+     [
+      "new",
+      "Disclaimer: any resemblance to persons living or dead, or places, is entirely coincidental."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "It was my first day volunteering at the community food pantry. I’d taken a foldable table and clipboard from a stack at the back of the room and was already looking for a place where I might be of use.",
+    "new": "It was my first morning volunteering at the community food pantry. I stood behind a foldable table with a clipboard and a smile I’d practiced. I figured I’d be of use moving boxes, checking off names and keeping the line going.",
+    "items": [
+     [
+      "new",
+      "Writer took the folding table and clipboard from a stack at the back of the room."
+     ],
+     [
+      "missing",
+      "Writer understood helping as moving boxes, checking names, and keeping the line moving."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "She nodded and thanked me, but didn’t end up taking any oats with her.",
+    "new": "She nodded, but didn’t end up taking any oats with her.",
+    "items": [
+     [
+      "new",
+      "The woman thanked the writer."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "It was only as she left that I saw she was also trying to tell me that she couldn’t manage the stairs with everything she was already carrying.",
+    "new": "It was only later that I saw she was also trying to tell me that she couldn’t get a heavy bag up three flights of stairs.",
+    "items": [
+     [
+      "changed",
+      "Woman couldn't carry a heavy bag up three flights; TEXT says stairs with everything already carried."
+     ],
+     [
+      "changed",
+      "Writer noticed her meaning \"only later\"; TEXT says as she was leaving."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "At the end of the shift, Mara sat down with me.",
+    "new": "The coordinator, who I’ll call Mara, didn’t correct me in front of other people. She waited till the end of the shift to talk to me.",
+    "items": [
+     [
+      "missing",
+      "Mara is the coordinator; TEXT never says who she is."
+     ],
+     [
+      "missing",
+      "Mara did not correct the writer in front of anyone."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "She told me that sometimes speed was a kind of help, but it could also close a door.",
+    "new": "She told me that being quick was a kindness when people were tired, but it could also close a door.",
+    "items": [
+     [
+      "changed",
+      "Speed is kindness \"when people are tired\"; TEXT says \"sometimes\" a kind of help."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "The assignments for the next week were for me to spend it at the greeting table, clipboard left at home, getting to know people and listening to what they said.",
+    "new": "The assignment for the next week was for me to spend it at the greeting table, without a clipboard, welcoming people and paying attention to what they actually said.",
+    "items": [
+     [
+      "changed",
+      "Greeting task was welcoming and noticing; TEXT says getting to know people and listening."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "I only had to ask one question, and that if it felt welcome.",
+    "new": "I could ask just one question, and that only if it felt welcome.",
+    "items": [
+     [
+      "changed",
+      "Ask one question only if welcome; TEXT says \"only had to ask one question\", suggesting obligation."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Part of what makes it hard is how easy it looks. Letting a person talk without rushing them or changing the subject only feels like standing around, doing nothing at all. This is how I didn’t want to do anything at all.",
+    "new": "I didn’t like the assignment. Without a job to do I had nothing to keep my hands busy, and that felt like I was failing.",
+    "items": [
+     [
+      "new",
+      "Listening is hard partly because it looks so easy, like standing around doing nothing."
+     ],
+     [
+      "changed",
+      "Writer disliked the assignment; TEXT has garbled \"This is how I didn't want to do anything at all.\""
+     ],
+     [
+      "missing",
+      "Without a task, hands felt idle and idleness felt like failure."
+     ]
+    ],
+    "stays": false,
+    "why": "Listening is a demanding task even though it can look or feel like doing nothing. OLD said it is hard partly because it looks easy, since letting a person talk without rushing them feels like standing around. NEW keeps only the dislike of the assignment and the sense of failing, and no longer says that listening is hard."
+   },
+   {
+    "round": 1,
+    "old": "Finding the right box might save time, and a pantry does need to run efficiently, but time is not all I had to offer people.",
+    "new": "Finding the right box might save time, and a pantry does need to run efficiently, but pretty soon that box can be all I see of a person.",
+    "items": [
+     [
+      "changed",
+      "Sorting's risk was flattening a person into a type; TEXT stresses having more than time to offer."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "I am often inclined to make an offer or suggestion, and there is often a question I could be asking, but sometimes what a person needs to do is hear themselves think, or remember where they are, or have a few quiet moments alone in a public space.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Quiet moments may let people hear themselves think, remember where they are, or be alone."
+     ]
+    ],
+    "stays": false,
+    "why": "The point that a helper should not rush to fill the quiet, because some people need silence and room to think before deciding what to say. ORIGINAL makes this point about silence and the urge to answer or offer too quickly, OLD says it, and the cut removes it from this place."
+   },
+   {
+    "round": 1,
+    "old": "Mara taught me to follow a person’s lead, to pass on what they say only when the work calls for it, and to resist the temptation to draw people out to talk about private matters like who is short this week, who is caring for someone else, who feels ashamed to be seen by a neighbor.",
+    "new": "Mara taught me to follow a person’s lead, to keep what they say between those of us doing the work, and to resist the temptation to draw people out to talk about private matters like who is short this week, who is caring for someone else, who feels ashamed to be seen by a neighbor.",
+    "items": [
+     [
+      "changed",
+      "Keep what you hear inside the work; TEXT says pass it on when work calls for it."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Sometimes when people talk to us, it’s because they have a need or concern that’s urgent to them, but other times, they’re just passing time because the line is slow and the room is warm.",
+    "new": "Sometimes people talk to us just because the line is slow and the room is warm.",
+    "items": [
+     [
+      "changed",
+      "People may speak because of slow line and warmth; TEXT contrasts this with sometimes urgent needs."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "I think I understand my job now.",
+    "new": "",
+    "items": [
+     [
+      "changed",
+      "Writer's sense of the work changed; TEXT adds firmer \"I think I understand my job now.\""
+     ]
+    ],
+    "stays": false,
+    "why": "The author's sense of the work changed, and they now feel they understand the job better (\"What changed was my sense of the work\")."
+   },
+   {
+    "round": 1,
+    "old": "If a person wants to talk about more than what they’ve come for, or if a person wants to keep to what they have come for, I can give them the room to do that.",
+    "new": "If a person wants to talk about more than what they’ve come for, or if a person wants to keep to what they have come for, I can give them the room to do that. I can give them enough time to be more to me than what they’ve asked for.",
+    "items": [
+     [
+      "missing",
+      "Listening meant granting someone time to be more than a request."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "I’d been on the lookout for a need to fill and talked over the rest of her question, pointing her to the dry food section.",
+    "new": "I answered before she’d finished, pointing her to the dry food section.",
+    "items": [
+     [
+      "new",
+      "Narrator had been on the lookout for a need to fill."
+     ],
+     [
+      "changed",
+      "Answering before she finished, pointing to dry goods, becomes talking over the rest of her question."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "There were other people, with other things to say. I tried, and tried again, and my understanding of the job kept changing.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "There were other people with other things to say; narrator tried repeatedly, understanding kept changing."
+     ]
+    ],
+    "stays": false,
+    "why": "The narrator kept practicing and trying over the following weeks (ORIGINAL: \"Over the invented weeks that followed, I practiced a few plain habits\"; OLD: \"I tried, and tried again\").; The narrator's understanding of the job changed (ORIGINAL: \"What changed was my sense of the work\"; OLD: \"my understanding of the job kept changing\").; There were other people besides the woman in the gray coat, with their own things to say, such as the man asking about a child's coat (OLD: \"There were other people, with other things to say\")."
+   },
+   {
+    "round": 2,
+    "old": "Part of what makes it hard is how easy it looks. Letting a person talk without rushing them or changing the subject only feels like standing around, doing nothing at all. This is how I didn’t want to do anything at all.",
+    "new": "With nothing for my hands to do I felt like I was failing at the job.",
+    "items": [
+     [
+      "new",
+      "Listening is hard partly because it looks easy, like standing around doing nothing."
+     ],
+     [
+      "changed",
+      "Disliking having no task becomes the garbled \"This is how I didn't want to do anything at all.\""
+     ],
+     [
+      "missing",
+      "Without a task, the narrator's hands felt idle, and idleness felt like failure."
+     ]
+    ],
+    "stays": false,
+    "why": "Listening is demanding, not merely idle: letting a person talk without rushing ahead is hard, even though it can look or feel like doing nothing. OLD said this; NEW keeps only the feeling of failure from having nothing to do."
+   },
+   {
+    "round": 2,
+    "old": "I am often inclined to make an offer or suggestion, and there is often a question I could be asking, but sometimes what a person needs to do is hear themselves think, or remember where they are, or have a few quiet moments alone in a public space.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "People sometimes need to hear themselves think, get their bearings, or have quiet moments."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "It can be disappointing to be handed something to do that seems to have nothing to do with your skills or interests, to be put in a position where nothing seems to need doing at all.",
+    "new": "I didn’t like that assignment at the greeting table.",
+    "items": [
+     [
+      "changed",
+      "Personal dislike of the greeting assignment becomes a general remark that such assignments can disappoint."
+     ]
+    ],
+    "stays": false,
+    "why": "Part of why the assignment was unwelcome was that it left nothing to do: without a task the author's hands felt idle. OLD conveyed this as disappointment at being put where nothing seems to need doing, but NEW only says the author didn't like the assignment."
+   }
+  ],
+  "counts": [
+   {
+    "new": 5,
+    "changed": 10,
+    "missing": 5
+   },
+   {
+    "new": 7,
+    "changed": 3,
+    "missing": 1
+   },
+   {
+    "new": 6,
+    "changed": 5,
+    "missing": 2
+   }
+  ]
+ }
+}

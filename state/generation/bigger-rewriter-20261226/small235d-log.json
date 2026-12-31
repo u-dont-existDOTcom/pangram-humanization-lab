@@ -1,0 +1,54 @@
+[
+ {
+  "text": "N15",
+  "old": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? When might that be the better financial choice? How should that decision be made? What would change if one of Harvest Table’s competitors decided to pay workers more during the winter?",
+  "new": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? When might that be the better financial choice, and how should Harvest Table decide? If one of its competitors decided to pay workers more during the winter, what might Harvest Table do differently overall?",
+  "tried": [
+   {
+    "new": "3. Is it ever worth turning away business at peak times, even if there are potential customers that Harvest Table could serve? When might that be the better financial choice, and how should Harvest Table decide? If one of its competitors decided to pay workers more during the winter, what might Harvest Table do differently overall?",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ },
+ {
+  "text": "N15",
+  "old": "In the end, Marisol decided to pursue a number of options to reduce the impact of the seasonal demand. She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising. She also would make sure that she always booked just enough work for the peak weeks so that she had plenty of experienced workers on staff.",
+  "new": null,
+  "tried": [
+   {
+    "new": "In the end, Marisol decided to do several things to ease the strain of the busy and slow seasons. She kept the whole core team and had them learn to do one another's jobs, started a program for returning workers, and gave prepared meals a try on a small scale over the winter. She also put a limit on how much work Harvest Table would take on in peak weeks so the experienced staff could comfortably handle it all.",
+    "wrong": [],
+    "lost": [
+     "The returning-worker program offered guaranteed shifts and small retention bonuses to encourage seasonal workers to come back. NEW only says a program for returning workers was started."
+    ]
+   },
+   {
+    "new": "In the end, Marisol decided to try several ways of coping with the ups and downs of the catering business. She kept everyone on the core team and cross-trained them, set up a program for workers coming back for another season, and tried selling prepared meals in winter on a small scale to keep the risk low. For the busiest weeks, she drew the line at what her experienced staff could comfortably handle.",
+    "wrong": [],
+    "lost": [
+     "NEW no longer says what the returning-worker program offers: guaranteed shifts and small retention bonuses to encourage workers to come back. ORIGINAL describes these under the seasonal-pool option, and NEW mentions only a program for returning workers."
+    ]
+   },
+   {
+    "new": "In the end, Marisol decided to tackle the seasonal swings in demand in a few different ways. She kept the core team together and cross-trained them, started a program for returning workers, and took a small risk that winter by trying out a line of prepared meals. How much work she would book for a peak week depended on how much her experienced staff could handle comfortably, and that was where she set the limit.",
+    "wrong": [],
+    "lost": [
+     "NEW no longer says what the returning-worker program offers: guaranteed shifts and small retention bonuses to encourage workers to come back. It now says only that she \"started a program for returning workers\"."
+    ]
+   }
+  ]
+ },
+ {
+  "text": "N40",
+  "old": "It would be a good idea for the support team leads and the engineering team managers to get together for a few minutes each week and go over any technical issues that come up repeatedly in their work. This will help you identify any gaps in your documentation and come up with a better way to hand off the work from the support team to the engineering team so that they can get started investigating and fixing problems more quickly.",
+  "new": "It would be a good idea for the support team leads and the engineering team managers to get together for a few minutes each week and go over any technical issues that come up repeatedly in their work. Going over those issues together will help them spot what’s missing from the internal documentation and work out how support can hand tickets over to engineering so engineers can start investigating and fixing problems sooner.",
+  "tried": [
+   {
+    "new": "It would be a good idea for the support team leads and the engineering team managers to get together for a few minutes each week and go over any technical issues that come up repeatedly in their work. Going over those issues together will help them spot what’s missing from the internal documentation and work out how support can hand tickets over to engineering so engineers can start investigating and fixing problems sooner.",
+    "wrong": [],
+    "lost": []
+   }
+  ]
+ }
+]
