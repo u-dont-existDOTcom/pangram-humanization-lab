@@ -2522,3 +2522,5 @@ Every one of the fifteen is word for word the text that was read (compared by ha
 ## PLAN-UNSEEN: twelve unseen inputs, first reading (31 December, 03:01 UTC, checks 261)
 
 Before any place was written anew: 3 of 12 fully Human (N08, N33, N44), mean 50%; N02 50, N13 0, N14 21, N19 0, N22 77, N25 0, N27 86, N39 38, N50 30. 125 credits. Links by id: N08 /89b67a8b-23d9-4504-8fba-0981ef934e38, N33 /bc60dff8-22ef-4f67-80a2-4f09d9d0d2e1, N44 /7b51558d-ee57-4c80-bac4-de2bf9739c48. The rounds with marked places written anew follow (checks 262 to 264).
+
+After round 1 of places written anew (03:27 UTC, checks 262, 103 credits): still 3 of 12 fully Human, mean 68%; N02 55, N13 0, N14 93, N19 52, N22 80, N25 42, N27 86, N39 74, N50 36.
