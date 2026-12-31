@@ -91,6 +91,8 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Can the writer keep the draft's length from the start? | the same twelve inputs, the draft's length asked, longer tries marked down, places at 0.9; `PLAN-LENGTH.md` C | **7 of 12 fully Human at 1.27 times the draft** (before 8 of 12 at 1.6), 0.8 made up, 0.1 missing, quality 75; undecided by the marks | 31 Dec 06:45 |
 | Does the editing turn the hard texts? | the writer's own text of the five that don't pass; `PLAN-WHICH-STEP.md` | **no, 0 of 5**: 24, 0, 0, 0, 28 (after editing 37, 0, 0, 0, 0) | 31 Dec 06:45 |
 | Do sentences that begin alike turn a text? | 109 texts already read, counted (`anaph.py`) | goes along with failing texts, but equal in human and AI parts of the same text: not the cause | 31 Dec 06:08 |
+| Do the hard texts fail because they are written in steps of 200 words? | N13 N14 N19 N25 N50 written in one go by n24, 24 tries, the most faithful one, two settings; `PLAN-IN-ONE-GO.md`. Different from 30 Dec 22:06: other inputs, and held against walked texts of the same inputs and prompts | running | 31 Dec 07:10 |
+| Does the wording taken over from the AI draft turn a text? | 125 versions already read, counted (`whole_vs_walk.py`, `draftwords.py`) | a little: 8.7% in AI parts, 7.2% in human parts of the same texts; two of the hardest texts have 3%. Not the cause by itself | 31 Dec 07:10 |
 
 ## What stands
 
