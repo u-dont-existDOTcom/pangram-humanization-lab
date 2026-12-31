@@ -93,3 +93,29 @@ N13, N14 and N50 once more, with GPT's cuts and corrections (11, 13 and 18), but
 - 1 of 3: undecided.
 
 Machine: about 70 cents, given back when the loop is done. While it runs it also writes 96 whole tries of prompt K for each of the five, for later; nobody judges them now.
+
+### What came out of D (08:50 UTC, no credits, machine $0.65)
+
+| a text, faults | N13 | N14 | N19 | N25 | N50 | mean | made up, different, missing |
+|---|---|---|---|---|---|---|---|
+| in one go (one count) | 35 | 21 | 19 | 14 | 27 | 23.2 | 6.2, 8.4, 8.6 |
+| after three rounds of the writer's own mending (mean of three counts) | 22.7 | 15.3 | 11.0 | 9.0 | 22.3 | 16.1 | 3.1, 6.6, 6.4 |
+
+**31% of the faults gone, less than the third that was asked. By the frozen mark the writer can't mend, and nothing was read.** In each round 68 to 87 of about 130 tries were still wrong in the point they were meant to put right. It is close to the mark, but the size speaks for itself: 16 faults a text aren't fit for anybody, and GPT would have to do the rest, which turns the text (B).
+
+## E. Do these texts pass because they depart from the draft? (frozen 09:01 UTC, before the reading)
+
+**Counted first, no credits** (`pairfit.py`, 30 of n24's 3,309 training pairs and 30 of his whole texts, the same question to both):
+
+| | notes missing in the text | different | in the text, but in no note | together |
+|---|---|---|---|---|
+| training pairs (notes from a machine's draft, text by a person) | 7.5 of 28 | 2.8 | 6.6 | 16.9 |
+| what n24 writes from notes | 15.0 of 23 | 5.2 | 13.2 | 33.4 |
+
+So his examples taught him to depart from his notes, and he does it twice as much as they do. Training him on pairs whose two sides say the same is the obvious next step, **but only if the departing isn't what makes the texts pass.** n23 learned from true pairs, is truer, and passes less (30 against 90% on 30 December).
+
+**The test:** N19 and N25, whose truest whole tries of prompt K read 0 and 39 at 14 faults each. Two more tries of the same prompt, drawn by lot (seed 294) from the third with the most faults: N19 with 26 and 25, N25 with 39 and 33 (`untrue294.py`). One reading each, 32 of the 34 credits.
+
+- **3 or 4 of 4 at 90 or more: the pass is bought with the departing.** Then truer pairs would cost the pass, and nobody trains on them; these kinds of text need something else than a truer writer.
+- **0 or 1 of 4: it isn't.** Then truer pairs are worth a training (about $8).
+- 2 of 4: undecided.
