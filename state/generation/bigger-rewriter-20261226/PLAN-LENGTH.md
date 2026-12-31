@@ -42,3 +42,12 @@ The same twelve inputs, the same notes, the same steps as [PLAN-UNSEEN.md](PLAN-
 Credits: about 100 for the first reading, 150 for the rounds; 483 there. Machine: about $3.
 
 **Limit:** the inputs have been seen, so a good result here still has to hold on unused ones.
+
+### First reading of C (05:35 UTC, checks 281)
+
+| | N02 | N08 | N13 | N14 | N19 | N22 | N25 | N27 | N33 | N39 | N44 | N50 | mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Human % at the draft's length | 62 | 72 | 37 | 0 | 0 | 0 | 0 | **100** | **100** | 7 | 42 | 0 | **35** |
+| words / draft | 1.05 | 1.02 | 1.04 | 1.16 | 0.98 | 1.09 | 0.97 | 1.13 | 1.29 | 1.21 | 0.92 | 1.14 | **1.08** |
+
+2 of 12 fully Human (before: 3 of 12, mean 50, 1.4 times). The length is kept, the first reading is lower but above the stopping mark of 25. True to the draft before any round: 0.4 made up, 1.8 different, 0.2 missing a text. So the two rounds of places run as planned; round 1 (checks 282) started 05:35.
