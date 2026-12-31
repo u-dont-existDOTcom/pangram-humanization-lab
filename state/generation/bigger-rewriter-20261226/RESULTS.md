@@ -2555,8 +2555,33 @@ Every delivered text is word for word the one that was read (compared by hash, `
 
 **What did it:** round 2 of places took five texts at once from 52 to 93% to 100. Round 3 brought nothing (all four lower than before). The small changes brought one (N39, 94 to 100) and don't help texts under 50.
 
-**What doesn't pass: a business case (N13), a personal statement (N25) and a reflective essay (N50).** Not the kind alone: the other business case and the other statement passed (N14, N22). What the three have in common: they declare the whole text to be made up ("This case study is entirely fictional", "This personal statement is a work of fiction", "Elena is fictional"). The nine that pass either don't use the word or only for an example inside the text. That was seen afterwards, on three texts, so it is a guess to be tested, not a finding; with n23, taking "fictional" out of the notes didn't help (12 against 20%, 30 December). If it is so, it concerns the benchmark more than users, whose statements aren't invented.
+**What doesn't pass: a business case (N13), a personal statement (N25) and a reflective essay (N50).** Not the kind alone: the other business case and the other statement passed (N14, N22). What the three have in common: they declare the whole text to be made up ("This case study is entirely fictional", "This personal statement is a work of fiction", "Elena is fictional"). The nine that pass either don't use the word or only for an example inside the text. That was seen afterwards, on three texts, so it was a guess to be tested, not a finding (tested at 04:33: wrong); with n23, taking "fictional" out of the notes didn't help (12 against 20%, 30 December). If it is so, it concerns the benchmark more than users, whose statements aren't invented.
 
 **A weak spot that no mark asked about: our texts are 1.6 times as long as the drafts** (N14 twice as long). Structure is the lowest quality mark (58; Phrasly 70 on its 27 texts). Somebody who hands in 700 words wants about 700 back. That has to become a mark of its own.
 
 **A repair can still turn a text:** N27's three repairs together 100 to [86](https://www.pangram.com/history/f4d2fb1a-fdbd-477d-855d-1b85bb6dbb90); by halves two of them stay at 100, the third (one sentence of advice) doesn't.
+
+## 31 December, 04:33: cutting a text back to the draft's length costs the pass; "this is fiction" doesn't matter
+
+[`PLAN-LENGTH.md`](PLAN-LENGTH.md), A and B. No machine, 81 credits.
+
+**Where the length comes from:** the writer was asked for 1.3 times the draft (36 words a note), and every place written anew came out longer than it was: N02 844 to 1,287 words, N14 1,028 to 1,405, N19 818 to 1,125.
+
+**A. Cutting only** (`trim.py`: GPT takes out sentences or words and may not write any; a reader names the gaps, the strict judge the points that are gone, sentences come back):
+
+| | words: draft, before, cut | Pangram before | after | missing points after |
+|---|---|---|---|---|
+| N33 | 641, 1,060, 753 | 100 | [**100**](https://www.pangram.com/history/7f0d4073-7e0a-4485-a560-e1d712d74db7) | 0 |
+| N02 | 711, 1,287, 892 | 100 | [94](https://www.pangram.com/history/48655efc-cb7c-4276-8dc1-2dfd9406d003) | 2 |
+| N08 | 715, 1,167, 835 | 100 | [93](https://www.pangram.com/history/640d5b18-c565-480a-b45c-46295595f7fe) | 2 |
+| N22 | 632, 982, 690 | 100 | [66](https://www.pangram.com/history/b4c1d3a5-333c-4ded-991e-cd3ec20664c3) | 1 |
+| N19 | 758, 1,125, 799 | 100 | [50](https://www.pangram.com/history/c3341129-94af-45fc-9c6c-677316fd461e) | 1 |
+| N27 | 795, 1,118, 799 | 100 | [44](https://www.pangram.com/history/b9b807b6-e173-415c-9880-1689f90068d1) | 1 |
+| N39 | 755, 1,380, 776 | 100 | [39](https://www.pangram.com/history/75a02927-f7fc-42a3-b81d-2634756a0e3b) | 1 |
+| N14 | 678, 1,405, 982 | 100 | not read, still 1.45 times | 1 |
+
+One of seven stays. Not a word was added, so the marks come from what is gone: the loose sentences between the author's points. What an editor leaves standing is nearer to the bare points of the draft. About 30% of the words went in every text (N39 44%), so how much was cut doesn't explain which one stays.
+
+**B. Without the sentence that says the text is made up:** N13 [12](https://www.pangram.com/history/6623583e-1547-4bb8-a3cf-582acdaa351e) (before 30), N25 [37](https://www.pangram.com/history/7b878adc-0f7c-46fd-816b-06d6a930a10d) (42), N50 [35](https://www.pangram.com/history/a9c8ae6c-825b-4cc0-a07a-4119a7775ecd) (36). The guess of 04:16 was wrong. Why these three don't pass isn't known.
+
+**Next:** the writer held to the length while he writes (C, running).
