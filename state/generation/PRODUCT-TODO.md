@@ -89,3 +89,9 @@ Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewri
 - **28 December, 19:40, long articles**: written in sections of 10 to 24 points, each by itself; Pangram marks whole sections, so the tool writes only the marked section again and leaves the rest word for word. That fits a product: the user sees which section is new and can keep the old one. A length setting has to take points out (with the reason in the log), because less room for each point makes a text read as AI.
 
 **How 1 and 3 could be trained in, not only asked for:** when the pairs are made, measure in each how many explanations and how many unexpected references the person's side has that the AI side lacks, and put the two levels in front of the source text. The user's settings then set the same two levels.
+
+## 31 December 2026, 04:20 UTC, from the test on unseen inputs
+
+**Length.** The delivered texts are 1.6 times as long as the drafts (`bigger-rewriter-20261226/RESULTS.md`, 04:16). The tool needs a length it keeps to (about the draft's, unless the user allows more), and the next plan needs a mark for it.
+
+**When it doesn't pass, say so.** Three of twelve ended at 30 to 42%. The tool should show the best version with what Pangram still marks, not keep trying: after two rounds of new places a third one brought nothing.
