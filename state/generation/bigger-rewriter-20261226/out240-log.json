@@ -1,0 +1,840 @@
+{
+ "N15": {
+  "log": [
+   {
+    "round": 1,
+    "old": "Note: Harvest Table Catering is a fictitious company created for this case study; any resemblance to an existing company is purely coincidental.",
+    "new": "Note: Harvest Table Catering is a fictitious company created for this case study.",
+    "items": [
+     [
+      "new",
+      "Any resemblance to an existing company is purely coincidental."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "The firm, which is mid-sized, serves the city and some surrounding suburbs, doing wedding receptions, corporate lunches and holiday parties, as well as numerous community fundraisers and events.",
+    "new": "The firm, which is mid-sized, serves the city and some surrounding suburbs, doing wedding receptions, corporate lunches and holiday parties, as well as community fundraisers.",
+    "items": [
+     [
+      "new",
+      "The firm does \"numerous\" community fundraisers and events."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Over time, Marisol has found that a fairly small number of full-time employees can be supplemented by a much larger part-time and seasonal staff as necessary to provide flexible capacity.",
+    "new": "Over time, Marisol has found that a fairly small number of full-time employees can be supplemented by a larger part-time and seasonal staff as necessary to provide flexible capacity.",
+    "items": [
+     [
+      "changed",
+      "Original: larger flexible pool. TEXT: \"much larger\" part-time and seasonal staff."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "For example, she has been unable to find a way to reduce rent, equipment financing, insurance premiums, or vehicle costs during the slow season.",
+    "new": "For example, rent, equipment financing, insurance premiums, or vehicle costs stay the same however busy the kitchen is.",
+    "items": [
+     [
+      "changed",
+      "Original: fixed costs don't vary with business. TEXT: Marisol has been unable to find ways to reduce them."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "For one thing, it is expensive to hire and train workers, and Marisol makes an effort to retain the most skilled workers and build a loyal workforce.",
+    "new": "For one thing, it is expensive to hire and train workers.",
+    "items": [
+     [
+      "new",
+      "Marisol makes an effort to retain the most skilled workers and build a loyal workforce."
+     ]
+    ],
+    "stays": false,
+    "why": "The effort to retain skilled workers and build a loyal workforce (in ORIGINAL, the returning-worker program and keeping the core team) is no longer mentioned. NEW says only that hiring and training are expensive."
+   },
+   {
+    "round": 1,
+    "old": "For another, it is difficult to lay off staff during the winter and then find and train a qualified crew in the spring.",
+    "new": "For another, it is difficult to lay off staff during the winter and then find and train a qualified crew in the spring. Other places around town are looking for skilled cooks and event captains too, and by spring the people she laid off have often found work elsewhere.",
+    "items": [
+     [
+      "missing",
+      "Skilled cooks and event captains are in demand locally; winter layoffs often find other jobs by spring."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Also, the cost of re-hiring and training new workers does not even count the cost of Marisol’s time in recruiting, nor does it count the cost of customer service problems caused by inexperienced workers, which are especially bad with a business that requires so much in the way of service quality.",
+    "new": "Also, the cost of re-hiring and training new workers does not even count the cost of customer service problems caused by inexperienced workers, which are especially bad with a business that requires so much in the way of service quality. By the time she counts all that, laying people off for the winter can cost her more than she thought she was saving on payroll.",
+    "items": [
+     [
+      "new",
+      "Turnover costs also include Marisol's own time spent recruiting."
+     ],
+     [
+      "missing",
+      "Hidden turnover costs of seasonal layoffs can outweigh apparent payroll savings."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "As an example, one year Marisol tried to maintain a large staff over the winter season at the cost of paying them when they would otherwise have been idle; payroll consumed most of Harvest Table’s modest income for the winter, and cash grew tight before the spring rush.",
+    "new": "As an example, one year Marisol tried to maintain a large staff over the winter season to keep up the quality of the work and keep her workers loyal; payroll consumed most of Harvest Table’s modest income for the winter, and cash grew tight before the spring rush.",
+    "items": [
+     [
+      "missing",
+      "Large winter staff was kept to protect quality and loyalty."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "During the season, she found that her business suffered, and some of her clients voiced their dissatisfaction.",
+    "new": "Service slipped at several weddings, and one client complained publicly that the food was late and nobody seemed to have the service organized.",
+    "items": [
+     [
+      "changed",
+      "Service slipping at several weddings and one public complaint became business suffering and some clients dissatisfied."
+     ],
+     [
+      "missing",
+      "Complaint specifics: it was public, about late food and disorganized service at weddings."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "What are the consequences of either unused capacity in a slow week or shortages in a peak week?",
+    "new": "What are the consequences of either unused capacity in a slow week or shortages in a peak week? She can’t ever get back the hours her workers had nothing to do in a slow week, and if she’s short of help in a peak week she may have to turn business away or give poor service.",
+    "items": [
+     [
+      "missing",
+      "Unused slow-week labor is lost forever; peak shortages mean lost business or poor service (only asked)."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Harvest Table’s aim cannot be to match its capacity to demand perfectly. Why?",
+    "new": "Harvest Table’s aim is usually to decide how much risk it makes sense to take in trying to match its capacity to demand. Why?",
+    "items": [
+     [
+      "missing",
+      "The capacity goal is choosing a sensible level of risk."
+     ]
+    ],
+    "stays": false,
+    "why": "The aim is rarely (OLD: cannot be) to match capacity to demand perfectly. NEW only says the aim is usually to decide how much risk to take in trying to match capacity to demand, and drops that a perfect match is not the goal."
+   },
+   {
+    "round": 1,
+    "old": "What is the effect of having a workforce made up of some fixed labor (full-time employees) and some variable labor (part-time and seasonal workers)?",
+    "new": "What is the effect of having a workforce made up of some fixed labor (full-time employees) and some variable labor (part-time and seasonal workers)? The regular crew knows how things are done and keeps the service consistent, and the others can put in more or fewer hours as business picks up or falls off.",
+    "items": [
+     [
+      "missing",
+      "Core staff give consistency and institutional knowledge; flexible workers absorb demand swings."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "What happens if Marisol sets her fixed labor too large or too small?",
+    "new": "What happens if Marisol sets her fixed labor too large or too small? Too many regulars cost her more in winter, and with too few she has to count on inexperienced help when she’s busiest.",
+    "items": [
+     [
+      "missing",
+      "Too large a core raises winter costs; too small leaves peak events to inexperienced staff."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Marisol found that she was often hiring the same workers, year after year, when she re-staffed for the busy season. She could try to keep track of these workers more carefully and offer them incentives, such as priority scheduling, modest retention bonuses, or a guaranteed number of shifts, to return and work for Harvest Table every year.",
+    "new": "She could offer seasonal workers incentives, such as priority scheduling, modest retention bonuses, or a guaranteed minimum number of shifts, to return and work for Harvest Table every year.",
+    "items": [
+     [
+      "new",
+      "Marisol found she was often rehiring the same workers year after year."
+     ],
+     [
+      "changed",
+      "Guaranteed minimum number of shifts became a guaranteed number of shifts."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "The commissary kitchen stood empty much of the time during the winter.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "The commissary kitchen stood empty much of the time during winter."
+     ]
+    ],
+    "stays": false,
+    "why": "The kitchen is largely idle in the slow winter months (ORIGINAL: January through March is quiet, fixed costs continue whether the kitchen is busy or idle, and winter products would give the kitchen work)."
+   },
+   {
+    "round": 1,
+    "old": "Marisol would not have to accept same-day orders for catering during the peak weeks. She might try to encourage early bookings with deposits, or make customers pay earlier, which would even out her cash flow somewhat.",
+    "new": "Marisol could limit the number of same-day orders for catering during the peak weeks. She might try to encourage early bookings with deposits, or make customers pay earlier for large events, which would even out her cash flow somewhat.",
+    "items": [
+     [
+      "changed",
+      "Limits on same-day bookings in peak weeks became not having to accept same-day orders."
+     ],
+     [
+      "missing",
+      "Earlier payment schedules were proposed specifically for large events."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising.",
+    "new": "She kept all her full-time workers and cross-trained them, started a program for returning workers, and tried selling prepared meals from the commissary kitchen on a small scale over the winter so she wouldn’t be risking much.",
+    "items": [
+     [
+      "changed",
+      "Decision cross-trained the core team; TEXT says she would cross-train her flexible workers."
+     ],
+     [
+      "changed",
+      "Returning-worker program became offering only \"a few\" returning workers guaranteed shifts and bonuses."
+     ],
+     [
+      "changed",
+      "Small prepared-meals line, a low-risk experiment, became an unspecified winter product needing little advertising."
+     ],
+     [
+      "missing",
+      "Decision trimmed nothing from the core team."
+     ]
+    ],
+    "stays": false,
+    "why": "The returning-worker program's incentives, guaranteed shifts and small retention bonuses to encourage workers to come back, are gone. NEW only says she started a program for returning workers."
+   },
+   {
+    "round": 1,
+    "old": "She also would make sure that she always booked just enough work for the peak weeks so that she had plenty of experienced workers on staff.",
+    "new": "She also put a limit on how much work she booked for the peak weeks, as much as her experienced workers could comfortably handle.",
+    "items": [
+     [
+      "changed",
+      "Capping peak bookings at what experienced staff handle comfortably became booking \"just enough\" to have plenty on staff."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "For one thing, it is expensive to hire and train workers, and Marisol makes an effort to retain the most skilled workers and build a loyal workforce.",
+    "new": "For one thing, it is expensive to hire and train workers.",
+    "items": [
+     [
+      "new",
+      "Marisol makes an effort to retain the most skilled workers and build a loyal workforce."
+     ]
+    ],
+    "stays": false,
+    "why": "Marisol makes an effort to retain skilled workers and build a loyal workforce (in ORIGINAL, the returning-worker program that builds a loyal seasonal pool and the decision to keep and cross-train the core team)."
+   },
+   {
+    "round": 2,
+    "old": "Harvest Table’s aim cannot be to match its capacity to demand perfectly. Why?",
+    "new": "Harvest Table’s aim is rarely to match its capacity to demand perfectly. Why? How much risk does it make sense for Marisol to take?",
+    "items": [
+     [
+      "changed",
+      "ORIGINAL says the goal is rarely to match capacity perfectly; TEXT says it cannot be."
+     ],
+     [
+      "missing",
+      "Capacity planning goal is to choose a sensible level of risk."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "The commissary kitchen stood empty much of the time during the winter.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "The commissary kitchen stood empty much of the time during the winter."
+     ]
+    ],
+    "stays": false,
+    "why": "The kitchen is largely idle in the slow winter months (ORIGINAL: January through March is quiet with only a few events, and the kitchen needs work during slow months)."
+   },
+   {
+    "round": 2,
+    "old": "She might try to encourage early bookings with deposits, or make customers pay earlier for large events, which would even out her cash flow somewhat.",
+    "new": "She might take deposits, or make customers pay earlier for large events, which would even out her cash flow somewhat.",
+    "items": [
+     [
+      "changed",
+      "Deposits now aim to encourage early bookings; ORIGINAL used deposits and booking policies to smooth cash flow."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising.",
+    "new": "She would keep all her full-time workers and cross-train them, start a program for returning workers, and try selling prepared meals on a small scale in the winter so she wouldn’t be risking much.",
+    "items": [
+     [
+      "changed",
+      "Decision cross-trains \"flexible workers\"; ORIGINAL cross-trained the core team."
+     ],
+     [
+      "changed",
+      "Returning-worker program becomes guaranteed shifts and retention bonuses for \"a few\" workers, specifics ORIGINAL's decision lacks."
+     ],
+     [
+      "changed",
+      "Winter prepared-meals line, a low-risk experiment, becomes an unspecified product not requiring much advertising."
+     ],
+     [
+      "missing",
+      "Decision: nothing was trimmed from the core team."
+     ]
+    ],
+    "stays": false,
+    "why": "The returning-worker program no longer says what it offers. OLD said it gives guaranteed shifts and small retention bonuses to encourage workers to come back, which ORIGINAL gives as parts of the seasonal-pool option."
+   },
+   {
+    "round": 3,
+    "old": "The commissary kitchen stood empty much of the time during the winter.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "The commissary kitchen stood empty much of the time during winter."
+     ]
+    ],
+    "stays": false,
+    "why": "The commissary kitchen is largely idle in the slow winter months, which ORIGINAL indicates by proposing winter products to give the kitchen work then."
+   },
+   {
+    "round": 3,
+    "old": "For one thing, it is expensive to hire and train workers, and Marisol makes an effort to retain the most skilled workers and build a loyal workforce.",
+    "new": "For one thing, it is expensive to hire and train workers.",
+    "items": [
+     [
+      "new",
+      "Marisol makes an effort to retain the most skilled workers and build a loyal workforce."
+     ]
+    ],
+    "stays": false,
+    "why": "Marisol works to retain workers and build a loyal workforce (in ORIGINAL, a returning-worker program with priority scheduling, retention bonuses and guaranteed shifts to build a loyal seasonal pool). NEW keeps only that hiring and training are expensive."
+   },
+   {
+    "round": 3,
+    "old": "She would cross-train her flexible workers, offer a few returning workers guaranteed shifts and small retention bonuses to encourage them to come back, and try out a winter product from the commissary kitchen that would not require a lot of advertising.",
+    "new": "She kept all her regulars on and cross-trained them, started a program for returning workers, and got a small line of prepared meals going for the winter to see how it would do without risking much.",
+    "items": [
+     [
+      "changed",
+      "Decision cross-trains the flexible workers; ORIGINAL cross-trained the core team."
+     ],
+     [
+      "changed",
+      "Decision gives a few returning workers guaranteed shifts and bonuses; ORIGINAL only says a returning-worker program."
+     ],
+     [
+      "changed",
+      "Winter product is one needing little advertising; ORIGINAL says a small prepared-meals line, a low-risk experiment."
+     ],
+     [
+      "missing",
+      "Decision: nothing was trimmed from the core team."
+     ],
+     [
+      "missing",
+      "Decision: the winter line launched was small prepared meals, as a low-risk experiment."
+     ]
+    ],
+    "stays": false,
+    "why": "The returning-worker effort no longer says what it offers: guaranteed shifts and small retention bonuses to encourage workers to come back. NEW only says she started a program for returning workers."
+   }
+  ],
+  "counts": [
+   {
+    "new": 6,
+    "changed": 9,
+    "missing": 10
+   },
+   {
+    "new": 2,
+    "changed": 5,
+    "missing": 2
+   },
+   {
+    "new": 2,
+    "changed": 3,
+    "missing": 2
+   },
+   {
+    "new": 2,
+    "changed": 4,
+    "missing": 1
+   }
+  ]
+ },
+ "N40": {
+  "log": [
+   {
+    "round": 1,
+    "old": "There are two teams involved with this process, the escalation of unresolved technical issues by customer support to engineering. There is a problem with the processes by which they have been interacting, causing some issues for both teams.",
+    "new": "This internal report was put together for the people heading up operations and product at Horizon Software Solutions, a fictional software company of medium size.\n\nThere are two teams involved with this process, the escalation of unresolved technical issues by customer support to engineering. As we’ve picked up more users and the product has gotten more complicated, this part of the process has been holding things up quite a bit. There is a problem with the processes by which they have been interacting, causing some issues for both teams.",
+    "items": [
+     [
+      "missing",
+      "Internal report prepared for Operations and Product Leadership at Horizon Software Solutions, a fictional mid-sized provider."
+     ],
+     [
+      "missing",
+      "Growing user base and product complexity have made escalation a noticeable bottleneck."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "In order to do this, they need to address all customer issues in a timely manner, demonstrating empathy towards the customer, even in cases where the customer is obviously at fault for the issue they are experiencing.",
+    "new": "In order to do this, they focus on responding quickly and demonstrating empathy towards the customer.",
+    "items": [
+     [
+      "new",
+      "Customer service must address all issues promptly, with empathy even when the customer is obviously at fault."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Finally, they are also responsible for documenting the issues they encounter in their customer relationship management (CRM) software.",
+    "new": "Finally, they do most of their work in their customer relationship management (CRM) software.",
+    "items": [
+     [
+      "new",
+      "Customer service is responsible for documenting encountered issues in its CRM."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "The engineering team is tasked with developing the product in a way that maximizes the value of the product to the customer. In order to do this, they need to focus on working on the system architecture and on the development of features that have already been scheduled.",
+    "new": "The engineering team needs to focus on working on the system architecture and on the development of features that have already been scheduled.",
+    "items": [
+     [
+      "new",
+      "Engineering is tasked with developing the product to maximize its value to customers."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Finally, engineering needs to be able to keep track of the issues that they are working on, such as which have been resolved and which have not.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Engineering needs to track which issues are resolved and which are not."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "The problem here appears to be that each team is providing the other with information that the other team is not equipped to use. In addition, we have also observed a 'ping-pong' effect, in which engineers are returning tickets to customer service for more information, with some tickets being sent back and forth several times before the engineering team can start the diagnostic process. Finally, we have found that customer service is having issues communicating the solutions to the problems they are reporting to customers, due to the technical jargon that the engineers use.",
+    "new": "The problem here appears to be that customer service often leaves out some of the technical details that engineering needs to figure out what’s wrong. In our example at Horizon, there’s also a 'ping-pong' effect, in which engineers are returning tickets to customer service for more information, with some tickets being sent back and forth several times before the engineering team can start the diagnostic process. Finally, customer service is having issues communicating the solutions to the problems they are reporting to customers, due to the technical jargon that the engineers use.",
+    "items": [
+     [
+      "changed",
+      "Fictional-scenario ping-pong effect and jargon problem are presented as the authors' own observations and findings."
+     ],
+     [
+      "changed",
+      "Information asymmetry (tickets lacking technical detail) becomes each team giving information the other cannot use."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "It may be possible to resolve this issue by developing a scale of severity that both teams can agree on and using that to prioritize all customer issues.",
+    "new": "We recommend that the people heading up both teams work out a scale of severity together and use that to prioritize all customer issues.",
+    "items": [
+     [
+      "changed",
+      "Recommended severity matrix is weakened to something that \"may be possible\" as a resolution."
+     ],
+     [
+      "missing",
+      "Leadership of both departments should co-create the severity matrix."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "It is also important that both teams have the same information about the issue. Any change made in either system should automatically show up in the other, so it may be worthwhile to try to link the CRM software that the customer service team is using to the issue tracking software that the engineering team is using so that each team will have an accurate picture of the status of each issue.",
+    "new": "It is also important that both teams have the same information about the issue. When details get lost copying things over by hand, the engineers have to piece together what the customer was using and what they did. Any change made in either system should automatically show up in the other, so we recommend linking the CRM software that the customer service team is using to the issue tracking software that the engineering team is using so that each team will have an accurate picture of the status of each issue.",
+    "items": [
+     [
+      "changed",
+      "Recommended bidirectional synchronization is weakened to \"may be worthwhile to try\"."
+     ],
+     [
+      "missing",
+      "Context lost in manual transfer between platforms forces developers to reconstruct user environment and actions."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time.",
+    "new": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time. When engineers mark an issue as resolved, they have to write a short note in everyday language about what caused the problem and what they did to fix it.",
+    "items": [
+     [
+      "missing",
+      "Engineers must write a plain-language resolution summary explaining root cause and fix."
+     ]
+    ],
+    "stays": false,
+    "why": "\"they have to write a short note\" states the resolution summary as an existing rule. ORIGINAL only proposes it (\"should be required\"), as part of the recommended system integration."
+   },
+   {
+    "round": 1,
+    "old": "Finally, it would be helpful if there were a buffer between the customer service team and the engineering team, so that the engineering team can receive more detailed information about the customer issue. You could hire a technical support engineer to act as that buffer or have support specialists take turns doing the job, screening bug reports and passing information back and forth between the two teams.",
+    "new": "Finally, we recommend putting a buffer between the customer service team and the engineering team, so that the engineering team can receive more detailed information about the customer issue. Have a technical support engineer act as that buffer or have senior support specialists take turns doing the job, screening bug reports and passing information back and forth between the two teams.",
+    "items": [
+     [
+      "changed",
+      "Recommended triage layer is weakened to \"it would be helpful\" and \"you could\"."
+     ],
+     [
+      "changed",
+      "Rotating triage duty belongs to senior support specialists; TEXT drops \"senior\"."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "In reviewing each customer issue, he or she should first see if it can be resolved without the help of engineering before passing it on.",
+    "new": "In reviewing each customer issue, he or she should check to see if it’s already been written up and weed out any user errors before passing it on to engineering.",
+    "items": [
+     [
+      "missing",
+      "Triage should check whether the issue is already documented."
+     ],
+     [
+      "missing",
+      "Triage should filter out user errors before they reach the core development team."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Sometimes, it’s because of incentives (which you’re working on fixing) but often it’s because of something more subtle.",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Incentives sometimes cause the problem, and the reader is already working on fixing them."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "Make sure that the issue can be reproduced, or that you have written down exactly the steps that the customer has given you to recreate the issue",
+    "new": "Have the person screening bug reports make sure that the issue can be reproduced",
+    "items": [
+     [
+      "changed",
+      "Triage verifies bugs are reproducible; TEXT also accepts merely writing down the customer's steps."
+     ]
+    ],
+    "stays": false,
+    "why": "The exact steps to reproduce the problem must be written down. OLD asked for the customer's steps to recreate the issue to be recorded, and NEW no longer mentions recording any steps."
+   },
+   {
+    "round": 1,
+    "old": "This means not only collecting information such as the steps to reproduce an issue, the expected and actual results of those steps, or timestamps and account identifiers, but also about the overall environment the user was in when they encountered the problem, or anything else that could potentially be useful.",
+    "new": "This means not only collecting information such as the steps to reproduce an issue, the expected and actual results of those steps, or timestamps and account identifiers, but also about the overall environment the user was in when they encountered the problem, or anything else that could potentially be useful. Where it makes sense, attach screenshots or a recording of the screen along with the error logs from the console.",
+    "items": [
+     [
+      "missing",
+      "Attach screenshots or screen recordings and console error logs when applicable."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 1,
+    "old": "You should also look into improving how support hands work over to engineering so the engineers get a complete picture of the problem they’re about to investigate.",
+    "new": "You should also look into improving how support hands work over to engineering so the engineers get a complete picture of the problem they’re about to investigate. Have engineers sit in for a few hours to see how support handles tickets and have support agents sit in on engineering’s sprint planning.",
+    "items": [
+     [
+      "missing",
+      "Cross-department shadowing: engineers observe ticket handling; support agents attend sprint planning."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "Information about customer issues, including both faults with the product and user errors",
+    "new": "Information about customer issues, including faults with the product",
+    "items": [
+     [
+      "new",
+      "Table lists user errors among the customer issue information Customer Service needs."
+     ]
+    ],
+    "stays": false,
+    "why": "Customer issues also include user errors, not only product faults. ORIGINAL says triage should filter out user errors before they reach the core development team, and NEW drops the mention of user errors that OLD had."
+   },
+   {
+    "round": 2,
+    "old": "Information about current work (Open and Resolved issues) in the engineering tracker",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Table says Engineering needs information about open and resolved work in the engineering tracker."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "In reviewing each customer issue, he or she should check to see if it’s already been written up and weed out any user errors before passing it on to engineering.",
+    "new": "In reviewing each customer issue, he or she should make sure the bug can be reproduced, check to see if it’s already been written up and weed out any user errors before passing it on to engineering.",
+    "items": [
+     [
+      "missing",
+      "Triage role should verify that bugs are reproducible before they reach core developers."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "But at a high level, the way to fix this is to agree on a common severity scale together and then link the two systems together (the CRM system that support uses and the issue tracker).",
+    "new": "But at a high level, part of the fix is to agree on a common severity scale together and then link the two systems together (the CRM system that support uses and the issue tracker).",
+    "items": [
+     [
+      "changed",
+      "Summary presents shared severity scale and system linking as the fix, narrowing the broader framework."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 2,
+    "old": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time.",
+    "new": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time. When engineers mark an issue as resolved, they have to write a quick note in plain language about what caused the problem and how they fixed it.",
+    "items": [
+     [
+      "missing",
+      "Engineers must write a plain-language resolution summary, explaining root cause and fix, when marking issues resolved."
+     ]
+    ],
+    "stays": false,
+    "why": "\"they have to write a quick note\" presents the resolution note as a rule already in force. ORIGINAL only proposes it (\"should be required\"), as part of a recommended integration that the rest of the place describes as future (\"will be able to\")."
+   },
+   {
+    "round": 2,
+    "old": "Make sure that the issue can be reproduced, or that you have written down exactly the steps that the customer has given you to recreate the issue",
+    "new": "Make sure that you have written down the exact steps it takes to reproduce the issue",
+    "items": [
+     [
+      "changed",
+      "Reproduction steps: TEXT also accepts merely recording customer-given steps, not necessarily exact reproduction steps."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 3,
+    "old": "Below is a table with the essential information that each team needs to perform their roles.\n\nInformation needed\n\nCustomer Service\n\nInformation about customer issues, including both faults with the product and user errors\n\nInformation about how to reproduce the issue\n\nInformation about the current status of the bug fix\n\nEngineering\n\nInformation about how to reproduce the issue\n\nInformation about what the issue is",
+    "new": "",
+    "items": [
+     [
+      "new",
+      "Table sets out each team's essential information needs: support needs issues, user errors, reproduction, fix status; engineering needs reproduction, issue."
+     ]
+    ],
+    "stays": false,
+    "why": "Support agents must capture the steps to reproduce an issue before escalating it.; Engineers need the reproduction steps and a clear account of what the issue is (such as expected versus actual behavior) to begin investigating.; Support agents need visibility into the current status of a bug fix.; Customer issues reaching support include both real product faults and user errors, which need to be told apart before reaching engineering."
+   },
+   {
+    "round": 3,
+    "old": "The problem here appears to be that customer service often leaves out some of the technical details that engineering needs to figure out what’s wrong.",
+    "new": "The main problem here is that customer service often leaves out some of the technical details that engineering needs to figure out what’s wrong.",
+    "items": [
+     [
+      "changed",
+      "Information asymmetry, stated firmly as the primary challenge, becomes a problem that only \"appears\" to exist."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 3,
+    "old": "The second problem here appears to be a difference in the methods used by each team to prioritize customer issues.",
+    "new": "The second problem here is a difference in the methods used by each team to prioritize customer issues.",
+    "items": [
+     [
+      "changed",
+      "Inconsistent prioritization, stated firmly, is hedged as something that \"appears\" to be a problem."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 3,
+    "old": "Have a technical support engineer act as that buffer or have senior support specialists take turns doing the job, screening bug reports and passing information back and forth between the two teams.",
+    "new": "Have a technical support engineer act as that buffer or have senior support specialists take turns doing the job, screening bug reports.",
+    "items": [
+     [
+      "changed",
+      "Triage role now also relays information back and forth between teams; ORIGINAL has it verify and filter bugs."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 3,
+    "old": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time.",
+    "new": "That way, support will be able to see the status of bugs without having to interrupt the engineering team all the time. When engineers mark an issue as resolved, they have to write up a couple of lines in everyday language about what caused the problem and how they fixed it.",
+    "items": [
+     [
+      "missing",
+      "Engineers must write a plain-language resolution summary, explaining root cause and fix, when marking issues resolved."
+     ]
+    ],
+    "stays": false,
+    "why": "\"they have to write up\" states the plain-language resolution summary as a requirement already in force. ORIGINAL only recommends it (\"they should be required to fill out\")."
+   },
+   {
+    "round": 3,
+    "old": "We recommend that the people heading up both teams work out a scale of severity together and use that to prioritize all customer issues.\n\nThe issue affects a large number of users\n\nThe issue has no workaround",
+    "new": "We recommend that the people heading up both teams work out a scale of severity together and use that to prioritize all customer issues. To rate the severity, go by things you can check, like how many users are affected and whether there’s a way around the problem.",
+    "items": [
+     [
+      "missing",
+      "Severity should be defined by objective criteria, breadth of impact and workaround availability; TEXT's bullets lack this framing."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   },
+   {
+    "round": 3,
+    "old": "This means not only collecting information such as the steps to reproduce an issue, the expected and actual results of those steps, or timestamps and account identifiers, but also about the overall environment the user was in when they encountered the problem, or anything else that could potentially be useful.",
+    "new": "This means not only collecting information such as the steps to reproduce an issue, the expected and actual results of those steps, or timestamps and account identifiers, but also about the overall environment the user was in when they encountered the problem, like which version of the browser or what operating system they were using, or anything else that could potentially be useful.",
+    "items": [
+     [
+      "missing",
+      "Browser version and operating system as environmental details to capture."
+     ]
+    ],
+    "stays": true,
+    "why": ""
+   }
+  ],
+  "counts": [
+   {
+    "new": 5,
+    "changed": 7,
+    "missing": 9
+   },
+   {
+    "new": 2,
+    "changed": 2,
+    "missing": 2
+   },
+   {
+    "new": 2,
+    "changed": 4,
+    "missing": 3
+   },
+   {
+    "new": 0,
+    "changed": 1,
+    "missing": 1
+   }
+  ]
+ }
+}
