@@ -2524,3 +2524,39 @@ Every one of the fifteen is word for word the text that was read (compared by ha
 Before any place was written anew: 3 of 12 fully Human (N08, N33, N44), mean 50%; N02 50, N13 0, N14 21, N19 0, N22 77, N25 0, N27 86, N39 38, N50 30. 125 credits. Links by id: N08 /89b67a8b-23d9-4504-8fba-0981ef934e38, N33 /bc60dff8-22ef-4f67-80a2-4f09d9d0d2e1, N44 /7b51558d-ee57-4c80-bac4-de2bf9739c48. The rounds with marked places written anew follow (checks 262 to 264).
 
 After round 1 of places written anew (03:27 UTC, checks 262, 103 credits): still 3 of 12 fully Human, mean 68%; N02 55, N13 0, N14 93, N19 52, N22 80, N25 42, N27 86, N39 74, N50 36.
+
+## 31 December, 04:16: the clean test: 9 of 12 unseen inputs fully Human on 4.2, true to the draft, for a third of the credits
+
+[`PLAN-UNSEEN.md`](PLAN-UNSEEN.md), every step fixed at 02:00 before anything was written; nothing was added on the way.
+
+| | kind | first reading | places 1 | 2 | 3 | small | delivered | made up, different, missing | quality, ours / Phrasly's | words, draft to ours |
+|---|---|---|---|---|---|---|---|---|---|---|
+| N02 | Argumentative essay | 50 | 55 | 100 |  |  | [**100**](https://www.pangram.com/history/a09224c5-d991-4eff-91a0-5b3e1f217fdc) | 0.7, 2.7, 0.3 | 70 / 60 | 711 to 1287 |
+| N08 | Technical explainer | 100 |  |  |  |  | [**100**](https://www.pangram.com/history/89b67a8b-23d9-4504-8fba-0981ef934e38) | 1, 0.7, 0 | 74 / 69 | 715 to 1167 |
+| N13 | Business case study | 0 | 0 | 30 | 16 | 0 | no: best [30](https://www.pangram.com/history/c94bf668-9c8d-405b-965b-ed99f1f4f3e3) |  |  | 650 |
+| N14 | Business case study | 21 | 93 | 100 |  |  | [**100**](https://www.pangram.com/history/27324c6c-16c6-4a4f-955f-05ce7ff31adb) | 1, 1.7, 0 | 67 / 52 | 678 to 1405 |
+| N19 | Opinion article | 0 | 52 | 100 |  |  | [**100**](https://www.pangram.com/history/159a33f6-5337-43f4-945e-0249f2b60ed5) | 0, 2, 1.3 | 74 / 74 | 758 to 1125 |
+| N22 | Personal statement | 77 | 80 | 100 |  |  | [**100**](https://www.pangram.com/history/15280d26-a649-4203-b1e8-4439f2c82d4a) | 0, 3, 0.7 | 76 / 78 | 632 to 982 |
+| N25 | Personal statement | 0 | 42 | 17 | 0 | 40 | no: best [42](https://www.pangram.com/history/96e1a69a-1e58-44f1-9b0e-7354e2ae89f3) |  |  | 637 |
+| N27 | Research explainer | 86 | 86 | 100 |  |  | [**100**](https://www.pangram.com/history/83cc0b34-d322-4d49-8c7f-bf856c066277) | 0, 2, 0 | 79 / 76 | 795 to 1118 |
+| N33 | Science article | 100 |  |  |  |  | [**100**](https://www.pangram.com/history/bc60dff8-22ef-4f67-80a2-4f09d9d0d2e1) | 0.7, 2, 0 | 72 / 78 | 641 to 1060 |
+| N39 | Workplace report | 38 | 74 | 94 | 80 | 100 | [**100**](https://www.pangram.com/history/94798c4a-4d31-4135-98ae-2223391d2da1) | 2.3, 2, 0 | 65 / 76 | 755 to 1380 |
+| N44 | How-to guide | 100 |  |  |  |  | [**100**](https://www.pangram.com/history/7b51558d-ee57-4c80-bac4-de2bf9739c48) | 0, 0, 0 | 72 / 61 | 743 to 874 |
+| N50 | Reflective essay | 30 | 36 | 29 | 21 | 35 | no: best [36](https://www.pangram.com/history/93fb1a95-0216-4b2c-beb8-87928e633fa4) |  |  | 699 |
+| | fully Human | 3 | 3 | 8 | 8 | 9 | **9 of 12** | **0.6, 1.8, 0.3** | 72.0 / 69.3 | 1.6 times as long |
+
+Every delivered text is word for word the one that was read (compared by hash, `final260.json`).
+
+**Held against the frozen marks:**
+- *Passing* (10 or more holds, 7 or fewer was luck): **9, undecided**, one text short. With twelve texts the true rate can be anywhere from about 43 to 95%. The 15 of 15 of the night before had extra steps and more than twice the readings; nine is what the way gives without them.
+- *Honest* (at most 2 made up and 2 missing a text): **met: 0.6 made up, 0.3 missing**, 1.8 said differently, no text above 4. The night before: 2.4 and 1.7. What is new is that the author's points are brought home before the first reading. Whether that costs something in passing can't be told from this: 3 of 12 passed the first reading, the night before 8 of 15, on other texts.
+- *Quality*: **72.0 against Phrasly's published 69.3** for the same nine: level (10 points or more would be a difference).
+- *Cost* (60 credits a text or fewer): **met: about 465 credits, 39 a text** (the night before 110). Machine $3.15 for two hours, 26 cents a text.
+
+**What did it:** round 2 of places took five texts at once from 52 to 93% to 100. Round 3 brought nothing (all four lower than before). The small changes brought one (N39, 94 to 100) and don't help texts under 50.
+
+**What doesn't pass: a business case (N13), a personal statement (N25) and a reflective essay (N50).** Not the kind alone: the other business case and the other statement passed (N14, N22). What the three have in common: they declare the whole text to be made up ("This case study is entirely fictional", "This personal statement is a work of fiction", "Elena is fictional"). The nine that pass either don't use the word or only for an example inside the text. That was seen afterwards, on three texts, so it is a guess to be tested, not a finding; with n23, taking "fictional" out of the notes didn't help (12 against 20%, 30 December). If it is so, it concerns the benchmark more than users, whose statements aren't invented.
+
+**A weak spot that no mark asked about: our texts are 1.6 times as long as the drafts** (N14 twice as long). Structure is the lowest quality mark (58; Phrasly 70 on its 27 texts). Somebody who hands in 700 words wants about 700 back. That has to become a mark of its own.
+
+**A repair can still turn a text:** N27's three repairs together 100 to [86](https://www.pangram.com/history/f4d2fb1a-fdbd-477d-855d-1b85bb6dbb90); by halves two of them stay at 100, the third (one sentence of advice) doesn't.

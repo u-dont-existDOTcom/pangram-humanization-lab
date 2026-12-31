@@ -85,10 +85,11 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Are the small changes true to the draft? | 18 changed places held against the draft one by one | **10 of 18 wrong or a point lost**; taken back, made anew with the objection, 10 of 10 right | 30 Dec 23:10 |
 | **The whole way with n24 on the texts Phrasly was tested on** | walk, editor, marked places anew, the author's points repaired, repairs one by one | **15 of 15 fully Human on 4.2**, quality 71 against 72; 2.4 made up, 1.7 missing a text; 110 credits a text; steps added on the way, so it has to be confirmed on unseen inputs | 31 Dec 01:47 |
 | Who should bring the author's points home, GPT or our writer? | the same eight texts | GPT with smallest repairs, each checked (2.4, 3.0, 1.2); the writer himself hardly gets better (3.0, 4.4, 3.6). GPT's repairs turn more than half of the texts, so they go in one by one | 31 Dec 01:47 |
+| **Does the way with n24 hold on inputs nobody has seen, every step fixed before?** | twelve of HumanizerEval's, one of each kind and two more, `PLAN-UNSEEN.md` | **9 of 12 fully Human on 4.2, 0.6 made up and 0.3 missing a text, quality 72 against 69, 39 credits a text**; undecided by the marks (10 holds). By step 3, 3, 8, 8, 9. Not: invented case study, personal statement, reflective essay | 31 Dec 04:16 |
 
 ## What stands
 
-**On all kinds of AI text (31 December, 01:47): n24 with the walk, 15 of 15 of the inputs Phrasly was tested on, quality level.** Not confirmed on unseen inputs yet, four of the fifteen still leave out or make up too much, 110 credits a text.
+**On all kinds of AI text (31 December, 04:16): n24 with the walk, the author's points brought home before the first reading, two rounds of places, small changes: 9 of 12 unseen inputs fully Human on 4.2, true to the draft (0.6 made up, 0.3 missing), quality level with Phrasly's, 39 credits and 26 cents of machine a text.** The 15 of 15 on Phrasly's inputs (01:47) had steps added on the way. A third round of places isn't worth it. Open: invented case studies, personal statements, reflective essays; our texts are 1.6 times as long as the drafts.
 
 **The older way with n23, on guides, explainers and essays only** (on the fifteen above it got 4):
 
