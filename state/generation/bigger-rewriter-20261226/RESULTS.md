@@ -2518,3 +2518,7 @@ Every one of the fifteen is word for word the text that was read (compared by ha
 **Why this isn't a clean test:** steps 3 and 4 and a third round of places weren't in the plan, they were made up tonight while looking at these fifteen texts. With about ten readings a text, some would come through by trying alone. Whether the way holds is only shown by inputs nobody has seen, with every step frozen. 35 of the November inputs are left for that.
 
 **Cost:** 143 readings, about 1,650 credits, **110 a text** (M01 to M12: 45), $2.54 of machine, 17 cents a text. Too dear to sell like this; fewer readings are the next thing to work on. 1,400 credits left.
+
+## PLAN-UNSEEN: twelve unseen inputs, first reading (31 December, 03:01 UTC, checks 261)
+
+Before any place was written anew: 3 of 12 fully Human (N08, N33, N44), mean 50%; N02 50, N13 0, N14 21, N19 0, N22 77, N25 0, N27 86, N39 38, N50 30. 125 credits. Links by id: N08 /89b67a8b-23d9-4504-8fba-0981ef934e38, N33 /bc60dff8-22ef-4f67-80a2-4f09d9d0d2e1, N44 /7b51558d-ee57-4c80-bac4-de2bf9739c48. The rounds with marked places written anew follow (checks 262 to 264).
