@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-12-30",
+  "updated_utc": "2026-12-31T01:43:00Z",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -793,6 +793,134 @@
       "generation_demo_eligible": true,
       "eligibility_scope": "Contextual same-thought lesson with exact surrounding paragraphs and owner-approved deletions; not standalone fidelity or causal test.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED; transfer not attempted",
+      "new_pangram_calls": 0
+    },
+    {
+      "id": "nibbana-nada-owner-20261231",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "Experiential description followed by traditional term, with no repeated intensity comparison",
+      "source_family": "nibbana-owner-corrections-20261231",
+      "model_before": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears. Along with that I get some bliss and a high-pitched inner sound like nāda. Sometimes I get a lot more of one than the other. Still not unweaving, but a potential gate into it, as with any sensation that goes direct. Nāda means sound in Sanskrit. Some Hindu meditation traditions use the word for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound. Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing.",
+      "model_before_sha256_no_terminal_newline": "0a0d296f8bd24bb9f1358ab00d7842f7a3cddb3a55be7d1defb3d08fe687e318",
+      "owner_reauthored_after": "For about 15 years now I’ve been having these semi-random little moments when the felt sense of self disappears. Along with that I get some bliss and a high-pitched inner sound, Sometimes it's more blissful, sometimes more just sound, sometimes more sense of disappearing. Still not truly unweaving, but a potential gate into it, as with any sensation that goes direct. Some Hindu meditation traditions use the word Nāda for a sound you hear internally. That’s the closest traditional comparison I’ve found for this sound.",
+      "owner_after_sha256_no_terminal_newline": "8503c400121de1eae02d18a9f72ca7aecded23acf2864096bd161ab3cffdce44",
+      "owner_explanation": "nada paragraph come on, you must not be thinking at all, the redundancy and flow there is absurd. fixed",
+      "immediate_preceding_context": "I invite you to come and see for yourself! Ehipassiko!",
+      "immediate_following_context": "Often it starts on just one side of my head. If I relax and tune in I can sometimes get the other side to join in. As it deepens, the bodily sense of the head or brain area can also dissolve along with “me.” I’ve never been able to scrounge up enough money for an MRI to check if my brain is really still there, and some would argue it’s completely gone! 😂",
+      "provenance": {
+        "author_of_before": "Mixed-provenance article working Draft22, preserved rejected target wording",
+        "author_of_after": "Exact direct owner correction recovered from shared authenticated Pangram history display",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "d0731fb6f99d729a176cb4e10991a6abc3d1b164",
+        "before_path": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-22-PROPOSED.txt",
+        "case_commit": "c7df809be39fa74447a66153a90ddee19d6ac439",
+        "case_path": "articles/nibbana/humanize/fix-20261229-control8/OWNER-CORRECTIONS-23.json",
+        "after_boundary": "One paragraph, literal UI text, no terminal newline",
+        "replay": "Source-only fresh context independent of owner-after wording; NOT Pangram-tested"
+      },
+      "semantic_alignment": {
+        "class": "Same experiential purpose; owner omits Sanskrit word gloss and clarifies the states as three variable components rather than the prior grouped comparison. Conservative owner reauthoring classification rather than claiming strict alignment.",
+        "exact_fact_identity": false
+      },
+      "historical_detector": {
+        "before": {
+          "source": "Exact Draft20 full scan, original unchanged at this index in Draft22",
+          "link": "https://www.pangram.com/feed/509ed5ba-0017-4c2a-bfd7-12307a015dd9",
+          "whitespace_words_by_confidence": {
+            "High": 62,
+            "Medium": 29,
+            "Low": 10
+          },
+          "overall": "100% Human"
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/1d56ccaf-017e-439e-a789-3d7713fa37e5",
+          "provider_words": 91,
+          "model": "Pangram 4.2",
+          "shading": "High confidence · AI 0% · AI-assisted 0% · Human 100%",
+          "overview": "Possibly human; short-text uncertainty",
+          "scope": "standalone owner paragraph"
+        }
+      },
+      "generative_delta_hypothesis": "Two separated descriptions of relative intensity repeat each other. The early name 'like nāda', stand-alone dictionary gloss and use in Hindu traditions interrupt the observed experience and repeat the identification. Joel's version describes the three variations together, qualifies unweaving, then introduces the comparison. The Sanskrit etymology is omitted by the owner; don't generalize that omission. The original punctuation in his exact correction is kept.",
+      "counterrules": [
+        "Do not remove independent claims or add the owner's new ones on your own. This is direct author authority, not a style-only detector demonstration.",
+        "Read the whole natural thought and actual overlaps before making sentence cue notes. Generic assurance of coverage cannot establish that editing worked.",
+        "Before and after scan boundaries differ. No inference of lexical causation or contextual/whole-article High certificate."
+      ],
+      "source_only_replay": {
+        "rewrite": "For about 15 years now I’ve been having these semi-random little moments when the felt “I” disappears and I get some bliss and a high-pitched inner sound. Sometimes it’s mostly the sound I notice, other times it’s the bliss & the disappearing. That’s still not unweaving, but it can be a gate into it, as with any sensation that goes direct. The closest traditional comparison I’ve found for the sound is nāda (Sanskrit for “sound”), a word some Hindu meditation traditions use for a sound you hear internally.",
+        "findings": "Identified repeated intensity and ambiguous comparison; scattered naming/gloss; qualification interrupts term; next 'it' requires clear antecedent.",
+        "detector": "not tested",
+        "lesson": "https://github.com/u-dont-existDOTcom/joel-articles/blob/7f501a1f9e18ef3ddd8fb278210931307be62a72/docs/lessons/2026-12-31-0142-nibbana-whole-thought-read.md"
+      },
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Exact owner reauthoring and contextual diagnostic teaching; not strict realization-only few-shot pair.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; source-only diagnosis replay converged; Pangram transfer untested",
+      "new_pangram_calls": 0
+    },
+    {
+      "id": "nibbana-iti44-owner-20261231",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "The living arahant / parinibbāna distinction and continuing constructed functioning",
+      "source_family": "nibbana-owner-corrections-20261231",
+      "model_before": "Iti 44 makes that distinction between nibbāna and parinibbāna too. A living arahant has lost the craving for existence that would’ve gotten them reborn. But as you can see in Iti 44, they still have their preferences and still feel pleasure and pain. Outside of the actual nibbāna meditation, everything that got put together to let them function and feel those things is still working. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+      "model_before_sha256_no_terminal_newline": "af3791cda43cad8225a5b0c7d283f6f7497d3c85986c388fe4e5a15ce900b125",
+      "owner_reauthored_after": "The sutta, Iti 44, makes that distinction between nibbāna and parinibbāna too. The reason the living arahant isn't reborn is simply because they've lost the craving for existence, and the illusion of identity. But outside of the nibbāna meditation, they still have their preferences and still feel pleasure and pain as a result of their body still being alive. That’s what I mean by “saṃsāric” in this article: the constructed functioning that’s capable of dukkha (suffering or unsatisfactoriness).",
+      "owner_after_sha256_no_terminal_newline": "283f1515c1a07f2dc25d7f0b3db7a4650cb67301d50d291208752c0e6ef86aba",
+      "owner_explanation": "same issues i think with iti 44. fixed",
+      "immediate_preceding_context": "Parinibbāna: the same full unweaving, except now the body’s dead and there’s no reassembly, i.e. no rebirth. It’s by experiencing nibbāna while we’re alive that we can know where all this is headed.",
+      "immediate_following_context": "Many Buddhists love to tell me nibbāna isn’t an experience, just an achievement or attainment – the loss of the fetters (Buddhist deadly sins). The suttas disagree, tho. AN 9.47 is literally called the Sandiṭṭhikanibbāna Sutta, “Directly Visible Nibbāna.” In answer to the question “How is nibbāna directly visible?” you’re taken through one stage of meditation after another. When perception and feeling cease and wisdom has destroyed the taints, that’s directly visible nibbāna “in the definitive sense.”",
+      "provenance": {
+        "author_of_before": "Mixed-provenance article working Draft22, preserved rejected target wording",
+        "author_of_after": "Exact direct owner correction recovered from shared authenticated Pangram history display",
+        "before_repository": "u-dont-existDOTcom/joel-articles",
+        "before_commit": "d0731fb6f99d729a176cb4e10991a6abc3d1b164",
+        "before_path": "articles/nibbana/humanize/fix-20261229-control8/CONTEXT-REPAIR-22-PROPOSED.txt",
+        "case_commit": "c7df809be39fa74447a66153a90ddee19d6ac439",
+        "case_path": "articles/nibbana/humanize/fix-20261229-control8/OWNER-CORRECTIONS-23.json",
+        "after_boundary": "One paragraph, literal UI text, no terminal newline",
+        "replay": "Source-only fresh context independent of owner-after wording; NOT Pangram-tested"
+      },
+      "semantic_alignment": {
+        "class": "Same doctrinal contrast; owner adds the loss of illusion of identity and explicitly connects feeling with body still being alive. New authorial precision; not a strict same-claim pair.",
+        "exact_fact_identity": false
+      },
+      "historical_detector": {
+        "before": {
+          "source": "Exact Draft20 full scan, original unchanged at this index in Draft22",
+          "link": "https://www.pangram.com/feed/509ed5ba-0017-4c2a-bfd7-12307a015dd9",
+          "whitespace_words_by_confidence": {
+            "High": 19,
+            "Medium": 65,
+            "Low": 0
+          },
+          "overall": "100% Human"
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/dca00990-e2c9-4d5c-8b4c-aa120c2ff3fe",
+          "provider_words": 82,
+          "model": "Pangram 4.2",
+          "shading": "High confidence · AI 0% · AI-assisted 0% · Human 100%",
+          "overview": "Possibly human; short-text uncertainty",
+          "scope": "standalone owner paragraph"
+        }
+      },
+      "generative_delta_hypothesis": "Iti 44 is introduced twice, while the pleasure-and-pain statement and the vague explanation of functioning are separated. Joel makes rebirth versus living functioning one causal contrast, joins pleasure and pain directly to the reason (the body still alive), and defines saṃsāric once. Owner also explicitly adds 'the illusion of identity'; not an exactly aligned same-claim rewrite and not authority for a model to invent that claim.",
+      "counterrules": [
+        "Do not remove independent claims or add the owner's new ones on your own. This is direct author authority, not a style-only detector demonstration.",
+        "Read the whole natural thought and actual overlaps before making sentence cue notes. Generic assurance of coverage cannot establish that editing worked.",
+        "Before and after scan boundaries differ. No inference of lexical causation or contextual/whole-article High certificate."
+      ],
+      "source_only_replay": {
+        "rewrite": "Iti 44 makes that distinction too. A living arahant has lost the craving for existence that would’ve gotten them reborn, but they still have their preferences and feel pleasure and pain. Outside of the actual nibbāna meditation, the constructed processes that let them function and feel are still at work and still capable of dukkha (suffering or unsatisfactoriness). That’s what I mean by “saṃsāric” in this article.",
+        "findings": "Identified reiterated Iti 44 attribution, repeated surviving-construction description, and distinct causal/no-rebirth and suffering functions to preserve.",
+        "detector": "not tested",
+        "lesson": "https://github.com/u-dont-existDOTcom/joel-articles/blob/7f501a1f9e18ef3ddd8fb278210931307be62a72/docs/lessons/2026-12-31-0142-nibbana-whole-thought-read.md"
+      },
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Exact owner reauthoring and contextual diagnostic teaching; not strict realization-only few-shot pair.",
+      "learning_stage": "OWNER_CORRECTION_CAPTURED; source-only diagnosis replay converged; Pangram transfer untested",
       "new_pangram_calls": 0
     }
   ],
