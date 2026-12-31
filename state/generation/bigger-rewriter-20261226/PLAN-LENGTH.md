@@ -77,3 +77,17 @@ Credits: about 100 for the first reading, 150 for the rounds; 483 there. Machine
 - Credits 265, machine $2.78 (22 and 23 cents a text).
 
 **What follows from it, as a proposal:** the draft's length first; whoever doesn't get through can be offered the longer version. N14 and N19 passed only at 2.1 and 1.5 times. That would have been 9 of 12 here, but it is counted after the fact from two runs, so it is no rate.
+
+## Joel on length, 31 December, 11:41 UTC
+
+"i think 1.25x the original length may not be inappropriate, but it depends really on how condensed the original is. AI tends to condense into tidy listicles which pangram hates."
+
+So 1.25 times is no ceiling, and **7 of 12 at 1.27 times is fine as far as length goes.** No more work on length for its own sake; how much room a text gets should follow from how condensed the draft is. (The twelve inputs here are all about equally condensed, 27 to 32 words a point, so they can't show that.)
+
+**What he does himself** (`joel-rewrites/length.py`, his rewrites of 124 passages of 25 words or more): 1.10 times as long all in all, the middle one 1.08; 71 between 0.9 and 1.1, 42 between 1.1 and 1.3, 10 over 1.3, 1 under 0.9. Sentence length, share of content words, lists and numbers don't say which passages grow (all correlations between -0.12 and +0.12). Reading the eight that grew most does: numbers 99, 88, 92, 117, 71, 104, 93, 118.
+- **A row of abstract nouns becomes what somebody does or asks.** 99 (2.0 times): "conscious agreement, unconscious receptivity, emotional compliance, legal and ethical consent" becomes four questions to the reader, one for each.
+- **A clipped instruction gets its person, its object and its how.** 88 (1.6), 117 (1.5): "Then feed the new healthy bacteria" becomes "You’ll need to feed a lot of different kinds of bacteria too."
+- **An order becomes a question he puts to the reader.** 71 (1.4): "Look at what you contributed to how things turned out" becomes "See if you can understand what you did that helped bring the relationship to that point".
+- No new facts in them. The extra words are the ones a list leaves out.
+
+That is what the hard texts are full of (rows of abstract points). Whether it carries them too is what his own versions of them will show; he is working on them now.
