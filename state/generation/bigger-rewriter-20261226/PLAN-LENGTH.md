@@ -51,3 +51,14 @@ Credits: about 100 for the first reading, 150 for the rounds; 483 there. Machine
 | words / draft | 1.05 | 1.02 | 1.04 | 1.16 | 0.98 | 1.09 | 0.97 | 1.13 | 1.29 | 1.21 | 0.92 | 1.14 | **1.08** |
 
 2 of 12 fully Human (before: 3 of 12, mean 50, 1.4 times). The length is kept, the first reading is lower but above the stopping mark of 25. True to the draft before any round: 0.4 made up, 1.8 different, 0.2 missing a text. So the two rounds of places run as planned; round 1 (checks 282) started 05:35.
+
+### After round 1 of places (06:08 UTC, checks 282)
+
+| | N02 | N08 | N13 | N14 | N19 | N22 | N25 | N27 | N33 | N39 | N44 | N50 | mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Human %, best version so far | **100** | 79 | 38 | 47 | 29 | 37 | 0 | **100** | **100** | 7 | **100** | 0 | **53** |
+| words / draft | 1.22 | 1.13 | 1.21 | 1.47 | 1.32 | 1.21 | 1.05 | 1.13 | 1.29 | 1.33 | 1.23 | 1.16 | **1.23** |
+
+4 of 12 fully Human. (N39's new version read 0; its best one is still the first, 1.21 times.) The places came out longer again although they were asked for at 0.9 times. True to the draft: 0.4 made up, 1.3 different, 0 missing a text. Round 2 (checks 283) started 06:07, the last one.
+
+**Looked at on the side, no credits:** N25 and N50 (0 %) start sentence after sentence with the same words. Counted over all 109 texts read so far (`anaph.py`): the same first word as the sentence before in 7.6 % of the sentences of fully Human texts, 14.1 % of those below 10 %. But inside mixed texts the parts marked human have 10.2 % and the parts marked AI 10.8 %, and N22 once read 77 with 38 %. So it goes along with failing texts and isn't what turns a passage. Not the cause to work on.
