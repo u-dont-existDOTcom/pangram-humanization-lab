@@ -22,3 +22,23 @@ N13, N25, N50 (best 30, 42, 36) declare the whole text to be made up. The best v
 (For the test only. In a delivered text the author's own statement stays.)
 
 Credits: about 75 for A, 28 for B, at most 100 more for halves; 571 there. The 23 unused inputs aren't touched.
+
+## What came out of A and B (04:33 UTC)
+
+- **A: no.** The editor cut the eight to 1.15 times the draft on average (N14 only to 1.45, not read). Of the seven read, **one stays fully Human** (N33); N02 94, N08 93, N22 66, N19 50, N27 44, N39 39. By the mark (3 or fewer of 8) cutting afterwards doesn't work; the halves aren't tried, at most two more could come back.
+- **B: no, 0 of 3.** Without the sentence N13 12 (before 30), N25 37 (42), N50 35 (36). The guess was wrong.
+
+## C. The writer held to the length while he writes (frozen 04:45 UTC, before anything is written)
+
+The same twelve inputs, the same notes, the same steps as [PLAN-UNSEEN.md](PLAN-UNSEEN.md), so it can be held against it. Only this is different:
+1. He is asked for the draft's length (before: 36 words a note, 1.3 times the draft), with "explain" and "colour" at *some*, not *many* (both are settings he was trained with).
+2. The walk counts every word above the draft's words a note against a continuation; it ends at 1.2 times.
+3. The editor no longer expects "more explanation", and may object to three sentences where one does; a revised paragraph may be at most 1.3 times the old one.
+4. A marked place is asked for at 0.9 times its length.
+
+**First reading, all twelve** (before: 3 of 12 fully Human, mean 50, 1.4 times the draft): mean below 25: the length costs the pass, stop and think. Otherwise two rounds of places, no third, no small changes.
+**After two rounds** (before: 8 of 12, 1.6 times): 8 or more fully Human at 1.25 times or less on average: it becomes the way, and the last clean test comes next. 5 or fewer: the length costs the pass. 6 or 7: undecided.
+**Honest:** at most 2 made up, at most 2 missing. **Quality:** 72 before, structure 58.
+Credits: about 100 for the first reading, 150 for the rounds; 483 there. Machine: about $3.
+
+**Limit:** the inputs have been seen, so a good result here still has to hold on unused ones.
