@@ -91,6 +91,13 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Can the writer keep the draft's length from the start? | the same twelve inputs, the draft's length asked, longer tries marked down, places at 0.9; `PLAN-LENGTH.md` C | **7 of 12 fully Human at 1.27 times the draft** (before 8 of 12 at 1.6), 0.8 made up, 0.1 missing, quality 75; undecided by the marks | 31 Dec 06:45 |
 | Does the editing turn the hard texts? | the writer's own text of the five that don't pass; `PLAN-WHICH-STEP.md` | **no, 0 of 5**: 24, 0, 0, 0, 28 (after editing 37, 0, 0, 0, 0) | 31 Dec 06:45 |
 | Do sentences that begin alike turn a text? | 109 texts already read, counted (`anaph.py`) | goes along with failing texts, but equal in human and AI parts of the same text: not the cause | 31 Dec 06:08 |
+| Do the hard texts fail because they are written in steps of 200 words? | N13 N14 N19 N25 N50 written in one go by n24, 24 tries, the most faithful one, two settings; `PLAN-IN-ONE-GO.md` | **yes: with the same prompt 3 of 5 higher by 30 or more** (24, 0, 0, 0, 28 to 0, 93, 0, 39, 92), nearly as true (19 faults against 17); the other setting 2 of 5, N13 100. One reading each | 31 Dec 07:44 |
+| Can GPT bring the author's points home in texts written in one go? | the five, about 20 repairs each, each checked; `PLAN-IN-ONE-GO.md` B | **no: the points are home (0.8 made up, 0 missing), the pass is gone**: 100, 93, 38, 39, 92 to 35, 39, 28, 0, 0 | 31 Dec 07:57 |
+| Which of GPT's repairs turn a text? | N13, N14, N50 with his cuts and corrections, without the points he added; C | both: 60, 92, 8 (with everything 35, 39, 0) | 31 Dec 08:00 |
+| Can the writer mend his own text, on GPT's notes? | the same five, the loop of three rounds, GPT writes no word; `PLAN-IN-ONE-GO.md` D. Different from 30 Dec 23:03: there the loop worked on walked texts | **no: 31% of the faults gone** (23.2 to 16.1 a text), less than the third asked; not read | 31 Dec 08:50 |
+| Did n24 learn to depart from his notes? | 30 of his training pairs, 30 of his texts, the same question to both (`pairfit.py`) | **yes**: 16.9 faults a pair (7.5 of 28 notes missing, 6.6 things in no note), 33.4 in what he writes | 31 Dec 09:00 |
+| Is the pass bought with departing from the draft? | N19 and N25, two tries each with many faults against the truest one; E | 2 of 4 at 100 (undecided), all four higher; N25 passes with an invented life story and 17 points gone | 31 Dec 09:03 |
+| Does the wording taken over from the AI draft turn a text? | 125 versions already read, counted (`whole_vs_walk.py`, `draftwords.py`) | a little: 8.7% in AI parts, 7.2% in human parts of the same texts; two of the hardest texts have 3%. Not the cause by itself | 31 Dec 07:10 |
 
 ## What stands
 

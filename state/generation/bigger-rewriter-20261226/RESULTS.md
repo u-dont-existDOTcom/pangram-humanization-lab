@@ -2605,3 +2605,24 @@ Undecided by the frozen marks (8 holds, 5 doesn't). Best versions: [N02](https:/
 
 **Next:** one of the three that never passed (N25, N50, N13) by Joel, if he likes; without him, a plan for what the writer is given on such texts. No machine is rented until there is one. 181 credits left; the last clean test on the 23 unused inputs needs about 900.
 
+## 31 December, 07:44: the hard texts fail because they were written in steps; in one go they rise from 10 to 45% on average
+
+[`PLAN-IN-ONE-GO.md`](PLAN-IN-ONE-GO.md). 81 credits, machine $0.44.
+
+The five that don't pass (N13, N14, N19, N25, N50), written by the same writer from the same notes with the same settings, once in steps of 200 words (the most faithful of 24 continuations each time) and once in one go (the most faithful of 24 whole texts):
+
+| | N13 | N14 | N19 | N25 | N50 | mean | faults a text |
+|---|---|---|---|---|---|---|---|
+| in steps | 24 | 0 | 0 | 0 | 28 | 10 | 17.3 |
+| **in one go** | 0 | [93](https://www.pangram.com/history/7fddb823-b28c-42eb-837b-5513d63fc69e) | 0 | 39 | [92](https://www.pangram.com/history/e829c110-ae2d-4054-8967-259c1308c683) | **45** | 19.0 |
+| in one go, more room and explaining | [100](https://www.pangram.com/history/5a010968-4a99-4f32-bdc5-ff2c41113a5b) | 19 | 38 | 0 | 51 | 42 | 21.4 |
+
+3 of 5 higher by 30 or more: by the frozen mark the steps are the trouble. A likely reason, not tested: whoever takes the most faithful continuation every 200 words takes the point-by-point one each time, and the text never gets a weight of its own. The walk was brought in on 30 December to make n24 more faithful; its price wasn't seen, because nobody had put the two side by side.
+
+**Limits:** one reading each, and versions of one text lie far apart. None of the ten can be handed over yet (14 to 34 faults). Whether the points can be brought home without losing the pass is part B.
+
+**Counted besides, no credits** (`whole_vs_walk.py`, `draftwords.py`, 125 versions): inside the same input the passing versions are longer in 10 of 10 inputs and have fewer three-word runs of the AI draft in 9 of 10; inside one text the AI parts have 8.7% of such runs, the human parts 7.2%. Too little to explain a text.
+
+**B and C, 08:00: the points come home, the pass goes.** GPT mended about 20 places a text, each checked: 0.8 made up, 2.0 different, 0 missing, and the five fall from 72 to 20% on average, none of the three passing ones stays. Without the points he added, only his cuts and corrections: N13 60, N14 92, N50 8. So both kinds turn a text, and what is needed is a text that is truer before anybody mends it, with the missing points in the writer's own words. 66 credits, no machine. 34 left.
+
+**D and E, 09:03: the hard texts pass when the writer departs from the draft.** His own mending on GPT's notes takes away 31% of the faults, too little (16 a text left). His training pairs already departed from their notes (16.9 faults a pair), and he does it twice as much (33.4). Two texts whose truest tries read 0 and 39 were read again in tries with many faults: N25 [100](https://www.pangram.com/history/3a82d5b7-3f8a-4004-880f-f2e9c83f6b30) and [100](https://www.pangram.com/history/ad866d02-c5e9-4dc6-8b5c-5f4ec51d7381), N19 [40](https://www.pangram.com/history/ef34daaf-feea-40ed-8018-2d157eaf920c) and [51](https://www.pangram.com/history/1e7aa6fc-6abc-4531-9e0d-da6cda7ae086). By the frozen mark undecided (2 of 4), but all four are higher, and N25's version lives on an invented story with 17 of the author's points gone. So writing in one go isn't an honest way through yet, only the sign of where the pass comes from: from content of a person's own. No machine is rented, 2 credits left; the next step is Joel's version of N25 or a new plan.
