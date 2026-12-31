@@ -2555,8 +2555,53 @@ Every delivered text is word for word the one that was read (compared by hash, `
 
 **What did it:** round 2 of places took five texts at once from 52 to 93% to 100. Round 3 brought nothing (all four lower than before). The small changes brought one (N39, 94 to 100) and don't help texts under 50.
 
-**What doesn't pass: a business case (N13), a personal statement (N25) and a reflective essay (N50).** Not the kind alone: the other business case and the other statement passed (N14, N22). What the three have in common: they declare the whole text to be made up ("This case study is entirely fictional", "This personal statement is a work of fiction", "Elena is fictional"). The nine that pass either don't use the word or only for an example inside the text. That was seen afterwards, on three texts, so it is a guess to be tested, not a finding; with n23, taking "fictional" out of the notes didn't help (12 against 20%, 30 December). If it is so, it concerns the benchmark more than users, whose statements aren't invented.
+**What doesn't pass: a business case (N13), a personal statement (N25) and a reflective essay (N50).** Not the kind alone: the other business case and the other statement passed (N14, N22). What the three have in common: they declare the whole text to be made up ("This case study is entirely fictional", "This personal statement is a work of fiction", "Elena is fictional"). The nine that pass either don't use the word or only for an example inside the text. That was seen afterwards, on three texts, so it was a guess to be tested, not a finding (tested at 04:33: wrong); with n23, taking "fictional" out of the notes didn't help (12 against 20%, 30 December). If it is so, it concerns the benchmark more than users, whose statements aren't invented.
 
 **A weak spot that no mark asked about: our texts are 1.6 times as long as the drafts** (N14 twice as long). Structure is the lowest quality mark (58; Phrasly 70 on its 27 texts). Somebody who hands in 700 words wants about 700 back. That has to become a mark of its own.
 
 **A repair can still turn a text:** N27's three repairs together 100 to [86](https://www.pangram.com/history/f4d2fb1a-fdbd-477d-855d-1b85bb6dbb90); by halves two of them stay at 100, the third (one sentence of advice) doesn't.
+
+## 31 December, 04:33: cutting a text back to the draft's length costs the pass; "this is fiction" doesn't matter
+
+[`PLAN-LENGTH.md`](PLAN-LENGTH.md), A and B. No machine, 81 credits.
+
+**Where the length comes from:** the writer was asked for 1.3 times the draft (36 words a note), and every place written anew came out longer than it was: N02 844 to 1,287 words, N14 1,028 to 1,405, N19 818 to 1,125.
+
+**A. Cutting only** (`trim.py`: GPT takes out sentences or words and may not write any; a reader names the gaps, the strict judge the points that are gone, sentences come back):
+
+| | words: draft, before, cut | Pangram before | after | missing points after |
+|---|---|---|---|---|
+| N33 | 641, 1,060, 753 | 100 | [**100**](https://www.pangram.com/history/7f0d4073-7e0a-4485-a560-e1d712d74db7) | 0 |
+| N02 | 711, 1,287, 892 | 100 | [94](https://www.pangram.com/history/48655efc-cb7c-4276-8dc1-2dfd9406d003) | 2 |
+| N08 | 715, 1,167, 835 | 100 | [93](https://www.pangram.com/history/640d5b18-c565-480a-b45c-46295595f7fe) | 2 |
+| N22 | 632, 982, 690 | 100 | [66](https://www.pangram.com/history/b4c1d3a5-333c-4ded-991e-cd3ec20664c3) | 1 |
+| N19 | 758, 1,125, 799 | 100 | [50](https://www.pangram.com/history/c3341129-94af-45fc-9c6c-677316fd461e) | 1 |
+| N27 | 795, 1,118, 799 | 100 | [44](https://www.pangram.com/history/b9b807b6-e173-415c-9880-1689f90068d1) | 1 |
+| N39 | 755, 1,380, 776 | 100 | [39](https://www.pangram.com/history/75a02927-f7fc-42a3-b81d-2634756a0e3b) | 1 |
+| N14 | 678, 1,405, 982 | 100 | not read, still 1.45 times | 1 |
+
+One of seven stays. Not a word was added, so the marks come from what is gone: the loose sentences between the author's points. What an editor leaves standing is nearer to the bare points of the draft. About 30% of the words went in every text (N39 44%), so how much was cut doesn't explain which one stays.
+
+**B. Without the sentence that says the text is made up:** N13 [12](https://www.pangram.com/history/6623583e-1547-4bb8-a3cf-582acdaa351e) (before 30), N25 [37](https://www.pangram.com/history/7b878adc-0f7c-46fd-816b-06d6a930a10d) (42), N50 [35](https://www.pangram.com/history/a9c8ae6c-825b-4cc0-a07a-4119a7775ecd) (36). The guess of 04:16 was wrong. Why these three don't pass isn't known.
+
+**Next:** the writer held to the length while he writes (C, running).
+
+## 31 December, 06:45: at the draft's length 7 of 12; the hard texts fail at the writer, not at the editing
+
+[`PLAN-LENGTH.md`](PLAN-LENGTH.md) C and [`PLAN-WHICH-STEP.md`](PLAN-WHICH-STEP.md). 302 credits, machine $2.78.
+
+**Written at the draft's length from the start** (the same twelve inputs as the clean test, so no clean test itself):
+
+| | first reading | after round 1 | after round 2 | length | made up, different, missing | quality |
+|---|---|---|---|---|---|---|
+| 1.3 times asked (run 260) | 3 of 12, mean 50 | | 8 of 12 | 1.6 | 0.6, 1.8, 0.3 | 72 (the nine that pass) |
+| the draft's length asked (run 280) | 2 of 12, mean 35 | 4 of 12, 53 | **7 of 12, 68** | **1.27** | 0.8, 1.7, 0.1 | 75 (all twelve; Phrasly's published marks on the same twelve 69.5) |
+
+Undecided by the frozen marks (8 holds, 5 doesn't). Best versions: [N02](https://www.pangram.com/history/2eeecbf1-9bf8-4e99-97db-b704442a55a0), [N08](https://www.pangram.com/history/1b9ab609-8dba-40de-bed2-e88c4c0fa7e3), [N22](https://www.pangram.com/history/1926f4f6-04ff-434a-8c15-68e59efe231f), [N27](https://www.pangram.com/history/844742c5-64d1-45ac-a1b0-0d6213deee91), [N33](https://www.pangram.com/history/edb9fa3b-3237-41ec-a6e4-eb76559ec813), [N39](https://www.pangram.com/history/8d98624e-43af-425d-80f8-1ca3f0a53f4d), [N44](https://www.pangram.com/history/62e3d984-649a-4329-a72c-eb58b20543b9). Places written anew still come out longer than asked (0.9 asked, about 1.1 and more got).
+
+**The five that don't pass** (N13, N14, N19, N25, N50) don't pass in the writer's own words either (24, 0, 0, 0, 28), so GPT's editing doesn't turn them.
+
+**Same words at the beginning of sentences** (N25: "I would like to understand how" three times in a row): more often in failing texts (14.1 against 7.6 % of the sentences), but inside mixed texts equal in the parts marked human and AI (10.2 and 10.8 %). Not the cause.
+
+**Next:** one of the three that never passed (N25, N50, N13) by Joel, if he likes; without him, a plan for what the writer is given on such texts. No machine is rented until there is one. 181 credits left; the last clean test on the 23 unused inputs needs about 900.
+
