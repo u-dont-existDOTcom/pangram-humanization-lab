@@ -2,6 +2,11 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 31 December 2026, 06:45 UTC, length
+
+- **Length is a setting: "as long as my draft" first, "longer" as the second try.** At the draft's length 7 of 12 pass, with room for 1.6 times 8 of 12; two texts passed only longer. The user is told when the longer version is needed, and decides.
+- **Show the length next to the result** (words of the draft, words of the text).
+
 ## 31 December 2026, 01:47 UTC, what the fifteen mean for the product
 
 - **Repairs go in one by one and only stay if the text still passes.** The user sees which of his points couldn't be brought back, and can choose: the point or the pass.

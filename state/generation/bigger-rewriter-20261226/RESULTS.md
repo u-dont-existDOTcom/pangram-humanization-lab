@@ -2585,3 +2585,23 @@ One of seven stays. Not a word was added, so the marks come from what is gone: t
 **B. Without the sentence that says the text is made up:** N13 [12](https://www.pangram.com/history/6623583e-1547-4bb8-a3cf-582acdaa351e) (before 30), N25 [37](https://www.pangram.com/history/7b878adc-0f7c-46fd-816b-06d6a930a10d) (42), N50 [35](https://www.pangram.com/history/a9c8ae6c-825b-4cc0-a07a-4119a7775ecd) (36). The guess of 04:16 was wrong. Why these three don't pass isn't known.
 
 **Next:** the writer held to the length while he writes (C, running).
+
+## 31 December, 06:45: at the draft's length 7 of 12; the hard texts fail at the writer, not at the editing
+
+[`PLAN-LENGTH.md`](PLAN-LENGTH.md) C and [`PLAN-WHICH-STEP.md`](PLAN-WHICH-STEP.md). 302 credits, machine $2.78.
+
+**Written at the draft's length from the start** (the same twelve inputs as the clean test, so no clean test itself):
+
+| | first reading | after round 1 | after round 2 | length | made up, different, missing | quality |
+|---|---|---|---|---|---|---|
+| 1.3 times asked (run 260) | 3 of 12, mean 50 | | 8 of 12 | 1.6 | 0.6, 1.8, 0.3 | 72 (the nine that pass) |
+| the draft's length asked (run 280) | 2 of 12, mean 35 | 4 of 12, 53 | **7 of 12, 68** | **1.27** | 0.8, 1.7, 0.1 | 75 (all twelve; Phrasly's published marks on the same twelve 69.5) |
+
+Undecided by the frozen marks (8 holds, 5 doesn't). Best versions: [N02](https://www.pangram.com/history/2eeecbf1-9bf8-4e99-97db-b704442a55a0), [N08](https://www.pangram.com/history/1b9ab609-8dba-40de-bed2-e88c4c0fa7e3), [N22](https://www.pangram.com/history/1926f4f6-04ff-434a-8c15-68e59efe231f), [N27](https://www.pangram.com/history/844742c5-64d1-45ac-a1b0-0d6213deee91), [N33](https://www.pangram.com/history/edb9fa3b-3237-41ec-a6e4-eb76559ec813), [N39](https://www.pangram.com/history/8d98624e-43af-425d-80f8-1ca3f0a53f4d), [N44](https://www.pangram.com/history/62e3d984-649a-4329-a72c-eb58b20543b9). Places written anew still come out longer than asked (0.9 asked, about 1.1 and more got).
+
+**The five that don't pass** (N13, N14, N19, N25, N50) don't pass in the writer's own words either (24, 0, 0, 0, 28), so GPT's editing doesn't turn them.
+
+**Same words at the beginning of sentences** (N25: "I would like to understand how" three times in a row): more often in failing texts (14.1 against 7.6 % of the sentences), but inside mixed texts equal in the parts marked human and AI (10.2 and 10.8 %). Not the cause.
+
+**Next:** one of the three that never passed (N25, N50, N13) by Joel, if he likes; without him, a plan for what the writer is given on such texts. No machine is rented until there is one. 181 credits left; the last clean test on the 23 unused inputs needs about 900.
+

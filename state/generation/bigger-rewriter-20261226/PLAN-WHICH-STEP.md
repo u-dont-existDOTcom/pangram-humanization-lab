@@ -18,3 +18,15 @@ Says which of the two steps did it: whichever one the reading falls at by more t
 
 **What it doesn't say:** the writer's own texts are less true to the draft (made up, different and missing are counted alongside), so a pass here is no result, only a direction.
 Credits: 218 there, at most 75 for A and B.
+
+## What came out (06:45 UTC, checks 284, 37 credits)
+
+| | N13 | N14 | N19 | N25 | N50 | mean |
+|---|---|---|---|---|---|---|
+| the writer's own text | [24](https://www.pangram.com/history/a8bcaf1a-e9a8-49f5-bb98-c3d01a7f804d) | [0](https://www.pangram.com/history/00eec7f5-8b35-4fd0-86e2-0fcddc450408) | [0](https://www.pangram.com/history/d84836b1-7310-4c79-a3cf-283f9b26a90e) | [0](https://www.pangram.com/history/2842744f-8dce-41e0-8b79-117aac374f86) | [28](https://www.pangram.com/history/aac3ba45-90e8-4316-a64d-638bd44a684c) | 10 |
+| after both editing steps | 37 | 0 | 0 | 0 | 0 | 7 |
+
+**0 of 5 higher by 30 or more: the editing isn't it.** N50 comes nearest (28). B isn't needed. The writer's own texts are far less true as well (5.7 made up, 6.3 different, 5.3 missing a text), so the editing costs nothing and brings the facts.
+
+So the writer can't do these texts from these points. What is known about that already ([TRIED.md](TRIED.md)): people's points of the same kinds pass 8 of 8; the writer without steps passed 6 of 8 of the hard ones, but with 15 made up and 13.6 missing a text; and Joel got every text of a model's points that he took on to 100% (the emergency fund as a whole, the paragraphs on meetings and Porto, B041), also with his added facts taken out again. What he does there and the writer doesn't, on a statement or an essay like these, nobody has seen yet.
+

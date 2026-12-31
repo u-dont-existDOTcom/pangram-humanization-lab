@@ -88,6 +88,9 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | **Does the way with n24 hold on inputs nobody has seen, every step fixed before?** | twelve of HumanizerEval's, one of each kind and two more, `PLAN-UNSEEN.md` | **9 of 12 fully Human on 4.2, 0.6 made up and 0.3 missing a text, quality 72 against 69, 39 credits a text**; undecided by the marks (10 holds). By step 3, 3, 8, 8, 9. Not: invented case study, personal statement, reflective essay | 31 Dec 04:16 |
 | Can a delivered text be cut back to the draft's length afterwards? | eight of the nine that pass, cutting only, `PLAN-LENGTH.md` A | **no: one of seven stays fully Human** (94, 93, 66, 50, 44, 39); no word was added, the loose sentences between the points are what's gone | 31 Dec 04:33 |
 | Do the three that fail fail because they say they are fiction? | N13, N25, N50 without that sentence | **no**: 12, 37, 35 (before 30, 42, 36) | 31 Dec 04:33 |
+| Can the writer keep the draft's length from the start? | the same twelve inputs, the draft's length asked, longer tries marked down, places at 0.9; `PLAN-LENGTH.md` C | **7 of 12 fully Human at 1.27 times the draft** (before 8 of 12 at 1.6), 0.8 made up, 0.1 missing, quality 75; undecided by the marks | 31 Dec 06:45 |
+| Does the editing turn the hard texts? | the writer's own text of the five that don't pass; `PLAN-WHICH-STEP.md` | **no, 0 of 5**: 24, 0, 0, 0, 28 (after editing 37, 0, 0, 0, 0) | 31 Dec 06:45 |
+| Do sentences that begin alike turn a text? | 109 texts already read, counted (`anaph.py`) | goes along with failing texts, but equal in human and AI parts of the same text: not the cause | 31 Dec 06:08 |
 
 ## What stands
 

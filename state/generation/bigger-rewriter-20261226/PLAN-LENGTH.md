@@ -62,3 +62,18 @@ Credits: about 100 for the first reading, 150 for the rounds; 483 there. Machine
 4 of 12 fully Human. (N39's new version read 0; its best one is still the first, 1.21 times.) The places came out longer again although they were asked for at 0.9 times. True to the draft: 0.4 made up, 1.3 different, 0 missing a text. Round 2 (checks 283) started 06:07, the last one.
 
 **Looked at on the side, no credits:** N25 and N50 (0 %) start sentence after sentence with the same words. Counted over all 109 texts read so far (`anaph.py`): the same first word as the sentence before in 7.6 % of the sentences of fully Human texts, 14.1 % of those below 10 %. But inside mixed texts the parts marked human have 10.2 % and the parts marked AI 10.8 %, and N22 once read 77 with 38 %. So it goes along with failing texts and isn't what turns a passage. Not the cause to work on.
+
+### After round 2, the last (06:36 UTC, checks 283)
+
+| | N02 | N08 | N13 | N14 | N19 | N22 | N25 | N27 | N33 | N39 | N44 | N50 | mean |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Human %, best version | **100** | **100** | 38 | 47 | 37 | **100** | 0 | **100** | **100** | **100** | **100** | 0 | **68** |
+| words / draft | 1.22 | 1.17 | 1.21 | 1.47 | 1.35 | 1.27 | 1.21 | 1.13 | 1.29 | 1.62 | 1.23 | 1.10 | **1.27** |
+
+- **Passing: 7 of 12. Undecided by the frozen marks** (8 or more: the way; 5 or fewer: length costs the pass). The longer way had 8 of 12 at this point.
+- **Length: 1.27 times on average, just above the mark of 1.25**; the seven that pass 1.28, the same seven in the longer way 1.58. N39 is still at 1.62.
+- **Honest: yes.** 0.8 made up, 1.7 different, 0.1 missing a text (three readings each). N19 alone has 5 made up, from its last round.
+- **Quality 75.2** on all twelve. On the seven that pass, against the same seven of the longer way: 75.4 to 72.4, structure 67 to 60. Below the 5 points that count as a change.
+- Credits 265, machine $2.78 (22 and 23 cents a text).
+
+**What follows from it, as a proposal:** the draft's length first; whoever doesn't get through can be offered the longer version. N14 and N19 passed only at 2.1 and 1.5 times. That would have been 9 of 12 here, but it is counted after the fact from two runs, so it is no rate.
