@@ -78,3 +78,18 @@ N13, N14 and N50 once more, with GPT's cuts and corrections (11, 13 and 18), but
 | words | 702, 578, 845 | 792, 750, 993 | 766, 610, 840 |
 
 **1 of 3 stays at 90: both have a share.** The added points cost N14 its whole fall (92 to 39) and N13 part of it; in N50 the cuts and corrections alone are enough (a fifth of its words went). As frozen: the writer does the missing points first. And the fewer faults a text has before anybody mends it, the better: the start has to be truer, not the repair cleverer.
+
+## D. The writer mends his own text, GPT only says what is wrong (frozen 08:24 UTC, before anything is written)
+
+**Counted first, no credits** (`facts290.json`, 231 whole tries): 33 faults a text on average, spread 6.5; the best of 24 has 14 to 26, the best of 200 would have about 15. **So more tries don't make a text true enough**, and that way isn't taken.
+
+**What is done:** the same five versions as in B (100, 93, 38, 39, 92; 6.2 made up, 8.4 different, 8.6 missing) go through the old loop (`loop3c.sh`): GPT names made-up, different and missing points paragraph by paragraph, n24 writes the paragraph anew in his own words, GPT takes the try that puts it right, three rounds. GPT writes no word. Different from before (30 December, 23:03; runs 260 and 280): there the loop worked on walked texts, which didn't pass before it either.
+
+**Counted before anything is read** (three readings by the strict judge): fewer than a third of the faults gone: the writer can't mend, nothing is read.
+
+**Read:** N13, N14 and N50, before GPT touches a word, about 26 of 34 credits.
+- **At least 2 of 3 at 90 or more:** the writer's own words keep the pass. Then what is left goes the same way, and GPT only does what cuts nothing and adds nothing.
+- **None at 90:** any mending turns these texts, whoever does it. Then a pass in one go is the luck of a single version, and the way is several whole versions, each mended to the end and then read, or a writer who has learned to be true in one go.
+- 1 of 3: undecided.
+
+Machine: about 70 cents, given back when the loop is done. While it runs it also writes 96 whole tries of prompt K for each of the five, for later; nobody judges them now.

@@ -94,6 +94,7 @@ Made on 29 December 2026, 20:22 UTC, because it was needed: on that day both ses
 | Do the hard texts fail because they are written in steps of 200 words? | N13 N14 N19 N25 N50 written in one go by n24, 24 tries, the most faithful one, two settings; `PLAN-IN-ONE-GO.md` | **yes: with the same prompt 3 of 5 higher by 30 or more** (24, 0, 0, 0, 28 to 0, 93, 0, 39, 92), nearly as true (19 faults against 17); the other setting 2 of 5, N13 100. One reading each | 31 Dec 07:44 |
 | Can GPT bring the author's points home in texts written in one go? | the five, about 20 repairs each, each checked; `PLAN-IN-ONE-GO.md` B | **no: the points are home (0.8 made up, 0 missing), the pass is gone**: 100, 93, 38, 39, 92 to 35, 39, 28, 0, 0 | 31 Dec 07:57 |
 | Which of GPT's repairs turn a text? | N13, N14, N50 with his cuts and corrections, without the points he added; C | both: 60, 92, 8 (with everything 35, 39, 0) | 31 Dec 08:00 |
+| Does a text written in one go keep its pass if the writer himself mends it, on GPT's notes? | the same five, the loop of three rounds, GPT writes no word; `PLAN-IN-ONE-GO.md` D. Different from 30 Dec 23:03: there the loop worked on walked texts | running | 31 Dec 08:24 |
 | Does the wording taken over from the AI draft turn a text? | 125 versions already read, counted (`whole_vs_walk.py`, `draftwords.py`) | a little: 8.7% in AI parts, 7.2% in human parts of the same texts; two of the hardest texts have 3%. Not the cause by itself | 31 Dec 07:10 |
 
 ## What stands
