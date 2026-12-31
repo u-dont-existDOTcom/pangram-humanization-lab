@@ -45,7 +45,7 @@ Credits: about 80 of 181. Machine: about 60 cents, given back as soon as the tri
 
 ## B. Bringing the author's points home, frozen 07:47 UTC, before any repair
 
-Start: of the two versions of each text the one that read higher (N13 G, N14 K, N19 G, N25 K, N50 K; mean 72 before this step, chosen after reading, so it can only fall). GPT mends what the strict judge names, with the smallest changes, two rounds (`factmend2.py`, as in run 280). No machine. Read once, about 42 credits.
+Start: of the two versions of each text the one that read higher (N13 G, N14 K, N19 G, N25 K, N50 K; mean 72 before this step; chosen after reading, so part of a fall would be chance). GPT mends what the strict judge names, with the smallest changes, two rounds (`factmend2.py`, as in run 280). No machine. Read once, about 42 credits.
 
 - **At least 2 of the 3 that stand at 90 or more (N13, N14, N50) stay there, with at most 2 made up and 2 missing a text on average:** one go and then repairs is the way to begin with hard texts; next the marked places.
 - **None stays:** GPT's many repairs turn them. Then the writer has to bring the points home in his own words (the loop, needs the machine) before GPT touches anything.

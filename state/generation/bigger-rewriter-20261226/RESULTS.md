@@ -2605,3 +2605,20 @@ Undecided by the frozen marks (8 holds, 5 doesn't). Best versions: [N02](https:/
 
 **Next:** one of the three that never passed (N25, N50, N13) by Joel, if he likes; without him, a plan for what the writer is given on such texts. No machine is rented until there is one. 181 credits left; the last clean test on the 23 unused inputs needs about 900.
 
+## 31 December, 07:44: the hard texts fail because they were written in steps; in one go they rise from 10 to 45% on average
+
+[`PLAN-IN-ONE-GO.md`](PLAN-IN-ONE-GO.md). 81 credits, machine $0.44.
+
+The five that don't pass (N13, N14, N19, N25, N50), written by the same writer from the same notes with the same settings, once in steps of 200 words (the most faithful of 24 continuations each time) and once in one go (the most faithful of 24 whole texts):
+
+| | N13 | N14 | N19 | N25 | N50 | mean | faults a text |
+|---|---|---|---|---|---|---|---|
+| in steps | 24 | 0 | 0 | 0 | 28 | 10 | 17.3 |
+| **in one go** | 0 | [93](https://www.pangram.com/history/7fddb823-b28c-42eb-837b-5513d63fc69e) | 0 | 39 | [92](https://www.pangram.com/history/e829c110-ae2d-4054-8967-259c1308c683) | **45** | 19.0 |
+| in one go, more room and explaining | [100](https://www.pangram.com/history/5a010968-4a99-4f32-bdc5-ff2c41113a5b) | 19 | 38 | 0 | 51 | 42 | 21.4 |
+
+3 of 5 higher by 30 or more: by the frozen mark the steps are the trouble. A likely reason, not tested: whoever takes the most faithful continuation every 200 words takes the point-by-point one each time, and the text never gets a weight of its own. The walk was brought in on 30 December to make n24 more faithful; its price wasn't seen, because nobody had put the two side by side.
+
+**Limits:** one reading each, and versions of one text lie far apart. None of the ten can be handed over yet (14 to 34 faults). Whether the points can be brought home without losing the pass is part B.
+
+**Counted besides, no credits** (`whole_vs_walk.py`, `draftwords.py`, 125 versions): inside the same input the passing versions are longer in 10 of 10 inputs and have fewer three-word runs of the AI draft in 9 of 10; inside one text the AI parts have 8.7% of such runs, the human parts 7.2%. Too little to explain a text.
