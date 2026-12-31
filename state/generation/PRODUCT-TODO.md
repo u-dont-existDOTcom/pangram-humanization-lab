@@ -2,6 +2,11 @@
 
 Kept for the finished humanizer. Newest first. Research goes on in `bigger-rewriter-20261226/RESULTS.md`.
 
+## 31 December 2026, 09:03 UTC, texts without anything of the author's own
+
+- **Say so instead of inventing.** A statement or an essay made of general points only gets through when somebody invents a life for it. The tool says "this doesn't pass, and here is why", shows the best true version with its reading, and offers two or three questions whose answers would carry the text. An offer, never a condition.
+- **Never deliver a text by its reading alone:** the 100% version of N25 had 39 faults. The list of what is made up, changed and missing belongs next to every result.
+
 ## 31 December 2026, 06:45 UTC, length
 
 - **Length is a setting: "as long as my draft" first, "longer" as the second try.** At the draft's length 7 of 12 pass, with room for 1.6 times 8 of 12; two texts passed only longer. The user is told when the longer version is needed, and decides.

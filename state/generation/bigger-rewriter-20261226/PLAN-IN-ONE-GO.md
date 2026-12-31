@@ -119,3 +119,19 @@ So his examples taught him to depart from his notes, and he does it twice as muc
 - **3 or 4 of 4 at 90 or more: the pass is bought with the departing.** Then truer pairs would cost the pass, and nobody trains on them; these kinds of text need something else than a truer writer.
 - **0 or 1 of 4: it isn't.** Then truer pairs are worth a training (about $8).
 - 2 of 4: undecided.
+
+### What came out of E (09:03 UTC, checks 294, 32 credits)
+
+| | the truest try | tries with many faults |
+|---|---|---|
+| N25, personal statement | 14 faults: 39 | 39 faults: [**100**](https://www.pangram.com/history/3a82d5b7-3f8a-4004-880f-f2e9c83f6b30); 33 faults: [**100**](https://www.pangram.com/history/ad866d02-c5e9-4dc6-8b5c-5f4ec51d7381) |
+| N19 | 14 faults: 0 | 26 faults: [40](https://www.pangram.com/history/ef34daaf-feea-40ed-8018-2d157eaf920c); 25 faults: [51](https://www.pangram.com/history/1e7aa6fc-6abc-4531-9e0d-da6cda7ae086) |
+
+**2 of 4: undecided by the frozen mark.** But every one of the four reads higher than the truest try of its text, N25 fully Human twice, and N13 did the same before (26 faults 0, 34 faults 100; other settings).
+
+**What N25's 100% is made of** (its list in `facts290.json`, read by me): 17 of the author's points are gone, among them equity, uneven access to care, the chain of custody and what she wants to do afterwards; 16 are invented, above all a story: this summer she read, asked her colleagues for other work, sat in with them, talked with people at the clinics. The point that the statement is invented is gone too. **It passes because it tells the life of somebody who doesn't exist.** That is no way for us.
+
+**What follows:**
+- n24 isn't trained on truer pairs now. It would most likely give a truer writer who passes less, as n23 is.
+- For texts whose points are general and whose author has nothing of his own in them, no honest way through is known here. People's points of the same kinds pass 8 of 8. The tool can say so and offer the author questions ("what did you see in the laboratory yourself?"), as an offer.
+- Whether it can be done without adding anything can only be shown by somebody who does it: Joel, with N25.
