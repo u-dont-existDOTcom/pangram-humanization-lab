@@ -50,3 +50,20 @@ Start: of the two versions of each text the one that read higher (N13 G, N14 K, 
 - **At least 2 of the 3 that stand at 90 or more (N13, N14, N50) stay there, with at most 2 made up and 2 missing a text on average:** one go and then repairs is the way to begin with hard texts; next the marked places.
 - **None stays:** GPT's many repairs turn them. Then the writer has to bring the points home in his own words (the loop, needs the machine) before GPT touches anything.
 - 1 of 3: by halves, to see which repairs do it, as far as the credits go.
+
+### What came out of B (07:57 UTC, checks 291, 45 credits)
+
+| | N13 | N14 | N19 | N25 | N50 | mean | made up, different, missing |
+|---|---|---|---|---|---|---|---|
+| in one go | 100 | 93 | 38 | 39 | 92 | 72 | 6.2, 8.4, 8.6 |
+| after GPT's repairs (22, 21, 20, 13, 29 of them) | [35](https://www.pangram.com/history/3c2b0973-8361-4350-9f19-73ff7b33b6a5) | [39](https://www.pangram.com/history/6ceba002-1b17-4558-8c70-b38751b39105) | [28](https://www.pangram.com/history/933ccad8-2e75-4da3-9c51-a2471cc13a2f) | [0](https://www.pangram.com/history/242c4319-0eb5-4a2c-99b5-847ef26e1f32) | [0](https://www.pangram.com/history/c92b30a0-cf50-4e58-948f-36d609b6603a) | **20** | **0.8, 2.0, 0.0** |
+
+**None of the three stays at 90: GPT's repairs turn them.** The points are home, the pass is gone. As frozen, the writer has to bring them home himself.
+
+## C. Which repairs turn a text? Frozen 07:59 UTC, before the reading
+
+N13, N14 and N50 once more, with GPT's cuts and corrections (11, 13 and 18), but without the 11, 7 and 9 places where he put a missing point in (`kinds292.py`). About 21 credits, no machine.
+
+- **At least 2 of 3 at 90 or more:** what turns a text is what GPT adds. Then only the missing points have to be written by our writer, and GPT may go on cutting and correcting.
+- **None at 90, at most one above 70:** cuts and corrections turn it as well. Then everything that is said anew has to come from the writer.
+- Anything else: both have a share; the writer does the missing points first.
