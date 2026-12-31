@@ -26,3 +26,27 @@ Tries that don't end, that repeat themselves or that are shorter than 0.7 times 
 - A pass with more than 28 faults (the level of 30 December) is bought with the author's points and counts only as a direction.
 
 Credits: about 80 of 181. Machine: about 60 cents, given back as soon as the tries are home.
+
+## What came out (07:44 UTC, checks 290, 81 credits, machine $0.44)
+
+| | N13 | N14 | N19 | N25 | N50 | mean | faults a text |
+|---|---|---|---|---|---|---|---|
+| in steps, run 280 (the writer's own words) | 24 | 0 | 0 | 0 | 28 | 10 | 17.3 |
+| **K: the same prompt, in one go** | [0](https://www.pangram.com/history/90c4d0f7-9a72-4a0a-b016-43b4e17574c7) | [93](https://www.pangram.com/history/7fddb823-b28c-42eb-837b-5513d63fc69e) | [0](https://www.pangram.com/history/d277b3f2-6c24-49e2-8ee5-8c4e6dbdab65) | [39](https://www.pangram.com/history/d9890d1b-e610-498c-a9fd-c894fecbabb8) | [92](https://www.pangram.com/history/e829c110-ae2d-4054-8967-259c1308c683) | **45** | 19.0 |
+| in steps, run 260 (first reading, edited) | 0 | 21 | 0 | 0 | 30 | 10 | |
+| **G: the settings of 30 December, in one go** | [100](https://www.pangram.com/history/5a010968-4a99-4f32-bdc5-ff2c41113a5b) | [19](https://www.pangram.com/history/99728f35-2975-40b9-b775-9ef12e7ad434) | [38](https://www.pangram.com/history/0abc58e9-b858-44d8-86be-fd4167f7f755) | [0](https://www.pangram.com/history/38abb254-e15a-4901-9f45-f39b883a0eb1) | [51](https://www.pangram.com/history/d4b1cf62-8be0-45b7-a9e5-62be6e595a91) | **42** | 21.4 |
+
+- **K: 3 of 5 higher by 30 or more (N14 +93, N50 +64, N25 +39). By the frozen mark: the steps are the trouble.** Same notes, same settings, same writer, nearly as true to the draft.
+- **G: 2 of 5 (N13 +100, N19 +38). Undecided.**
+- N13 at 100 and N50 at 92 are the highest these two have ever read (before 38 and 36).
+- None of the ten texts is fit to be handed over: 14 to 34 faults each. N13's passing one has 34, above the mark of 28, so for N13 it is only a direction.
+
+**Limit:** five texts, one reading each, and single texts jump a lot from one version to the next (N13 0 and 100, N14 93 and 19). What is solid is the ten together: five up by 30 or more, none down by 30.
+
+## B. Bringing the author's points home, frozen 07:47 UTC, before any repair
+
+Start: of the two versions of each text the one that read higher (N13 G, N14 K, N19 G, N25 K, N50 K; mean 72 before this step, chosen after reading, so it can only fall). GPT mends what the strict judge names, with the smallest changes, two rounds (`factmend2.py`, as in run 280). No machine. Read once, about 42 credits.
+
+- **At least 2 of the 3 that stand at 90 or more (N13, N14, N50) stay there, with at most 2 made up and 2 missing a text on average:** one go and then repairs is the way to begin with hard texts; next the marked places.
+- **None stays:** GPT's many repairs turn them. Then the writer has to bring the points home in his own words (the loop, needs the machine) before GPT touches anything.
+- 1 of 3: by halves, to see which repairs do it, as far as the credits go.
