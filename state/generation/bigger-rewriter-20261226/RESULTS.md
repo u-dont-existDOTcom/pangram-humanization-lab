@@ -2622,3 +2622,5 @@ The five that don't pass (N13, N14, N19, N25, N50), written by the same writer f
 **Limits:** one reading each, and versions of one text lie far apart. None of the ten can be handed over yet (14 to 34 faults). Whether the points can be brought home without losing the pass is part B.
 
 **Counted besides, no credits** (`whole_vs_walk.py`, `draftwords.py`, 125 versions): inside the same input the passing versions are longer in 10 of 10 inputs and have fewer three-word runs of the AI draft in 9 of 10; inside one text the AI parts have 8.7% of such runs, the human parts 7.2%. Too little to explain a text.
+
+**B and C, 08:00: the points come home, the pass goes.** GPT mended about 20 places a text, each checked: 0.8 made up, 2.0 different, 0 missing, and the five fall from 72 to 20% on average, none of the three passing ones stays. Without the points he added, only his cuts and corrections: N13 60, N14 92, N50 8. So both kinds turn a text, and what is needed is a text that is truer before anybody mends it, with the missing points in the writer's own words. 66 credits, no machine. 34 left.

@@ -67,3 +67,14 @@ N13, N14 and N50 once more, with GPT's cuts and corrections (11, 13 and 18), but
 - **At least 2 of 3 at 90 or more:** what turns a text is what GPT adds. Then only the missing points have to be written by our writer, and GPT may go on cutting and correcting.
 - **None at 90, at most one above 70:** cuts and corrections turn it as well. Then everything that is said anew has to come from the writer.
 - Anything else: both have a share; the writer does the missing points first.
+
+### What came out of C (08:00 UTC, checks 292, 21 credits)
+
+| | N13 | N14 | N50 |
+|---|---|---|---|
+| in one go | 100 | 93 | 92 |
+| only GPT's cuts and corrections (11, 13, 18) | [60](https://www.pangram.com/history/8eb7fc58-3fa7-403f-8978-191e5a405965) | [**92**](https://www.pangram.com/history/54ab5f60-ef70-4504-a49d-ad698ad79f53) | [8](https://www.pangram.com/history/4ee05029-ae0b-4e9d-87cf-5aec7651d458) |
+| and the points he puts in (11, 7, 9) | 35 | 39 | 0 |
+| words | 702, 578, 845 | 792, 750, 993 | 766, 610, 840 |
+
+**1 of 3 stays at 90: both have a share.** The added points cost N14 its whole fall (92 to 39) and N13 part of it; in N50 the cuts and corrections alone are enough (a fifth of its words went). As frozen: the writer does the missing points first. And the fewer faults a text has before anybody mends it, the better: the start has to be truer, not the repair cleverer.
