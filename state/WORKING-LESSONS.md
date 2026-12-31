@@ -425,3 +425,8 @@ A local edit may help while other interacting features keep a paragraph failing.
 ## 2026-12-31 — Nibbāna production transfer: context changes confidence; trouble can survive a genuine diagnosis
 
 A bounded eight-check production trial on five Draft 24 repairs found that a source-only reader could spot an actual missing link; four revised targets reached High on meaningful local boundaries. One NDE alternative reintroduced repetition and read Mixed; the second was Human but partly Medium. Two identical edited paragraphs were Low alone and largely or entirely High with neighbors. Do not generalize from changed boundaries, mistake a local score for whole-document verification, or promote these model attempts as owner-final corrections. Exact attempts and receipts: `state/generation/NIBBANA-WHOLE-THOUGHT-TRANSFER-20261231.md`. Whole-article clarity and redundancy remain separate from detector shading.
+
+
+### 2026-12-31 — Nibbāna Draft 25 → 26 (bounded production transfer)
+
+[Case record](generation/NIBBANA-DRAFT25-26-TRANSFER-20261231.md) with article check links: a 100% Human full scan still had 883 non-High whitespace words, including authentic short quips. Seven local checks / 23 credits; three intact local boundaries retained, two selectively retained for editorial clarity only, two reverted. Preserve functional explanation (the compressed movie illustration created an entire AI Low stretch), respect direct question → answer order in instructions, distinguish full-scan boundary movement from local improvements, and do not infer quality/authorship from confidence. Ask for author help after repeated self-assessment or analogy failures rather than adding a prohibition. Exact Draft 26 full scan pending.
