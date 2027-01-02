@@ -323,3 +323,5 @@ Marks, over the ten without N13:
 - Then, with the better of them, drafts nobody has seen.
 
 About 230 credits of 1,799, machine about $1.10.
+
+**Prepared meanwhile for part 10 (12:13 UTC): drafts nobody here has worked with.** Ten of HumanizerEval's 23 unused inputs, one of each kind, by a rule fixed beforehand (`setup350.py`): N03, N10, N11, N17, N23, N28, N34, N36, N42, N48; thirteen stay for the last clean test. GPT edits them now with Joel's pairs (the loop of part 2, three rounds, no Pangram). What the writer gets, how many tries and how the choice is made is taken over unchanged from the better arm of part 9; the marks are written down before anything of these ten is read.
