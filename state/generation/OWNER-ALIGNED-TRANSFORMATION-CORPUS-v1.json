@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-12-31T01:43:00Z",
+  "updated_utc": "2027-01-02T02:05:30Z",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -921,6 +921,47 @@
       "generation_demo_eligible": false,
       "eligibility_scope": "Exact owner reauthoring and contextual diagnostic teaching; not strict realization-only few-shot pair.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED; source-only diagnosis replay converged; Pangram transfer untested",
+      "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-green-crate-opening-20270102",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "Fictional grocery cooperative case study, purpose and connectors before procedural facts",
+      "source_family": "fictional-three-drafts-20261231",
+      "model_before": "A few dozen households in a mid-sized town opened Green Crate Cooperative, a fictional member-owned grocery store, to get fresh food at prices they could afford. They had seen how much edible produce nearby shops and restaurants were throwing away.\n\nGreen Crate buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or wholesalers refuse to buy. It also collects day-old bread and unsold prepared foods from local bakeries and cafés. The co-op refuses unsafe food and any deliveries that don't meet its quality standards, so it doesn't become a dumping ground for other businesses. It follows local food safety rules with the food it accepts, taking particular care with prepared foods.",
+      "model_before_sha256_no_terminal_newline": "144631882b5aeff7bbb88b8548eca74868e9d6a52170ba4833ab933d75ed0130",
+      "owner_reauthored_after": "A fictional case study\nA few dozen households in a mid-sized town opened Green Crate Cooperative grocery store, to get fresh food at prices they could afford. Their strategy was based on seeing how much edible produce nearby shops and restaurants were throwing away.\nGreen Crate thus buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or which wholesalers refuse to buy. It also collects day-old bread and unsold prepared foods from local bakeries and cafés. It's not just a dumping ground, though. They refuse unsafe food and any deliveries that don't meet local safety standards and its own quality standards. Prepared foods are paid especially close attention to, as they spoil faster.",
+      "owner_after_sha256_no_terminal_newline": "fca380383b64cd63dbc3076fe79c6683dcb934fa3e75361c7dbe6a874cb484e2",
+      "owner_explanation": "The store is not fictional to the actors inside a fictional case study. The founding observation is disconnected, the separate safety sentence mostly repeats the refusal, and the coordinated relative clause lacks 'which'. Joel reports the refusal was still AI until he moved the payoff first.",
+      "owner_reported_intermediate_exact": "The co-op refuses unsafe food and any deliveries that don't meet local safety standards and its own quality standards, so it doesn't become a dumping ground for other businesses.",
+      "aligned_subspan": {
+        "before": "The co-op refuses unsafe food and any deliveries that don't meet local safety standards and its own quality standards, so it doesn't become a dumping ground for other businesses.",
+        "after": "It's not just a dumping ground, though. They refuse unsafe food and any deliveries that don't meet local safety standards and its own quality standards.",
+        "classification": "ALIGNED_SAME_THOUGHT (purpose before policy); intermediate exact sentence supplied by Joel, result reported by Joel, not independently linked or tested as an isolated minimal pair."
+      },
+      "provenance": {
+        "before": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e78cd2f63e34223aac589afca60dc9719da5b698/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND3.md",
+        "after": "https://www.pangram.com/history/837b15bd-2d18-49b7-9dde-6c348810dffe",
+        "after_exact_source": "Visible result DOM textContent with exact line breaks, captured 2027-01-02; 131 words; owner says he fixed the first two paragraphs."
+      },
+      "semantic_alignment": "Outer framing corrected; purpose linked explicitly; connection within relative clause restored; refusal includes local and store standards; new reason for special handling of prepared food (spoil faster). The whole pair is not clean same-thought detector evidence. Learn the narrower payoff transformation, not an inference of the effect of one word.",
+      "historical_detector": {
+        "before": {
+          "link": "https://www.pangram.com/history/f88450bd-2ccd-48b0-a172-c1e2ff627ebc",
+          "label": "100% AI, Medium/High/Low",
+          "model": "Pangram 4.2"
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/837b15bd-2d18-49b7-9dde-6c348810dffe",
+          "label": "100% Human, High, short-text 'Possibly human'",
+          "model": "Pangram 4.2"
+        }
+      },
+      "generative_delta_hypothesis": "Read the sentence ONLY through its early cue: does it establish why this upcoming policy or fact matters? Name the underlying problem before the operational answer (not after a so-clause). Carry the reason across the paragraph break ('Their strategy was based on ... Green Crate thus buys ...'). Consolidate a duplicated fact and state why a genuinely distinct special case matters. Restore each coordinated clause's referent. Distinguish outer fictional framing from events within the story.",
+      "counterrules": "Do not force a link when preceding words already establish purpose; do not add new factual reasons except on source or owner authority. Do not treat this as isolated proof that payoff position caused the detector flip. Owner phrasing is authoritative at this opening; do not silently edit it to satisfy generic grammar rules.",
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Whole opening is owner reauthoring; aligned safety subspan is a positive same-thought illustration of payoff placement, with owner-reported intermediate outcome and verified whole endpoint. Transfer not yet tested.",
+      "learning_stage": "Teaching captured, next transfer in progress",
       "new_pangram_calls": 0
     }
   ],
