@@ -164,6 +164,18 @@ About 110 credits of 2,607, machine about 80 cents.
 
 What the count doesn't show: the texts are muddled. "The first version of a day might look something like this: a free hour before her shift, and a free hour after" stands where the edited text says something else, and the reason the evening clinic needs a later pickup is turned round. Two sources of it can be seen: my keyword notes are too thin to be read rightly by anybody ("first schedule: free hour after shift = free hour before"), and nobody looks at the text while it is being written.
 
+### The half and half (08:05 UTC, checks 304, 51 credits; machine for both $0.95)
+
+| | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | mean | faults | let through by the readers | N13 |
+|---|---|---|---|---|---|---|---|---|---|
+| n24 | 100 | 63 | 100 | 87 | 100 | 90 | 28 | 2 of 30 | 82 |
+| n23 | 100 | 100 | 51 | 100 | 100 | 90 | 22 | 1 of 30 | 100 |
+| **half n23, half n24** | [100](https://www.pangram.com/history/52e4e5bb-87ab-463a-b6f4-b9e0a901d0f1) | [71](https://www.pangram.com/history/87c831d6-c069-447f-893a-bef049557e45) | [51](https://www.pangram.com/history/fb339b3a-ff6b-42c8-8b9b-4c263ad8b37b) | [89](https://www.pangram.com/history/c5648fd4-faf9-4755-9e60-802fab9a42a5) | [100](https://www.pangram.com/history/8c551a3d-db90-4ef2-a9cf-99dbc3d588df) | 82 | **18** | **4 of 30** | [100](https://www.pangram.com/history/b4aee7d0-07b2-4e53-8d7b-edac64b2258c) |
+
+None of the three reaches the first mark (12 faults). But the fear behind the second one is gone: from 28 to 18 faults the reading hardly moves (90, 90, 82, one reading each), so being true to the plan isn't what costs the pass. A writer who is truer can be had.
+
+One text shows what it could look like: N25 from Sol's version by the half and half, 10 faults, 71% Human, and the readers were split on it, three to three, against GPT's edited version. It is the first time a text in our writer's own words holds level there. It is also the truest of all eighteen texts.
+
 ## Part 5: fuller notes, and the edited text beside the writer at every step (frozen 07:58 UTC, before anything was written)
 
 `walk310.py`, writer n23, the same six texts.
