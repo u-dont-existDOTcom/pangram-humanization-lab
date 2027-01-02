@@ -258,3 +258,9 @@ Then the same six texts, one go, 24 tries, "without leave to add", two ways: **A
 - more than 14 faults, or he still leans on the notes (content words 74% or more on average): these pairs don't teach it; the way is closed.
 
 About 200 credits of 2,151, machine about $3.
+
+### The pairs of part 7 (10:12 UTC, before the training)
+
+1,797 exact pairs (1,108 notes, 689 retellings) out of 4,143 told twice, with 900 old ones 2,697. Content words of the person's text that stand on the other side: 46 and 48% (the December rewriters: about 80% of all words). Thirty of them through the judge that will judge the results: notes 5.4 faults (none new, 2.9 different, 2.5 missing), retellings 4.1; n24's pairs had 16.9 by a similar question. So the pairs are what was planned.
+
+Two things are less than planned: 1,800 pairs, not 3,000 (names and figures were checked strictly, and the retellings often kept the wording); and "the better two thirds" says little, because the open model gave 4 of 10 to seven in ten texts. The choice of better-written texts is still to be made, by readers who know Joel's pairs, if n25 says it exactly and the writing is what is missing.
