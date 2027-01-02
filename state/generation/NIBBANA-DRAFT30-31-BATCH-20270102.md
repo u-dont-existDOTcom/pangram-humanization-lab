@@ -1,0 +1,9 @@
+# Nibbāna Draft 30 → 31: batch repair, 2027-01-02
+
+[Reviewed article batch and scan record](https://github.com/u-dont-existDOTcom/joel-articles/blob/1cb9c2ceb8dbac93658beb49ee3e83bc375db04b/articles/nibbana/humanize/fix-20261229-control8/RESIDUAL-REVIEW-31.md).
+
+Draft 30 owner-supplied whole Pangram 4.2 scan: 100% Human Written, 60 non-High windows (46 Medium, 14 Low), 788 affected words, of which 207 Low. Draft 29: 59 non-High, 749 affected words, 216 Low. Neither window count nor Low word count alone determines progress. No fresh paid calls in the batch.
+
+Owner requested fixing many windows before a fresh full scan. Nine natural spans overlapping about 25 residual windows (487 previous-scan words) passed the exact editorial admission gate and were combined into one proposed Draft 31; scan performance is unknown. Work was parallelized into nonoverlapping writer scopes, separately reviewed against the source and natural context and assembled only after exact-text verification. Three short replacements were separately reviewed. No blind detector transfer claim. The old owner-supplied correction paragraphs and genuine standalone expressions remain; no attempt to maximize edits solely because below-High.
+
+The prior review of the meditation rewrite identified a useful preservation lesson: removing the explicit test of whether other sensations loosen the sense of being somebody would let generic comfort/bliss substitute for the intended discrimination. Preserve both simultaneous-versus-alternating attention and independent-versus-unified sensations. Previous contact check likewise required the exact causal order from contact via feeling to craving and clinging and a contributed-cause rather than sole-cause claim. Batch treatment reduces repeated scans; it does not suspend fidelity. This is a case record, not another anti-pattern rule. Draft 31 untested, so do not generalize detector efficacy until the next owner scan.
