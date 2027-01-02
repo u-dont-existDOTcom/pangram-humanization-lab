@@ -415,3 +415,17 @@ About 75 credits of 1,191, machine about 50 cents.
 | number 2 | [**100**](https://www.pangram.com/history/c3686ba6-3cf9-448a-8eb2-ee84e90bfcdd) | [86](https://www.pangram.com/history/8083e61f-c092-45f6-a2c5-ce385728b2bd) | [26](https://www.pangram.com/history/16f3b14b-3a3d-4009-a1fa-40bcd40d8c31) | [**100**](https://www.pangram.com/history/929bef6d-6cbc-4363-91e9-fb17d0d9e318) |
 
 **By the frozen mark: no, none of the four number 1.** A new plan isn't the lever. But both drafts have a fully Human version now, the second try each time. All readings of n25 from notes put together: N42 1 of 6, N50 2 of 12 fully Human, everything else 30 of 34. So there are two kinds of drafts, easy ones and hard ones, and with a hard one it is a matter of how many good tries are read. In the product: read the truest; if it doesn't pass, the next one, up to eight. For a hard draft that is about 50 credits, for the others 9 to 18.
+
+**The two that pass, with their serious faults put right (checks 382):** N42x [100](https://www.pangram.com/history/6d1874aa-1faa-4e16-b9ab-c43cf867b1a7) after one change, so the how-to has a finished version; N50y [39](https://www.pangram.com/history/bf8bf420-591e-408c-90ab-23df8e18e296) after seven changes, so the reflective essay still has none. A hard draft doesn't bear as many repairs either.
+
+**How the finished texts of part 11 stand (`final390.py`, free, two looks each):** places where a first reader stumbles, per 1,000 words:
+
+| the AI draft | edited by GPT | the writer alone | serious ones right | **finished** | people's articles he learned from |
+|---|---|---|---|---|---|
+| 0.8 | 1.9 | 12.6 | 12.1 | **5.0** | 6.8 |
+
+So the finished texts are as easy to follow as articles by people. What is left is taste, and that is Joel's.
+
+## One command (16:10 UTC)
+
+[`humanize/`](humanize/README.md): a folder with drafts in, finished texts and a log for the author out (what was left out, added, moved and why, every small correction, questions with suggestions). First run: three drafts written for it today by three models (a garden post, a LinkedIn article on meetings, a newsletter essay on jealousy). They are new to everything here, so their readings count as three more unseen ones.
