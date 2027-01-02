@@ -121,7 +121,7 @@ My notes were nearly whole sentences (18 to 20 words each; on 31 December 13), a
 
 **Checked besides (checks 302, 31 credits):** five of the texts read before had a line with the time at the top, which Codex puts there by Joel's standing instructions (all four of "this is bad", and Sol's N19 of the loop). Read again without it: 0 five times ([N25](https://www.pangram.com/history/d9769374-cca7-4d0a-9643-de97b595bc0e), [N50](https://www.pangram.com/history/817449cf-ad88-48b6-816a-fcbea4aface9), [N14](https://www.pangram.com/history/91bb9aa8-a811-487b-9b6f-743bc25f37e9), [N19](https://www.pangram.com/history/220b15aa-8aba-4ae8-ab38-8c10fb43aea6), [N19 of the loop](https://www.pangram.com/history/8f7614a9-f0ac-4496-a60e-c60ff1748d36)). From now on the line is taken off.
 
-### What came out of the second try (07:13 UTC, checks 301, 58 credits, machine $0.36)
+### What came out of the second try (07:10 UTC, checks 301, 58 credits, machine $0.36)
 
 | the same plan (GPT's edited text) | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | mean | Joel's own N13 |
 |---|---|---|---|---|---|---|---|
@@ -139,7 +139,7 @@ First readings, no repairs, no loop, nothing chosen by Pangram.
 
 So the two halves are found, and what is missing is one thing: **a writer with n24's wording who says what the plan says.**
 
-## Part 4: the truer writers we already have (frozen 07:18 UTC)
+## Part 4: the truer writers we already have (frozen 07:13 UTC)
 
 n23 learned from notes of people's own texts, so the two sides of its pairs say the same; from an AI draft's points it was truer than n24 (21 faults against 39) and passed less (30 against 90%). Nobody has given it a thought-through plan. Same notes (`gen301.json`), same settings, 24 tries, the truest is read:
 - **n23** alone;
