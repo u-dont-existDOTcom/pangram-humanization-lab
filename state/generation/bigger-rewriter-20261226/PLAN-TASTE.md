@@ -85,3 +85,30 @@ Left open in what was said to Joel on Green Crate: GPT's part there didn't pass 
 Read whole, about 100 credits. Counted is the part GPT wrote.
 - Joel's beginning: GPT's part at least 80% Human in 2 of 3: **a human beginning carries GPT.** In none: Green Crate passed by the 17 checks and repairs.
 - n24's beginning: 5 or more of 9 whole texts fully Human: that is the way to bring the two together, n24 opens, GPT thinks and goes on. 2 or fewer: it doesn't carry.
+
+## What came out of part 2, and of "this is bad" (06:02 UTC, checks 298, 133 credits)
+
+| GPT goes on from a beginning that reads Human | GPT's part, % Human | whole |
+|---|---|---|
+| Joel's three paragraphs of Green Crate, three times | 59, 44, 29 (mean **44**) | [75](https://www.pangram.com/history/e93ef993-5eb1-40a7-b27f-7a2393b0c7d1), [66](https://www.pangram.com/history/27477096-c2ed-47a9-a3ef-2e1bc39bd4f7), [58](https://www.pangram.com/history/d51c8591-9db6-4d24-83a2-58bd3d0e0704) |
+| n24's beginning, nine texts | 10, 10, 0, 0, 0, 0, 0, 0, 0 (mean **2**) | 0 to 52, none fully Human |
+
+**By the frozen marks: no, twice.** n24's beginning doesn't carry GPT (0 of 9). In five of the nine the first switch to AI lies within six characters of the place where GPT takes over ([N02](https://www.pangram.com/history/398fa044-a50f-48a1-98c6-9418bd2fc1e5): 2,013, beginning ends at 2,018). Joel's beginning carries it part of the way, never 80%: **Green Crate got to 100% by the checks and repairs that followed**, and by his own last three paragraphs. What was told to him on that ("it finished the rest in its own words, and the whole text passed") was too simple.
+
+"This is bad. It reads like AI slop … write it again, properly", six times, GPT 6.2 Sol: [0](https://www.pangram.com/history/b1d6ddb2-c498-487c-b81d-cfe1e4b90e3d), [0](https://www.pangram.com/history/3900c489-5f6e-40d9-96d9-98c77991b753), [0](https://www.pangram.com/history/6224c379-ac83-4630-bba3-f6f291f2e79b), [0](https://www.pangram.com/history/d812fc2c-6311-4697-89dc-e783e1899441).
+
+**All in all 24 whole texts in GPT's words today, by five ways, none fully Human.** The plan, the order, the reasons, his examples, a human beginning: none of it changes how GPT's sentences read to Pangram. So there are two separate things to solve: what a text says and in which order (that a model can learn from his examples, at least to see it), and the wording (that only a writer trained on people's texts has brought so far).
+
+## Part 3: GPT has thought the text through, n24 says it (frozen 06:06 UTC)
+
+`speak300.py`: notes of the loop's texts, each with the reason that joins it to the one before; n24 writes the whole in one go, the length of the edited text, 24 tries; the truest to the **edited text** is read.
+- N25 from Astra's and Sol's version, N50 from both, N19 (first version).
+- N13 from **Joel's own text**: what n24 makes of the best edit there is.
+
+Held against n24 from the draft's points in one go (31 December): N25 39 and 0, N50 92 and 51, N19 0 and 38, N13 0 and 100.
+
+- **3 or more of the 5 at 90 or higher, with at most 12 faults against the edited text: that is the division of labour**, and the next step is a writer who is truer (pairs whose two sides say the same).
+- 1 or none: a better plan doesn't help the wording either.
+- And the quality, which counts first now: the three readers with his examples say for each text whether he would sooner let n24's or GPT's version through. If n24's loses nearly always, a pass is worth little.
+
+About 45 credits, machine about 50 cents, given back when the tries are home.
