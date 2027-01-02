@@ -120,3 +120,33 @@ My notes were nearly whole sentences (18 to 20 words each; on 31 December 13), a
 **Second try (frozen 06:38 UTC):** the same six texts, the same marks. The notes are keywords now, 5 to 14 words, no sentence, no phrase out of the text, the link as one word at the beginning (so, but, because). A try that takes more than a quarter of its three-word runs from the notes isn't looked at (`speak301.py`); how much a text shares with GPT's edited version is given beside its reading.
 
 **Checked besides (checks 302, 31 credits):** five of the texts read before had a line with the time at the top, which Codex puts there by Joel's standing instructions (all four of "this is bad", and Sol's N19 of the loop). Read again without it: 0 five times ([N25](https://www.pangram.com/history/d9769374-cca7-4d0a-9643-de97b595bc0e), [N50](https://www.pangram.com/history/817449cf-ad88-48b6-816a-fcbea4aface9), [N14](https://www.pangram.com/history/91bb9aa8-a811-487b-9b6f-743bc25f37e9), [N19](https://www.pangram.com/history/220b15aa-8aba-4ae8-ab38-8c10fb43aea6), [N19 of the loop](https://www.pangram.com/history/8f7614a9-f0ac-4496-a60e-c60ff1748d36)). From now on the line is taken off.
+
+### What came out of the second try (07:13 UTC, checks 301, 58 credits, machine $0.36)
+
+| the same plan (GPT's edited text) | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | mean | Joel's own N13 |
+|---|---|---|---|---|---|---|---|
+| in GPT's words | 0 | 0 | 0 | 0 | 0 | **0** | (his words: 100) |
+| **in n24's words, in one go** | [**100**](https://www.pangram.com/history/0492b3c0-582b-476a-8845-c8cd11926333) | [63](https://www.pangram.com/history/8798c510-279d-4038-a3dc-0882f6c4318a) | [**100**](https://www.pangram.com/history/ec2fc7d7-e7b4-4ac7-a55f-74af6f3ac180) | [87](https://www.pangram.com/history/abe0f46d-13d7-4bc1-ae4a-662b319493be) | [**100**](https://www.pangram.com/history/cd4fcb02-c861-414b-9b0d-62badd88cd30) | **90** | [82](https://www.pangram.com/history/0432f2b3-bc6b-469f-a041-8a39163f0693) |
+| n24 from the AI draft's own points (31 December, the truest of 24) | 39 | | 92 | | 0 | | 0 |
+| faults against the edited text: new, different, missing | 5, 11, 2 | 7, 9, 2 | 19, 5, 17 | 14, 12, 11 | 10, 11, 5 | **28** | 10, 9, 3 |
+| readers with Joel's pairs: n24's version let through | 0 of 6 | 2 of 6 | 0 of 6 | 0 of 6 | 0 of 6 | **2 of 30** | |
+
+First readings, no repairs, no loop, nothing chosen by Pangram.
+
+**By the frozen mark: not yet.** Three of five at 100, but with 18 to 41 faults where 12 were allowed. Still the clearest result on these texts so far:
+- **The wording decides how a text reads to Pangram, and the plan carries the wording:** the same plan reads 0 in GPT's words and 90 in n24's; n24 does better from a thought-through plan than from the draft's points (N25 39 to 100, N19 0 to 100).
+- **The quality stays with GPT.** n24 muddles the thought: in N25 the evening clinic "would not do much good" where the edited text says it saves the patient a morning off work; N50 in Sol's version becomes a teacher's remarks on a class that doesn't exist. Readers who know Joel's taste nearly always keep the other.
+
+So the two halves are found, and what is missing is one thing: **a writer with n24's wording who says what the plan says.**
+
+## Part 4: the truer writers we already have (frozen 07:18 UTC)
+
+n23 learned from notes of people's own texts, so the two sides of its pairs say the same; from an AI draft's points it was truer than n24 (21 faults against 39) and passed less (30 against 90%). Nobody has given it a thought-through plan. Same notes (`gen301.json`), same settings, 24 tries, the truest is read:
+- **n23** alone;
+- **half n23, half n24** (the two adapters averaged; n24 is n23 trained on, so they share their directions).
+
+- **At most 12 faults on average over the five and 3 or more of 5 at 90 or higher: that is the writer.** Then repairs and the readers.
+- n23 truer and 1 or none passing, the half in between on both counts: what makes a text pass is the same as what makes it untrue, in these writers. Then a new training on matched pairs is a gamble and has to be built so that it can tell the two apart.
+- n23 not truer than n24 from such a plan: the notes are too thin to say it right, and the writer should see the edited text itself, not notes of it.
+
+About 110 credits of 2,607, machine about 80 cents.
