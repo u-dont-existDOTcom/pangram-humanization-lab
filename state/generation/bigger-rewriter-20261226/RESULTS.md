@@ -2646,3 +2646,11 @@ About 290 credits, no machine so far.
 - **Over all 59 readings:** texts whose content words stand in the notes to 74% and more pass 4 of 21 times, the others 25 of 38. His own words or the exact sense: he can do one of the two, because in no training so far did he see something complete and exact in other words than the person's text. The rewriters of December learned from pairs in which 79 to 83% of the person's words already stood in the machine's version.
 - **Quality stays the open question:** readers who know Joel's pairs let 0 to 4 of 30 through against GPT's edited version (which was chosen by the same readers, so the bar is high).
 - Running: n25, trained on exactly that (part 7).
+
+**13:20, parts 7 to 9: a writer who says it exactly and passes on most of the texts that had never passed.** [`PLAN-TASTE.md`](PLAN-TASTE.md), 591 credits, machine $3.84 with the training.
+- **n25** (from n23, 1,797 pairs: a person's text and the same content, complete, in other words, by gpt-oss-120b; 4 to 5 faults a pair, 46 to 48% of the content words kept). It is exact and reads far better than any writer before; GPT's own smooth text it only copies, so it has to get it told in other words.
+- **From notes in other words, the most faithful of many tries: 6 of 10 at 90 or higher on plans of N25, N50 and N19**, which had all failed the whole way on 31 December; 10.0 faults against the edited text with 100 tries, 8.0 with 300. Personal statement, library essay and Green Crate pass every time at 300 tries; the reflective essay doesn't (0, 0, 35, 43).
+- **From a full retelling: 1 of 10, 59 and 56%, but 3.7 and 3.1 faults**, and the best to read. It makes no difference whether the retelling is natural or stiff, so it isn't the words. What the retelling fixes and the notes leave open is how the thought runs from sentence to sentence, and that is GPT's.
+- No Pangram in any choice; all first readings.
+- The readers with Joel's pairs keep GPT's edited version in about nine of ten comparisons; against the AI draft every version of ours wins, which says nothing.
+- Running: part 10, the same way on ten drafts nobody has worked with.

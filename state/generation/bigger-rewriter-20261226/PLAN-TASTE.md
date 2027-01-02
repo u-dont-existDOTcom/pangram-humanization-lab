@@ -258,3 +258,98 @@ Then the same six texts, one go, 24 tries, "without leave to add", two ways: **A
 - more than 14 faults, or he still leans on the notes (content words 74% or more on average): these pairs don't teach it; the way is closed.
 
 About 200 credits of 2,151, machine about $3.
+
+### The pairs of part 7 (10:12 UTC, before the training)
+
+1,797 exact pairs (1,108 notes, 689 retellings) out of 4,143 told twice, with 900 old ones 2,697. Content words of the person's text that stand on the other side: 46 and 48% (the December rewriters: about 80% of all words). Thirty of them through the judge that will judge the results: notes 5.4 faults (none new, 2.9 different, 2.5 missing), retellings 4.1; n24's pairs had 16.9 by a similar question. So the pairs are what was planned.
+
+Two things are less than planned: 1,800 pairs, not 3,000 (names and figures were checked strictly, and the retellings often kept the wording); and "the better two thirds" says little, because the open model gave 4 of 10 to seven in ten texts. The choice of better-written texts is still to be made, by readers who know Joel's pairs, if n25 says it exactly and the writing is what is missing.
+
+### What came out of part 7 (11:20 UTC, checks 320, 123 credits, machine $2.34)
+
+n25 is home (`late29/n25`).
+
+| one go, 24 tries, the two truest | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | faults | content words from what lay in front | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **A, the fuller notes of part 5** | [100](https://www.pangram.com/history/02585d32-8dda-4bac-8211-bd9b5a6c1985), [89](https://www.pangram.com/history/9375267d-74a9-4664-a299-71856215a1be) | [17](https://www.pangram.com/history/83544e7d-88c1-4bed-a52e-77ad1c155818), [0](https://www.pangram.com/history/7bb75788-61f2-4123-9fb2-4dfd872d5638) | [26](https://www.pangram.com/history/4cf10679-c4da-4f3c-a9e7-22def94e4cf7), [0](https://www.pangram.com/history/5c9cbb3c-a8fb-4df0-b99a-832eb7b95320) | [0](https://www.pangram.com/history/b2d871db-aa86-43dd-9b08-300af9790886), [48](https://www.pangram.com/history/66f5e7aa-7b28-49c6-8939-501e6f20d022) | [100](https://www.pangram.com/history/b5773d44-35eb-44d0-b3c2-88494da8132f), [100](https://www.pangram.com/history/65cfc2ca-ca78-4460-89e1-bf4953722663) | 3 of 10 | **8.0** | 71% | 5 of 60 | [100](https://www.pangram.com/history/5d810d7b-a65d-484d-8d1c-78acdb70c07c), [100](https://www.pangram.com/history/295ec21e-69cd-4e03-9390-875e39b46af4) |
+| **B, GPT's edited text itself** | copied | copied | copied | copied | copied | none to read | | 94% | | (Joel's own text in front) [100](https://www.pangram.com/history/55b2adf0-09d3-4fe2-9fd3-90a879916756), [100](https://www.pangram.com/history/4455cb3f-558a-4ffb-b368-4918b54c6372) |
+
+**By the frozen mark: exact (8.0 faults), but 3 of 10. So not by training alone; the way is a stronger choice.**
+
+What the marks don't say:
+- **The writing has changed for the better, read with my own eyes.** The library essay ([100%](https://www.pangram.com/history/b5773d44-35eb-44d0-b3c2-88494da8132f), 8 faults) and the student essay ([48%](https://www.pangram.com/history/66f5e7aa-7b28-49c6-8939-501e6f20d022)) say their thought in plain, connected sentences; no telegram leftovers as with n23. He still puts in a sentence of his own here and there ("It's great to have this job"). With Joel's own Green Crate in front of him, the readers were split three to three between n25's version and Joel's.
+- **He copies what already reads well.** In training a stiff retelling lay in front of him; GPT's edited text is no such thing, so he leaves it as it is. What he gets in use has to have the form he learned from. My notes of part 5 hadn't either: for N25 Sol they kept 77% of the edited text's content words (in training 46%), and he took 82 to 85% of his content words from them.
+
+## Part 8: in front of him what he learned from, and a stronger choice (frozen 11:20 UTC)
+
+`speak330.py`, n25, the same six texts:
+1. the edited text is told in **other words** by the prompts his training was made with (Sonnet in place of gpt-oss-120b; of three tellings the truest and furthest in wording): **A** as notes, **B** as a full retelling;
+2. **a hundred tries** instead of 24; of the thirty that lean least on what lay in front the two truest are read. Pangram has no part in the choice.
+
+Marks, over the ten without N13, for A and B each:
+- 6 or more of 10 at 90 or higher with at most 12 faults: that is the way; then Joel reads one, and then texts nobody has seen.
+- 3 or fewer in both: leaning isn't what turns these three texts. Then the other difference is left: the same draft passes with one plan and not with another (N25 Astra and N25 Sol), so several plans a draft.
+
+About 200 credits of 2,028, machine about $1.
+
+### What came out of part 8 (12:08 UTC, checks 330, 229 credits, machine $0.60)
+
+The tellings in other words are exact (0 to 3 faults against the edited text) and keep 44 to 60% of its content words.
+
+| n25, a hundred tries | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **A, from notes in other words** | [100](https://www.pangram.com/history/5cd65d26-5130-4eaf-aab7-d3a5785d9f85), [100](https://www.pangram.com/history/7a1cd015-8839-4983-9f40-74ffa9676bbe) | [88](https://www.pangram.com/history/f2e78118-797e-4be9-a9cc-b8d741d4cd1d), [100](https://www.pangram.com/history/12f9fa31-543b-416f-ac82-b3284be62f90) | [100](https://www.pangram.com/history/f4ac6f51-7e84-4006-a99c-ba9cd2152cec), [0](https://www.pangram.com/history/54f2a26f-0924-44e2-92c8-26043a77936c) | [82](https://www.pangram.com/history/a8474b30-8f65-4eb2-a94e-817539ff5b9c), [65](https://www.pangram.com/history/ea2c6ac1-a47b-4df8-a319-a149e5bdf745) | [92](https://www.pangram.com/history/a77a3079-b6af-4d9e-80fe-9bf06a540864), [100](https://www.pangram.com/history/e95ab756-b0a1-49c3-a750-ff4b6d2d74ff) | **6 of 10** | **83** | **10.0** | 3 of 60 | [84](https://www.pangram.com/history/4675fefe-b18d-4460-89da-6870b755a180), [100](https://www.pangram.com/history/b59038cf-daa0-448b-961f-7a8fc77b8a31) |
+| **B, from a retelling in other words** | [65](https://www.pangram.com/history/65822047-f8ab-4843-97c7-ef5a410d38a4), [63](https://www.pangram.com/history/169bd8c1-aa54-4bf8-aa25-db640e8f859d) | [69](https://www.pangram.com/history/5aca6fce-b607-47dc-8d82-531bac0d09e6), [100](https://www.pangram.com/history/c2bc6675-a62a-4dda-b465-5bd95e63077e) | [44](https://www.pangram.com/history/73f1801f-e11b-47e0-9384-308f1ee01423), [0](https://www.pangram.com/history/e0f07fbd-e04a-46f4-a4f9-e6df876e16ac) | [7](https://www.pangram.com/history/0ed4b83b-8691-4d65-9960-83b719e787a0), [76](https://www.pangram.com/history/39b9f264-45c2-4cc0-8db4-0cab2b0e99f1) | [76](https://www.pangram.com/history/6262a3f5-64f2-44ab-b98b-5519b96023c4), [88](https://www.pangram.com/history/66d03ba9-d3e2-4942-9405-e363cc3c03dc) | 1 of 10 | 59 | **3.7** | 7 of 60 | [100](https://www.pangram.com/history/e7e8620e-fa44-4c3d-a226-cbb8be142930), [100](https://www.pangram.com/history/ce615576-2042-487b-9dac-62154ee1ef23) |
+
+**By the frozen mark A is the way: 6 of 10 with 10.0 faults.** First readings; Pangram had no part in the choice. At the same place on 31 December these five plans' drafts (N25, N50, N19) had 0 of 3 fully Human after the whole way.
+
+Read with my own eyes:
+- **A** passes, but some of its faults are bad ones: "that is actually quite plausible" where the author says the opposite; one text is a single paragraph of 850 words; "Question:" is left over from the notes in two places.
+- **B** says it exactly and reads best of everything so far (N19 number 1 has no fault at all), and is marked in parts.
+- So they have the two halves of it once more, but much closer together than before: 10 faults and 83%, 3.7 faults and 59%.
+
+The readers' comparison with the AI draft says nothing: every version of every writer, n24's too, is preferred to the draft 36 of 36 times.
+
+## Part 9: B's exactness with A's distance (frozen 12:08 UTC)
+
+Why B is marked more is most likely the leaning again: 60% of B's content words stand in the retelling, 51% of A's in the notes, and three-word runs 15% against 4%. In training the retelling came from gpt-oss-120b and was stiff ("monetary difficulties"); Sonnet's reads naturally, and what reads naturally he keeps. So (`speak340.py`):
+- **C: a stiff retelling**, never the everyday word, never a phrase anybody would say; the truest of three; 200 tries, of the fifty that lean least the two truest.
+- **A with 300 tries**, of the sixty that lean least the two truest: does more choice bring the faults down without the pass going?
+- Both: only tries in paragraphs, and without leftovers of the notes.
+
+Marks, over the ten without N13:
+- **C: 6 or more of 10 at 90 or higher with at most 6 faults: that is the way.** 3 or fewer: closeness to the sense costs something by itself, and it stays with A.
+- **A: 6 or more of 10 with at most 8 faults: more tries pay.**
+- Then, with the better of them, drafts nobody has seen.
+
+About 230 credits of 1,799, machine about $1.10.
+
+**Prepared meanwhile for part 10 (12:13 UTC): drafts nobody here has worked with.** Ten of HumanizerEval's 23 unused inputs, one of each kind, by a rule fixed beforehand (`setup350.py`): N03, N10, N11, N17, N23, N28, N34, N36, N42, N48; thirteen stay for the last clean test. GPT edits them now with Joel's pairs (the loop of part 2, three rounds, no Pangram). What the writer gets, how many tries and how the choice is made is taken over unchanged from the better arm of part 9; the marks are written down before anything of these ten is read.
+
+### What came out of part 9 (13:18 UTC, checks 340, 239 credits, machine $0.90)
+
+The stiff retellings are exact (0 or 1 fault) and keep only 23 to 35% of the edited text's content words; n25 took 27 to 41% of his content words from them.
+
+| n25 | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **C, from the stiff retelling** | [50](https://www.pangram.com/history/432fbdb5-ec88-4e29-970b-7dbec0f3e4a4), [51](https://www.pangram.com/history/9d629582-6e26-47de-85df-51fbe12af540) | [58](https://www.pangram.com/history/a4376451-e58e-49c9-a4e3-dd1639e3e333), [87](https://www.pangram.com/history/5723ff03-3ca7-44f4-b0a7-fc53456b0139) | [23](https://www.pangram.com/history/27868063-5c3e-4ecf-84e8-e50d92b6379e), [0](https://www.pangram.com/history/4c246cac-9ecd-4c6e-8b0f-e68dcb796ad1) | [70](https://www.pangram.com/history/062721e4-e5cd-4cbf-a318-474b2f5e99bc), [43](https://www.pangram.com/history/95458ddf-cfd1-4c8a-b752-1f3f62e507e1) | [86](https://www.pangram.com/history/0045ee79-784d-4a29-af53-d3025ed7c406), [94](https://www.pangram.com/history/9b48690b-8918-4a3c-81f0-b198e4a6322c) | 1 of 10 | 56 | **3.1** | 7 of 60 | [100](https://www.pangram.com/history/da63a051-242b-432d-aafe-a7348b0375b0), [100](https://www.pangram.com/history/b00b7152-831d-49d5-80ea-2e817d5a158f) |
+| **A, from notes, 300 tries** | [100](https://www.pangram.com/history/eb45b1ad-cd14-442f-be60-75b9659c7c79), [100](https://www.pangram.com/history/72430bd5-75de-4d0c-89d7-9a9b0fc8f960) | [100](https://www.pangram.com/history/3f98f155-8410-4514-a747-5122dc7a35ad), [100](https://www.pangram.com/history/299e5bc6-3546-43aa-8928-7c3a22e12b34) | [0](https://www.pangram.com/history/b4d6cc93-9662-4a8a-bf1f-cc62af495a63), [0](https://www.pangram.com/history/3c0507b4-0174-4135-8fe1-22149687e284) | [35](https://www.pangram.com/history/b5ab44f8-c78d-42e7-b12d-ab13c33ae568), [43](https://www.pangram.com/history/4492a54e-9b9e-4a54-970c-ea94d2431fb8) | [100](https://www.pangram.com/history/4d9ea77a-2997-430b-bf04-325aab2bae49), [100](https://www.pangram.com/history/17d2857d-04d9-481f-ba33-1fb4154e65b1) | **6 of 10** | 68 | **8.0** | 6 of 60 | [100](https://www.pangram.com/history/043554b4-1ea4-4bfb-bb83-226d2f3c631b), [100](https://www.pangram.com/history/28f38b4a-e23f-44a1-b4b7-0a6616349a39) |
+
+By the frozen marks:
+- **C: 1 of 10, so it stays with A.** And my explanation was wrong: C leans on what lies in front of him less than any other version, and is marked as much as B. What marks it isn't the words. C and B go through GPT's text sentence by sentence; A has only the points and makes the sentences, their order within a paragraph and the joins himself. So the exactness that costs is the exactness of **how the thought runs from sentence to sentence**, and that is GPT's.
+- **A: 6 of 10 with 8.0 faults: more tries pay** (10.0 faults before), no fault worse for the pass.
+- The two plans of the reflective essay (N50) stay out with A as well (0, 0, 35, 43; in part 8 100, 0, 82, 65). Everything else of A passes: 8 of 8 with N13.
+- C reads best and is exact; for somebody who doesn't need the pass it would be the better product.
+
+## Part 10: A on ten drafts nobody here has worked with (frozen 13:18 UTC, before any of them is written)
+
+Arm A of part 9 unchanged: GPT edits with Joel's pairs, Sonnet makes notes in other words (the truest of three), n25 writes 300 tries, of the sixty that lean least the two truest against the edited text. The inputs are N03, N10, N11, N17, N23, N28, N34, N36, N42, N48 (rule in `setup350.py`).
+
+One thing about the editor had to be settled, seen before anything was written: in three rounds he grows the drafts to up to 2.4 times their length, and the readers like it. Taken is the last version they kept that is at most 1.5 times as long as the draft, otherwise the first (`edit350.py`); what an editor may not do (made up, turned round, a warning gone) is mended by GPT before the writer gets it.
+
+Marks, on the truest of each (number 1), ten readings:
+- **6 or more of 10 at 90 or higher, at most 10 faults against the edited text and at most 1 serious one a text against the AI draft: the way holds on unseen drafts** (31 December: 3 of 12 at this place, before the marked places were done anew).
+- 3 or fewer: it was fitted to these texts.
+- Number 2 is read as well and told beside it: how often one of two is enough.
+
+About 190 credits of 1,560, machine about $1.
