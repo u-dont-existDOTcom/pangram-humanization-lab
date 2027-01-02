@@ -150,3 +150,30 @@ n23 learned from notes of people's own texts, so the two sides of its pairs say 
 - n23 not truer than n24 from such a plan: the notes are too thin to say it right, and the writer should see the edited text itself, not notes of it.
 
 About 110 credits of 2,607, machine about 80 cents.
+
+### What came out of n23 (07:54 UTC, checks 303, 49 credits)
+
+| the same plan | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | mean | Joel's own N13 |
+|---|---|---|---|---|---|---|---|
+| in GPT's words | 0 | 0 | 0 | 0 | 0 | **0** | (his words: 100) |
+| in n24's words | 100 | 63 | 100 | 87 | 100 | 90 | 82 |
+| **in n23's words** | [**100**](https://www.pangram.com/history/a8d1de0a-1346-4a34-834f-e2631ea8845b) | [**100**](https://www.pangram.com/history/e2432cb1-31fe-424f-a67c-80d8a529aaee) | [51](https://www.pangram.com/history/e416bcfa-adcd-43ce-a03b-db708db5101d) | [**100**](https://www.pangram.com/history/4a9ca7a8-cdd6-421b-a5d8-5e84a40cf405) | [**100**](https://www.pangram.com/history/e783cefc-ee69-4a5c-8af8-43c51e817371) | **90** | [**100**](https://www.pangram.com/history/d47bd2b1-c3c2-4aa6-8da8-060ffb01388f) |
+| faults of n23 against the edited text: new, different, missing | 4, 13, 2 | 2, 8, 5 | 12, 10, 6 | 8, 18, 3 | 6, 12, 3 | **22** | 5, 6, 1 |
+
+**n23 is truer than n24 (22 faults against 28) and passes as often or more often: five of six texts fully Human at the first reading.** So passing and departing from the plan are not one and the same thing in these writers. By the first frozen mark it is still not the writer: 22 is above 12.
+
+What the count doesn't show: the texts are muddled. "The first version of a day might look something like this: a free hour before her shift, and a free hour after" stands where the edited text says something else, and the reason the evening clinic needs a later pickup is turned round. Two sources of it can be seen: my keyword notes are too thin to be read rightly by anybody ("first schedule: free hour after shift = free hour before"), and nobody looks at the text while it is being written.
+
+## Part 5: fuller notes, and the edited text beside the writer at every step (frozen 07:58 UTC, before anything was written)
+
+`walk310.py`, writer n23, the same six texts.
+1. **Fuller notes** (8 to 20 words, in other words than the text, but so that somebody who reads only the note gets the point exactly), one go, 24 tries, the truest: does the muddle come from the notes?
+2. **Step by step, held against the edited text itself**, not against the notes: 24 ways to go on, each cut after about 200 words (and, in a second row, after about 90); a reader says which sentences of the edited text each one says, what is new, different or said twice, and **where somebody who doesn't know the edited text couldn't follow**; the best one stays. Different from the walk of 30 December: there the draft's notes were the measure, and nobody asked whether it can be followed.
+
+Marks, over the five without N13:
+- **At most 10 faults, 3 or more of 5 at 90 or higher, and the readers with Joel's pairs let it through at least 10 of 30 times: that is the way**, then the whole of it on texts nobody has seen.
+- Truer, but 1 or none at 90 or higher: holding the text costs the pass, with n23 as well; then it is the choosing that does it, and the writer has to learn it (training).
+- Passes, but readers still turn it down (fewer than 5 of 30): true and Human isn't yet well written; then the writer needs better examples of writing, not more checking.
+- Fuller notes bring no fewer than 18 faults: the notes aren't the cause.
+
+About 170 credits of 2,558, machine about $1.50.
