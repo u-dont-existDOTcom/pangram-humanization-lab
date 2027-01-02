@@ -264,3 +264,30 @@ About 200 credits of 2,151, machine about $3.
 1,797 exact pairs (1,108 notes, 689 retellings) out of 4,143 told twice, with 900 old ones 2,697. Content words of the person's text that stand on the other side: 46 and 48% (the December rewriters: about 80% of all words). Thirty of them through the judge that will judge the results: notes 5.4 faults (none new, 2.9 different, 2.5 missing), retellings 4.1; n24's pairs had 16.9 by a similar question. So the pairs are what was planned.
 
 Two things are less than planned: 1,800 pairs, not 3,000 (names and figures were checked strictly, and the retellings often kept the wording); and "the better two thirds" says little, because the open model gave 4 of 10 to seven in ten texts. The choice of better-written texts is still to be made, by readers who know Joel's pairs, if n25 says it exactly and the writing is what is missing.
+
+### What came out of part 7 (11:20 UTC, checks 320, 123 credits, machine $2.34)
+
+n25 is home (`late29/n25`).
+
+| one go, 24 tries, the two truest | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | faults | content words from what lay in front | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **A, the fuller notes of part 5** | [100](https://www.pangram.com/history/02585d32-8dda-4bac-8211-bd9b5a6c1985), [89](https://www.pangram.com/history/9375267d-74a9-4664-a299-71856215a1be) | [17](https://www.pangram.com/history/83544e7d-88c1-4bed-a52e-77ad1c155818), [0](https://www.pangram.com/history/7bb75788-61f2-4123-9fb2-4dfd872d5638) | [26](https://www.pangram.com/history/4cf10679-c4da-4f3c-a9e7-22def94e4cf7), [0](https://www.pangram.com/history/5c9cbb3c-a8fb-4df0-b99a-832eb7b95320) | [0](https://www.pangram.com/history/b2d871db-aa86-43dd-9b08-300af9790886), [48](https://www.pangram.com/history/66f5e7aa-7b28-49c6-8939-501e6f20d022) | [100](https://www.pangram.com/history/b5773d44-35eb-44d0-b3c2-88494da8132f), [100](https://www.pangram.com/history/65cfc2ca-ca78-4460-89e1-bf4953722663) | 3 of 10 | **8.0** | 71% | 5 of 60 | [100](https://www.pangram.com/history/5d810d7b-a65d-484d-8d1c-78acdb70c07c), [100](https://www.pangram.com/history/295ec21e-69cd-4e03-9390-875e39b46af4) |
+| **B, GPT's edited text itself** | copied | copied | copied | copied | copied | none to read | | 94% | | (Joel's own text in front) [100](https://www.pangram.com/history/55b2adf0-09d3-4fe2-9fd3-90a879916756), [100](https://www.pangram.com/history/4455cb3f-558a-4ffb-b368-4918b54c6372) |
+
+**By the frozen mark: exact (8.0 faults), but 3 of 10. So not by training alone; the way is a stronger choice.**
+
+What the marks don't say:
+- **The writing has changed for the better, read with my own eyes.** The library essay ([100%](https://www.pangram.com/history/b5773d44-35eb-44d0-b3c2-88494da8132f), 8 faults) and the student essay ([48%](https://www.pangram.com/history/66f5e7aa-7b28-49c6-8939-501e6f20d022)) say their thought in plain, connected sentences; no telegram leftovers as with n23. He still puts in a sentence of his own here and there ("It's great to have this job"). With Joel's own Green Crate in front of him, the readers were split three to three between n25's version and Joel's.
+- **He copies what already reads well.** In training a stiff retelling lay in front of him; GPT's edited text is no such thing, so he leaves it as it is. What he gets in use has to have the form he learned from. My notes of part 5 hadn't either: for N25 Sol they kept 77% of the edited text's content words (in training 46%), and he took 82 to 85% of his content words from them.
+
+## Part 8: in front of him what he learned from, and a stronger choice (frozen 11:20 UTC)
+
+`speak330.py`, n25, the same six texts:
+1. the edited text is told in **other words** by the prompts his training was made with (Sonnet in place of gpt-oss-120b; of three tellings the truest and furthest in wording): **A** as notes, **B** as a full retelling;
+2. **a hundred tries** instead of 24; of the thirty that lean least on what lay in front the two truest are read. Pangram has no part in the choice.
+
+Marks, over the ten without N13, for A and B each:
+- 6 or more of 10 at 90 or higher with at most 12 faults: that is the way; then Joel reads one, and then texts nobody has seen.
+- 3 or fewer in both: leaning isn't what turns these three texts. Then the other difference is left: the same draft passes with one plan and not with another (N25 Astra and N25 Sol), so several plans a draft.
+
+About 200 credits of 2,028, machine about $1.
