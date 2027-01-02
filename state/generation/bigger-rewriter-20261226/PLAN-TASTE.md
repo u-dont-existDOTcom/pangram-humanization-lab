@@ -76,7 +76,7 @@ Two things besides:
 
 Left open in what was said to Joel on Green Crate: GPT's part there didn't pass at once. Three of its five paragraphs did; the whole came to 100% after 17 checks and several repairs by what Pangram marked.
 
-## Part 2: does an opening that reads human carry GPT through the rest? (frozen 05:58 UTC)
+## Part 2: does an opening that reads human carry GPT through the rest? (frozen 05:50 UTC)
 
 `ledt.py`: the writer gets a beginning "he has written himself" and goes on to the end in the same voice, once, no loop, no repairs (GPT 6.2 Sol, ten of his pairs).
 - **Joel's own three paragraphs of Green Crate**, three times (his whole text isn't shown).
@@ -86,7 +86,7 @@ Read whole, about 100 credits. Counted is the part GPT wrote.
 - Joel's beginning: GPT's part at least 80% Human in 2 of 3: **a human beginning carries GPT.** In none: Green Crate passed by the 17 checks and repairs.
 - n24's beginning: 5 or more of 9 whole texts fully Human: that is the way to bring the two together, n24 opens, GPT thinks and goes on. 2 or fewer: it doesn't carry.
 
-## What came out of part 2, and of "this is bad" (06:02 UTC, checks 298, 133 credits)
+## What came out of part 2, and of "this is bad" (05:56 UTC, checks 298, 133 credits)
 
 | GPT goes on from a beginning that reads Human | GPT's part, % Human | whole |
 |---|---|---|
@@ -99,7 +99,7 @@ Read whole, about 100 credits. Counted is the part GPT wrote.
 
 **All in all 24 whole texts written or finished by GPT today, by five ways, none fully Human.** The plan, the order, the reasons, his examples, a human beginning: none of it changes how GPT's sentences read to Pangram. So there are two separate things to solve: what a text says and in which order (that a model can learn from his examples, at least to see it), and the wording (that only a writer trained on people's texts has brought so far).
 
-## Part 3: GPT has thought the text through, n24 says it (frozen 06:06 UTC)
+## Part 3: GPT has thought the text through, n24 says it (frozen 05:57 UTC)
 
 `speak300.py`: notes of the loop's texts, each with the reason that joins it to the one before; n24 writes the whole in one go, the length of the edited text, 24 tries; the truest to the **edited text** is read.
 - N25 from Astra's and Sol's version, N50 from both, N19 (first version).
