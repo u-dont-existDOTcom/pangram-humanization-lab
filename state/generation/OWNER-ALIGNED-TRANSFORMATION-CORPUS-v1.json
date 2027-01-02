@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2027-01-02T02:22:35.374Z",
+  "updated_utc": "2027-01-02T02:42:13.144Z",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -1000,7 +1000,13 @@
         }
       ],
       "transfer_checkpoint": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/89b8d7c7e8236591985aeda088e800e0d9f47105/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND4.md",
-      "transfer_limitations": "Same source, not fresh independent text; no causal conclusion; no owner approval of transferred paragraphs; stop repeated local edits and compare source-first outline."
+      "transfer_limitations": "Same source, not fresh independent text; no causal conclusion; no owner approval of transferred paragraphs; stop repeated local edits and compare source-first outline.",
+      "further_transfer_checkpoint": {
+        "url": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e0b479df0996da360c2da97edee3bc2fd9dfbfb7/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND5.md",
+        "method": "Source-first business-model reconstruction; owner opening exact; independent editorial (not authorship) reads, verification against original facts.",
+        "result": "Two of five newly written Green Crate paragraphs classified 100% Human; no all-High, none adjacent, three other paragraphs AI/assisted. Other two reconstructed genres 0 of 12 Human. No contextual test or promotion.",
+        "limit": "Same source and prior owner teaching; not a held-out transfer. No causal claim."
+      }
     }
   ],
   "capture_requirement": {
