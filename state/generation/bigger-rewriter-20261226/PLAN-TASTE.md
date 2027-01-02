@@ -291,3 +291,35 @@ Marks, over the ten without N13, for A and B each:
 - 3 or fewer in both: leaning isn't what turns these three texts. Then the other difference is left: the same draft passes with one plan and not with another (N25 Astra and N25 Sol), so several plans a draft.
 
 About 200 credits of 2,028, machine about $1.
+
+### What came out of part 8 (12:08 UTC, checks 330, 229 credits, machine $0.60)
+
+The tellings in other words are exact (0 to 3 faults against the edited text) and keep 44 to 60% of its content words.
+
+| n25, a hundred tries | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **A, from notes in other words** | [100](https://www.pangram.com/history/5cd65d26-5130-4eaf-aab7-d3a5785d9f85), [100](https://www.pangram.com/history/7a1cd015-8839-4983-9f40-74ffa9676bbe) | [88](https://www.pangram.com/history/f2e78118-797e-4be9-a9cc-b8d741d4cd1d), [100](https://www.pangram.com/history/12f9fa31-543b-416f-ac82-b3284be62f90) | [100](https://www.pangram.com/history/f4ac6f51-7e84-4006-a99c-ba9cd2152cec), [0](https://www.pangram.com/history/54f2a26f-0924-44e2-92c8-26043a77936c) | [82](https://www.pangram.com/history/a8474b30-8f65-4eb2-a94e-817539ff5b9c), [65](https://www.pangram.com/history/ea2c6ac1-a47b-4df8-a319-a149e5bdf745) | [92](https://www.pangram.com/history/a77a3079-b6af-4d9e-80fe-9bf06a540864), [100](https://www.pangram.com/history/e95ab756-b0a1-49c3-a750-ff4b6d2d74ff) | **6 of 10** | **83** | **10.0** | 3 of 60 | [84](https://www.pangram.com/history/4675fefe-b18d-4460-89da-6870b755a180), [100](https://www.pangram.com/history/b59038cf-daa0-448b-961f-7a8fc77b8a31) |
+| **B, from a retelling in other words** | [65](https://www.pangram.com/history/65822047-f8ab-4843-97c7-ef5a410d38a4), [63](https://www.pangram.com/history/169bd8c1-aa54-4bf8-aa25-db640e8f859d) | [69](https://www.pangram.com/history/5aca6fce-b607-47dc-8d82-531bac0d09e6), [100](https://www.pangram.com/history/c2bc6675-a62a-4dda-b465-5bd95e63077e) | [44](https://www.pangram.com/history/73f1801f-e11b-47e0-9384-308f1ee01423), [0](https://www.pangram.com/history/e0f07fbd-e04a-46f4-a4f9-e6df876e16ac) | [7](https://www.pangram.com/history/0ed4b83b-8691-4d65-9960-83b719e787a0), [76](https://www.pangram.com/history/39b9f264-45c2-4cc0-8db4-0cab2b0e99f1) | [76](https://www.pangram.com/history/6262a3f5-64f2-44ab-b98b-5519b96023c4), [88](https://www.pangram.com/history/66d03ba9-d3e2-4942-9405-e363cc3c03dc) | 1 of 10 | 59 | **3.7** | 7 of 60 | [100](https://www.pangram.com/history/e7e8620e-fa44-4c3d-a226-cbb8be142930), [100](https://www.pangram.com/history/ce615576-2042-487b-9dac-62154ee1ef23) |
+
+**By the frozen mark A is the way: 6 of 10 with 10.0 faults.** First readings; Pangram had no part in the choice. At the same place on 31 December these five plans' drafts (N25, N50, N19) had 0 of 3 fully Human after the whole way.
+
+Read with my own eyes:
+- **A** passes, but some of its faults are bad ones: "that is actually quite plausible" where the author says the opposite; one text is a single paragraph of 850 words; "Question:" is left over from the notes in two places.
+- **B** says it exactly and reads best of everything so far (N19 number 1 has no fault at all), and is marked in parts.
+- So they have the two halves of it once more, but much closer together than before: 10 faults and 83%, 3.7 faults and 59%.
+
+The readers' comparison with the AI draft says nothing: every version of every writer, n24's too, is preferred to the draft 36 of 36 times.
+
+## Part 9: B's exactness with A's distance (frozen 12:08 UTC)
+
+Why B is marked more is most likely the leaning again: 60% of B's content words stand in the retelling, 51% of A's in the notes, and three-word runs 15% against 4%. In training the retelling came from gpt-oss-120b and was stiff ("monetary difficulties"); Sonnet's reads naturally, and what reads naturally he keeps. So (`speak340.py`):
+- **C: a stiff retelling**, never the everyday word, never a phrase anybody would say; the truest of three; 200 tries, of the fifty that lean least the two truest.
+- **A with 300 tries**, of the sixty that lean least the two truest: does more choice bring the faults down without the pass going?
+- Both: only tries in paragraphs, and without leftovers of the notes.
+
+Marks, over the ten without N13:
+- **C: 6 or more of 10 at 90 or higher with at most 6 faults: that is the way.** 3 or fewer: closeness to the sense costs something by itself, and it stays with A.
+- **A: 6 or more of 10 with at most 8 faults: more tries pay.**
+- Then, with the better of them, drafts nobody has seen.
+
+About 230 credits of 1,799, machine about $1.10.
