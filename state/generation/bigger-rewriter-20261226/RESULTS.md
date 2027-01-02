@@ -2637,3 +2637,5 @@ The five that don't pass (N13, N14, N19, N25, N50), written by the same writer f
 4. So a tool needs both: an editor taught by his pairs, and a writer who learned from people's texts. Running: part 3, GPT thinks, n24 says it.
 
 About 290 credits, no machine so far.
+
+**07:13, part 3: the two halves are found.** The same five plans: in GPT's words 0% each, in n24's words [100](https://www.pangram.com/history/0492b3c0-582b-476a-8845-c8cd11926333), [63](https://www.pangram.com/history/8798c510-279d-4038-a3dc-0882f6c4318a), [100](https://www.pangram.com/history/ec2fc7d7-e7b4-4ac7-a55f-74af6f3ac180), [87](https://www.pangram.com/history/abe0f46d-13d7-4bc1-ae4a-662b319493be), [100](https://www.pangram.com/history/cd4fcb02-c861-414b-9b0d-62badd88cd30), first readings, in one go. But n24 gets 18 to 41 things a text wrong and muddles the thought; readers who know Joel's taste keep GPT's version 28 of 30 times. Missing is a writer with n24's wording who says what the plan says. Running: part 4, the truer writers we already have.
