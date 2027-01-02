@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2026-12-31T01:43:00Z",
+  "updated_utc": "2027-01-02",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -922,6 +922,128 @@
       "eligibility_scope": "Exact owner reauthoring and contextual diagnostic teaching; not strict realization-only few-shot pair.",
       "learning_stage": "OWNER_CORRECTION_CAPTURED; source-only diagnosis replay converged; Pangram transfer untested",
       "new_pangram_calls": 0
+    },
+    {
+      "id": "genre-owner-green-crate-opening-20270102",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "Fictional grocery cooperative case study, purpose and connectors before procedural facts",
+      "source_family": "fictional-three-drafts-20261231",
+      "model_before": "A few dozen households in a mid-sized town opened Green Crate Cooperative, a fictional member-owned grocery store, to get fresh food at prices they could afford. They had seen how much edible produce nearby shops and restaurants were throwing away.\n\nGreen Crate buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or wholesalers refuse to buy. It also collects day-old bread and unsold prepared foods from local bakeries and cafés. The co-op refuses unsafe food and any deliveries that don't meet its quality standards, so it doesn't become a dumping ground for other businesses. It follows local food safety rules with the food it accepts, taking particular care with prepared foods.",
+      "model_before_sha256_no_terminal_newline": "144631882b5aeff7bbb88b8548eca74868e9d6a52170ba4833ab933d75ed0130",
+      "owner_reauthored_after": "A fictional case study\nA few dozen households in a mid-sized town opened Green Crate Cooperative grocery store, to get fresh food at prices they could afford. Their strategy was based on seeing how much edible produce nearby shops and restaurants were throwing away.\nGreen Crate thus buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or which wholesalers refuse to buy. It also collects day-old bread and unsold prepared foods from local bakeries and cafés. It's not just a dumping ground, though. They refuse unsafe food and any deliveries that don't meet local safety standards and its own quality standards. Prepared foods are paid especially close attention to, as they spoil faster.",
+      "owner_after_sha256_no_terminal_newline": "fca380383b64cd63dbc3076fe79c6683dcb934fa3e75361c7dbe6a874cb484e2",
+      "owner_explanation": "The store is not fictional to the actors inside a fictional case study. The founding observation is disconnected, the separate safety sentence mostly repeats the refusal, and the coordinated relative clause lacks 'which'. Joel reports the refusal was still AI until he moved the payoff first.",
+      "owner_reported_intermediate_exact": "The co-op refuses unsafe food and any deliveries that don't meet local safety standards and its own quality standards, so it doesn't become a dumping ground for other businesses.",
+      "aligned_subspan": {
+        "before": "The co-op refuses unsafe food and any deliveries that don't meet local safety standards and its own quality standards, so it doesn't become a dumping ground for other businesses.",
+        "after": "It's not just a dumping ground, though. They refuse unsafe food and any deliveries that don't meet local safety standards and its own quality standards.",
+        "classification": "ALIGNED_SAME_THOUGHT (purpose before policy); intermediate exact sentence supplied by Joel, result reported by Joel, not independently linked or tested as an isolated minimal pair."
+      },
+      "provenance": {
+        "before": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e78cd2f63e34223aac589afca60dc9719da5b698/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND3.md",
+        "after": "https://www.pangram.com/history/837b15bd-2d18-49b7-9dde-6c348810dffe",
+        "after_exact_source": "Visible result DOM textContent with exact line breaks, captured 2027-01-02; 131 words; owner says he fixed the first two paragraphs."
+      },
+      "semantic_alignment": "Outer framing corrected; purpose linked explicitly; connection within relative clause restored; refusal includes local and store standards; new reason for special handling of prepared food (spoil faster). The whole pair is not clean same-thought detector evidence. Learn the narrower payoff transformation, not an inference of the effect of one word.",
+      "historical_detector": {
+        "before": {
+          "link": "https://www.pangram.com/history/f88450bd-2ccd-48b0-a172-c1e2ff627ebc",
+          "label": "100% AI, Medium/High/Low",
+          "model": "Pangram 4.2"
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/837b15bd-2d18-49b7-9dde-6c348810dffe",
+          "label": "100% Human, High, short-text 'Possibly human'",
+          "model": "Pangram 4.2"
+        }
+      },
+      "generative_delta_hypothesis": "Read the sentence ONLY through its early cue: does it establish why this upcoming policy or fact matters? Name the underlying problem before the operational answer (not after a so-clause). Carry the reason across the paragraph break ('Their strategy was based on ... Green Crate thus buys ...'). Consolidate a duplicated fact and state why a genuinely distinct special case matters. Restore each coordinated clause's referent. Distinguish outer fictional framing from events within the story.",
+      "counterrules": "Do not force a link when preceding words already establish purpose; do not add new factual reasons except on source or owner authority. Do not treat this as isolated proof that payoff position caused the detector flip. Owner phrasing is authoritative at this opening; do not silently edit it to satisfy generic grammar rules.",
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Whole opening is owner reauthoring; aligned safety subspan is a positive same-thought illustration of payoff placement, with owner-reported intermediate outcome and verified whole endpoint. Transfer not yet tested.",
+      "learning_stage": "Owner teaching captured; same-source transfer partly Human in isolation, failed in context; not promoted",
+      "new_pangram_calls": 10,
+      "fresh_transfer_attempts": [
+        {
+          "attempt": "First",
+          "paragraphs": [
+            "Green Crate operates on narrow margins, so every time it throws food away it loses the money it might have made selling it and may also have to pay for disposal. To sell food before it spoils, the volunteers keep track of what comes in and what sells, and rotate stock according to the dates they record. They put the produce that's in the best condition on the shelves or in members' baskets and set aside food that's nearing the end of its shelf life in a separate \"use soon\" section with dates and recipe cards. The co-op also lowers prices as items age. Some customers are wary of discounted produce, so Green Crate offers samples and classes on how to cook with it.",
+            "The volunteers have limited time to deal with the food that comes in, and the quantities aren't easy to predict. There may be more tomatoes than the store can sell one week and none the next. To help sell whichever items are in surplus, Green Crate offers a weekly \"harvest box\" whose contents change depending on what comes in. Customers can't choose every item in the box, but they pay less for their groceries. If there's still extra produce, the co-op freezes or dries some of it for weeks when supplies are short. In its kitchen, the co-op turns overripe produce into soups, sauces and frozen meals for sale. If the food can't be sold or processed for people, the co-op sends it for animal feed if suitable and composts the rest.",
+            "To cover the costs of rent, utilities, wages, food transport and food safety training while keeping a modest reserve, Green Crate relies on membership fees as well as sales. Members also work volunteer shifts and get discounts on groceries. To make sure people who are struggling financially can still afford membership and fresh food, the co-op offers sliding-scale fees and subsidized harvest boxes, which it funds through higher-tier memberships and small grants. To keep decision-making transparent and stay focused on the original goal, it puts major policies to a vote of its members.",
+            "Green Crate isn't aiming for rapid growth. Instead, it looks at how many pounds of food it diverts from disposal, how much food the store itself wastes each week and what proportion of its stock it sells. It records those figures on a simple internal dashboard, where it also tracks whether it can pay its small staff fairly, how many members it retains and how satisfied they are. So far, food waste has gone down, both at the co-op and at the local businesses that supply it."
+          ],
+          "isolated_results": [
+            "100% Human (Medium/High/Medium)",
+            "100% Human (Low)",
+            "100% AI",
+            "100% AI"
+          ],
+          "contextual_result": "64% AI / 36% Human, 397 words",
+          "contextual_url": "https://www.pangram.com/history/2e6216d1-05d2-478e-a909-b1fe38b86a1b"
+        },
+        {
+          "attempt": "Second",
+          "paragraphs": [
+            "Once Green Crate has accepted the food, it needs to sell it before it spoils. The store operates on narrow margins, and each time it throws food out, it loses the opportunity to sell it and may have to pay for disposal as well. So the volunteers keep track of what comes in and what sells, and rotate stock according to the dates they record. They put the produce that's in the best condition on the shelves or in members' baskets and set aside food that's nearing the end of its shelf life in a separate \"use soon\" section with dates and recipe cards. The co-op also lowers prices as items age. Some customers are wary of discounted produce, so Green Crate offers samples and classes on how to cook with it.",
+            "Even with the discounts, there might be more tomatoes than the store can sell one week and none the next. The volunteers have limited time to deal with surpluses like this. To help sell whichever items are in surplus, Green Crate offers a weekly \"harvest box\" whose contents change depending on what comes in. Customers can't choose every item in the box, but they pay less for their groceries. If there's still extra produce, the co-op freezes or dries some of it for weeks when supplies are short. In its kitchen, the co-op turns overripe produce into soups, sauces and frozen meals for sale. If the food can't be sold or processed for people, the co-op sends it for animal feed if suitable and composts the rest.",
+            "Green Crate belongs to its members. To keep decisions transparent and the store focused on providing affordable food, they vote on major policies. They pay a membership fee, work volunteer shifts and get discounts on groceries. Members who need financial help can pay a fee based on what they can afford and get subsidized harvest boxes. Higher-tier memberships and small grants fund the subsidies. Between fees and revenue from sales, Green Crate needs to cover rent, utilities, staff wages, food transport and food safety training, and keep a modest reserve.",
+            "Green Crate has reduced the amount of food going to waste, both at its own store and at the local businesses that supply it. To keep track of that, the co-op records on a simple internal dashboard how many pounds of food it diverts from disposal, how much it still throws away each week and what proportion of its stock it sells. Rather than aiming for rapid growth, the co-op also monitors how many members it retains, how satisfied they are and whether it can afford to pay its small staff fairly."
+          ],
+          "isolated_results": [
+            "100% Human (Medium/High/Medium)",
+            "100% Human (Low/Medium/Low)",
+            "100% AI-assisted (Low)",
+            "100% AI (High)"
+          ],
+          "contextual_result": "60% AI / 40% Human, 399 words",
+          "contextual_url": "https://www.pangram.com/history/758d90f3-6852-4c4e-bb0a-f8ce55ebba8c"
+        }
+      ],
+      "transfer_checkpoint": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/89b8d7c7e8236591985aeda088e800e0d9f47105/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND4.md",
+      "transfer_limitations": "Same source, not fresh independent text; no causal conclusion; no owner approval of transferred paragraphs; stop repeated local edits and compare source-first outline.",
+      "further_transfer_checkpoint": {
+        "url": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e0b479df0996da360c2da97edee3bc2fd9dfbfb7/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND5.md",
+        "method": "Source-first business-model reconstruction; owner opening exact; independent editorial (not authorship) reads, verification against original facts.",
+        "result": "Two of five newly written Green Crate paragraphs classified 100% Human; no all-High, none adjacent, three other paragraphs AI/assisted. Other two reconstructed genres 0 of 12 Human. No contextual test or promotion.",
+        "limit": "Same source and prior owner teaching; not a held-out transfer. No causal claim."
+      }
+    },
+    {
+      "id": "genre-owner-green-crate-three-paragraphs-20270102",
+      "alignment_class": "OWNER_REAUTHORING",
+      "topic": "Green Crate case study: causal chain of affordability, supply, stock, customer choices; reorder operations before business finances",
+      "source_family": "fictional-three-drafts-20261231",
+      "model_before": "A fictional case study\nA few dozen households in a mid-sized town opened Green Crate Cooperative grocery store, to get fresh food at prices they could afford. Their strategy was based on seeing how much edible produce nearby shops and restaurants were throwing away.\nGreen Crate thus buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or which wholesalers refuse to buy. It also collects day-old bread and unsold prepared foods from local bakeries and cafés. It's not just a dumping ground, though. They refuse unsafe food and any deliveries that don't meet local safety standards and its own quality standards. Prepared foods are paid especially close attention to, as they spoil faster.\n\nBuying food cheaply is only part of how Green Crate keeps its prices down. The customers who own the store pay membership fees and work volunteer shifts, and they get discounts on groceries. They vote on major policies so that decisions are transparent and the store stays focused on the reason they set it up. The co-op also sells weekly boxes of surplus produce, called \"harvest boxes\". For members who are struggling financially, membership fees are on a sliding scale and the boxes are subsidized. Higher-tier memberships and small grants pay for these subsidies. To cover its regular costs (rent, utilities, staff wages, transport and food safety training) and keep a modest reserve, Green Crate relies on membership fees and revenue from grocery sales, harvest boxes and the prepared foods it makes from surplus.\n\nWith its narrow margins, Green Crate can't afford to have much of its stock go to waste. Besides the environmental cost, each item thrown away means lost revenue and may mean paying for its disposal. Food rescued further up the supply chain can still be wasted by a retailer that overstocks or a customer who forgets to use it. Green Crate's volunteers have limited time to manage the food, so they use a simple inventory system to record what comes in, when it arrives and what sells, and rotate the stock by date. They sort the food by quality, putting the best items on shelves or in members' baskets and setting aside items with little shelf life left in a separate \"use soon\" section with clear dates and recipe cards. The price policy is simple: prices go down as items age to get them sold while the food is still good. Green Crate's acceptance standards help maintain customers' trust, and for customers who are still wary of discounted produce, it offers samples and cooking classes.",
+      "model_before_sha256_no_terminal_newline": "8e4e67ec8df7179b41323fbb4e7d2beca9eab7d9d76e139a27dcccfa7d0cd673",
+      "owner_reauthored_after": "A fictional case study\nA few dozen households in an average mid-sized town got fed up with unaffordable prices on fresh food. They noticed with dismay how much edible produce nearby shops and restaurants were throwing away. To address this, they opened Green Crate Cooperative grocery.\nGreen Crate thus buys surplus produce cheaply from regional farms and small wholesalers, including misshapen fruits and vegetables that farmers might otherwise leave in the field or which wholesalers refuse to buy. Aside from produce, GC collects day-old bread and unsold prepared foods from local bakeries and cafes. To avoid turning into a dumping ground, GC refuses unsafe food and any deliveries that don't meet local safety standards and its own quality standards. Out of the foods GC collects, the most dangerous spoilage category is prepared foods, so GC checks those items more frequently and carefully.\nAs Green Crate's main goal is to keep prices low, they operate on narrow margins, so if food goes unsold, the store loses out. To address this, first, GC volunteers follow the industry standard of recording what comes in and what sells, so they don't waste effort getting what nobody wants. But instead of copying the basic, profit-driven rotation of expiry dates that all markets do, the volunteers put the best produce on the shelves or in members' subscription baskets, and items approaching the end of their shelf life go into a \"use soon\" section with clearly marked dates and recipe cards. Customers are also incentivized to help, since the store lowers prices as food ages. But when reduced price alone isn't enough to convince, the co-op offers free samples, and holds cooking classes where they can learn what to make with slightly older produce.",
+      "owner_after_sha256_no_terminal_newline": "84fc07e9276d65651869d10db4fe474c7f251d7170be96d079e96aff34cdc5eb",
+      "owner_explanation": "Joel says the same lack of rule-following remains, asks to master Green Crate before other drafts, and reports that he had to remove the accent on cafe; he hypothesizes Pangram associates accents in English with AI polish and explicitly doubts whether this should become a rule.",
+      "provenance": {
+        "before": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e0b479df0996da360c2da97edee3bc2fd9dfbfb7/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND5.md",
+        "after": "https://www.pangram.com/history/ef9bc9dd-c52d-45c9-87b0-b536ed0d628d",
+        "after_exact_source": "Visible Pangram result DOM textContent preserving three body paragraph line breaks and notice, 295 detector words, 2027-01-02 03:17 UTC display.",
+        "continuation_checkpoint": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/db7a416026bc7365ca7e29c88a54d959f8714094/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND6.md",
+        "continuation_final_detector": "https://www.pangram.com/history/91317c01-dc91-48a9-a627-c3e5708e5f6b",
+        "continuation_opening_stretch": "https://www.pangram.com/history/3d968b08-d504-4f58-a3d6-66286e83d866"
+      },
+      "semantic_alignment": "First two prior owner paragraphs superseded by new owner wording; stock moved directly after procurement and safety. Intervening membership/finance paragraph is not in the new owner's span and is to be placed later, not discarded. Owner introduces emotional motivation, explicit relative importance of prepared-food spoilage and checks, reason for logging arrivals and sales, distinction from ordinary profit-driven stock rotation and subscription baskets, free samples and cooking-class purpose. Whole pair not a clean minimal pair; source facts retained subject to owner authority.",
+      "historical_detector": {
+        "before": {
+          "link": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/e0b479df0996da360c2da97edee3bc2fd9dfbfb7/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND5.md",
+          "label": "Different boundaries: prior finance paragraph 38% AI, 62% assisted; stock 100% Human with High/Low/Medium/Low. No exact combined baseline."
+        },
+        "after": {
+          "link": "https://www.pangram.com/history/ef9bc9dd-c52d-45c9-87b0-b536ed0d628d",
+          "label": "100% Human, High one window, 295 words",
+          "model": "Pangram 4.2"
+        }
+      },
+      "generative_delta_hypothesis": "Sequence concrete questions in the actual business: why open, where affordable stock comes from, why safety criteria matter, why low prices make waste costly, what stock management changes, what it does for customers and why incentives alone may fail. Do not introduce governance or finance before resolving the operating pressure the prior paragraphs raise. Connect the rationale to the action and the actual consequence to the next problem. Do not make a list of nice-sounding co-op policies. Use only author/source evidence for reasons and each new claim.",
+      "counterrules": "Owner reports accent removal; no intermediate exact version or isolated controlled result. Retain as tentative orthographic observation, not a general ban on diacritics or a causal rule. Do not copy emotion, abbreviation, syntax or new factual claims to unrelated genres; do not rewrite the owner-fixed opening. Existing rules R-payoff-first, R-connect, R-cut-repeats, R-reads-well-first cover the editorial diagnosis; no extra anti-pattern rule.",
+      "generation_demo_eligible": false,
+      "eligibility_scope": "Owner reauthoring with structural relocation; learn thought movement and test continuation on same source. Not proof of independent transfer or of accent causality.",
+      "learning_stage": "Same-source editorial transfer: 6 continuation paragraphs individually 100% Human; first 5 paragraphs together 100% Human High; full case 92% then 100% Human with High/Medium/Low windows after actual ending repair. Not independent or cross-genre validation; model candidate awaits owner review. No general orthography rule promoted.",
+      "new_pangram_calls": 17
     }
   ],
   "capture_requirement": {

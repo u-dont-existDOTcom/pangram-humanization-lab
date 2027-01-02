@@ -425,3 +425,23 @@ A local edit may help while other interacting features keep a paragraph failing.
 ## 2026-12-31 — Nibbāna production transfer: context changes confidence; trouble can survive a genuine diagnosis
 
 A bounded eight-check production trial on five Draft 24 repairs found that a source-only reader could spot an actual missing link; four revised targets reached High on meaningful local boundaries. One NDE alternative reintroduced repetition and read Mixed; the second was Human but partly Medium. Two identical edited paragraphs were Low alone and largely or entirely High with neighbors. Do not generalize from changed boundaries, mistake a local score for whole-document verification, or promote these model attempts as owner-final corrections. Exact attempts and receipts: `state/generation/NIBBANA-WHOLE-THOUGHT-TRANSFER-20261231.md`. Whole-article clarity and redundancy remain separate from detector shading.
+
+
+### 2026-12-31 — Nibbāna Draft 25 → 26 (bounded production transfer)
+
+[Case record](generation/NIBBANA-DRAFT25-26-TRANSFER-20261231.md) with article check links: a 100% Human full scan still had 883 non-High whitespace words, including authentic short quips. Seven local checks / 23 credits; three intact local boundaries retained, two selectively retained for editorial clarity only, two reverted. Preserve functional explanation (the compressed movie illustration created an entire AI Low stretch), respect direct question → answer order in instructions, distinguish full-scan boundary movement from local improvements, and do not infer quality/authorship from confidence. Ask for author help after repeated self-assessment or analogy failures rather than adding a prohibition. Exact Draft 26 full scan pending.
+
+
+### 2027-01-02 — Nibbāna, actual doers and why the next action matters (owner correction)
+
+[Exact before/after, owner feedback and scope limits](generation/NIBBANA-DRAFT26-27-OWNER-FIXES-20270102.md). Existing R-doer, R-connect, and R-explain-hidden-links: Ñāṇananda identifies who teaches the cinema comparison; the projectionist identifies who turns on the lights, and the next clause explains what that does to identification with the characters. “Somebody turned the lights on” was already active. Treat this as concrete actor/attribution, not mechanical passive avoidance or inserting names. The owner’s self-assessment expansion adds real reasoning, not generic filler. Intermediate one-at-a-time changes were owner-reported, endpoints verified; no isolated causal proof. Five subsequent model repairs remained Human but some gained Low windows; retain only quality-preserving edits. Full Draft 27 awaits scan.
+
+
+### 2027-01-02 — Nibbāna Draft 27 → 28: resolve the thought; remove redundant reminders
+
+[Exact before/after and owner feedback](generation/NIBBANA-DRAFT27-28-OWNER-REPAIRS-20270102.md). Two owner repairs have entirely High Human local windows. R-connect: name the apparent contradiction between conditionality and choice, then use the Oliver example to resolve it (choice occurs without an independent chooser); mark it as a callback with a distinct function. R-doer / R-ground / R-explain-hidden-links: identify the loving voice in NDE reports, the claimed witnesses of rainbow-light events, and how the author knows the accounts. R-cut-repeats: remove the chariot reminder because the reader just read the analogy; preserve its earlier explanation and later photon application. Not a new rule or proof of any single detector cause. New initial-contact clarification and the combined draft remain untested.
+
+
+### 2027-01-02 — Draft 28 → 29: a quality pass is not merely fewer words or fewer confidence seams
+
+[Case](generation/NIBBANA-DRAFT28-29-CONTEXT-20270102.md). Whole scan 100% Human, 64 short non-High segments, 729 provider words. The two most recent owner fixes were absent from the non-High excerpts. Distinguish short legitimate expressions and context-dependent shading from reader defects. Defining the two senses of contact and stating normal Dhamma-eye/experience timing before the counterfactual repaired actual confusion. Two independent readers caught a lost explicit distinction and ambiguous referent in the first revision; the second restored them and passed the delivery gate. No new detector submission or proof of score improvement. Exact artifacts linked in the case.
