@@ -189,3 +189,32 @@ Marks, over the five without N13:
 - Fuller notes bring no fewer than 18 faults: the notes aren't the cause.
 
 About 170 credits of 2,558, machine about $1.50.
+
+### What came out of part 5 (08:35 UTC, checks 310 and 311, 142 credits, machine $0.66)
+
+| n23 | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|
+| keyword notes, one go (part 4) | 100 | 100 | 51 | 100 | 100 | 90 | 22 | 1 of 30 | 100 |
+| **fuller notes, one go** | [100](https://www.pangram.com/history/e8e778c9-a549-43ac-baa9-ede9bcc2d557) | (none) | [0](https://www.pangram.com/history/68ae0abd-6dca-49e2-8a73-02b0f00e7799) | [49](https://www.pangram.com/history/a4085e38-4d28-477f-a7b9-38870e8205b8) | [100](https://www.pangram.com/history/7816bf20-300a-4d25-886a-fb3aa5178597) | 62 | **8** | 0 of 24 | [100](https://www.pangram.com/history/1abb5e3a-8ee0-4259-8a24-f9f89f2adf22) |
+| fuller notes, steps of 200 words | [100](https://www.pangram.com/history/a2c0bfc4-676c-47fa-b9ca-eaf795911536) | [0](https://www.pangram.com/history/420aef84-4980-4ee4-80b5-e66a87308f1c) | [27](https://www.pangram.com/history/b53a3015-b3b6-4c47-a6a2-dba2f978157a) | [0](https://www.pangram.com/history/83906da5-5f10-4360-87c5-6e461a92fa1d) | [100](https://www.pangram.com/history/a2b231fd-1b5e-44df-aebf-54225bf979f8) | 45 | 11 | 0 of 30 | [68](https://www.pangram.com/history/e1f835dd-1115-47ae-9c1b-a3006212a951) |
+| fuller notes, steps of 90 words | [100](https://www.pangram.com/history/9c13ea11-1ae3-4ef6-81fa-8b0419cc492e) | [0](https://www.pangram.com/history/dc47a907-fc72-4d64-b57f-b4314a5a186e) | [0](https://www.pangram.com/history/4ddc2426-785f-42bb-95a9-b1bc09a324be) | [15](https://www.pangram.com/history/a9d80739-26fe-41aa-a2d0-da943c0eedfc) | [100](https://www.pangram.com/history/83fe2431-8714-4e6a-b332-7d13bb391e19) | 43 | 11 | being counted | [0](https://www.pangram.com/history/f25cb146-d95a-46d4-b593-0df2458d18a7) |
+
+(N25 Sol: every try took more than a quarter of its wording from the notes, so none counts in one go, and both walks stopped before the end.)
+
+- **The muddle came from my notes.** Fuller notes, nothing else changed: 22 faults to 8, as few as Joel's own changes to a text. Three of five (with N13) fully Human at the first reading.
+- **Step by step brings nothing on top**: no truer than one go, and lower. That way is closed for a good plan too.
+- **The readers turn all of them down.** What is left of the writing is stiff, and some of it is the notes themselves: "So applying for general public health master's, to help the county learn what causes this delay".
+- **Why, counted afterwards (`ncopy.py`, free):** with the fuller notes 18% of the text's wording stands in the notes. In the texts n23 learned from it was 3.5%. He learned from telegram notes of 9 to 10 words, one for every 20 words of text, and never had to turn a near-sentence into his own; given one, he hands it on.
+- **And a setting I had wrong:** "explain: some, colour: some" told him in training that reasons and asides had been taken out of the notes, for him to put in. With a plan that has its reasons in it, that asks him to invent more.
+
+## Part 6: the notes in the form he learned from (frozen 08:38 UTC)
+
+`speak312.py`: the note prompt of his training (`notes7.py`), with Sonnet, one thing a note, about 18 words of text a note. One go, 24 tries, n23, the same six texts; the **two** truest of each are read, so that a rate stands on ten readings and not on five.
+- with leave to add (as up to now) and **without** ("explain: none, colour: none").
+
+Marks, over the ten without N13:
+- at most 10 faults on average and 6 or more of 10 at 90 or higher: the writer is fit as he is, if he gets his own kind of notes. Then the readers say whether the writing is good enough: 10 or more of 30 yes; fewer than 5 no, and then he has to learn from better-written texts.
+- 3 or fewer of 10 at 90 or higher: with exact notes he doesn't pass often enough, whatever their form; then a new training, on exact notes in other words than the text.
+- "none" becomes the setting if it has at least 2 faults fewer and isn't lower by 2 passes or more.
+
+About 200 credits of 2,356, machine about 60 cents.
