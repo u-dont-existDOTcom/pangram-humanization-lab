@@ -44,3 +44,9 @@ Texts: N25, N50 (Joel is writing these himself now, nothing of his is used), N14
 - **Whether it is good isn't decided by any of these numbers, only by Joel**, on one text he hasn't seen.
 
 Limit: his N13 is in the examples, so N13 can't be tested; the examples are his articles, these are an application and an essay.
+
+## A count that doesn't hold (05:22 UTC)
+
+The same question with twelve examples on the 36 passages gave 213 of 216. **Void:** his versions come out of Word with curly quotation marks (36 of 36), the versions he was given mostly with straight ones (11 of 36 curly), and the examples teach just that. It runs again with quotation marks, dashes and accents made the same (`t2n`, and without examples `t0n`). Green Crate isn't touched by it (no curly marks on either side), nor is the coin flip of the first question. Two other things could still weigh on Green Crate: "To to" in his last part, and the short name GC.
+
+The count of serious faults gives his own N13 5 (three times), the invented N25 of 31 December 11, 9 and 8, GPT's round 3 is open. So it tells invention from editing better than the old one, but "at most 1" would throw his edit out too: his has claims of his own in it ("the industry standard", "all markets do"). The mark stays for a machine's text; a person may say more than his draft does.
