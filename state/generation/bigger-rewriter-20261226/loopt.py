@@ -1,5 +1,5 @@
 # PLAN-TASTE.md: an editor who starts from "he turned it down" and knows Joel's own before/after pairs.   python3 loopt.py serious TEXTS.json | run ARM OUT.json ID ...
-#   arms: tg = with his examples, GPT writes; to = with his examples, Opus writes; bg = only "this is bad, do it again", GPT writes, no examples, no judge
+#   arms: tg = with his examples, GPT writes; ta = the same, GPT 6.3 Astra writes; bg = only "this is bad, do it again", GPT writes, no examples, no judge
 import concurrent.futures as cf, json, random, re, sys, statistics as st
 import ccheck as cc
 J = lambda f: json.load(open(f)); F = J('fresh60.json'); w = lambda t: len(t.split()); GPT, OPUS, SON = 'codex:gpt-6.2-sol', 'claude-opus-5-5', 'claude-sonnet-5-6'
@@ -71,14 +71,14 @@ def better(ex, old, new):
     with cf.ThreadPoolExecutor(6) as e: A = list(e.map(lambda a: str(js(a[0], PICK % (ex, *((new, old) if a[1] == 1 else (old, new)))).get('through')) == str(a[1]), q))
     return sum(A)
 def lineage(arm, d, rounds=6):
-    D = F[d]['text']; L = []; W = OPUS if arm == 'to' else GPT
+    D = F[d]['text']; L = []; W = 'codex:gpt-6.3-astra' if arm == 'ta' else GPT
     if arm == 'bg':
         t = clean(cc.ask(W, 'Edit this draft so that it is good to read. Cut and reorder as you like, make nothing up. The text only.\n\n' + D)); L.append(dict(r=0, text=t, kept=True))
         for r in range(1, rounds + 1): t = clean(cc.ask(W, 'This is bad. It reads like AI slop. Work out what is bad about it and write it again, properly. Make nothing up. The text only.\n\nTHE DRAFT IT COMES FROM\n%s\n\nTHE BAD VERSION\n%s' % (D, t))); L.append(dict(r=r, text=t, kept=True))
     else:
         ex = examples(d); t = clean(cc.ask(W, WRITE % (ex, D))); L.append(dict(r=0, text=t, kept=True))
         for r in range(1, rounds + 1):
-            n = js(OPUS if W == GPT else GPT, CRIT % (examples(d + str(r)), D, t)).get('notes') or []; s = serious(d, t); n = [str(x) for x in n] + ['Made up or turned round, has to go: ' + x for x in s if x != 'no answer']
+            n = js(OPUS, CRIT % (examples(d + str(r)), D, t)).get('notes') or []; s = serious(d, t); n = [str(x) for x in n] + ['Made up or turned round, has to go: ' + x for x in s if x != 'no answer']
             v = clean(cc.ask(W, REV % (ex, D, t, '\n'.join('- ' + x for x in n)))); b = better(examples(d + 'j' + str(r)), t, v); keep = b >= 4; L.append(dict(r=r, text=v, votes=b, kept=keep, notes=n))
             if keep: t = v
     for x in L: x['serious'] = serious(d, x['text'])
