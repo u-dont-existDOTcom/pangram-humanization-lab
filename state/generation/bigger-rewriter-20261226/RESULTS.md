@@ -2654,3 +2654,9 @@ About 290 credits, no machine so far.
 - No Pangram in any choice; all first readings.
 - The readers with Joel's pairs keep GPT's edited version in about nine of ten comparisons; against the AI draft every version of ours wins, which says nothing.
 - Running: part 10, the same way on ten drafts nobody has worked with.
+
+**14:50, parts 10 and 11: the way holds on ten drafts nobody had seen.** [`PLAN-TASTE.md`](PLAN-TASTE.md), 369 credits, machine $0.89.
+- HumanizerEval's N03, N10, N11, N17, N23, N28, N34, N36, N42, N48, one of each kind, rule fixed beforehand, everything else taken over unchanged: **9 of 10 fully Human at the first reading** (the second try of each: 8 of 10); on 31 December the older way had 3 of 12 at this place. Not: the how-to N42 (53%).
+- The mark for the truth wasn't met: 3.2 serious faults a text against the AI draft (1 allowed). **GPT puts them right with about six small changes a text, and all nine stay at 100%; 0.4 are left.** With the places mended as well where a first reader stumbles (15 more changes), eight of nine stay at 90 or higher, seven at 100.
+- By HumanizerEval's judge (two of its three models) the final texts have 68.8, Phrasly 70.8 on the same ten; readability 75 against 56, completeness 62 against 100, because our editor cuts.
+- So what stands now is a whole way from an AI draft to a text that reads Human, is true to the draft and can be read. Whether it is good enough, Joel has to say; no model here can.

@@ -378,3 +378,31 @@ Different from 31 December, where GPT's 20 repairs a text lost the pass (35, 39,
 Marks after step 1, over the nine that pass now: **8 or 9 stay at 90 or higher with at most 1 serious one a text: the way is whole**, first to last, for unseen drafts. 5 or fewer: his text doesn't bear GPT's hand, and he has to mend it himself. After step 2 the same, and the stumbles counted before and after.
 
 About 190 credits of 1,371.
+
+### What came out of part 11 (14:41 UTC, checks 360 and 361, 180 credits, no machine)
+
+| | N03 | N10 | N11 | N17 | N23 | N28 | N34 | N36 | N42 | N48 | 90 or higher | serious ones a text |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| as the writer left it | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 53 | 100 | 9 | 3.2 |
+| **1. the serious ones put right** (5.7 changes a text, 86 to 100% stays word for word) | [100](https://www.pangram.com/history/5e09331b-893f-4e7b-ae0e-95b98ea83c16) | [100](https://www.pangram.com/history/aed6b7e3-324f-4dd0-9ed2-2c607f1a54ce) | [100](https://www.pangram.com/history/16e7c590-962d-4b34-b1cb-570adfaf7884) | [100](https://www.pangram.com/history/b3e2b428-1310-4b18-b5a8-693266ad3b6d) | [100](https://www.pangram.com/history/2756c8ba-dd11-43b6-b481-90546aba689d) | [100](https://www.pangram.com/history/6c0ac870-20f6-4366-b110-5ff35d2e1c7e) | [100](https://www.pangram.com/history/1ad0e2e6-038e-4e13-ba84-c3637880c88f) | [100](https://www.pangram.com/history/813d863e-8d58-4156-853b-7fd20545548a) | [34](https://www.pangram.com/history/a666fea7-7464-420b-a435-3178682c414c) | [100](https://www.pangram.com/history/11f67383-9fc6-4c1b-bc0b-5f103eec8157) | **9** | **0.4** |
+| **2. and the places where a reader stumbles** (15 changes a text, 71 to 91% stays) | [93](https://www.pangram.com/history/9f6b5df2-778a-45f9-aae5-4d8e4a17f3e3) | [100](https://www.pangram.com/history/cd7b5478-4d1c-4fbd-a7a8-6209b8d04b7e) | [100](https://www.pangram.com/history/40c5c5c8-dc5d-4caa-b45f-5dac4ae61277) | [100](https://www.pangram.com/history/779d6b7a-a34a-4229-ad16-e53a3259958b) | [88](https://www.pangram.com/history/bcc54d7d-8e39-460a-a13b-fcda58540e4f) | [100](https://www.pangram.com/history/85f96bf0-871a-4151-8c91-335c623e6a5f) | [100](https://www.pangram.com/history/ceab6d53-f85a-41fc-b4e2-46b51b4264d5) | [100](https://www.pangram.com/history/8d42326d-e832-4da7-a728-4380256bf03b) | [30](https://www.pangram.com/history/43a26b25-6a57-4633-b51f-c5d4894e3964) | [100](https://www.pangram.com/history/c87f04a1-938d-4892-9a4a-26b0f1dde2b3) | **8** | **0.4** |
+
+**By the frozen marks the way is whole, first to last, on drafts nobody had seen:** after step 1 nine of nine stay, 9 of 10 fully Human with 0.4 serious ones a text (GPT's own edited text 0.3); after step 2 eight of nine stay at 90 or higher, seven at 100.
+
+By the judge of HumanizerEval, the same ten inputs (two of its three judges; `eval350.py`): GPT's edited text 74.8, n25 as he left it 55.8, **the final text 68.8; Phrasly 70.8** as published in November (readability 75 against 56, factual consistency 85 against 80; completeness 62 against 100 and stance 56 against 98, because our editor cuts and reorders on purpose). That judge's taste isn't Joel's; it is told here because it is the public yardstick.
+
+What is still wrong with them, read with my own eyes: a first reader found 10.6 places a text before, 6.1 after the first of the two rounds (not counted after the second; people's articles have 10.5 per 1,000 words by the same question, ours had 12); here and there a sentence that hangs ("But then she'd have missed the opportunity", N48, after a cut); the how-to (N42) and the reflective essay (N50) don't pass.
+
+Cost of a text by this way: about 9 cents of machine, 9 to 27 credits, the rest on the plans.
+
+### Looked at besides, free (`choose370.py`, 14:50 UTC)
+
+Of the twelve truest tries of each text the one with the fewest faults, serious ones (twice) and stumbles together: 1.9 serious ones instead of 3.1, 8.3 stumbles instead of 9.9, 10.3 faults instead of 9.0, by the same look that chose. Worth having, but small: the writer's hanging sentences are in nearly every try (the best of twelve has 6 on average). Clearer writing has to come from what he learns from or from the mending, not from choosing.
+
+## Part 12: another plan for the drafts that don't pass (frozen 14:52 UTC)
+
+N25 passed from one plan and not from the other as long as the notes were near the text; N42 (how-to) has read 53, 56, 34, 30, N50 (reflective essay) 0, 0, 35, 43 from two plans at 300 tries. So for both drafts GPT makes two more edited versions, each with other examples of Joel's in front of him; then exactly as in part 10, and the serious ones put right (`run380.sh`).
+
+Marks, on number 1 of the four new plans: 2 or more at 90 or higher, and at least one for each draft: **when a text doesn't pass, a new plan is the next step**, in the product as well. None: the kind of text resists, and it isn't the plan.
+
+About 75 credits of 1,191, machine about 50 cents.
