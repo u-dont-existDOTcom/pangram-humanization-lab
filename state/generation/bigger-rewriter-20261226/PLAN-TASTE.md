@@ -112,3 +112,9 @@ Held against n24 from the draft's points in one go (31 December): N25 39 and 0, 
 - And the quality, which counts first now: the three readers with his examples say for each text whether he would sooner let n24's or GPT's version through. If n24's loses nearly always, a pass is worth little.
 
 About 45 credits, machine about 50 cents, given back when the tries are home.
+
+### Part 3, first try: void, nothing read (06:35 UTC, machine $0.46)
+
+My notes were nearly whole sentences (18 to 20 words each; on 31 December 13), and n24 copied them: in the tries the count liked best, 97% of the three-word runs are the notes', in the tries of 31 December 1%. The truest tries are GPT's wording once more (0 to 4 faults), the others go off on their own (about 41). Reading them would have tested GPT again, so the 45 credits weren't spent.
+
+**Second try (frozen 06:38 UTC):** the same six texts, the same marks. The notes are keywords now, 5 to 14 words, no sentence, no phrase out of the text, the link as one word at the beginning (so, but, because). A try that takes more than a quarter of its three-word runs from the notes isn't looked at (`speak301.py`); how much a text shares with GPT's edited version is given beside its reading.
