@@ -406,3 +406,12 @@ N25 passed from one plan and not from the other as long as the notes were near t
 Marks, on number 1 of the four new plans: 2 or more at 90 or higher, and at least one for each draft: **when a text doesn't pass, a new plan is the next step**, in the product as well. None: the kind of text resists, and it isn't the plan.
 
 About 75 credits of 1,191, machine about 50 cents.
+
+### What came out of part 12 (15:51 UTC, checks 380, 83 credits, machine $0.59)
+
+| new plans | N42x | N42y | N50x | N50y |
+|---|---|---|---|---|
+| number 1 | [68](https://www.pangram.com/history/d19f1e1e-79a3-4b98-a849-528ee35bd0d3) | [63](https://www.pangram.com/history/c4409b28-7ff2-4024-bdd2-d6e3cf1f6e77) | [45](https://www.pangram.com/history/c81fbe08-6c10-4af0-8d64-ffa8b998262a) | [46](https://www.pangram.com/history/80962b0b-737f-4156-8064-2b8cc31fbc7e) |
+| number 2 | [**100**](https://www.pangram.com/history/c3686ba6-3cf9-448a-8eb2-ee84e90bfcdd) | [86](https://www.pangram.com/history/8083e61f-c092-45f6-a2c5-ce385728b2bd) | [26](https://www.pangram.com/history/16f3b14b-3a3d-4009-a1fa-40bcd40d8c31) | [**100**](https://www.pangram.com/history/929bef6d-6cbc-4363-91e9-fb17d0d9e318) |
+
+**By the frozen mark: no, none of the four number 1.** A new plan isn't the lever. But both drafts have a fully Human version now, the second try each time. All readings of n25 from notes put together: N42 1 of 6, N50 2 of 12 fully Human, everything else 30 of 34. So there are two kinds of drafts, easy ones and hard ones, and with a hard one it is a matter of how many good tries are read. In the product: read the truest; if it doesn't pass, the next one, up to eight. For a hard draft that is about 50 credits, for the others 9 to 18.
