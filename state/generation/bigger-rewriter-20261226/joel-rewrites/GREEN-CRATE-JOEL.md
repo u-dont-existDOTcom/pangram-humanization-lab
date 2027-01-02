@@ -1,0 +1,11 @@
+# Joel's Green Crate (N13), 2 January 2027, held against the draft
+
+His message of 05:05 UTC; 801 words against 650 (1.23 times). Whole: [100% Human, High, one window](https://www.pangram.com/history/d346ea49-95a1-481e-996c-28099cf3015d). His text is in `../gc.json` (key `joel`), with GPT's rounds 2, 3, 5 and 6 beside it. He began from the GPT lane's text (its paragraphs 4 to 6 stay almost word for word), wrote paragraphs 1 to 3 himself and the last three again.
+
+**What he did with the draft**
+1. **The order follows the trouble, not the topics.** People can't afford fresh food and see food thrown away, so they open a store; the store would become a dump, so it refuses; prices are low, so waste hurts, so they sort and mark down; some still isn't sold, so the kitchen; nobody knows what comes in, so the box and the freezer; all that has to be paid for, so fees, shifts, the scale. The draft had a section "Challenges remain": in his text every difficulty stands where it is the reason for what they do.
+2. **He cut what nobody needs, and that is much:** the primer on waste along the supply chain, the environmental cost, the disposal bill, "not published research", "does not aim for rapid growth", "modest but meaningful", the lesson at the end. GPT's round 6 had kept most of these because its check says nothing may get lost; those were the sentences he took out.
+3. **He gives reasons the draft hasn't:** "so they don't waste effort getting what nobody wants"; "instead of copying the basic, profit-driven rotation of expiry dates that all markets do"; "the most dangerous spoilage category"; "some of the people who most need access to cheap food would have trouble paying the membership fee in the first place, though"; "the bottom line always wins"; whether the model spreads to other towns. Some are consequences of the draft, some are claims of his own (industry standard, most dangerous). An author may do that; a tool may only do the first kind and ask for the second.
+4. **It ends on an open question** instead of a lesson.
+
+**What my counts make of it:** strict judge 7.7 made up, 7.7 different, 5.3 missing; the newer count of serious faults 5. So neither may be used as a gate for editing of this kind without him. See [`../PLAN-TASTE.md`](../PLAN-TASTE.md).
