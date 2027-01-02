@@ -50,3 +50,38 @@ Limit: his N13 is in the examples, so N13 can't be tested; the examples are his 
 The same question with twelve examples on the 36 passages gave 213 of 216. **Void:** his versions come out of Word with curly quotation marks (36 of 36), the versions he was given mostly with straight ones (11 of 36 curly), and the examples teach just that. It runs again with quotation marks, dashes and accents made the same (`t2n`, and without examples `t0n`). Green Crate isn't touched by it (no curly marks on either side), nor is the coin flip of the first question. Two other things could still weigh on Green Crate: "To to" in his last part, and the short name GC.
 
 The count of serious faults gives his own N13 5 (three times), the invented N25 of 31 December 11, 9 and 8, GPT's round 3 is open. So it tells invention from editing better than the old one, but "at most 1" would throw his edit out too: his has claims of his own in it ("the industry standard", "all markets do"). The mark stays for a machine's text; a person may say more than his draft does.
+
+## The taste test with even quotation marks (05:45 UTC)
+
+| which one did HE write? (GPT 6.2 Sol, Sonnet 5.6) | 36 passages from his articles | Green Crate |
+|---|---|---|
+| without an example | 105 of 144 (73%) | 16 of 24 (three models, 05:14) |
+| with twelve of his pairs | **135 of 144 (94%)** | **15 of 16** |
+| ("which is the better piece of writing?") | 53% | 1 of 24 |
+
+His taste can be taught to a reader by examples, also for a text of another kind.
+
+## What the loop wrote (checks 297, 79 credits)
+
+| | N25 | N50 | N14 | N19 |
+|---|---|---|---|---|
+| tg, GPT 6.2 Sol, last version that was kept | [0](https://www.pangram.com/history/2f7689ae-e43f-41ef-a1fa-686047bef3d6) | [0](https://www.pangram.com/history/51da2cd5-f5c0-4378-9db6-bfee0db55627) | [0](https://www.pangram.com/history/94336329-104c-4f6f-9b3f-a01aa57327ee) | [0](https://www.pangram.com/history/0bb69645-76dd-420a-a975-208da86d620b) (first version [0](https://www.pangram.com/history/14fa1e16-ec2e-4a16-9660-dd80292d2c9e)) |
+| ta, GPT 6.3 Astra | [0](https://www.pangram.com/history/3e3bfb5a-e166-4874-b179-bc14a46d8297), round 5 [0](https://www.pangram.com/history/c59cb6d0-7796-4c79-a054-20b4f6baf0db) | [0](https://www.pangram.com/history/201e2d9d-f817-4f5d-ac91-a7ce74896bad) | | |
+
+**0 of 4 with a mean of 0. By the frozen mark: starting from "he turned it down", with his examples and a reader who knows his taste, isn't enough; somebody has to show the way in the text itself.** All eight are AI, High, nearly from end to end.
+
+Two things besides:
+- The critic's notes are good ones ("the reader's standing question is why this person, now. The version never answers it"), and the statements that come out of it read as if somebody thought about them. Whether they are good is for Joel to say.
+- **They think of things the draft doesn't have:** N25 16 to 20 new points and 15 to 19 of the author's gone (strict count), though hardly an event is made up (serious 0 or 1). N50 stays close (2 new, 4 different, 5.5 missing). For a user's text that is too much, good or not.
+
+Left open in what was said to Joel on Green Crate: GPT's part there didn't pass at once. Three of its five paragraphs did; the whole came to 100% after 17 checks and several repairs by what Pangram marked.
+
+## Part 2: does an opening that reads human carry GPT through the rest? (frozen 05:58 UTC)
+
+`ledt.py`: the writer gets a beginning "he has written himself" and goes on to the end in the same voice, once, no loop, no repairs (GPT 6.2 Sol, ten of his pairs).
+- **Joel's own three paragraphs of Green Crate**, three times (his whole text isn't shown).
+- **n24's beginning** (whole paragraphs up to 230 words) of nine texts whose n24 version read 100%: N02, N08, N22, N27, N33, N39, N44 (run 280), N14, N19 (run 260).
+
+Read whole, about 100 credits. Counted is the part GPT wrote.
+- Joel's beginning: GPT's part at least 80% Human in 2 of 3: **a human beginning carries GPT.** In none: Green Crate passed by the 17 checks and repairs.
+- n24's beginning: 5 or more of 9 whole texts fully Human: that is the way to bring the two together, n24 opens, GPT thinks and goes on. 2 or fewer: it doesn't carry.
