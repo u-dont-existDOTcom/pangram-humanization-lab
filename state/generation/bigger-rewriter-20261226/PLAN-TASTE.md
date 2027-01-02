@@ -353,3 +353,28 @@ Marks, on the truest of each (number 1), ten readings:
 - Number 2 is read as well and told beside it: how often one of two is enough.
 
 About 190 credits of 1,560, machine about $1.
+
+### What came out of part 10 (14:27 UTC, checks 350, 189 credits, machine $0.89)
+
+| unseen drafts | N03 | N10 | N11 | N17 | N23 | N28 | N34 | N36 | N42 | N48 | fully Human |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **the truest (number 1)** | [100](https://www.pangram.com/history/d6036e0b-40f3-4ef7-ada3-dc63cb203596) | [100](https://www.pangram.com/history/8469e8f1-1832-4ed3-b240-fdcc93dd0745) | [100](https://www.pangram.com/history/7e6bc9c3-1b39-44df-9758-2af3e8cba327) | [100](https://www.pangram.com/history/02614044-d0c0-4a45-8331-be3f1ec458aa) | [100](https://www.pangram.com/history/f228a1d3-2724-443a-aacc-6c0f5d690aa0) | [100](https://www.pangram.com/history/6b83ac57-92ef-47f6-8bb6-2b35293931b2) | [100](https://www.pangram.com/history/96ad0941-9e18-434b-ad5a-cae2ada885ff) | [100](https://www.pangram.com/history/8ab443ea-6fee-4490-8638-a2f2693e5be4) | [53](https://www.pangram.com/history/6f604bb0-39c5-4938-8d58-8e3ec79d9148) | [100](https://www.pangram.com/history/73c6e3d8-3cfd-4098-a633-4971be92382a) | **9 of 10** |
+| the second | [100](https://www.pangram.com/history/f0d6bea2-bfbf-4378-a0d6-15b78c4268ed) | [100](https://www.pangram.com/history/e53765b2-953f-40ee-8753-7fcb7644d2ce) | [100](https://www.pangram.com/history/5689546b-6856-4f6e-9922-df7cf74f1646) | [100](https://www.pangram.com/history/390f9d67-7526-4ca4-99f0-c76fa15f8ee9) | [100](https://www.pangram.com/history/b2bab40b-51cb-4585-8439-724b6bdcc3b9) | [100](https://www.pangram.com/history/8f00f744-6c06-456c-8602-4f3396b6cf03) | [100](https://www.pangram.com/history/373d15e6-8c01-4a5c-8a2c-38f4b154de15) | [100](https://www.pangram.com/history/d4143286-9f7c-44c9-b57e-bd7716fdcfd9) | [56](https://www.pangram.com/history/7a04e9fe-2be2-4f53-9174-6152f9583c42) | [0](https://www.pangram.com/history/6052798c-ca09-4aab-83b4-c8b58fad0a3e) | 8 of 10 |
+| faults of number 1 against the edited text | 8 | 12 | 11 | 5 | 17 | 8 | 12 | 6 | 6 | 5 | 9.0 on average |
+| serious ones against the AI draft, mean of three looks | 3.0 | 2.7 | 5.3 | 1.3 | 5.7 | 1.0 | 4.7 | 5.0 | 2.0 | 1.7 | **3.2 on average** |
+
+**By the frozen marks: the pass holds on drafts nobody has seen (9 of 10 at the first reading, on 31 December 3 of 12), the truth doesn't (3.2 serious ones a text, 1 was allowed; GPT's edited text has 0.3).** Of twenty readings 17 are fully Human. No Pangram in any choice, no marked place done anew, no repair.
+
+What is serious: an experience he makes up ("As a local customer, my first hope is ..."), a sense turned round ("This is only a danger when two people are working on the same branch", N10), a claim made stronger (reefs that "dissolve", N34).
+
+## Part 11: put the serious ones right, then what can't be followed (frozen 14:27 UTC)
+
+`mend360.py`, the ten number-1 texts, no machine. GPT changes as little as possible, a cut where a cut is enough.
+1. Only what is serious (two looks a round, at most four rounds). Read again, all ten.
+2. Then the places where a first reader stumbles, two rounds. Read again.
+
+Different from 31 December, where GPT's 20 repairs a text lost the pass (35, 39, 28, 0, 0): those brought points home; these take out or put right about three places a text. On 30 December such small ones kept 9 of 10 texts Human.
+
+Marks after step 1, over the nine that pass now: **8 or 9 stay at 90 or higher with at most 1 serious one a text: the way is whole**, first to last, for unseen drafts. 5 or fewer: his text doesn't bear GPT's hand, and he has to mend it himself. After step 2 the same, and the stumbles counted before and after.
+
+About 190 credits of 1,371.
