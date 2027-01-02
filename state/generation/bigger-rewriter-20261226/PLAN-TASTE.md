@@ -218,3 +218,43 @@ Marks, over the ten without N13:
 - "none" becomes the setting if it has at least 2 faults fewer and isn't lower by 2 passes or more.
 
 About 200 credits of 2,356, machine about 60 cents.
+
+### What came out of part 6 (09:10 UTC, checks 312, 205 credits, machine $0.41)
+
+(The readers on the last walk of part 5: 0 of 30.)
+
+| telegram notes, n23, one go | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| with leave to add | [91](https://www.pangram.com/history/e5c0b78e-0a3c-4464-99b5-9e282476e236), [100](https://www.pangram.com/history/340ccf96-ea88-4cfd-8d84-c504373e1a98) | [0](https://www.pangram.com/history/1b0b7b7d-e308-4d01-b327-ba953dc53d8b), [0](https://www.pangram.com/history/89d99744-28b8-4594-a2a7-9f6dc9704389) | [0](https://www.pangram.com/history/8fcb2812-33fc-494b-adc2-3dfe1bd1dff7), [0](https://www.pangram.com/history/bc2c26b5-a442-4219-b84d-916ff2e08e54) | [0](https://www.pangram.com/history/ee305c80-4ab2-4802-b44f-4268d774ca70), [46](https://www.pangram.com/history/fbd89344-a26a-4422-acd7-377c349d910b) | [100](https://www.pangram.com/history/cd34150b-ea6e-45d7-a502-823a7b902141), [94](https://www.pangram.com/history/0beee264-0dde-4888-920e-90a4048d03c8) | 4 of 10 | 43 | 13.5 | 1 of 30 | [100](https://www.pangram.com/history/9f46b735-82ae-41ff-9514-9dc36dbac98f), [100](https://www.pangram.com/history/7843e9e3-bc7d-4fb3-b038-0ea7b5110750) |
+| without | [100](https://www.pangram.com/history/22512a83-f3c0-4325-ade4-5d4ce93770c2), [100](https://www.pangram.com/history/fc6e7267-3255-4336-8ffd-f32b04bbe92c) | [77](https://www.pangram.com/history/168e3ae0-dfcc-470e-b7bc-ca5c89f55ee7), [71](https://www.pangram.com/history/e917a1d2-bdfe-427b-8342-dbba8e5f058c) | [0](https://www.pangram.com/history/197bdf44-aa28-4e6b-b164-ceb8a98fe2a5), [27](https://www.pangram.com/history/974a0e25-37d4-41f9-a5f8-ca825de14594) | [29](https://www.pangram.com/history/0f8ff381-66bb-4e35-b385-500594e58182), [0](https://www.pangram.com/history/faa9fc22-b97a-4f0d-9f3c-e70729f1a3ef) | [100](https://www.pangram.com/history/19377b3d-ac29-498c-86f3-7210629c9e42), [100](https://www.pangram.com/history/587264cf-2fca-4aab-880f-6fb1dcad99cc) | 4 of 10 | 60 | 13.8 | 3 of 30 | [47](https://www.pangram.com/history/820455ba-beb4-478a-8b22-d294a5328a1f), [100](https://www.pangram.com/history/b57eeae8-623c-41b3-bb07-25ed25995f87) |
+
+Between the marks: 4 of 10 both ways. The setting changes neither the faults nor the passes; "without" stays, because nothing speaks for asking for additions.
+
+**What the 59 readings of parts 3 to 6 have in common (counted afterwards, free: `copyread.py`, `copyread2.py`):**
+
+| share of a text's content words that stand in its notes | readings | mean | 90 or higher |
+|---|---|---|---|
+| 31 to 66% | 19 | 87 | 12 |
+| 67 to 74% | 19 | 79 | 13 |
+| 74 to 93% | 21 | 32 | **4** |
+
+The same inside the telegram notes alone (80, 71, 22; the top third 0 of 8), and between versions of the same text from the same kind of notes (more leaning on the notes reads lower 26 times, higher 13 times). How much a text shares with GPT's edited version has no such connection (21 to 19). So it isn't GPT's thought or vocabulary that turns a text, it is **our writer leaning on what lies in front of him instead of saying it himself**. It was counted after the readings, so it is a lead, not a proof.
+
+And it goes against the truth: among the 509 tries at home, those in his own words have about twice the faults of those that lean on the notes (`ownwords.py`). n23 can do one or the other: say it exactly, or say it himself.
+
+**Why he can't do both (counted, `oldpairs.py`):** nobody ever showed him. His notes were thin, so that he had to fill in. And the rewriters of 26 and 27 December, who had the full text in front of them, learned from pairs in which 79 to 83% of the person's words stood already in the machine's version (22 to 26% of the three-word runs): they learned to hand on. That is most likely why "a rewriter gives the draft back".
+
+## Part 7: a writer who learns to say exactly the same in other words (frozen, see the commit's time)
+
+New writer **n25**, going on from n23. The target is a person's text, as always. What lies in front of him is now **complete and exact, but in other words**, in two forms, half and half:
+- fuller notes (8 to 20 words each, as in part 5);
+- the whole text told by an open model in full sentences of its own.
+
+How it is made (`job320/`): gpt-oss-120b tells the text in other words; a second pass of the same model lists what is new, changed or missing, and pairs with more than 4 are thrown out, and so are those that keep more than a tenth of the text's three-word runs. Targets: our licensed texts of 250 to 1,000 words, the better two thirds by a strict reading for what Joel asks of a text (does every place answer what the reader wants to know there, nothing only there to sound complete). No Claude or GPT-API text in it. About 3,000 pairs, and 900 old ones so that nothing is unlearned. Different from the rewriters of December: the overlap in wording, the exactness, whole texts, the 24B, and a start from a writer who passes.
+
+Then the same six texts, one go, 24 tries, "without leave to add", two ways: **A** from the fuller notes of part 5, **B** straight from GPT's edited text. The two truest of each that take at most a quarter of their three-word runs from what lay in front; over the ten without N13:
+- **at most 10 faults and 6 or more of 10 at 90 or higher: that is the writer.** Then quality (readers, and Joel reads one), then texts nobody has seen.
+- faults at most 10 but 3 or fewer of 10: exactness itself costs the pass in this model; then the way is a stronger choice, not training.
+- more than 14 faults, or he still leans on the notes (content words 74% or more on average): these pairs don't teach it; the way is closed.
+
+About 200 credits of 2,151, machine about $3.
