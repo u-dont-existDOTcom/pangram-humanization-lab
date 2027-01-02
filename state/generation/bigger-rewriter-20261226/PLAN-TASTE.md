@@ -325,3 +325,31 @@ Marks, over the ten without N13:
 About 230 credits of 1,799, machine about $1.10.
 
 **Prepared meanwhile for part 10 (12:13 UTC): drafts nobody here has worked with.** Ten of HumanizerEval's 23 unused inputs, one of each kind, by a rule fixed beforehand (`setup350.py`): N03, N10, N11, N17, N23, N28, N34, N36, N42, N48; thirteen stay for the last clean test. GPT edits them now with Joel's pairs (the loop of part 2, three rounds, no Pangram). What the writer gets, how many tries and how the choice is made is taken over unchanged from the better arm of part 9; the marks are written down before anything of these ten is read.
+
+### What came out of part 9 (13:18 UTC, checks 340, 239 credits, machine $0.90)
+
+The stiff retellings are exact (0 or 1 fault) and keep only 23 to 35% of the edited text's content words; n25 took 27 to 41% of his content words from them.
+
+| n25 | N25 Astra | N25 Sol | N50 Sol | N50 Astra | N19 | 90 or higher | mean | faults | let through | N13 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **C, from the stiff retelling** | [50](https://www.pangram.com/history/432fbdb5-ec88-4e29-970b-7dbec0f3e4a4), [51](https://www.pangram.com/history/9d629582-6e26-47de-85df-51fbe12af540) | [58](https://www.pangram.com/history/a4376451-e58e-49c9-a4e3-dd1639e3e333), [87](https://www.pangram.com/history/5723ff03-3ca7-44f4-b0a7-fc53456b0139) | [23](https://www.pangram.com/history/27868063-5c3e-4ecf-84e8-e50d92b6379e), [0](https://www.pangram.com/history/4c246cac-9ecd-4c6e-8b0f-e68dcb796ad1) | [70](https://www.pangram.com/history/062721e4-e5cd-4cbf-a318-474b2f5e99bc), [43](https://www.pangram.com/history/95458ddf-cfd1-4c8a-b752-1f3f62e507e1) | [86](https://www.pangram.com/history/0045ee79-784d-4a29-af53-d3025ed7c406), [94](https://www.pangram.com/history/9b48690b-8918-4a3c-81f0-b198e4a6322c) | 1 of 10 | 56 | **3.1** | 7 of 60 | [100](https://www.pangram.com/history/da63a051-242b-432d-aafe-a7348b0375b0), [100](https://www.pangram.com/history/b00b7152-831d-49d5-80ea-2e817d5a158f) |
+| **A, from notes, 300 tries** | [100](https://www.pangram.com/history/eb45b1ad-cd14-442f-be60-75b9659c7c79), [100](https://www.pangram.com/history/72430bd5-75de-4d0c-89d7-9a9b0fc8f960) | [100](https://www.pangram.com/history/3f98f155-8410-4514-a747-5122dc7a35ad), [100](https://www.pangram.com/history/299e5bc6-3546-43aa-8928-7c3a22e12b34) | [0](https://www.pangram.com/history/b4d6cc93-9662-4a8a-bf1f-cc62af495a63), [0](https://www.pangram.com/history/3c0507b4-0174-4135-8fe1-22149687e284) | [35](https://www.pangram.com/history/b5ab44f8-c78d-42e7-b12d-ab13c33ae568), [43](https://www.pangram.com/history/4492a54e-9b9e-4a54-970c-ea94d2431fb8) | [100](https://www.pangram.com/history/4d9ea77a-2997-430b-bf04-325aab2bae49), [100](https://www.pangram.com/history/17d2857d-04d9-481f-ba33-1fb4154e65b1) | **6 of 10** | 68 | **8.0** | 6 of 60 | [100](https://www.pangram.com/history/043554b4-1ea4-4bfb-bb83-226d2f3c631b), [100](https://www.pangram.com/history/28f38b4a-e23f-44a1-b4b7-0a6616349a39) |
+
+By the frozen marks:
+- **C: 1 of 10, so it stays with A.** And my explanation was wrong: C leans on what lies in front of him less than any other version, and is marked as much as B. What marks it isn't the words. C and B go through GPT's text sentence by sentence; A has only the points and makes the sentences, their order within a paragraph and the joins himself. So the exactness that costs is the exactness of **how the thought runs from sentence to sentence**, and that is GPT's.
+- **A: 6 of 10 with 8.0 faults: more tries pay** (10.0 faults before), no fault worse for the pass.
+- The two plans of the reflective essay (N50) stay out with A as well (0, 0, 35, 43; in part 8 100, 0, 82, 65). Everything else of A passes: 8 of 8 with N13.
+- C reads best and is exact; for somebody who doesn't need the pass it would be the better product.
+
+## Part 10: A on ten drafts nobody here has worked with (frozen 13:18 UTC, before any of them is written)
+
+Arm A of part 9 unchanged: GPT edits with Joel's pairs, Sonnet makes notes in other words (the truest of three), n25 writes 300 tries, of the sixty that lean least the two truest against the edited text. The inputs are N03, N10, N11, N17, N23, N28, N34, N36, N42, N48 (rule in `setup350.py`).
+
+One thing about the editor had to be settled, seen before anything was written: in three rounds he grows the drafts to up to 2.4 times their length, and the readers like it. Taken is the last version they kept that is at most 1.5 times as long as the draft, otherwise the first (`edit350.py`); what an editor may not do (made up, turned round, a warning gone) is mended by GPT before the writer gets it.
+
+Marks, on the truest of each (number 1), ten readings:
+- **6 or more of 10 at 90 or higher, at most 10 faults against the edited text and at most 1 serious one a text against the AI draft: the way holds on unseen drafts** (31 December: 3 of 12 at this place, before the marked places were done anew).
+- 3 or fewer: it was fitted to these texts.
+- Number 2 is read as well and told beside it: how often one of two is enough.
+
+About 190 credits of 1,560, machine about $1.
