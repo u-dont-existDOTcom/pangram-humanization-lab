@@ -2,7 +2,7 @@
   "format": "owner-aligned-transformation-corpus-v1",
   "version": "1.0.1",
   "created_utc": "2026-09-15T13:30:00Z",
-  "updated_utc": "2027-01-02T02:05:30Z",
+  "updated_utc": "2027-01-02T02:22:35.374Z",
   "purpose": "Persist literal paragraph-level teaching episodes so fresh writers can retrieve the transformation itself rather than only abstract humanization rules.",
   "owner_correction": "Whole-article manual rewrites can confound realization changes with new or removed authorial thought. Paragraph-level rewrites that deliberately preserve the AI paragraph's thought are higher-value training evidence. When a model subsequently transfers the correction successfully, preserve that transfer as part of the same episode.",
   "alignment_classes": {
@@ -961,8 +961,46 @@
       "counterrules": "Do not force a link when preceding words already establish purpose; do not add new factual reasons except on source or owner authority. Do not treat this as isolated proof that payoff position caused the detector flip. Owner phrasing is authoritative at this opening; do not silently edit it to satisfy generic grammar rules.",
       "generation_demo_eligible": false,
       "eligibility_scope": "Whole opening is owner reauthoring; aligned safety subspan is a positive same-thought illustration of payoff placement, with owner-reported intermediate outcome and verified whole endpoint. Transfer not yet tested.",
-      "learning_stage": "Teaching captured, next transfer in progress",
-      "new_pangram_calls": 0
+      "learning_stage": "Owner teaching captured; same-source transfer partly Human in isolation, failed in context; not promoted",
+      "new_pangram_calls": 10,
+      "fresh_transfer_attempts": [
+        {
+          "attempt": "First",
+          "paragraphs": [
+            "Green Crate operates on narrow margins, so every time it throws food away it loses the money it might have made selling it and may also have to pay for disposal. To sell food before it spoils, the volunteers keep track of what comes in and what sells, and rotate stock according to the dates they record. They put the produce that's in the best condition on the shelves or in members' baskets and set aside food that's nearing the end of its shelf life in a separate \"use soon\" section with dates and recipe cards. The co-op also lowers prices as items age. Some customers are wary of discounted produce, so Green Crate offers samples and classes on how to cook with it.",
+            "The volunteers have limited time to deal with the food that comes in, and the quantities aren't easy to predict. There may be more tomatoes than the store can sell one week and none the next. To help sell whichever items are in surplus, Green Crate offers a weekly \"harvest box\" whose contents change depending on what comes in. Customers can't choose every item in the box, but they pay less for their groceries. If there's still extra produce, the co-op freezes or dries some of it for weeks when supplies are short. In its kitchen, the co-op turns overripe produce into soups, sauces and frozen meals for sale. If the food can't be sold or processed for people, the co-op sends it for animal feed if suitable and composts the rest.",
+            "To cover the costs of rent, utilities, wages, food transport and food safety training while keeping a modest reserve, Green Crate relies on membership fees as well as sales. Members also work volunteer shifts and get discounts on groceries. To make sure people who are struggling financially can still afford membership and fresh food, the co-op offers sliding-scale fees and subsidized harvest boxes, which it funds through higher-tier memberships and small grants. To keep decision-making transparent and stay focused on the original goal, it puts major policies to a vote of its members.",
+            "Green Crate isn't aiming for rapid growth. Instead, it looks at how many pounds of food it diverts from disposal, how much food the store itself wastes each week and what proportion of its stock it sells. It records those figures on a simple internal dashboard, where it also tracks whether it can pay its small staff fairly, how many members it retains and how satisfied they are. So far, food waste has gone down, both at the co-op and at the local businesses that supply it."
+          ],
+          "isolated_results": [
+            "100% Human (Medium/High/Medium)",
+            "100% Human (Low)",
+            "100% AI",
+            "100% AI"
+          ],
+          "contextual_result": "64% AI / 36% Human, 397 words",
+          "contextual_url": "https://www.pangram.com/history/2e6216d1-05d2-478e-a909-b1fe38b86a1b"
+        },
+        {
+          "attempt": "Second",
+          "paragraphs": [
+            "Once Green Crate has accepted the food, it needs to sell it before it spoils. The store operates on narrow margins, and each time it throws food out, it loses the opportunity to sell it and may have to pay for disposal as well. So the volunteers keep track of what comes in and what sells, and rotate stock according to the dates they record. They put the produce that's in the best condition on the shelves or in members' baskets and set aside food that's nearing the end of its shelf life in a separate \"use soon\" section with dates and recipe cards. The co-op also lowers prices as items age. Some customers are wary of discounted produce, so Green Crate offers samples and classes on how to cook with it.",
+            "Even with the discounts, there might be more tomatoes than the store can sell one week and none the next. The volunteers have limited time to deal with surpluses like this. To help sell whichever items are in surplus, Green Crate offers a weekly \"harvest box\" whose contents change depending on what comes in. Customers can't choose every item in the box, but they pay less for their groceries. If there's still extra produce, the co-op freezes or dries some of it for weeks when supplies are short. In its kitchen, the co-op turns overripe produce into soups, sauces and frozen meals for sale. If the food can't be sold or processed for people, the co-op sends it for animal feed if suitable and composts the rest.",
+            "Green Crate belongs to its members. To keep decisions transparent and the store focused on providing affordable food, they vote on major policies. They pay a membership fee, work volunteer shifts and get discounts on groceries. Members who need financial help can pay a fee based on what they can afford and get subsidized harvest boxes. Higher-tier memberships and small grants fund the subsidies. Between fees and revenue from sales, Green Crate needs to cover rent, utilities, staff wages, food transport and food safety training, and keep a modest reserve.",
+            "Green Crate has reduced the amount of food going to waste, both at its own store and at the local businesses that supply it. To keep track of that, the co-op records on a simple internal dashboard how many pounds of food it diverts from disposal, how much it still throws away each week and what proportion of its stock it sells. Rather than aiming for rapid growth, the co-op also monitors how many members it retains, how satisfied they are and whether it can afford to pay its small staff fairly."
+          ],
+          "isolated_results": [
+            "100% Human (Medium/High/Medium)",
+            "100% Human (Low/Medium/Low)",
+            "100% AI-assisted (Low)",
+            "100% AI (High)"
+          ],
+          "contextual_result": "60% AI / 40% Human, 399 words",
+          "contextual_url": "https://www.pangram.com/history/758d90f3-6852-4c4e-bb0a-f8ce55ebba8c"
+        }
+      ],
+      "transfer_checkpoint": "https://github.com/u-dont-existDOTcom/pangram-humanization-lab/blob/89b8d7c7e8236591985aeda088e800e0d9f47105/state/generation/fictional-three-drafts-20261231/EDITORIAL-ROUND4.md",
+      "transfer_limitations": "Same source, not fresh independent text; no causal conclusion; no owner approval of transferred paragraphs; stop repeated local edits and compare source-first outline."
     }
   ],
   "capture_requirement": {
